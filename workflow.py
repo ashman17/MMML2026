@@ -6,6 +6,7 @@ import base64
 import csv
 import hashlib
 import json
+import math
 import os
 import random
 import re
@@ -28,6 +29,20 @@ OFFICIAL_SHA256 = "72a9c94699ca88f3eba79f330ab28965ee537bccd7cbf563265982a6ff8b7
 CMU_GATEWAY_URL = "https://ai-gateway.andrew.cmu.edu"
 FAILURES = ("grounding", "cross_view", "reference_frame_or_motion", "spatial_logic", "other", "none", "unclear")
 PROMPT_VERSION = "images-only-v3"
+VGGT_HINT_VERSION = "vggt-cam-v1"
+VGGT_MODEL = "facebook/VGGT-1B"
+CONDITIONS = ("images", "images_vggt")
+JUDGE_VERSION = "judge-v1"
+JUDGE_PROMPT = (
+    "You are checking whether a model's reasoning trace agrees with camera geometry that a 3D reconstruction "
+    "model estimated from the same images. You do not see the images or the question.\n\n"
+    "An inconsistency is a claim in the trace about how the camera moved or rotated between images, or about "
+    "where one image was taken relative to another, that contradicts the geometry (for example, the trace says "
+    "the camera turned left while the geometry says it turned right). Claims the geometry does not cover, such "
+    "as object appearance or where objects are, are not inconsistencies.\n\n"
+    "Geometry:\n{geometry}\n\nReasoning trace:\n{trace}\n\n"
+    "Explain in at most two sentences, then end with exactly one line: "
+    "'Inconsistent: True' or 'Inconsistent: False'.")
 DIFFICULTIES = ("easy", "medium", "hard")
 
 
@@ -56,6 +71,62 @@ def sha256(path):
 def run_path(provider, model, condition):
     slug = re.sub(r"[^A-Za-z0-9_.-]", "_", model)
     return RUNS / f"{provider}_{slug}_{condition}.jsonl"
+
+
+def prompt_version(condition):
+    return PROMPT_VERSION if condition == "images" else f"{PROMPT_VERSION}+{VGGT_HINT_VERSION}"
+
+
+def select_ids(which, items):
+    if which == "all":
+        return [x["id"] for x in items]
+    return json.loads((DATA / "sample.json").read_text(encoding="utf-8"))["ids"]
+
+
+def vggt_path(item_id):
+    return DATA / "vggt" / (re.sub(r"[^A-Za-z0-9_.-]", "_", item_id) + ".json")
+
+
+def camera_hint_lines(extrinsics):
+    """Describe cameras 2..N in camera 1's frame. Extrinsics are 3x4 world-to-camera
+    matrices in OpenCV convention (x right, y down, z forward) with world = camera 1."""
+    lines = []
+    for n, e in enumerate(extrinsics[1:], 2):
+        R, t = [row[:3] for row in e], [row[3] for row in e]
+        x, y, z = (-sum(R[k][j] * t[k] for k in range(3)) for j in range(3))
+        fx, fy, fz = R[2]
+        yaw = math.degrees(math.atan2(fx, fz))
+        pitch = math.degrees(math.atan2(-fy, math.hypot(fx, fz)))
+        lines.append(
+            f"- Image {n} camera relative to Image 1 camera: moved "
+            f"{abs(x):.2f} {'right' if x >= 0 else 'left'}, "
+            f"{abs(z):.2f} {'forward' if z >= 0 else 'backward'}, "
+            f"{abs(y):.2f} {'down' if y >= 0 else 'up'}; "
+            f"turned {abs(yaw):.0f}° {'right' if yaw >= 0 else 'left'}, "
+            f"tilted {abs(pitch):.0f}° {'up' if pitch >= 0 else 'down'}.")
+    return lines
+
+
+def load_vggt(item_id):
+    """Per-item file if present, else a downloaded batch bundle from data/vggt/batches."""
+    path = vggt_path(item_id)
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
+    for bundle in sorted((DATA / "vggt" / "batches").glob("*.jsonl")):
+        for record in read_jsonl(bundle):
+            if record["id"] == item_id:
+                return record
+    return None
+
+
+def vggt_hint_block(item_id):
+    record = load_vggt(item_id)
+    if record is None:
+        raise SystemExit(f"Missing VGGT output for {item_id}; run `workflow.py vggt` first")
+    return ("Estimated camera geometry from a 3D reconstruction model (may be inaccurate). "
+            "Directions are in Image 1's camera frame (right/up/forward as seen in Image 1); "
+            "distances are in arbitrary units, comparable only within this question:\n"
+            + "\n".join(camera_hint_lines(record["extrinsic"])))
 
 
 def local_secret(name):
@@ -223,8 +294,55 @@ def gateway_models(args):
             print(item["id"])
 
 
+def vggt_run(args):
+    import torch
+    from vggt.models.vggt import VGGT
+    from vggt.utils.load_fn import load_and_preprocess_images
+    from vggt.utils.pose_enc import pose_encoding_to_extri_intri
+
+    items = read_jsonl(DATA / "items.jsonl")
+    lookup = {x["id"]: x for x in items}
+    selected = select_ids(args.ids, items)[:args.limit] if args.limit else select_ids(args.ids, items)
+    device = "cuda" if torch.cuda.is_available() else "cpu"
+    dtype = torch.bfloat16 if device == "cuda" and torch.cuda.get_device_capability()[0] >= 8 else torch.float16
+    model = VGGT.from_pretrained(args.model).to(device).eval()
+    (DATA / "vggt" / "batches").mkdir(parents=True, exist_ok=True)
+    for start in range(0, len(selected), args.batch_size):
+        batch_ids = selected[start:start + args.batch_size]
+        number = start // args.batch_size + 1
+        bundle = DATA / "vggt" / "batches" / f"{args.ids}_batch_{number:03d}.jsonl"
+        if bundle.exists() and not args.force:
+            continue
+        started, computed, records = time.time(), 0, []
+        for item_id in batch_ids:
+            out = vggt_path(item_id)
+            if out.exists() and not args.force:
+                records.append(json.loads(out.read_text(encoding="utf-8")))
+                continue
+            item = lookup[item_id]
+            if not item["images"]:
+                raise SystemExit(f"Item {item_id} has no images; run `prepare --force` without --sample-only")
+            images = load_and_preprocess_images([str(DATA / rel) for rel in item["images"]]).to(device)
+            with torch.no_grad(), torch.autocast(device_type=device, dtype=dtype, enabled=device == "cuda"):
+                pred = model(images)
+            extrinsic, intrinsic = pose_encoding_to_extri_intri(pred["pose_enc"], images.shape[-2:])
+            conf = pred["depth_conf"][0].float().flatten(1).median(dim=1).values
+            record = {"id": item_id, "images": item["images"], "model": args.model,
+                      "extrinsic": extrinsic[0].float().cpu().tolist(),
+                      "intrinsic": intrinsic[0].float().cpu().tolist(),
+                      "depth_conf_median": conf.cpu().tolist()}
+            out.write_text(json.dumps(record), encoding="utf-8")
+            records.append(record)
+            computed += 1
+        # Written only once the batch is complete, so any bundle present is safe to download.
+        tmp = bundle.parent / (bundle.name + ".tmp")
+        write_jsonl(tmp, records)
+        os.replace(tmp, bundle)
+        print(f"VGGT batch {number}: items {start + 1}-{start + len(batch_ids)} of {len(selected)}, "
+              f"{computed} computed in {time.time() - started:.0f}s -> data/vggt/batches/{bundle.name}", flush=True)
+
+
 def model_run(args):
-    sample_data = json.loads((DATA / "sample.json").read_text(encoding="utf-8"))
     items = {x["id"]: x for x in read_jsonl(DATA / "items.jsonl")}
     if args.provider == "litellm" and not args.model:
         args.model = local_secret("MMML_LITELLM_MODEL")
@@ -236,7 +354,8 @@ def model_run(args):
         raise SystemExit("--base-url must be an HTTP(S) URL for compatible providers")
     out = run_path(args.provider, args.model, args.condition)
     out.parent.mkdir(parents=True, exist_ok=True)
-    done = {x["id"] for x in read_jsonl(out) if x.get("error") is None and x.get("prompt_version") == PROMPT_VERSION}
+    version = prompt_version(args.condition)
+    done = {x["id"] for x in read_jsonl(out) if x.get("error") is None and x.get("prompt_version") == version}
     key_name = ("MMML_OPENAI_API_KEY" if args.provider == "openai" else
                 "MMML_GEMINI_API_KEY" if args.provider == "gemini" else
                 "MMML_LITELLM_API_KEY" if args.provider == "litellm" else "MMML_API_KEY")
@@ -245,15 +364,17 @@ def model_run(args):
         raise SystemExit(f"Set {key_name} in .env.local first")
     endpoint = (base_url.rstrip("/") + ("/responses" if args.provider == "openai" else
                 f"/models/{args.model}:generateContent" if args.provider == "gemini" else "/chat/completions"))
-    selected = sample_data["ids"][:args.limit] if args.limit else sample_data["ids"]
+    ids = select_ids(args.ids, list(items.values()))
+    selected = ids[:args.limit] if args.limit else ids
     for pos, item_id in enumerate(selected, 1):
         if item_id in done and not args.force:
             continue
         item = items[item_id]
+        hints = vggt_hint_block(item_id) + "\n\n" if args.condition == "images_vggt" else ""
         prompt = ("Answer this spatial reasoning multiple-choice question using the supplied images. "
                   "Briefly explain the visual evidence you used. Always end with 'Final answer: X', "
                   "where X is A, B, C, or D.\n\n"
-                  + str(item["question"]))
+                  + hints + str(item["question"]))
         content = [{"type": "text", "text": prompt}]
         gemini_parts = [{"text": prompt}]
         if not item["images"]:
@@ -291,7 +412,7 @@ def model_run(args):
                   "provider": args.provider, "base_url": base_url,
                   "temperature": payload.get("temperature", payload.get("generationConfig", {}).get("temperature")),
                   "max_tokens": args.max_tokens, "prompt": prompt,
-                  "prompt_version": PROMPT_VERSION,
+                  "prompt_version": version,
                   "dataset_sha256": json.loads((DATA / "provenance.json").read_text())["sha256"]}
         try:
             for attempt in range(args.retries + 1):
@@ -654,6 +775,140 @@ def report(args):
     print(json.dumps(summary, indent=2))
 
 
+def score(args):
+    items = read_jsonl(DATA / "items.jsonl")
+    category = {x["id"]: x["question_type"] for x in items}
+    keys = {x["id"]: str(x["answer"]).strip().upper() for x in read_jsonl(DATA / "keys.jsonl")}
+    ids = select_ids(args.ids, items)
+    runs = {}
+    for condition in args.conditions:
+        version = prompt_version(condition)
+        runs[condition] = {x["id"]: x.get("parsed_answer") for x in read_jsonl(run_path(args.provider, args.model, condition))
+                           if x.get("error") is None and x.get("prompt_version") == version}
+    common = [i for i in ids if all(i in r for r in runs.values())]
+    if not common:
+        raise SystemExit("No items answered under every condition yet")
+    groups = defaultdict(list)
+    for item_id in common:
+        groups[category[item_id]].append(item_id)
+    summary = {"model": args.model, "ids": args.ids, "n_selected": len(ids), "n_common": len(common),
+               "missing": {c: sum(i not in r for i in ids) for c, r in runs.items()}, "accuracy": {}}
+    for name, members in [("overall", common)] + sorted(groups.items()):
+        summary["accuracy"][name] = {"n": len(members), **{c: sum(runs[c][i] == keys[i] for i in members) / len(members)
+                                                          for c in args.conditions}}
+    width = max(len(name) for name in summary["accuracy"])
+    print(f"{'category':<{width}}  {'n':>4}  " + "  ".join(f"{c:>12}" for c in args.conditions))
+    for name, stats in summary["accuracy"].items():
+        print(f"{name:<{width}}  {stats['n']:>4}  " + "  ".join(f"{stats[c]:>12.3f}" for c in args.conditions))
+    REPORTS.mkdir(exist_ok=True)
+    out = REPORTS / f"score_{re.sub(r'[^A-Za-z0-9_.-]', '_', args.model)}_{args.ids}.json"
+    out.write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    print(f"Wrote {out}")
+
+
+def parse_verdict(raw):
+    matches = re.findall(r"inconsistent\s*[:：]\s*\**\s*(true|false)\b", str(raw or ""), re.I)
+    return matches[-1].lower() == "true" if matches else None
+
+
+def post_json(endpoint, payload, headers, timeout, retries):
+    req = urllib.request.Request(endpoint, data=json.dumps(payload).encode(), headers=headers)
+    for attempt in range(retries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return json.load(resp)
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (429, 500, 502, 503, 504) or attempt == retries:
+                raise ValueError(f"HTTP {exc.code}: {exc.reason}") from exc
+            wait = min(30, 2 ** attempt * 2)
+            print(f"HTTP {exc.code}; retrying in {wait}s", flush=True)
+            time.sleep(wait)
+
+
+def judge(args):
+    """Ask a text-only judge whether a trace contradicts the VGGT geometry; no images, question or options."""
+    items = read_jsonl(DATA / "items.jsonl")
+    category = {x["id"]: x["question_type"] for x in items}
+    keys = {x["id"]: str(x["answer"]).strip().upper() for x in read_jsonl(DATA / "keys.jsonl")}
+    source_provider = args.source_provider or args.provider
+    source_model = args.source_model or args.model
+    version = prompt_version(args.source_condition)
+    sources = {x["id"]: x for x in read_jsonl(run_path(source_provider, source_model, args.source_condition))
+               if x.get("error") is None and x.get("prompt_version") == version}
+    if not sources:
+        raise SystemExit(f"No {args.source_condition} outputs for {source_model}; run `workflow.py model` first")
+    base_url = args.base_url or (local_secret("MMML_LITELLM_BASE_URL") or CMU_GATEWAY_URL if args.provider == "litellm" else "")
+    if not base_url.startswith(("http://", "https://")):
+        raise SystemExit("--base-url must be an HTTP(S) URL")
+    key = local_secret("MMML_LITELLM_API_KEY" if args.provider == "litellm" else "MMML_API_KEY")
+    if args.provider == "litellm" and not key:
+        raise SystemExit("Set MMML_LITELLM_API_KEY in .env.local first")
+    headers = {"Content-Type": "application/json", **({"Authorization": "Bearer " + key} if key else {})}
+    endpoint = base_url.rstrip("/") + "/chat/completions"
+    out = run_path(args.provider, args.model, f"judge_{args.source_condition}")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    done = {x["id"] for x in read_jsonl(out) if x.get("error") is None and x.get("judge_version") == JUDGE_VERSION}
+    ids = [i for i in select_ids(args.ids, items) if i in sources and load_vggt(i) is not None]
+    selected = ids[:args.limit] if args.limit else ids
+    for pos, item_id in enumerate(selected, 1):
+        if item_id in done and not args.force:
+            continue
+        prompt = JUDGE_PROMPT.format(geometry=vggt_hint_block(item_id), trace=sources[item_id].get("raw_output") or "")
+        payload = {"model": args.model, "messages": [{"role": "user", "content": prompt}], "max_tokens": args.max_tokens}
+        if args.provider == "compatible":
+            payload["temperature"] = 0
+        record = {"id": item_id, "provider": args.provider, "model": args.model, "base_url": base_url,
+                  "source_provider": source_provider, "source_model": source_model,
+                  "source_condition": args.source_condition, "judge_version": JUDGE_VERSION, "prompt": prompt}
+        try:
+            body = post_json(endpoint, payload, headers, args.timeout, args.retries)
+            raw = body["choices"][0]["message"].get("content", "")
+            record.update(raw_output=raw, inconsistent=parse_verdict(raw), usage=body.get("usage"), error=None)
+        except (urllib.error.URLError, ValueError, KeyError, TimeoutError) as exc:
+            record["error"] = str(exc).replace(key, "[REDACTED]") if key else str(exc)
+        with out.open("a", encoding="utf-8") as f:
+            f.write(json.dumps(record, ensure_ascii=False) + "\n")
+        print(f"{pos}/{len(selected)} {item_id}: {record['error'] or record['inconsistent']}", flush=True)
+        if record["error"]:
+            raise SystemExit("Judge request failed; inspect the last record and resume after fixing the endpoint")
+
+    verdicts = {x["id"]: x["inconsistent"] for x in read_jsonl(out)
+                if x.get("error") is None and x.get("judge_version") == JUDGE_VERSION and x["id"] in set(ids)}
+    groups = defaultdict(list)
+    for item_id in verdicts:
+        groups[category[item_id]].append(item_id)
+    summary = {"judge_model": args.model, "source_model": source_model, "source_condition": args.source_condition,
+               "ids": args.ids, "n": len(verdicts), "unparsed": sum(v is None for v in verdicts.values()), "by_category": {}}
+    print(f"{'category':<40} {'n':>4} {'inconsistent':>13} {'acc|consistent':>15} {'acc|inconsistent':>17}")
+    for name, members in [("overall", list(verdicts))] + sorted(groups.items()):
+        flagged = [i for i in members if verdicts[i] is True]
+        clean = [i for i in members if verdicts[i] is False]
+        acc = lambda subset: (sum(sources[i]["parsed_answer"] == keys[i] for i in subset) / len(subset)) if subset else None
+        stats = {"n": len(members), "inconsistent_rate": len(flagged) / len(members) if members else None,
+                 "accuracy_when_consistent": acc(clean), "accuracy_when_inconsistent": acc(flagged),
+                 "confusion": {label: {"correct": sum(verdicts[i] is v and sources[i]["parsed_answer"] == keys[i] for i in members),
+                                       "wrong": sum(verdicts[i] is v and sources[i]["parsed_answer"] != keys[i] for i in members)}
+                               for label, v in (("inconsistent", True), ("consistent", False), ("unparsed", None))}}
+        summary["by_category"][name] = stats
+        fmt = lambda v: f"{v:.3f}" if v is not None else "-"
+        print(f"{name:<40} {len(members):>4} {fmt(stats['inconsistent_rate']):>13} "
+              f"{fmt(stats['accuracy_when_consistent']):>15} {fmt(stats['accuracy_when_inconsistent']):>17}")
+    # Read "inconsistent" as a prediction that the source answer is wrong.
+    matrix = summary["by_category"]["overall"]["confusion"]
+    tp, fp, fn = matrix["inconsistent"]["wrong"], matrix["inconsistent"]["correct"], matrix["consistent"]["wrong"]
+    summary["flag_as_error_detector"] = {"precision": tp / (tp + fp) if tp + fp else None,
+                                         "recall": tp / (tp + fn) if tp + fn else None}
+    print(f"\nConfusion matrix, all categories (rows: judge verdict, columns: source answer)\n{'':<14}{'correct':>9}{'wrong':>9}")
+    for label, counts in matrix.items():
+        print(f"{label:<14}{counts['correct']:>9}{counts['wrong']:>9}")
+    print("Flag as error detector: precision {} (flagged answers that are wrong), recall {} (wrong answers that are flagged)".format(
+        *(f"{v:.3f}" if v is not None else "-" for v in summary["flag_as_error_detector"].values())))
+    REPORTS.mkdir(exist_ok=True)
+    report_path = REPORTS / f"judge_{re.sub(r'[^A-Za-z0-9_.-]', '_', args.model)}_{args.source_condition}_{args.ids}.json"
+    report_path.write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    print(f"Wrote {report_path}")
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -661,7 +916,10 @@ def main():
     x = sub.add_parser("prepare"); x.add_argument("--force", action="store_true"); x.add_argument("--sample-only", action="store_true"); x.set_defaults(func=prepare)
     x = sub.add_parser("sample"); x.add_argument("--seed", type=int, default=777); x.add_argument("--reviewers", nargs=4, default=["R1", "R2", "R3", "R4"]); x.add_argument("--force", action="store_true"); x.set_defaults(func=sample)
     x = sub.add_parser("gateway-models"); x.add_argument("--base-url"); x.set_defaults(func=gateway_models)
-    x = sub.add_parser("model"); x.add_argument("--provider", choices=["openai", "gemini", "litellm", "compatible"], required=True); x.add_argument("--model"); x.add_argument("--base-url"); x.add_argument("--condition", choices=["images"], default="images"); x.add_argument("--temperature", type=float); x.add_argument("--max-tokens", type=int, default=4096); x.add_argument("--timeout", type=int, default=180); x.add_argument("--retries", type=int, default=3); x.add_argument("--delay", type=float, default=0); x.add_argument("--limit", type=int); x.add_argument("--force", action="store_true"); x.set_defaults(func=model_run)
+    x = sub.add_parser("model"); x.add_argument("--provider", choices=["openai", "gemini", "litellm", "compatible"], required=True); x.add_argument("--model"); x.add_argument("--base-url"); x.add_argument("--condition", choices=CONDITIONS, default="images"); x.add_argument("--ids", choices=["sample", "all"], default="sample"); x.add_argument("--temperature", type=float); x.add_argument("--max-tokens", type=int, default=4096); x.add_argument("--timeout", type=int, default=180); x.add_argument("--retries", type=int, default=3); x.add_argument("--delay", type=float, default=0); x.add_argument("--limit", type=int); x.add_argument("--force", action="store_true"); x.set_defaults(func=model_run)
+    x = sub.add_parser("vggt"); x.add_argument("--ids", choices=["sample", "all"], default="sample"); x.add_argument("--model", default=VGGT_MODEL); x.add_argument("--limit", type=int); x.add_argument("--batch-size", type=int, default=100); x.add_argument("--force", action="store_true"); x.set_defaults(func=vggt_run)
+    x = sub.add_parser("judge"); x.add_argument("--provider", choices=["litellm", "compatible"], required=True); x.add_argument("--model", required=True); x.add_argument("--base-url"); x.add_argument("--source-provider"); x.add_argument("--source-model"); x.add_argument("--source-condition", choices=CONDITIONS, default="images"); x.add_argument("--ids", choices=["sample", "all"], default="sample"); x.add_argument("--max-tokens", type=int, default=512); x.add_argument("--timeout", type=int, default=180); x.add_argument("--retries", type=int, default=3); x.add_argument("--limit", type=int); x.add_argument("--force", action="store_true"); x.set_defaults(func=judge)
+    x = sub.add_parser("score"); x.add_argument("--provider", choices=["openai", "gemini", "litellm", "compatible"], required=True); x.add_argument("--model", required=True); x.add_argument("--ids", choices=["sample", "all"], default="sample"); x.add_argument("--conditions", nargs="+", choices=CONDITIONS, default=list(CONDITIONS)); x.set_defaults(func=score)
     x = sub.add_parser("serve"); x.add_argument("--host", default="127.0.0.1"); x.add_argument("--port", type=int, default=8766); x.add_argument("--provider", choices=["openai", "gemini", "litellm", "compatible"]); x.add_argument("--model"); x.set_defaults(func=serve)
     x = sub.add_parser("export-review"); x.add_argument("--reviewer", required=True); x.add_argument("--out", required=True); x.add_argument("--force", action="store_true"); x.set_defaults(func=export_review)
     x = sub.add_parser("import-review"); x.add_argument("--path", required=True); x.set_defaults(func=import_review)

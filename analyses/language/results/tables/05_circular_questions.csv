@@ -1,0 +1,1001 @@
+id,category_en,split,gold_original,consensus_prediction,consensus_correct,all_correct,consistent,rotation_accuracy
+0,Motion: Cam,confirm,C,C,True,False,False,0.5
+1,Motion: Cam,explore,B,C,False,False,False,0.25
+2,Motion: Cam,confirm,B,D,False,False,False,0.0
+3,Pos: Cam-Obj,explore,D,A,False,False,False,0.25
+4,Pos: Cam-Obj,confirm,C,D,False,False,True,0.0
+5,Pos: Cam-Obj,explore,B,C,False,False,False,0.0
+6,Attr: Measure,confirm,A,C,False,False,True,0.0
+7,Attr: Measure,explore,A,D,False,False,False,0.0
+8,Pos: Reg-Reg,explore,D,C,False,False,False,0.75
+9,Pos: Reg-Reg,explore,D,B,False,False,True,0.0
+10,Pos: Reg-Reg,confirm,B,A,False,False,False,0.0
+11,Pos: Reg-Reg,confirm,C,A,False,False,False,0.0
+12,Multi-step,confirm,C,A,False,False,False,0.5
+13,Multi-step,explore,D,A,False,False,False,0.0
+14,Motion: Obj,explore,D,A,False,False,True,0.0
+15,Pos: Cam-Cam,confirm,A,B,False,False,False,0.0
+16,Pos: Cam-Cam,explore,A,A,True,False,False,0.75
+17,Pos: Cam-Cam,confirm,B,D,False,False,False,0.0
+18,Pos: Cam-Cam,explore,B,B,True,True,True,1.0
+19,Pos: Cam-Reg,explore,A,B,False,False,True,0.0
+20,Attr: Appearance,confirm,A,B,False,False,False,0.5
+21,Attr: Appearance,confirm,A,C,False,False,False,0.0
+22,Attr: Appearance,explore,D,A,False,False,False,0.25
+23,Attr: Appearance,explore,C,C,True,False,False,0.5
+24,Pos: Obj-Reg,explore,B,D,False,False,False,0.0
+25,Pos: Obj-Reg,confirm,B,B,True,False,False,0.5
+26,Pos: Obj-Reg,explore,B,A,False,False,False,0.25
+27,Pos: Obj-Reg,confirm,A,C,False,False,False,0.25
+28,Pos: Obj-Obj,explore,A,D,False,False,True,0.0
+29,Pos: Obj-Obj,confirm,D,A,False,False,False,0.0
+30,Motion: Cam,confirm,A,B,False,False,False,0.25
+31,Motion: Cam,explore,B,D,False,False,False,0.0
+32,Motion: Cam,explore,D,B,False,False,False,0.0
+33,Motion: Cam,explore,A,B,False,False,False,0.0
+34,Motion: Cam,explore,A,B,False,False,False,0.0
+35,Motion: Cam,confirm,D,C,False,False,False,0.0
+36,Motion: Cam,explore,A,D,False,False,False,0.0
+37,Motion: Cam,confirm,D,B,False,False,False,0.0
+38,Pos: Cam-Obj,confirm,B,A,False,False,False,0.0
+39,Pos: Cam-Obj,explore,C,D,False,False,False,0.25
+40,Pos: Cam-Obj,confirm,B,C,False,False,False,0.0
+41,Pos: Cam-Obj,confirm,D,A,False,False,False,0.0
+42,Pos: Cam-Obj,confirm,A,D,False,False,False,0.0
+43,Pos: Cam-Obj,confirm,B,A,False,False,False,0.25
+44,Pos: Cam-Obj,explore,B,A,False,False,False,0.25
+45,Pos: Cam-Obj,confirm,D,B,False,False,False,0.0
+46,Pos: Cam-Obj,explore,C,C,True,False,False,0.5
+47,Pos: Cam-Obj,confirm,C,A,False,False,False,0.0
+48,Pos: Cam-Obj,explore,D,C,False,False,False,0.0
+49,Pos: Cam-Obj,confirm,A,D,False,False,False,0.25
+50,Pos: Cam-Obj,explore,C,A,False,False,True,0.0
+51,Pos: Cam-Obj,confirm,C,B,False,False,True,0.0
+52,Pos: Cam-Obj,explore,B,D,False,False,False,0.5
+53,Pos: Cam-Obj,explore,D,B,False,False,False,0.0
+54,Pos: Cam-Obj,explore,A,C,False,False,False,0.0
+55,Attr: Measure,explore,C,B,False,False,False,0.0
+56,Attr: Measure,confirm,A,A,True,False,False,0.5
+57,Attr: Measure,confirm,A,A,True,True,True,1.0
+58,Pos: Reg-Reg,confirm,B,A,False,False,False,0.0
+59,Pos: Reg-Reg,confirm,A,A,True,False,False,0.5
+60,Pos: Reg-Reg,confirm,B,C,False,False,False,0.0
+61,Pos: Reg-Reg,explore,B,D,False,False,False,0.0
+62,Pos: Reg-Reg,confirm,D,B,False,False,False,0.0
+63,Pos: Reg-Reg,confirm,B,A,False,False,True,0.0
+64,Pos: Reg-Reg,confirm,C,D,False,False,False,0.25
+65,Pos: Reg-Reg,confirm,D,C,False,False,True,0.0
+66,Pos: Reg-Reg,explore,A,D,False,False,False,0.0
+67,Pos: Reg-Reg,confirm,C,C,True,False,False,0.75
+68,Pos: Reg-Reg,explore,B,A,False,False,False,0.0
+69,Pos: Reg-Reg,explore,C,A,False,False,False,0.0
+70,Pos: Reg-Reg,explore,B,B,True,True,True,1.0
+71,Multi-step,confirm,C,B,False,False,False,0.25
+72,Multi-step,explore,D,B,False,False,False,0.25
+73,Multi-step,confirm,B,A,False,False,False,0.0
+74,Multi-step,confirm,A,B,False,False,False,0.0
+75,Multi-step,explore,C,B,False,False,False,0.25
+76,Multi-step,explore,A,D,False,False,False,0.0
+77,Multi-step,explore,B,C,False,False,False,0.5
+78,Multi-step,explore,A,A,True,False,False,0.5
+79,Multi-step,explore,A,D,False,False,False,0.0
+80,Multi-step,explore,A,C,False,False,False,0.5
+81,Motion: Obj,confirm,D,D,True,False,False,0.5
+82,Motion: Obj,confirm,B,C,False,False,False,0.25
+83,Motion: Obj,confirm,B,D,False,False,False,0.5
+84,Motion: Obj,explore,C,B,False,False,False,0.25
+85,Motion: Obj,explore,B,B,True,True,True,1.0
+86,Pos: Cam-Cam,confirm,A,C,False,False,False,0.0
+87,Pos: Cam-Cam,confirm,D,C,False,False,False,0.0
+88,Pos: Cam-Cam,explore,A,D,False,False,False,0.0
+89,Pos: Cam-Cam,confirm,C,A,False,False,False,0.5
+90,Pos: Cam-Cam,confirm,D,D,True,False,False,0.5
+91,Pos: Cam-Cam,explore,A,D,False,False,False,0.25
+92,Pos: Cam-Cam,explore,A,B,False,False,False,0.25
+93,Pos: Cam-Cam,explore,A,A,True,False,False,0.5
+94,Pos: Cam-Cam,explore,B,B,True,False,False,0.5
+95,Pos: Cam-Cam,confirm,B,C,False,False,False,0.0
+96,Pos: Cam-Cam,explore,D,A,False,False,False,0.25
+97,Pos: Cam-Cam,confirm,A,A,True,False,False,0.75
+98,Pos: Cam-Cam,explore,A,C,False,False,False,0.0
+99,Attr: Appearance,explore,B,A,False,False,False,0.5
+100,Attr: Appearance,confirm,A,A,True,False,False,0.75
+101,Attr: Appearance,confirm,D,C,False,False,False,0.25
+102,Attr: Appearance,explore,B,A,False,False,False,0.25
+103,Attr: Appearance,confirm,B,C,False,False,False,0.0
+104,Attr: Appearance,confirm,C,B,False,False,True,0.0
+105,Attr: Appearance,explore,A,A,True,False,False,0.5
+106,Attr: Appearance,explore,A,B,False,False,False,0.25
+107,Attr: Appearance,confirm,B,D,False,False,False,0.0
+108,Attr: Appearance,confirm,C,D,False,False,False,0.0
+109,Attr: Appearance,confirm,A,C,False,False,True,0.0
+110,Attr: Appearance,confirm,B,A,False,False,False,0.25
+111,Attr: Appearance,confirm,B,A,False,False,False,0.75
+112,Attr: Appearance,confirm,D,A,False,False,True,0.0
+113,Attr: Appearance,confirm,A,C,False,False,False,0.0
+114,Attr: Appearance,confirm,B,B,True,False,False,0.75
+115,Pos: Obj-Reg,confirm,D,A,False,False,False,0.5
+116,Pos: Obj-Reg,confirm,D,B,False,False,False,0.0
+117,Pos: Obj-Reg,explore,B,A,False,False,False,0.0
+118,Pos: Obj-Reg,confirm,B,D,False,False,False,0.0
+119,Pos: Obj-Reg,confirm,A,B,False,False,False,0.0
+120,Pos: Obj-Reg,explore,A,A,True,False,False,0.75
+121,Pos: Obj-Reg,confirm,D,C,False,False,False,0.25
+122,Pos: Obj-Reg,confirm,B,A,False,False,False,0.0
+123,Pos: Obj-Reg,explore,B,D,False,False,True,0.0
+124,Pos: Obj-Reg,confirm,C,A,False,False,True,0.0
+125,Pos: Obj-Reg,explore,A,D,False,False,True,0.0
+126,Pos: Obj-Reg,explore,D,A,False,False,True,0.0
+127,Pos: Obj-Reg,confirm,D,C,False,False,False,0.0
+128,Pos: Obj-Reg,confirm,A,D,False,False,False,0.25
+129,Pos: Obj-Obj,confirm,C,A,False,False,False,0.0
+130,Pos: Obj-Obj,explore,C,D,False,False,False,0.25
+131,Pos: Obj-Obj,explore,A,B,False,False,False,0.25
+132,Pos: Obj-Obj,confirm,A,B,False,False,False,0.25
+133,Pos: Obj-Obj,confirm,D,D,True,False,False,0.25
+134,Multi-step,explore,D,A,False,False,True,0.0
+135,Multi-step,confirm,A,D,False,False,True,0.0
+136,Multi-step,confirm,B,C,False,False,False,0.25
+137,Multi-step,explore,C,D,False,False,False,0.5
+138,Multi-step,confirm,B,C,False,False,True,0.0
+139,Multi-step,explore,D,C,False,False,False,0.0
+140,Multi-step,confirm,B,C,False,False,False,0.0
+141,Multi-step,explore,C,A,False,False,False,0.25
+142,Multi-step,confirm,A,B,False,False,False,0.0
+143,Multi-step,explore,C,B,False,False,True,0.0
+144,Multi-step,confirm,B,C,False,False,False,0.0
+145,Multi-step,explore,D,B,False,False,False,0.0
+146,Pos: Cam-Reg,explore,B,A,False,False,False,0.25
+147,Pos: Obj-Obj,explore,B,C,False,False,True,0.0
+148,Pos: Obj-Obj,explore,B,B,True,False,False,0.75
+149,Pos: Obj-Obj,confirm,C,B,False,False,False,0.0
+150,Pos: Reg-Reg,confirm,C,A,False,False,False,0.0
+151,Pos: Reg-Reg,explore,B,D,False,False,True,0.0
+152,Pos: Reg-Reg,confirm,D,B,False,False,False,0.25
+153,Attr: Measure,confirm,D,C,False,False,True,0.0
+154,Attr: Measure,confirm,D,C,False,False,False,0.5
+155,Attr: Measure,explore,C,C,True,True,True,1.0
+156,Pos: Obj-Reg,explore,B,C,False,False,False,0.0
+157,Pos: Obj-Reg,confirm,C,C,True,False,False,0.5
+158,Pos: Obj-Reg,confirm,B,B,True,False,False,0.5
+159,Pos: Cam-Obj,confirm,A,A,True,False,False,0.75
+160,Attr: Appearance,confirm,A,C,False,False,False,0.25
+161,Attr: Appearance,confirm,C,B,False,False,True,0.0
+162,Attr: Appearance,explore,D,B,False,False,False,0.0
+163,Attr: Appearance,confirm,C,C,True,False,False,0.5
+164,Motion: Obj,explore,D,B,False,False,False,0.25
+165,Motion: Obj,explore,A,A,True,False,False,0.5
+166,Motion: Obj,explore,C,D,False,False,False,0.25
+167,Motion: Obj,confirm,B,A,False,False,False,0.0
+168,Motion: Cam,confirm,D,D,True,False,False,0.75
+169,Motion: Cam,explore,C,D,False,False,True,0.0
+170,Motion: Cam,confirm,B,C,False,False,True,0.0
+171,Pos: Cam-Cam,confirm,C,B,False,False,False,0.0
+172,Pos: Cam-Cam,explore,A,D,False,False,False,0.0
+173,Pos: Cam-Cam,explore,C,C,True,False,False,0.75
+174,Pos: Cam-Cam,confirm,C,C,True,False,False,0.75
+175,Pos: Cam-Reg,confirm,C,D,False,False,False,0.0
+176,Pos: Obj-Obj,confirm,C,B,False,False,True,0.0
+177,Pos: Obj-Obj,explore,B,B,True,False,False,0.5
+178,Pos: Obj-Obj,confirm,D,C,False,False,True,0.0
+179,Pos: Obj-Obj,confirm,C,C,True,False,False,0.25
+180,Pos: Obj-Obj,explore,C,C,True,False,False,0.75
+181,Pos: Cam-Cam,confirm,C,B,False,False,False,0.0
+182,Pos: Cam-Cam,explore,D,B,False,False,False,0.25
+183,Pos: Cam-Reg,confirm,A,B,False,False,False,0.5
+184,Pos: Cam-Reg,confirm,B,A,False,False,False,0.0
+185,Multi-step,confirm,A,C,False,False,False,0.25
+186,Multi-step,confirm,B,A,False,False,False,0.0
+187,Multi-step,confirm,B,B,True,False,False,0.5
+188,Multi-step,explore,A,A,True,False,False,0.75
+189,Multi-step,confirm,C,D,False,False,False,0.0
+190,Multi-step,explore,A,B,False,False,False,0.25
+191,Multi-step,confirm,B,B,True,False,False,0.75
+192,Multi-step,explore,D,A,False,False,False,0.0
+193,Pos: Reg-Reg,confirm,C,A,False,False,False,0.25
+194,Pos: Reg-Reg,confirm,A,B,False,False,True,0.0
+195,Pos: Reg-Reg,explore,D,A,False,False,False,0.25
+196,Pos: Reg-Reg,explore,C,C,True,False,False,0.75
+197,Pos: Cam-Obj,confirm,A,D,False,False,False,0.0
+198,Pos: Cam-Obj,confirm,D,C,False,False,False,0.0
+199,Pos: Cam-Obj,explore,D,A,False,False,False,0.25
+200,Pos: Cam-Obj,explore,D,C,False,False,False,0.25
+201,Pos: Cam-Obj,confirm,B,C,False,False,False,0.0
+202,Pos: Cam-Obj,confirm,A,D,False,False,False,0.0
+203,Pos: Obj-Reg,explore,B,D,False,False,False,0.0
+204,Pos: Obj-Reg,confirm,C,D,False,False,False,0.5
+205,Pos: Obj-Reg,confirm,B,C,False,False,False,0.25
+206,Pos: Obj-Reg,explore,D,D,True,False,False,0.75
+207,Attr: Measure,explore,B,A,False,False,False,0.0
+208,Attr: Measure,explore,B,D,False,False,False,0.25
+209,Attr: Measure,explore,D,A,False,False,True,0.0
+210,Motion: Obj,confirm,D,A,False,False,False,0.25
+211,Motion: Cam,confirm,B,A,False,False,False,0.0
+212,Motion: Cam,explore,B,D,False,False,False,0.0
+213,Motion: Cam,confirm,B,C,False,False,False,0.25
+214,Attr: Appearance,confirm,C,D,False,False,False,0.0
+215,Attr: Appearance,confirm,A,A,True,False,False,0.75
+216,Attr: Appearance,explore,B,C,False,False,True,0.0
+217,Multi-step,confirm,B,B,True,False,False,0.75
+218,Multi-step,explore,A,C,False,False,False,0.0
+219,Multi-step,confirm,D,B,False,False,True,0.0
+220,Multi-step,confirm,C,C,True,False,False,0.75
+221,Multi-step,explore,A,C,False,False,False,0.25
+222,Multi-step,explore,A,B,False,False,False,0.0
+223,Multi-step,explore,C,B,False,False,False,0.25
+224,Multi-step,confirm,C,C,True,False,False,0.75
+225,Multi-step,explore,D,A,False,False,False,0.25
+226,Multi-step,confirm,B,B,True,False,False,0.5
+227,Multi-step,explore,D,A,False,False,False,0.0
+228,Multi-step,confirm,A,D,False,False,False,0.25
+229,Pos: Obj-Obj,confirm,A,C,False,False,False,0.0
+230,Pos: Obj-Obj,explore,B,C,False,False,False,0.0
+231,Pos: Reg-Reg,confirm,B,D,False,False,False,0.0
+232,Pos: Obj-Reg,explore,D,B,False,False,True,0.0
+233,Pos: Obj-Reg,explore,D,D,True,True,True,1.0
+234,Pos: Obj-Reg,confirm,C,A,False,False,False,0.25
+235,Attr: Appearance,explore,D,B,False,False,False,0.25
+236,Attr: Appearance,explore,D,C,False,False,False,0.0
+237,Attr: Appearance,confirm,B,B,True,False,False,0.5
+238,Motion: Obj,confirm,B,C,False,False,False,0.5
+239,Motion: Obj,explore,D,C,False,False,False,0.0
+240,Motion: Obj,explore,B,C,False,False,True,0.0
+241,Motion: Obj,explore,B,A,False,False,False,0.25
+242,Motion: Cam,explore,B,C,False,False,True,0.0
+243,Motion: Cam,explore,A,C,False,False,False,0.0
+244,Motion: Cam,confirm,A,A,True,True,True,1.0
+245,Motion: Cam,explore,C,B,False,False,True,0.0
+246,Pos: Cam-Cam,explore,B,D,False,False,True,0.0
+247,Pos: Cam-Cam,explore,A,A,True,False,False,0.5
+248,Pos: Cam-Cam,explore,A,C,False,False,False,0.25
+249,Pos: Obj-Obj,explore,B,B,True,True,True,1.0
+250,Pos: Obj-Obj,confirm,A,C,False,False,False,0.0
+251,Pos: Obj-Obj,explore,D,C,False,False,False,0.25
+252,Pos: Obj-Obj,explore,C,C,True,False,False,0.25
+253,Pos: Obj-Obj,confirm,D,D,True,False,False,0.75
+254,Pos: Cam-Cam,confirm,C,C,True,False,False,0.5
+255,Pos: Cam-Cam,confirm,C,B,False,False,False,0.0
+256,Pos: Cam-Cam,explore,A,A,True,False,False,0.5
+257,Pos: Cam-Cam,confirm,D,A,False,False,False,0.0
+258,Pos: Cam-Cam,confirm,D,A,False,False,False,0.5
+259,Pos: Cam-Reg,explore,A,C,False,False,True,0.0
+260,Pos: Cam-Reg,explore,D,B,False,False,False,0.25
+261,Pos: Cam-Reg,confirm,C,D,False,False,True,0.0
+262,Pos: Cam-Reg,explore,C,D,False,False,False,0.0
+263,Pos: Cam-Reg,confirm,C,A,False,False,False,0.5
+264,Multi-step,confirm,B,B,True,True,True,1.0
+265,Multi-step,confirm,A,B,False,False,False,0.25
+266,Multi-step,explore,B,A,False,False,False,0.25
+267,Multi-step,explore,C,A,False,False,False,0.0
+268,Pos: Reg-Reg,confirm,C,A,False,False,True,0.0
+269,Pos: Reg-Reg,confirm,A,B,False,False,False,0.0
+270,Pos: Reg-Reg,explore,B,A,False,False,False,0.0
+271,Pos: Reg-Reg,explore,D,C,False,False,False,0.0
+272,Pos: Cam-Obj,confirm,B,D,False,False,False,0.0
+273,Pos: Cam-Obj,confirm,C,A,False,False,False,0.0
+274,Pos: Cam-Obj,explore,D,C,False,False,False,0.0
+275,Pos: Cam-Obj,explore,C,D,False,False,False,0.0
+276,Pos: Cam-Obj,confirm,A,B,False,False,False,0.0
+277,Pos: Obj-Reg,explore,B,C,False,False,True,0.0
+278,Pos: Obj-Reg,confirm,D,D,True,True,True,1.0
+279,Pos: Obj-Reg,confirm,C,A,False,False,True,0.0
+280,Pos: Obj-Reg,explore,B,B,True,False,False,0.5
+281,Attr: Measure,confirm,D,D,True,False,False,0.25
+282,Attr: Measure,confirm,A,A,True,False,False,0.5
+283,Attr: Measure,confirm,D,B,False,False,False,0.0
+284,Attr: Measure,confirm,C,B,False,False,False,0.25
+285,Motion: Obj,explore,A,B,False,False,False,0.25
+286,Motion: Obj,explore,B,B,True,True,True,1.0
+287,Motion: Obj,explore,C,B,False,False,True,0.0
+288,Motion: Cam,explore,A,C,False,False,False,0.0
+289,Motion: Cam,explore,B,D,False,False,True,0.0
+290,Attr: Appearance,explore,A,B,False,False,False,0.25
+291,Attr: Appearance,explore,C,C,True,False,False,0.5
+292,Attr: Appearance,explore,C,B,False,False,True,0.0
+293,Attr: Appearance,explore,A,A,True,False,False,0.75
+294,Multi-step,confirm,B,C,False,False,False,0.25
+295,Multi-step,confirm,B,B,True,False,False,0.75
+296,Multi-step,explore,A,D,False,False,False,0.0
+297,Multi-step,confirm,D,B,False,False,False,0.0
+298,Multi-step,confirm,A,B,False,False,False,0.0
+299,Multi-step,confirm,C,A,False,False,False,0.0
+300,Multi-step,explore,A,D,False,False,False,0.25
+301,Multi-step,confirm,A,A,True,False,False,0.25
+302,Multi-step,explore,C,A,False,False,False,0.0
+303,Pos: Obj-Obj,explore,C,C,True,False,False,0.5
+304,Pos: Obj-Obj,confirm,B,B,True,False,False,0.75
+305,Pos: Obj-Obj,explore,D,B,False,False,False,0.0
+306,Pos: Reg-Reg,explore,D,D,True,False,False,0.75
+307,Pos: Reg-Reg,confirm,D,A,False,False,True,0.0
+308,Pos: Reg-Reg,explore,B,D,False,False,False,0.0
+309,Attr: Measure,confirm,A,D,False,False,False,0.5
+310,Attr: Measure,explore,A,B,False,False,False,0.5
+311,Pos: Obj-Reg,confirm,D,D,True,False,False,0.75
+312,Pos: Obj-Reg,explore,B,D,False,False,False,0.5
+313,Attr: Appearance,explore,D,B,False,False,False,0.5
+314,Attr: Appearance,confirm,D,A,False,False,False,0.0
+315,Attr: Appearance,confirm,A,D,False,False,False,0.25
+316,Motion: Obj,explore,D,C,False,False,False,0.0
+317,Motion: Obj,confirm,A,D,False,False,True,0.0
+318,Motion: Obj,confirm,D,A,False,False,True,0.0
+319,Motion: Obj,explore,D,C,False,False,True,0.0
+320,Motion: Cam,explore,A,A,True,True,True,1.0
+321,Motion: Cam,confirm,D,C,False,False,True,0.0
+322,Pos: Cam-Cam,explore,C,D,False,False,False,0.0
+323,Pos: Cam-Cam,confirm,D,C,False,False,False,0.5
+324,Pos: Cam-Cam,confirm,A,C,False,False,False,0.0
+325,Pos: Cam-Reg,confirm,A,B,False,False,True,0.0
+326,Pos: Cam-Obj,explore,B,D,False,False,False,0.5
+327,Pos: Cam-Obj,explore,D,B,False,False,True,0.0
+328,Pos: Cam-Obj,confirm,C,B,False,False,False,0.25
+329,Pos: Cam-Obj,confirm,D,A,False,False,True,0.0
+330,Pos: Cam-Obj,explore,C,D,False,False,False,0.25
+331,Pos: Cam-Obj,confirm,C,A,False,False,False,0.25
+332,Pos: Cam-Obj,explore,B,C,False,False,False,0.25
+333,Pos: Cam-Obj,explore,B,D,False,False,False,0.25
+334,Pos: Cam-Obj,explore,A,C,False,False,False,0.0
+335,Pos: Obj-Reg,confirm,B,D,False,False,False,0.5
+336,Pos: Obj-Reg,confirm,D,A,False,False,True,0.0
+337,Pos: Obj-Reg,confirm,C,B,False,False,False,0.0
+338,Pos: Obj-Reg,confirm,C,D,False,False,True,0.0
+339,Pos: Obj-Reg,confirm,B,B,True,False,False,0.75
+340,Pos: Obj-Reg,explore,D,C,False,False,True,0.0
+341,Pos: Obj-Reg,confirm,C,C,True,False,False,0.5
+342,Pos: Obj-Reg,explore,A,D,False,False,False,0.0
+343,Pos: Cam-Reg,explore,C,C,True,False,False,0.75
+344,Pos: Cam-Reg,confirm,D,A,False,False,False,0.0
+345,Pos: Cam-Reg,explore,B,D,False,False,False,0.5
+346,Pos: Cam-Reg,explore,A,B,False,False,False,0.25
+347,Pos: Cam-Reg,explore,A,D,False,False,False,0.25
+348,Pos: Cam-Cam,explore,D,C,False,False,True,0.0
+349,Pos: Cam-Cam,confirm,C,B,False,False,False,0.25
+350,Pos: Cam-Cam,confirm,B,C,False,False,False,0.0
+351,Pos: Cam-Cam,explore,C,D,False,False,False,0.0
+352,Pos: Cam-Cam,confirm,C,A,False,False,True,0.0
+353,Pos: Cam-Cam,explore,B,A,False,False,False,0.0
+354,Pos: Cam-Cam,explore,A,A,True,False,False,0.5
+355,Attr: Appearance,confirm,A,C,False,False,False,0.0
+356,Multi-step,explore,D,B,False,False,False,0.0
+357,Multi-step,confirm,A,A,True,False,False,0.75
+358,Multi-step,confirm,D,C,False,False,True,0.0
+359,Multi-step,explore,D,A,False,False,False,0.0
+360,Multi-step,confirm,C,A,False,False,True,0.0
+361,Motion: Cam,explore,A,D,False,False,True,0.0
+362,Motion: Cam,confirm,C,B,False,False,True,0.0
+363,Motion: Cam,explore,C,A,False,False,False,0.25
+364,Motion: Cam,explore,B,A,False,False,True,0.0
+365,Motion: Cam,explore,D,B,False,False,True,0.0
+366,Motion: Cam,confirm,B,A,False,False,False,0.25
+367,Motion: Cam,confirm,A,C,False,False,False,0.25
+368,Motion: Cam,confirm,C,A,False,False,False,0.0
+369,Motion: Cam,explore,C,B,False,False,True,0.0
+370,Motion: Obj,explore,A,A,True,True,True,1.0
+371,Motion: Obj,confirm,B,D,False,False,True,0.0
+372,Motion: Obj,confirm,D,A,False,False,False,0.25
+373,Motion: Obj,confirm,C,C,True,True,True,1.0
+374,Motion: Obj,confirm,B,A,False,False,True,0.0
+375,Motion: Obj,confirm,C,D,False,False,True,0.0
+376,Motion: Obj,confirm,A,D,False,False,True,0.0
+377,Pos: Obj-Obj,explore,B,D,False,False,True,0.0
+378,Pos: Obj-Obj,confirm,C,D,False,False,False,0.25
+379,Pos: Obj-Obj,explore,D,D,True,False,False,0.75
+380,Pos: Obj-Obj,confirm,C,D,False,False,False,0.0
+381,Pos: Obj-Obj,confirm,B,A,False,False,False,0.25
+382,Pos: Obj-Obj,confirm,B,D,False,False,False,0.0
+383,Pos: Obj-Obj,confirm,A,B,False,False,True,0.0
+384,Pos: Obj-Obj,confirm,A,B,False,False,True,0.0
+385,Pos: Obj-Obj,confirm,A,A,True,False,False,0.5
+386,Pos: Obj-Obj,explore,B,B,True,False,False,0.75
+387,Attr: Measure,explore,A,D,False,False,False,0.25
+388,Attr: Measure,explore,A,B,False,False,True,0.0
+389,Attr: Measure,explore,C,C,True,True,True,1.0
+390,Attr: Measure,confirm,B,C,False,False,False,0.25
+391,Pos: Cam-Reg,explore,A,A,True,False,False,0.75
+392,Pos: Cam-Reg,explore,A,B,False,False,False,0.0
+393,Pos: Cam-Reg,confirm,A,A,True,False,False,0.25
+394,Pos: Cam-Reg,explore,C,A,False,False,True,0.0
+395,Pos: Cam-Reg,confirm,D,A,False,False,False,0.25
+396,Pos: Cam-Reg,explore,B,A,False,False,False,0.0
+397,Pos: Cam-Reg,explore,A,C,False,False,False,0.0
+398,Pos: Cam-Reg,confirm,B,C,False,False,False,0.0
+399,Pos: Cam-Reg,explore,B,D,False,False,True,0.0
+400,Pos: Cam-Reg,confirm,C,C,True,False,False,0.75
+401,Pos: Cam-Reg,confirm,B,D,False,False,False,0.0
+402,Pos: Cam-Reg,explore,C,B,False,False,True,0.0
+403,Pos: Cam-Reg,confirm,B,A,False,False,False,0.0
+404,Pos: Cam-Reg,confirm,B,D,False,False,False,0.0
+405,Pos: Cam-Reg,explore,B,C,False,False,False,0.0
+406,Pos: Cam-Reg,explore,B,B,True,False,False,0.5
+407,Pos: Cam-Reg,explore,A,D,False,False,False,0.25
+408,Pos: Cam-Reg,confirm,B,A,False,False,False,0.25
+409,Pos: Cam-Reg,explore,A,A,True,False,False,0.75
+410,Pos: Cam-Reg,explore,D,B,False,False,False,0.0
+411,Pos: Cam-Reg,confirm,D,B,False,False,False,0.0
+412,Pos: Cam-Reg,confirm,B,A,False,False,False,0.25
+413,Pos: Cam-Reg,confirm,B,D,False,False,True,0.0
+414,Pos: Cam-Reg,explore,A,C,False,False,True,0.0
+415,Pos: Cam-Reg,confirm,D,B,False,False,True,0.0
+416,Pos: Cam-Reg,confirm,A,D,False,False,False,0.0
+417,Pos: Cam-Reg,confirm,B,C,False,False,True,0.0
+418,Pos: Obj-Obj,explore,A,D,False,False,True,0.0
+419,Pos: Obj-Obj,confirm,D,C,False,False,False,0.25
+420,Pos: Obj-Obj,confirm,B,C,False,False,False,0.0
+421,Pos: Obj-Obj,confirm,C,C,True,False,False,0.75
+422,Pos: Obj-Obj,explore,C,A,False,False,True,0.0
+423,Pos: Obj-Obj,confirm,B,C,False,False,True,0.0
+424,Pos: Cam-Cam,confirm,D,A,False,False,False,0.25
+425,Pos: Cam-Cam,explore,C,D,False,False,False,0.25
+426,Pos: Cam-Cam,confirm,A,A,True,False,False,0.5
+427,Pos: Cam-Cam,confirm,C,A,False,False,False,0.5
+428,Pos: Cam-Cam,confirm,D,B,False,False,False,0.0
+429,Pos: Cam-Reg,explore,D,C,False,False,False,0.0
+430,Pos: Cam-Reg,confirm,C,D,False,False,False,0.25
+431,Pos: Cam-Reg,explore,B,A,False,False,False,0.0
+432,Pos: Cam-Reg,explore,B,A,False,False,False,0.0
+433,Multi-step,explore,D,B,False,False,True,0.0
+434,Multi-step,confirm,C,B,False,False,False,0.0
+435,Multi-step,confirm,B,C,False,False,False,0.25
+436,Multi-step,confirm,D,D,True,False,False,0.75
+437,Multi-step,confirm,D,C,False,False,False,0.0
+438,Pos: Reg-Reg,explore,A,A,True,False,False,0.5
+439,Pos: Reg-Reg,explore,C,B,False,False,False,0.0
+440,Pos: Reg-Reg,confirm,A,C,False,False,False,0.25
+441,Pos: Cam-Obj,explore,A,A,True,False,False,0.75
+442,Pos: Cam-Obj,confirm,D,C,False,False,False,0.0
+443,Pos: Cam-Obj,confirm,B,B,True,True,True,1.0
+444,Pos: Cam-Obj,explore,C,D,False,False,False,0.0
+445,Pos: Cam-Obj,confirm,A,D,False,False,False,0.0
+446,Pos: Cam-Obj,confirm,C,A,False,False,False,0.0
+447,Pos: Obj-Reg,confirm,A,A,True,True,True,1.0
+448,Pos: Obj-Reg,explore,D,A,False,False,False,0.5
+449,Pos: Obj-Reg,explore,D,A,False,False,False,0.0
+450,Attr: Measure,confirm,C,B,False,False,False,0.25
+451,Attr: Measure,explore,B,C,False,False,False,0.0
+452,Attr: Measure,confirm,A,D,False,False,False,0.0
+453,Motion: Obj,confirm,D,D,True,False,False,0.75
+454,Motion: Obj,explore,D,A,False,False,False,0.25
+455,Motion: Obj,confirm,A,A,True,False,False,0.5
+456,Motion: Obj,confirm,D,B,False,False,True,0.0
+457,Motion: Cam,confirm,A,B,False,False,True,0.0
+458,Motion: Cam,explore,A,C,False,False,True,0.0
+459,Attr: Appearance,confirm,B,C,False,False,False,0.25
+460,Multi-step,explore,A,D,False,False,False,0.25
+461,Multi-step,confirm,D,A,False,False,False,0.25
+462,Multi-step,confirm,B,C,False,False,False,0.25
+463,Multi-step,confirm,B,C,False,False,False,0.0
+464,Multi-step,explore,A,D,False,False,False,0.0
+465,Multi-step,confirm,D,A,False,False,False,0.5
+466,Multi-step,confirm,B,C,False,False,False,0.25
+467,Multi-step,confirm,A,C,False,False,True,0.0
+468,Multi-step,explore,B,A,False,False,True,0.0
+469,Multi-step,explore,C,A,False,False,False,0.25
+470,Multi-step,explore,C,B,False,False,False,0.25
+471,Multi-step,explore,B,D,False,False,False,0.25
+472,Multi-step,explore,D,D,True,False,False,0.5
+473,Multi-step,confirm,D,B,False,False,False,0.0
+474,Multi-step,confirm,C,D,False,False,False,0.25
+475,Pos: Obj-Obj,confirm,A,B,False,False,False,0.25
+476,Pos: Obj-Obj,explore,C,C,True,False,False,0.75
+477,Pos: Obj-Obj,confirm,D,D,True,False,False,0.75
+478,Pos: Reg-Reg,confirm,B,D,False,False,True,0.0
+479,Pos: Reg-Reg,confirm,D,C,False,False,False,0.0
+480,Pos: Reg-Reg,confirm,C,C,True,False,False,0.5
+481,Attr: Measure,explore,A,A,True,False,False,0.5
+482,Pos: Obj-Reg,explore,A,A,True,False,False,0.75
+483,Pos: Obj-Reg,explore,D,A,False,False,False,0.0
+484,Pos: Obj-Reg,confirm,A,A,True,True,True,1.0
+485,Attr: Appearance,confirm,B,A,False,False,False,0.0
+486,Attr: Appearance,explore,D,D,True,False,False,0.75
+487,Attr: Appearance,explore,C,C,True,False,False,0.75
+488,Motion: Obj,explore,A,A,True,False,False,0.75
+489,Motion: Obj,explore,D,A,False,False,False,0.0
+490,Motion: Cam,confirm,C,B,False,False,False,0.0
+491,Motion: Cam,explore,D,B,False,False,True,0.0
+492,Motion: Cam,confirm,A,C,False,False,True,0.0
+493,Pos: Cam-Cam,confirm,D,D,True,False,False,0.5
+494,Pos: Cam-Cam,explore,B,C,False,False,False,0.0
+495,Pos: Cam-Cam,explore,D,D,True,False,False,0.75
+496,Pos: Cam-Reg,explore,D,B,False,False,False,0.0
+497,Pos: Cam-Obj,explore,A,B,False,False,False,0.0
+498,Pos: Cam-Obj,explore,B,A,False,False,True,0.0
+499,Pos: Cam-Obj,explore,B,D,False,False,False,0.0
+500,Pos: Cam-Obj,explore,B,D,False,False,False,0.0
+501,Pos: Cam-Obj,explore,B,D,False,False,True,0.0
+502,Pos: Cam-Obj,confirm,A,D,False,False,False,0.0
+503,Pos: Cam-Obj,explore,A,C,False,False,True,0.0
+504,Pos: Cam-Obj,confirm,B,D,False,False,False,0.0
+505,Pos: Cam-Obj,explore,D,D,True,False,False,0.75
+506,Pos: Cam-Obj,confirm,C,D,False,False,False,0.25
+507,Pos: Cam-Obj,explore,D,B,False,False,False,0.25
+508,Pos: Reg-Reg,confirm,A,D,False,False,True,0.0
+509,Pos: Reg-Reg,explore,D,D,True,True,True,1.0
+510,Pos: Obj-Reg,explore,C,C,True,True,True,1.0
+511,Pos: Obj-Reg,explore,C,D,False,False,False,0.25
+512,Pos: Obj-Reg,explore,C,A,False,False,True,0.0
+513,Pos: Obj-Reg,explore,B,D,False,False,False,0.0
+514,Pos: Obj-Reg,confirm,C,C,True,False,False,0.75
+515,Pos: Obj-Reg,confirm,B,D,False,False,True,0.0
+516,Pos: Obj-Reg,confirm,D,C,False,False,False,0.0
+517,Pos: Obj-Reg,explore,C,A,False,False,True,0.0
+518,Pos: Cam-Reg,confirm,D,A,False,False,False,0.0
+519,Pos: Cam-Reg,confirm,C,D,False,False,True,0.0
+520,Pos: Cam-Reg,confirm,C,C,True,False,False,0.5
+521,Pos: Cam-Reg,confirm,C,C,True,False,False,0.75
+522,Pos: Cam-Reg,confirm,D,C,False,False,True,0.0
+523,Pos: Cam-Reg,explore,A,C,False,False,False,0.25
+524,Pos: Cam-Reg,explore,C,C,True,False,False,0.75
+525,Pos: Cam-Cam,confirm,A,D,False,False,False,0.0
+526,Pos: Cam-Cam,confirm,A,B,False,False,False,0.0
+527,Pos: Cam-Cam,confirm,A,B,False,False,True,0.0
+528,Pos: Cam-Cam,explore,A,C,False,False,True,0.0
+529,Pos: Cam-Cam,explore,D,D,True,False,False,0.75
+530,Pos: Cam-Cam,confirm,D,D,True,False,False,0.5
+531,Pos: Cam-Cam,explore,B,A,False,False,False,0.0
+532,Pos: Cam-Cam,explore,C,A,False,False,False,0.5
+533,Attr: Appearance,explore,D,C,False,False,False,0.25
+534,Multi-step,explore,C,B,False,False,False,0.0
+535,Multi-step,confirm,A,B,False,False,False,0.0
+536,Multi-step,confirm,C,A,False,False,False,0.5
+537,Multi-step,confirm,C,C,True,False,False,0.75
+538,Multi-step,explore,A,D,False,False,False,0.0
+539,Motion: Cam,explore,B,D,False,False,False,0.5
+540,Motion: Cam,confirm,A,B,False,False,True,0.0
+541,Motion: Cam,confirm,B,C,False,False,False,0.25
+542,Motion: Cam,confirm,D,A,False,False,False,0.0
+543,Motion: Cam,confirm,D,D,True,False,False,0.5
+544,Motion: Cam,explore,C,D,False,False,False,0.25
+545,Motion: Cam,explore,A,A,True,True,True,1.0
+546,Motion: Cam,confirm,C,C,True,False,False,0.75
+547,Motion: Cam,explore,B,C,False,False,False,0.0
+548,Motion: Obj,confirm,A,A,True,False,False,0.25
+549,Motion: Obj,explore,B,B,True,True,True,1.0
+550,Motion: Obj,confirm,B,B,True,True,True,1.0
+551,Motion: Obj,explore,A,C,False,False,False,0.0
+552,Motion: Obj,confirm,A,B,False,False,False,0.25
+553,Motion: Obj,confirm,C,D,False,False,True,0.0
+554,Motion: Obj,confirm,B,C,False,False,False,0.25
+555,Motion: Obj,explore,D,A,False,False,False,0.25
+556,Motion: Obj,confirm,D,D,True,True,True,1.0
+557,Motion: Obj,confirm,C,B,False,False,True,0.0
+558,Motion: Obj,confirm,A,C,False,False,False,0.5
+559,Motion: Obj,confirm,A,D,False,False,False,0.0
+560,Pos: Obj-Obj,confirm,C,A,False,False,True,0.0
+561,Pos: Obj-Obj,explore,A,C,False,False,True,0.0
+562,Pos: Obj-Obj,explore,C,D,False,False,False,0.75
+563,Pos: Obj-Obj,confirm,D,B,False,False,True,0.0
+564,Pos: Obj-Obj,confirm,C,B,False,False,True,0.0
+565,Pos: Obj-Obj,explore,C,C,True,False,False,0.75
+566,Pos: Obj-Obj,confirm,C,A,False,False,False,0.0
+567,Pos: Obj-Obj,confirm,C,B,False,False,False,0.0
+568,Pos: Obj-Obj,explore,B,B,True,False,False,0.25
+569,Pos: Obj-Obj,confirm,D,B,False,False,False,0.0
+570,Pos: Obj-Obj,explore,B,D,False,False,False,0.0
+571,Pos: Obj-Obj,explore,C,C,True,True,True,1.0
+572,Pos: Obj-Obj,explore,A,C,False,False,False,0.0
+573,Pos: Obj-Obj,explore,C,B,False,False,False,0.0
+574,Pos: Obj-Obj,explore,B,D,False,False,False,0.0
+575,Pos: Obj-Obj,explore,A,D,False,False,True,0.0
+576,Attr: Measure,explore,C,B,False,False,True,0.0
+577,Attr: Measure,explore,D,A,False,False,True,0.0
+578,Attr: Measure,confirm,D,C,False,False,False,0.5
+579,Pos: Obj-Obj,explore,B,C,False,False,False,0.0
+580,Pos: Obj-Obj,explore,C,D,False,False,True,0.0
+581,Pos: Obj-Obj,confirm,C,D,False,False,False,0.25
+582,Pos: Obj-Obj,confirm,B,B,True,False,False,0.5
+583,Pos: Obj-Obj,explore,C,D,False,False,False,0.0
+584,Pos: Cam-Cam,confirm,C,C,True,False,False,0.75
+585,Pos: Cam-Cam,explore,C,B,False,False,False,0.25
+586,Pos: Cam-Cam,confirm,B,D,False,False,False,0.25
+587,Pos: Cam-Cam,explore,A,B,False,False,False,0.0
+588,Pos: Cam-Cam,explore,B,B,True,False,False,0.75
+589,Pos: Cam-Reg,explore,C,D,False,False,True,0.0
+590,Pos: Cam-Reg,explore,B,B,True,False,False,0.5
+591,Pos: Cam-Reg,confirm,C,A,False,False,False,0.0
+592,Pos: Cam-Reg,explore,A,A,True,False,False,0.25
+593,Pos: Cam-Reg,confirm,A,A,True,False,False,0.5
+594,Pos: Cam-Reg,explore,A,C,False,False,False,0.0
+595,Pos: Cam-Reg,confirm,B,D,False,False,False,0.0
+596,Multi-step,confirm,A,B,False,False,False,0.5
+597,Multi-step,explore,B,B,True,True,True,1.0
+598,Multi-step,confirm,C,B,False,False,False,0.5
+599,Multi-step,explore,B,A,False,False,False,0.0
+600,Multi-step,confirm,C,B,False,False,False,0.5
+601,Multi-step,confirm,D,B,False,False,False,0.5
+602,Multi-step,confirm,C,A,False,False,True,0.0
+603,Multi-step,confirm,B,A,False,False,True,0.0
+604,Multi-step,explore,C,D,False,False,False,0.25
+605,Multi-step,explore,D,C,False,False,False,0.25
+606,Pos: Reg-Reg,explore,A,D,False,False,False,0.5
+607,Pos: Reg-Reg,explore,A,D,False,False,False,0.0
+608,Pos: Reg-Reg,confirm,D,D,True,True,True,1.0
+609,Pos: Reg-Reg,explore,A,D,False,False,True,0.0
+610,Pos: Reg-Reg,explore,C,D,False,False,False,0.25
+611,Pos: Cam-Obj,explore,C,A,False,False,False,0.25
+612,Pos: Cam-Obj,confirm,A,D,False,False,False,0.25
+613,Pos: Cam-Obj,confirm,B,A,False,False,False,0.0
+614,Pos: Cam-Obj,explore,B,B,True,True,True,1.0
+615,Pos: Cam-Obj,confirm,D,D,True,False,False,0.5
+616,Pos: Cam-Obj,confirm,B,C,False,False,False,0.25
+617,Pos: Cam-Obj,confirm,D,B,False,False,False,0.0
+618,Pos: Obj-Reg,explore,D,D,True,False,False,0.75
+619,Pos: Obj-Reg,explore,A,A,True,False,False,0.5
+620,Pos: Obj-Reg,explore,A,C,False,False,True,0.0
+621,Pos: Obj-Reg,confirm,D,D,True,False,False,0.75
+622,Pos: Obj-Reg,confirm,A,C,False,False,False,0.0
+623,Attr: Measure,explore,C,B,False,False,True,0.0
+624,Attr: Measure,explore,B,C,False,False,False,0.25
+625,Attr: Measure,confirm,A,A,True,False,False,0.75
+626,Motion: Obj,confirm,D,B,False,False,False,0.5
+627,Motion: Obj,confirm,A,B,False,False,False,0.0
+628,Motion: Obj,explore,A,A,True,False,False,0.75
+629,Motion: Cam,explore,A,A,True,False,False,0.5
+630,Motion: Cam,confirm,B,A,False,False,False,0.0
+631,Motion: Cam,confirm,B,D,False,False,False,0.0
+632,Attr: Appearance,explore,C,D,False,False,False,0.0
+633,Attr: Appearance,explore,D,A,False,False,False,0.25
+634,Attr: Appearance,explore,B,C,False,False,True,0.0
+635,Attr: Appearance,confirm,D,A,False,False,True,0.0
+636,Multi-step,explore,A,D,False,False,False,0.5
+637,Multi-step,explore,C,B,False,False,True,0.0
+638,Multi-step,confirm,B,B,True,False,False,0.5
+639,Multi-step,explore,D,B,False,False,False,0.0
+640,Multi-step,confirm,B,B,True,False,False,0.5
+641,Multi-step,explore,C,C,True,False,False,0.5
+642,Multi-step,explore,C,A,False,False,False,0.25
+643,Multi-step,explore,D,C,False,False,True,0.0
+644,Multi-step,confirm,D,D,True,False,False,0.25
+645,Multi-step,confirm,C,B,False,False,False,0.0
+646,Multi-step,explore,C,D,False,False,False,0.25
+647,Multi-step,explore,A,C,False,False,False,0.0
+648,Multi-step,explore,B,A,False,False,False,0.0
+649,Multi-step,confirm,C,A,False,False,False,0.0
+650,Pos: Obj-Obj,confirm,C,D,False,False,True,0.0
+651,Pos: Obj-Obj,confirm,C,B,False,False,False,0.5
+652,Pos: Obj-Obj,explore,D,C,False,False,False,0.25
+653,Pos: Reg-Reg,explore,B,D,False,False,True,0.0
+654,Pos: Reg-Reg,explore,C,B,False,False,True,0.0
+655,Pos: Reg-Reg,confirm,C,B,False,False,False,0.75
+656,Attr: Measure,confirm,C,D,False,False,True,0.0
+657,Attr: Measure,explore,C,B,False,False,False,0.0
+658,Pos: Obj-Reg,confirm,D,B,False,False,False,0.0
+659,Pos: Obj-Reg,confirm,D,A,False,False,True,0.0
+660,Pos: Obj-Reg,explore,B,D,False,False,False,0.5
+661,Pos: Obj-Reg,explore,A,D,False,False,True,0.0
+662,Attr: Appearance,explore,A,C,False,False,True,0.0
+663,Attr: Appearance,explore,D,D,True,False,False,0.5
+664,Attr: Appearance,explore,A,A,True,False,False,0.5
+665,Attr: Appearance,confirm,B,C,False,False,False,0.0
+666,Motion: Obj,explore,B,D,False,False,True,0.0
+667,Motion: Obj,confirm,C,C,True,False,False,0.75
+668,Motion: Obj,explore,D,A,False,False,False,0.25
+669,Motion: Obj,confirm,A,D,False,False,False,0.25
+670,Motion: Obj,confirm,B,B,True,False,False,0.5
+671,Motion: Cam,confirm,D,A,False,False,True,0.0
+672,Motion: Cam,confirm,A,C,False,False,False,0.0
+673,Pos: Cam-Cam,confirm,D,C,False,False,False,0.25
+674,Pos: Cam-Cam,confirm,B,D,False,False,False,0.0
+675,Pos: Cam-Cam,confirm,D,C,False,False,False,0.25
+676,Pos: Cam-Reg,explore,D,C,False,False,True,0.0
+677,Motion: Cam,confirm,C,B,False,False,True,0.0
+678,Motion: Cam,confirm,B,C,False,False,False,0.0
+679,Motion: Cam,explore,B,C,False,False,False,0.25
+680,Pos: Cam-Cam,explore,C,A,False,False,False,0.0
+681,Pos: Cam-Cam,confirm,A,C,False,False,False,0.5
+682,Pos: Cam-Cam,confirm,B,C,False,False,False,0.0
+683,Pos: Cam-Cam,explore,A,A,True,False,False,0.75
+684,Multi-step,confirm,B,A,False,False,False,0.25
+685,Multi-step,explore,C,A,False,False,False,0.25
+686,Multi-step,explore,B,B,True,False,False,0.5
+687,Multi-step,explore,C,D,False,False,False,0.0
+688,Multi-step,confirm,C,A,False,False,False,0.0
+689,Multi-step,confirm,B,B,True,True,True,1.0
+690,Multi-step,confirm,C,A,False,False,False,0.5
+691,Multi-step,explore,B,D,False,False,True,0.0
+692,Multi-step,explore,D,A,False,False,False,0.0
+693,Multi-step,confirm,A,C,False,False,False,0.0
+694,Multi-step,confirm,A,B,False,False,False,0.25
+695,Multi-step,confirm,B,C,False,False,True,0.0
+696,Multi-step,confirm,B,D,False,False,False,0.0
+697,Multi-step,confirm,B,D,False,False,False,0.25
+698,Multi-step,explore,B,B,True,False,False,0.5
+699,Multi-step,explore,B,C,False,False,False,0.0
+700,Multi-step,explore,C,A,False,False,False,0.25
+701,Pos: Cam-Obj,confirm,A,C,False,False,False,0.0
+702,Pos: Cam-Obj,confirm,D,C,False,False,False,0.0
+703,Pos: Cam-Obj,confirm,A,A,True,False,False,0.5
+704,Pos: Cam-Obj,explore,D,C,False,False,False,0.25
+705,Pos: Cam-Obj,confirm,A,B,False,False,True,0.0
+706,Pos: Cam-Obj,confirm,D,C,False,False,False,0.0
+707,Pos: Cam-Obj,explore,C,B,False,False,False,0.0
+708,Pos: Obj-Obj,explore,D,D,True,False,False,0.5
+709,Pos: Obj-Obj,explore,B,C,False,False,True,0.0
+710,Pos: Obj-Obj,explore,D,C,False,False,False,0.0
+711,Pos: Obj-Obj,explore,B,A,False,False,False,0.25
+712,Pos: Obj-Obj,confirm,A,D,False,False,False,0.25
+713,Pos: Obj-Obj,confirm,A,B,False,False,False,0.25
+714,Pos: Obj-Obj,explore,B,C,False,False,False,0.0
+715,Attr: Measure,explore,B,B,True,False,False,0.75
+716,Attr: Measure,explore,C,B,False,False,True,0.0
+717,Attr: Measure,confirm,A,A,True,False,False,0.75
+718,Attr: Measure,confirm,C,D,False,False,False,0.25
+719,Pos: Reg-Reg,explore,B,A,False,False,False,0.5
+720,Pos: Reg-Reg,confirm,B,C,False,False,False,0.25
+721,Pos: Reg-Reg,explore,D,D,True,True,True,1.0
+722,Pos: Reg-Reg,explore,B,B,True,True,True,1.0
+723,Pos: Reg-Reg,explore,B,A,False,False,False,0.0
+724,Pos: Reg-Reg,explore,B,D,False,False,False,0.25
+725,Motion: Obj,explore,C,B,False,False,False,0.0
+726,Motion: Obj,explore,A,B,False,False,False,0.0
+727,Motion: Obj,explore,A,A,True,False,False,0.75
+728,Motion: Obj,explore,B,C,False,False,False,0.25
+729,Motion: Obj,explore,D,C,False,False,False,0.5
+730,Motion: Obj,explore,D,B,False,False,False,0.25
+731,Pos: Reg-Reg,confirm,D,C,False,False,False,0.0
+732,Pos: Reg-Reg,confirm,D,D,True,False,False,0.25
+733,Pos: Reg-Reg,explore,A,B,False,False,False,0.0
+734,Pos: Reg-Reg,explore,A,B,False,False,False,0.0
+735,Pos: Reg-Reg,confirm,D,A,False,False,True,0.0
+736,Pos: Reg-Reg,confirm,A,C,False,False,False,0.25
+737,Pos: Reg-Reg,explore,B,A,False,False,True,0.0
+738,Pos: Reg-Reg,explore,A,B,False,False,False,0.5
+739,Pos: Reg-Reg,explore,B,C,False,False,False,0.0
+740,Pos: Reg-Reg,explore,B,D,False,False,False,0.0
+741,Pos: Reg-Reg,confirm,A,C,False,False,False,0.0
+742,Pos: Reg-Reg,confirm,B,C,False,False,False,0.0
+743,Attr: Measure,confirm,B,B,True,True,True,1.0
+744,Attr: Measure,explore,A,D,False,False,True,0.0
+745,Attr: Measure,explore,C,A,False,False,True,0.0
+746,Attr: Measure,confirm,C,B,False,False,False,0.25
+747,Attr: Measure,explore,B,B,True,True,True,1.0
+748,Attr: Measure,confirm,D,B,False,False,True,0.0
+749,Attr: Measure,explore,C,D,False,False,False,0.5
+750,Attr: Measure,confirm,A,A,True,False,False,0.5
+751,Attr: Measure,explore,B,D,False,False,True,0.0
+752,Attr: Measure,explore,D,C,False,False,True,0.0
+753,Attr: Measure,confirm,C,C,True,False,False,0.75
+754,Attr: Measure,explore,A,C,False,False,True,0.0
+755,Attr: Measure,explore,B,B,True,True,True,1.0
+756,Attr: Measure,explore,D,D,True,True,True,1.0
+757,Multi-step,confirm,A,A,True,False,False,0.5
+758,Multi-step,explore,D,A,False,False,False,0.25
+759,Multi-step,confirm,C,B,False,False,False,0.25
+760,Multi-step,explore,C,A,False,False,True,0.0
+761,Multi-step,explore,A,D,False,False,False,0.0
+762,Multi-step,explore,A,B,False,False,False,0.5
+763,Multi-step,explore,C,D,False,False,False,0.0
+764,Multi-step,confirm,B,B,True,False,False,0.5
+765,Multi-step,confirm,C,A,False,False,False,0.0
+766,Multi-step,explore,D,C,False,False,False,0.0
+767,Multi-step,explore,B,C,False,False,False,0.25
+768,Multi-step,explore,A,A,True,False,False,0.5
+769,Multi-step,confirm,C,C,True,True,True,1.0
+770,Multi-step,explore,C,B,False,False,False,0.25
+771,Multi-step,explore,B,D,False,False,False,0.0
+772,Multi-step,explore,B,A,False,False,False,0.0
+773,Multi-step,explore,C,B,False,False,False,0.0
+774,Multi-step,confirm,C,B,False,False,False,0.0
+775,Multi-step,explore,D,C,False,False,True,0.0
+776,Multi-step,confirm,A,A,True,False,False,0.25
+777,Multi-step,explore,A,D,False,False,False,0.0
+778,Multi-step,confirm,D,A,False,False,False,0.25
+779,Multi-step,confirm,C,D,False,False,True,0.0
+780,Attr: Measure,explore,A,D,False,False,False,0.5
+781,Pos: Cam-Obj,confirm,D,D,True,True,True,1.0
+782,Pos: Reg-Reg,explore,C,C,True,True,True,1.0
+783,Attr: Measure,explore,A,A,True,True,True,1.0
+784,Pos: Cam-Reg,explore,C,C,True,True,True,1.0
+785,Pos: Cam-Reg,confirm,C,C,True,True,True,1.0
+786,Pos: Obj-Obj,confirm,C,C,True,True,True,1.0
+787,Pos: Obj-Obj,confirm,A,A,True,True,True,1.0
+788,Pos: Reg-Reg,confirm,D,D,True,True,True,1.0
+789,Pos: Obj-Obj,explore,D,D,True,True,True,1.0
+790,Pos: Reg-Reg,explore,D,D,True,True,True,1.0
+791,Pos: Cam-Reg,confirm,B,B,True,True,True,1.0
+792,Pos: Cam-Reg,explore,D,D,True,True,True,1.0
+793,Pos: Cam-Reg,explore,C,C,True,True,True,1.0
+794,Pos: Cam-Reg,explore,C,C,True,True,True,1.0
+795,Pos: Cam-Reg,explore,A,A,True,True,True,1.0
+796,Motion: Obj,confirm,C,C,True,True,True,1.0
+797,Motion: Obj,explore,B,B,True,True,True,1.0
+798,Motion: Obj,confirm,A,A,True,True,True,1.0
+799,Motion: Obj,explore,A,A,True,True,True,1.0
+800,Motion: Obj,explore,C,C,True,True,True,1.0
+801,Pos: Cam-Reg,confirm,D,A,False,False,True,0.0
+802,Pos: Obj-Reg,confirm,C,C,True,True,True,1.0
+803,Pos: Cam-Cam,explore,C,C,True,False,False,0.75
+804,Pos: Cam-Cam,explore,D,D,True,True,True,1.0
+805,Pos: Cam-Cam,confirm,A,A,True,False,False,0.75
+806,Pos: Obj-Obj,explore,D,D,True,True,True,1.0
+807,Pos: Obj-Obj,confirm,C,C,True,True,True,1.0
+808,Attr: Measure,confirm,A,A,True,True,True,1.0
+809,Attr: Measure,explore,C,C,True,True,True,1.0
+810,Attr: Measure,confirm,B,B,True,True,True,1.0
+811,Pos: Cam-Cam,confirm,C,C,True,True,True,1.0
+812,Pos: Cam-Cam,confirm,D,D,True,True,True,1.0
+813,Pos: Cam-Cam,explore,A,A,True,True,True,1.0
+814,Pos: Cam-Cam,explore,C,C,True,True,True,1.0
+815,Pos: Cam-Cam,explore,C,C,True,True,True,1.0
+816,Pos: Cam-Obj,explore,A,D,False,False,True,0.0
+817,Motion: Cam,explore,C,C,True,True,True,1.0
+818,Motion: Cam,confirm,A,A,True,True,True,1.0
+819,Multi-step,explore,C,A,False,False,True,0.0
+820,Multi-step,confirm,A,C,False,False,True,0.0
+821,Motion: Cam,confirm,C,C,True,True,True,1.0
+822,Motion: Cam,explore,D,D,True,True,True,1.0
+823,Attr: Appearance,confirm,D,D,True,True,True,1.0
+824,Attr: Appearance,explore,A,A,True,True,True,1.0
+825,Motion: Obj,explore,C,C,True,True,True,1.0
+826,Multi-step,explore,D,A,False,False,True,0.0
+827,Multi-step,confirm,B,D,False,False,True,0.0
+828,Multi-step,confirm,B,D,False,False,True,0.0
+829,Pos: Cam-Cam,explore,D,D,True,True,True,1.0
+830,Pos: Cam-Cam,explore,A,A,True,True,True,1.0
+831,Pos: Obj-Reg,explore,B,B,True,True,True,1.0
+832,Pos: Obj-Reg,explore,A,A,True,True,True,1.0
+833,Pos: Cam-Reg,confirm,C,C,True,True,True,1.0
+834,Pos: Cam-Obj,confirm,C,C,True,True,True,1.0
+835,Pos: Obj-Reg,confirm,A,A,True,True,True,1.0
+836,Pos: Cam-Obj,explore,C,C,True,True,True,1.0
+837,Pos: Cam-Obj,confirm,C,C,True,True,True,1.0
+838,Pos: Reg-Reg,explore,B,B,True,True,True,1.0
+839,Pos: Obj-Obj,explore,A,B,False,False,True,0.0
+840,Pos: Obj-Obj,explore,A,B,False,False,False,0.25
+841,Pos: Obj-Obj,confirm,D,B,False,False,False,0.0
+842,Pos: Obj-Obj,confirm,D,D,True,True,True,1.0
+843,Pos: Obj-Obj,explore,A,B,False,False,True,0.0
+844,Pos: Cam-Cam,explore,A,B,False,False,False,0.25
+845,Pos: Cam-Cam,confirm,C,B,False,False,False,0.25
+846,Pos: Cam-Cam,explore,D,A,False,False,False,0.0
+847,Pos: Cam-Cam,confirm,A,B,False,False,False,0.25
+848,Pos: Cam-Reg,confirm,B,C,False,False,False,0.25
+849,Pos: Cam-Reg,confirm,C,B,False,False,False,0.5
+850,Pos: Cam-Reg,confirm,C,C,True,False,False,0.75
+851,Pos: Cam-Reg,confirm,B,C,False,False,True,0.0
+852,Pos: Cam-Reg,confirm,B,A,False,False,True,0.0
+853,Multi-step,explore,C,B,False,False,False,0.0
+854,Multi-step,explore,A,A,True,True,True,1.0
+855,Multi-step,confirm,D,A,False,False,True,0.0
+856,Multi-step,explore,C,C,True,False,False,0.25
+857,Multi-step,confirm,D,C,False,False,False,0.0
+858,Multi-step,confirm,A,B,False,False,False,0.0
+859,Multi-step,explore,A,B,False,False,False,0.0
+860,Multi-step,confirm,A,A,True,False,False,0.75
+861,Multi-step,confirm,B,D,False,False,False,0.25
+862,Pos: Reg-Reg,explore,D,D,True,False,False,0.75
+863,Pos: Reg-Reg,confirm,C,A,False,False,True,0.0
+864,Pos: Reg-Reg,confirm,D,C,False,False,True,0.0
+865,Pos: Reg-Reg,explore,C,C,True,False,False,0.75
+866,Pos: Cam-Obj,explore,A,A,True,False,False,0.5
+867,Pos: Cam-Obj,explore,B,B,True,False,False,0.75
+868,Pos: Cam-Obj,explore,D,A,False,False,False,0.0
+869,Pos: Cam-Obj,explore,A,B,False,False,False,0.0
+870,Pos: Obj-Reg,confirm,A,A,True,False,False,0.5
+871,Pos: Obj-Reg,explore,D,A,False,False,False,0.25
+872,Pos: Obj-Reg,confirm,C,C,True,False,False,0.5
+873,Pos: Obj-Reg,explore,A,B,False,False,False,0.0
+874,Pos: Obj-Reg,explore,A,A,True,False,False,0.25
+875,Attr: Measure,confirm,B,B,True,False,False,0.75
+876,Attr: Measure,confirm,D,A,False,False,False,0.0
+877,Attr: Measure,confirm,D,D,True,True,True,1.0
+878,Attr: Measure,confirm,C,B,False,False,False,0.0
+879,Motion: Obj,confirm,D,D,True,True,True,1.0
+880,Motion: Obj,confirm,C,C,True,True,True,1.0
+881,Motion: Obj,confirm,B,A,False,False,False,0.0
+882,Motion: Cam,explore,A,A,True,False,False,0.75
+883,Motion: Cam,confirm,D,C,False,False,False,0.0
+884,Motion: Cam,explore,A,D,False,False,True,0.0
+885,Attr: Appearance,explore,B,A,False,False,False,0.0
+886,Attr: Appearance,explore,D,C,False,False,False,0.0
+887,Multi-step,confirm,D,B,False,False,False,0.25
+888,Multi-step,explore,D,A,False,False,False,0.0
+889,Multi-step,confirm,D,C,False,False,False,0.0
+890,Multi-step,explore,B,A,False,False,True,0.0
+891,Multi-step,confirm,B,D,False,False,False,0.25
+892,Multi-step,confirm,B,B,True,False,False,0.75
+893,Multi-step,explore,A,C,False,False,False,0.0
+894,Multi-step,explore,A,A,True,False,False,0.75
+895,Multi-step,explore,B,C,False,False,False,0.25
+896,Multi-step,confirm,C,B,False,False,False,0.25
+897,Multi-step,confirm,B,C,False,False,False,0.0
+898,Multi-step,explore,C,D,False,False,False,0.0
+899,Multi-step,confirm,C,D,False,False,False,0.0
+900,Pos: Obj-Obj,explore,D,C,False,False,False,0.0
+901,Pos: Reg-Reg,confirm,A,D,False,False,True,0.0
+902,Pos: Reg-Reg,confirm,C,C,True,True,True,1.0
+903,Attr: Measure,confirm,A,D,False,False,False,0.0
+904,Pos: Obj-Reg,explore,B,C,False,False,False,0.25
+905,Pos: Obj-Reg,confirm,C,B,False,False,False,0.25
+906,Pos: Obj-Reg,explore,A,A,True,False,False,0.75
+907,Attr: Appearance,confirm,D,D,True,False,False,0.5
+908,Attr: Appearance,explore,C,A,False,False,False,0.0
+909,Attr: Appearance,explore,B,B,True,False,False,0.75
+910,Attr: Appearance,confirm,A,B,False,False,False,0.25
+911,Motion: Obj,confirm,B,B,True,False,False,0.5
+912,Motion: Cam,explore,A,A,True,False,False,0.5
+913,Motion: Cam,confirm,C,D,False,False,True,0.0
+914,Motion: Cam,confirm,C,D,False,False,True,0.0
+915,Motion: Cam,explore,C,B,False,False,True,0.0
+916,Pos: Cam-Cam,explore,A,A,True,False,False,0.5
+917,Pos: Cam-Reg,confirm,B,A,False,False,False,0.0
+918,Pos: Obj-Obj,confirm,D,A,False,False,True,0.0
+919,Pos: Obj-Obj,confirm,D,D,True,True,True,1.0
+920,Pos: Obj-Obj,explore,C,D,False,False,False,0.0
+921,Pos: Obj-Obj,explore,A,A,True,False,False,0.75
+922,Pos: Obj-Obj,explore,A,B,False,False,False,0.25
+923,Pos: Obj-Obj,confirm,D,D,True,False,False,0.25
+924,Pos: Cam-Cam,confirm,D,C,False,False,False,0.25
+925,Pos: Cam-Cam,confirm,C,B,False,False,False,0.0
+926,Pos: Cam-Cam,explore,A,D,False,False,False,0.0
+927,Pos: Cam-Cam,confirm,A,A,True,False,False,0.0
+928,Pos: Cam-Cam,confirm,A,A,True,False,False,0.75
+929,Pos: Cam-Cam,confirm,D,A,False,False,False,0.0
+930,Pos: Cam-Reg,explore,C,A,False,False,False,0.5
+931,Pos: Cam-Reg,confirm,A,C,False,False,False,0.0
+932,Pos: Cam-Reg,explore,A,A,True,True,True,1.0
+933,Pos: Cam-Reg,explore,A,D,False,False,True,0.0
+934,Pos: Cam-Reg,confirm,A,B,False,False,True,0.0
+935,Multi-step,confirm,D,C,False,False,False,0.0
+936,Multi-step,confirm,D,B,False,False,False,0.0
+937,Multi-step,confirm,B,A,False,False,False,0.5
+938,Multi-step,confirm,C,B,False,False,False,0.0
+939,Multi-step,explore,B,A,False,False,False,0.0
+940,Multi-step,confirm,B,B,True,False,False,0.75
+941,Multi-step,confirm,D,A,False,False,False,0.0
+942,Pos: Reg-Reg,confirm,C,D,False,False,False,0.25
+943,Pos: Reg-Reg,confirm,D,A,False,False,False,0.5
+944,Pos: Reg-Reg,explore,A,D,False,False,False,0.5
+945,Pos: Reg-Reg,explore,D,C,False,False,False,0.0
+946,Pos: Cam-Obj,confirm,C,D,False,False,False,0.25
+947,Pos: Cam-Obj,explore,B,B,True,True,True,1.0
+948,Pos: Cam-Obj,explore,B,A,False,False,False,0.0
+949,Pos: Cam-Obj,explore,D,C,False,False,False,0.25
+950,Pos: Cam-Obj,confirm,A,B,False,False,False,0.5
+951,Pos: Obj-Reg,explore,C,C,True,True,True,1.0
+952,Pos: Obj-Reg,explore,B,B,True,False,False,0.5
+953,Pos: Obj-Reg,confirm,C,C,True,False,False,0.75
+954,Pos: Obj-Reg,confirm,A,A,True,False,False,0.5
+955,Pos: Obj-Reg,explore,C,A,False,False,False,0.25
+956,Attr: Measure,confirm,C,D,False,False,False,0.5
+957,Attr: Measure,confirm,D,A,False,False,False,0.0
+958,Attr: Measure,explore,B,C,False,False,False,0.0
+959,Motion: Obj,confirm,B,C,False,False,False,0.0
+960,Motion: Obj,explore,A,B,False,False,False,0.25
+961,Motion: Obj,explore,C,B,False,False,True,0.0
+962,Motion: Cam,confirm,A,C,False,False,True,0.0
+963,Motion: Cam,explore,A,C,False,False,True,0.0
+964,Motion: Cam,explore,D,D,True,False,False,0.75
+965,Attr: Appearance,confirm,D,B,False,False,False,0.25
+966,Attr: Appearance,explore,C,C,True,False,False,0.5
+967,Attr: Appearance,confirm,D,B,False,False,False,0.0
+968,Attr: Appearance,explore,A,C,False,False,False,0.0
+969,Multi-step,explore,C,A,False,False,True,0.0
+970,Multi-step,explore,D,B,False,False,False,0.25
+971,Multi-step,explore,C,B,False,False,True,0.0
+972,Multi-step,confirm,B,B,True,False,False,0.75
+973,Multi-step,explore,C,B,False,False,False,0.0
+974,Multi-step,explore,B,C,False,False,False,0.0
+975,Multi-step,confirm,A,B,False,False,False,0.5
+976,Multi-step,explore,C,C,True,False,False,0.5
+977,Multi-step,explore,C,A,False,False,False,0.0
+978,Multi-step,explore,A,D,False,False,False,0.0
+979,Multi-step,explore,A,D,False,False,True,0.0
+980,Multi-step,explore,B,D,False,False,False,0.25
+981,Multi-step,explore,D,B,False,False,False,0.0
+982,Pos: Obj-Obj,confirm,D,A,False,False,False,0.25
+983,Pos: Obj-Obj,confirm,D,A,False,False,False,0.5
+984,Pos: Reg-Reg,confirm,C,D,False,False,False,0.25
+985,Pos: Obj-Reg,explore,C,B,False,False,False,0.0
+986,Pos: Obj-Reg,explore,C,D,False,False,False,0.5
+987,Pos: Obj-Reg,confirm,A,B,False,False,False,0.5
+988,Attr: Appearance,explore,A,C,False,False,False,0.5
+989,Attr: Appearance,explore,C,C,True,False,False,0.75
+990,Attr: Appearance,confirm,B,A,False,False,False,0.0
+991,Motion: Obj,explore,A,D,False,False,False,0.25
+992,Motion: Obj,explore,B,A,False,False,False,0.0
+993,Motion: Cam,confirm,D,C,False,False,True,0.0
+994,Motion: Cam,confirm,B,D,False,False,True,0.0
+995,Motion: Cam,explore,B,D,False,False,True,0.0
+996,Motion: Cam,explore,C,A,False,False,True,0.0
+997,Pos: Cam-Cam,explore,A,B,False,False,False,0.0
+998,Pos: Cam-Cam,confirm,C,D,False,False,True,0.0
+999,Pos: Cam-Cam,explore,B,A,False,False,False,0.0

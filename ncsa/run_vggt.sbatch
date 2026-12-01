@@ -13,7 +13,12 @@
 set -euo pipefail
 source "${MMML_WORKDIR:?Set MMML_WORKDIR}/ncsa/env.sh"
 IDS="${IDS:-all}"
+REVERSE="${REVERSE:-0}"   # 1: images in reverse order, into data/vggt_rev/ (pose self-consistency check for `subset`)
 python -c 'import vggt, torch' 2>/dev/null || { echo 'VGGT/torch missing: run bash ncsa/setup_env.sh first' >&2; exit 1; }
 nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 
-python workflow.py vggt --ids "$IDS"
+if [ "$REVERSE" = 1 ]; then
+  python workflow.py vggt --ids "$IDS" --reverse
+else
+  python workflow.py vggt --ids "$IDS"
+fi

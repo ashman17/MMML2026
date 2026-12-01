@@ -32,6 +32,11 @@ PROMPT_VERSION = "images-only-v3"
 VGGT_HINT_VERSION = "vggt-cam-v1"
 VGGT_MODEL = "facebook/VGGT-1B"
 CONDITIONS = ("images", "images_vggt")
+# Categories whose answer depends on camera pose, the only geometry the VGGT hints and the judge can check.
+CAMERA_CATEGORIES = ("Motion (Cam.)", "Positional Relationship (Cam.–Cam.)",
+                     "Positional Relationship (Cam.–Obj.)", "Positional Relationship (Cam.–Reg.)")
+TEAM_SPLIT = ROOT / "analyses" / "language" / "splits" / "language_explore_confirm.json"
+SUBSETS = ROOT / "protocol" / "subsets"
 JUDGE_VERSION = "judge-v1"
 JUDGE_PROMPT = (
     "You are checking whether a model's reasoning trace agrees with camera geometry that a 3D reconstruction "
@@ -77,14 +82,35 @@ def prompt_version(condition):
     return PROMPT_VERSION if condition == "images" else f"{PROMPT_VERSION}+{VGGT_HINT_VERSION}"
 
 
+def ids_arg(value):
+    """--ids is `sample`, `all`, or `subset:<name>[:dev|test]` (a file in protocol/subsets/)."""
+    if value in ("sample", "all") or re.fullmatch(r"subset:[A-Za-z0-9_.-]+(:(dev|test))?", value):
+        return value
+    raise argparse.ArgumentTypeError("use sample, all, or subset:<name>[:dev|test]")
+
+
+def ids_tag(which):
+    """Filename-safe form of an --ids value."""
+    return re.sub(r"[^A-Za-z0-9_.-]", "_", which)
+
+
 def select_ids(which, items):
     if which == "all":
         return [x["id"] for x in items]
+    if which.startswith("subset:"):
+        _, name, *split = which.split(":")
+        data = json.loads((SUBSETS / f"{name}.json").read_text(encoding="utf-8"))
+        return data[split[0]] if split else data["dev"] + data["test"]
     return json.loads((DATA / "sample.json").read_text(encoding="utf-8"))["ids"]
 
 
-def vggt_path(item_id):
-    return DATA / "vggt" / (re.sub(r"[^A-Za-z0-9_.-]", "_", item_id) + ".json")
+def vggt_dir(reverse=False):
+    """Forward runs (image 1 first) feed the hints; reversed runs only check pose self-consistency."""
+    return DATA / ("vggt_rev" if reverse else "vggt")
+
+
+def vggt_path(item_id, reverse=False):
+    return vggt_dir(reverse) / (re.sub(r"[^A-Za-z0-9_.-]", "_", item_id) + ".json")
 
 
 def camera_hint_lines(extrinsics):
@@ -107,12 +133,12 @@ def camera_hint_lines(extrinsics):
     return lines
 
 
-def load_vggt(item_id):
-    """Per-item file if present, else a downloaded batch bundle from data/vggt/batches."""
-    path = vggt_path(item_id)
+def load_vggt(item_id, reverse=False):
+    """Per-item file if present, else a downloaded batch bundle from data/vggt[_rev]/batches."""
+    path = vggt_path(item_id, reverse)
     if path.exists():
         return json.loads(path.read_text(encoding="utf-8"))
-    for bundle in sorted((DATA / "vggt" / "batches").glob("*.jsonl")):
+    for bundle in sorted((vggt_dir(reverse) / "batches").glob("*.jsonl")):
         for record in read_jsonl(bundle):
             if record["id"] == item_id:
                 return record
@@ -306,28 +332,32 @@ def vggt_run(args):
     device = "cuda" if torch.cuda.is_available() else "cpu"
     dtype = torch.bfloat16 if device == "cuda" and torch.cuda.get_device_capability()[0] >= 8 else torch.float16
     model = VGGT.from_pretrained(args.model).to(device).eval()
-    (DATA / "vggt" / "batches").mkdir(parents=True, exist_ok=True)
+    reverse = getattr(args, "reverse", False)
+    batches = vggt_dir(reverse) / "batches"
+    batches.mkdir(parents=True, exist_ok=True)
     for start in range(0, len(selected), args.batch_size):
         batch_ids = selected[start:start + args.batch_size]
         number = start // args.batch_size + 1
-        bundle = DATA / "vggt" / "batches" / f"{args.ids}_batch_{number:03d}.jsonl"
+        bundle = batches / f"{ids_tag(args.ids)}_batch_{number:03d}.jsonl"
         if bundle.exists() and not args.force:
             continue
         started, computed, records = time.time(), 0, []
         for item_id in batch_ids:
-            out = vggt_path(item_id)
+            out = vggt_path(item_id, reverse)
             if out.exists() and not args.force:
                 records.append(json.loads(out.read_text(encoding="utf-8")))
                 continue
             item = lookup[item_id]
             if not item["images"]:
                 raise SystemExit(f"Item {item_id} has no images; run `prepare --force` without --sample-only")
-            images = load_and_preprocess_images([str(DATA / rel) for rel in item["images"]]).to(device)
+            # Reversed runs store poses in reversed order: record["images"] says which image each pose belongs to.
+            order = item["images"][::-1] if reverse else item["images"]
+            images = load_and_preprocess_images([str(DATA / rel) for rel in order]).to(device)
             with torch.no_grad(), torch.autocast(device_type=device, dtype=dtype, enabled=device == "cuda"):
                 pred = model(images)
             extrinsic, intrinsic = pose_encoding_to_extri_intri(pred["pose_enc"], images.shape[-2:])
             conf = pred["depth_conf"][0].float().flatten(1).median(dim=1).values
-            record = {"id": item_id, "images": item["images"], "model": args.model,
+            record = {"id": item_id, "images": order, "model": args.model,
                       "extrinsic": extrinsic[0].float().cpu().tolist(),
                       "intrinsic": intrinsic[0].float().cpu().tolist(),
                       "depth_conf_median": conf.cpu().tolist()}
@@ -339,7 +369,126 @@ def vggt_run(args):
         write_jsonl(tmp, records)
         os.replace(tmp, bundle)
         print(f"VGGT batch {number}: items {start + 1}-{start + len(batch_ids)} of {len(selected)}, "
-              f"{computed} computed in {time.time() - started:.0f}s -> data/vggt/batches/{bundle.name}", flush=True)
+              f"{computed} computed in {time.time() - started:.0f}s -> {bundle.relative_to(DATA.parent)}", flush=True)
+
+
+def _relative_pose(e_i, e_j):
+    """Pose of camera j relative to camera i from world-to-camera extrinsics: (R_j R_i^T, t_j - R_ij t_i).
+    It does not depend on which camera the run used as the world frame."""
+    Ri, ti = [r[:3] for r in e_i], [r[3] for r in e_i]
+    Rj, tj = [r[:3] for r in e_j], [r[3] for r in e_j]
+    R = [[sum(Rj[a][k] * Ri[b][k] for k in range(3)) for b in range(3)] for a in range(3)]
+    t = [tj[a] - sum(R[a][k] * ti[k] for k in range(3)) for a in range(3)]
+    return R, t
+
+
+def _angle_deg(u, v):
+    nu, nv = math.sqrt(sum(x * x for x in u)), math.sqrt(sum(x * x for x in v))
+    return math.degrees(math.acos(max(-1.0, min(1.0, sum(a * b for a, b in zip(u, v)) / (nu * nv)))))
+
+
+def pose_consistency(forward, reverse, min_baseline=0.05):
+    """Disagreement between VGGT runs on the original and the reversed image order, over every camera pair.
+
+    VGGT should give the same relative poses whatever image comes first. Rotation error is the geodesic angle
+    between the two relative rotations. Translation error is the angle between the two translation directions
+    (VGGT's scale is arbitrary), checked only when both runs place the cameras at least `min_baseline` apart.
+    Returns (max rotation error, max translation error or None if no pair was checked), in degrees."""
+    fwd, rev = forward["extrinsic"], reverse["extrinsic"][::-1]   # rev[k] is now original image k
+    if [r for r in reverse["images"][::-1]] != forward["images"]:
+        raise ValueError(f"Item {forward['id']}: reversed run does not cover the same images")
+    rot, trans = 0.0, None
+    for i in range(len(fwd)):
+        for j in range(i + 1, len(fwd)):
+            Rf, tf = _relative_pose(fwd[i], fwd[j])
+            Rr, tr = _relative_pose(rev[i], rev[j])
+            trace = sum(Rf[a][k] * Rr[a][k] for a in range(3) for k in range(3))   # trace(Rf Rr^T)
+            rot = max(rot, math.degrees(math.acos(max(-1.0, min(1.0, (trace - 1) / 2)))))
+            if min(math.sqrt(sum(x * x for x in tf)), math.sqrt(sum(x * x for x in tr))) >= min_baseline:
+                trans = max(trans or 0.0, _angle_deg(tf, tr))
+    return rot, trans
+
+
+def subset(args):
+    """Freeze the evaluation subset: camera-geometry questions that text alone doesn't answer and where VGGT's
+    poses are self-consistent. Every filter uses only questions, blind-model outputs and VGGT outputs, never
+    the answers of the image-conditioned runs, so the subset can't be tuned on the results it will be judged on."""
+    out = SUBSETS / f"{args.name}.json"
+    if out.exists() and not args.force:
+        raise SystemExit(f"{out} already exists; use --force to replace it (only before any results use it)")
+    items = {x["id"]: x for x in read_jsonl(DATA / "items.jsonl")}
+    split = json.loads(TEAM_SPLIT.read_text(encoding="utf-8"))
+    split_of = {str(i): name for name, key in (("dev", "explore"), ("test", "confirm")) for i in split[key]}
+    unknown = set(args.categories) - {x["question_type"] for x in items.values()}
+    if unknown:
+        raise SystemExit(f"Unknown categories: {sorted(unknown)}")
+
+    blind = None
+    if args.blind_csv:
+        with open(args.blind_csv, encoding="utf-8", newline="") as f:
+            blind = {str(r["id"]): r["all_correct"].strip().lower() == "true" for r in csv.DictReader(f)}
+        missing = [i for i in items if i not in blind]
+        if missing:
+            raise SystemExit(f"{len(missing)} questions missing from {args.blind_csv}, e.g. {missing[:3]}")
+
+    kept, excluded, pose = {"dev": [], "test": []}, {}, {}
+    have_reverse = (vggt_dir(True) / "batches").exists() or any(vggt_dir(True).glob("*.json"))
+    for item_id in sorted(items, key=lambda i: (len(i), i)):
+        item = items[item_id]
+        if item["question_type"] not in args.categories:
+            continue
+        if blind is not None and blind[item_id]:
+            excluded[item_id] = "text_only_correct_all_rotations"
+            continue
+        forward = load_vggt(item_id)
+        if forward is None:
+            excluded[item_id] = "no_vggt"
+            continue
+        if have_reverse:
+            reverse = load_vggt(item_id, reverse=True)
+            if reverse is None:
+                raise SystemExit(f"Reversed VGGT output missing for {item_id}; finish `vggt --reverse` first")
+            rot, trans = pose_consistency(forward, reverse, args.min_baseline)
+            pose[item_id] = {"rotation_deg": round(rot, 2), "translation_deg": None if trans is None else round(trans, 2)}
+            if rot > args.max_rotation_deg or (trans is not None and trans > args.max_translation_deg):
+                excluded[item_id] = "vggt_pose_inconsistent"
+                continue
+        kept[split_of[item_id]].append(item_id)
+
+    counts = {}
+    for name in ("dev", "test"):
+        for item_id in kept[name]:
+            row = counts.setdefault(items[item_id]["question_type"], {"dev": 0, "test": 0})
+            row[name] += 1
+    reasons = Counter(excluded.values())
+    record = {
+        "name": args.name,
+        "rules": {
+            "categories": args.categories,
+            "split": f"{TEAM_SPLIT.relative_to(ROOT).as_posix()} (explore = dev, confirm = test)",
+            "text_filter": (f"drop if the blind model is correct under all 4 option rotations ({Path(args.blind_csv).name})"
+                            if blind is not None else "not applied"),
+            "pose_filter": (f"drop if reversed-order VGGT disagrees by > {args.max_rotation_deg} deg rotation or "
+                            f"> {args.max_translation_deg} deg translation direction (baseline >= {args.min_baseline})"
+                            if have_reverse else "not applied"),
+        },
+        "counts": {"dev": len(kept["dev"]), "test": len(kept["test"]), "by_category": counts,
+                   "excluded": dict(reasons)},
+        "dev": kept["dev"], "test": kept["test"], "excluded": excluded, "pose_consistency": pose,
+    }
+    SUBSETS.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(record, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"{'category':<42} {'dev':>4} {'test':>4}")
+    for category in args.categories:
+        row = counts.get(category, {"dev": 0, "test": 0})
+        print(f"{category:<42} {row['dev']:>4} {row['test']:>4}")
+    print(f"{'total':<42} {len(kept['dev']):>4} {len(kept['test']):>4}")
+    for reason, n in sorted(reasons.items()):
+        print(f"excluded ({reason}): {n}")
+    for name, rule in record["rules"].items():
+        if rule == "not applied":
+            print(f"warning: {name} not applied")
+    print(f"Wrote {out.relative_to(ROOT)}; use it with --ids subset:{args.name}:dev (or :test, or both)")
 
 
 def model_run(args):
@@ -801,7 +950,7 @@ def score(args):
     for name, stats in summary["accuracy"].items():
         print(f"{name:<{width}}  {stats['n']:>4}  " + "  ".join(f"{stats[c]:>12.3f}" for c in args.conditions))
     REPORTS.mkdir(exist_ok=True)
-    out = REPORTS / f"score_{re.sub(r'[^A-Za-z0-9_.-]', '_', args.model)}_{args.ids}.json"
+    out = REPORTS / f"score_{re.sub(r'[^A-Za-z0-9_.-]', '_', args.model)}_{ids_tag(args.ids)}.json"
     out.write_text(json.dumps(summary, indent=2), encoding="utf-8")
     print(f"Wrote {out}")
 
@@ -904,7 +1053,291 @@ def judge(args):
     print("Flag as error detector: precision {} (flagged answers that are wrong), recall {} (wrong answers that are flagged)".format(
         *(f"{v:.3f}" if v is not None else "-" for v in summary["flag_as_error_detector"].values())))
     REPORTS.mkdir(exist_ok=True)
-    report_path = REPORTS / f"judge_{re.sub(r'[^A-Za-z0-9_.-]', '_', args.model)}_{args.source_condition}_{args.ids}.json"
+    report_path = REPORTS / f"judge_{re.sub(r'[^A-Za-z0-9_.-]', '_', args.model)}_{args.source_condition}_{ids_tag(args.ids)}.json"
+    report_path.write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    print(f"Wrote {report_path}")
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Judge v2: the LLM only extracts the trace's explicit camera claims (it never sees the geometry); code checks each
+# claim against VGGT with dead zones. Verdicts are recomputed from the saved claims, so threshold sweeps, the
+# wrong-geometry ablation and the pose-jitter test cost no extra LLM calls.
+
+JUDGE2_VERSION = "judge-v2-extract-1"
+JUDGE2_PROMPT = (
+    "Below is a model's reasoning about a question with {n} images, numbered Image 1 to Image {n}. List every "
+    "explicit claim it makes about how the camera (the viewpoint, the photographer, or \"you\") moved or turned "
+    "between two images, or about where one image was taken relative to another.\n\n"
+    "Rules:\n"
+    "- Only claims about the camera or viewpoint. Ignore claims about objects: where they are, how they move, or "
+    "what they look like.\n"
+    "- \"quote\": the exact words of the claim, copied from the reasoning (a short continuous span).\n"
+    "- \"from\" and \"to\": image numbers; the claim describes the camera of image \"to\" relative to the camera of "
+    "image \"from\". \"Image 2 was taken to the left of Image 1\" is from 1, to 2, move, left. \"From Image 1 to "
+    "Image 2 the camera turned right\" is from 1, to 2, turn, right.\n"
+    "- \"motion\": \"turn\" (rotate, pan, look left or right), \"tilt\" (look up or down), or \"move\" (walk, step, "
+    "shift, translate).\n"
+    "- \"direction\": left or right for turn; up or down for tilt; left, right, forward, backward, up or down for "
+    "move. Split combined claims such as \"moved forward to the left\" into one claim per direction, with the same "
+    "quote.\n"
+    "- If the reasoning makes no explicit claim about the camera, answer [].\n\n"
+    "Answer with only a JSON array, for example "
+    "[{{\"quote\": \"the camera turned left\", \"from\": 1, \"to\": 2, \"motion\": \"turn\", \"direction\": \"left\"}}]\n\n"
+    "Reasoning:\n{trace}")
+CLAIM_DIRECTIONS = {"turn": ("left", "right"), "tilt": ("up", "down"),
+                    "move": ("left", "right", "forward", "backward", "up", "down")}
+JUDGE2_DEFAULTS = {"rot_deg": 5.0, "trans_frac": 0.3, "min_baseline": 0.05}
+
+
+def _norm_text(text):
+    return re.sub(r"\s+", " ", re.sub(r"[\"'`*“”‘’]", "", str(text))).strip().lower()
+
+
+def parse_claims(raw, trace, n_images):
+    """Claims from the extractor's JSON. Returns (claims, dropped) or (None, 0) if the output has no JSON array.
+    A claim is dropped if its quote is not in the trace (no invented claims, so an omission can't become a
+    contradiction), if its images are out of range, or if motion and direction don't fit together."""
+    text = re.sub(r"```(?:json)?", "", str(raw or ""))
+    start, end = text.find("["), text.rfind("]")
+    if start < 0 or end < start:
+        return None, 0
+    try:
+        parsed = json.loads(text[start:end + 1])
+    except json.JSONDecodeError:
+        return None, 0
+    if not isinstance(parsed, list):
+        return None, 0
+    haystack, claims, dropped = _norm_text(trace), [], 0
+    for c in parsed:
+        try:
+            quote, a, b = str(c["quote"]), int(c["from"]), int(c["to"])
+            motion, direction = str(c["motion"]).lower().strip(), str(c["direction"]).lower().strip()
+        except (KeyError, TypeError, ValueError):
+            dropped += 1
+            continue
+        if (not _norm_text(quote) or _norm_text(quote) not in haystack or not (1 <= a <= n_images and 1 <= b <= n_images)
+                or a == b or direction not in CLAIM_DIRECTIONS.get(motion, ())):
+            dropped += 1
+            continue
+        claims.append({"quote": quote, "from": a, "to": b, "motion": motion, "direction": direction})
+    return claims, dropped
+
+
+def pair_motion(extrinsics, a, b):
+    """Camera b relative to camera a (1-based), in camera a's axes: the same quantities as the hint text."""
+    R, t = _relative_pose(extrinsics[a - 1], extrinsics[b - 1])
+    c = [-sum(R[k][j] * t[k] for k in range(3)) for j in range(3)]
+    fx, fy, fz = R[2]
+    return {"right": c[0], "down": c[1], "forward": c[2], "baseline": math.sqrt(sum(v * v for v in c)),
+            "yaw": math.degrees(math.atan2(fx, fz)), "pitch": math.degrees(math.atan2(-fy, math.hypot(fx, fz)))}
+
+
+def check_claim(claim, extrinsics, rot_deg, trans_frac, min_baseline):
+    """'supported', 'contradicted' or 'uncertain' (geometry below the dead zone, or turn/move wording ambiguous)."""
+    m = pair_motion(extrinsics, claim["from"], claim["to"])
+    sign = 1 if claim["direction"] in ("right", "forward", "up") else -1
+    yaw_verdict = ("uncertain" if abs(m["yaw"]) < rot_deg else
+                   "supported" if (m["yaw"] > 0) == (sign > 0) else "contradicted")
+    if claim["motion"] == "tilt":
+        if abs(m["pitch"]) < rot_deg:
+            return "uncertain"
+        return "supported" if (m["pitch"] > 0) == (sign > 0) else "contradicted"
+    axis = {"left": "right", "right": "right", "forward": "forward", "backward": "forward", "up": "down", "down": "down"}[claim["direction"]]
+    along = m[axis] * (-1 if axis == "down" else 1) * sign   # signed movement along the claimed direction
+    if m["baseline"] < min_baseline or abs(along) < trans_frac * m["baseline"]:
+        move_verdict = "uncertain"
+    else:
+        move_verdict = "supported" if along > 0 else "contradicted"
+    if claim["motion"] == "turn":
+        verdict, other = yaw_verdict, (move_verdict if axis == "right" else "uncertain")
+    else:
+        verdict, other = move_verdict, (yaw_verdict if axis == "right" else "uncertain")
+    # "The camera moved left" often describes a pan, and vice versa: don't call it a contradiction if the other
+    # reading of the same words fits the geometry.
+    if verdict == "contradicted" and other == "supported":
+        return "uncertain"
+    return verdict
+
+
+def item_verdict(claims, extrinsics, rot_deg, trans_frac, min_baseline):
+    if claims is None:
+        return "unparsed"
+    results = [check_claim(c, extrinsics, rot_deg, trans_frac, min_baseline) for c in claims]
+    for label in ("contradicted", "supported", "uncertain"):
+        if label in results:
+            return {"contradicted": "inconsistent", "supported": "consistent", "uncertain": "uncertain"}[label]
+    return "no_claims"
+
+
+def _jitter(extrinsics, rng, rot_sigma_deg, trans_sigma):
+    """Perturb cameras 2..N by a random rotation (normal angle about a random axis) and translation noise."""
+    out = [extrinsics[0]]
+    for e in extrinsics[1:]:
+        axis = [rng.gauss(0, 1) for _ in range(3)]
+        norm = math.sqrt(sum(v * v for v in axis)) or 1.0
+        x, y, z = (v / norm for v in axis)
+        th = math.radians(rng.gauss(0, rot_sigma_deg))
+        c, s, C = math.cos(th), math.sin(th), 1 - math.cos(th)
+        N = [[c + x * x * C, x * y * C - z * s, x * z * C + y * s],
+             [y * x * C + z * s, c + y * y * C, y * z * C - x * s],
+             [z * x * C - y * s, z * y * C + x * s, c + z * z * C]]
+        R, t = [r[:3] for r in e], [r[3] for r in e]
+        R2 = [[sum(N[i][k] * R[k][j] for k in range(3)) for j in range(3)] for i in range(3)]
+        t2 = [sum(N[i][k] * t[k] for k in range(3)) + rng.gauss(0, trans_sigma) for i in range(3)]
+        out.append([R2[i] + [t2[i]] for i in range(3)])
+    return out
+
+
+def _detector_stats(verdicts, correct):
+    """Flag = 'inconsistent', read as a prediction that the source answer is wrong."""
+    ids = list(verdicts)
+    flagged = [i for i in ids if verdicts[i] == "inconsistent"]
+    wrong = [i for i in ids if not correct[i]]
+    tp = sum(not correct[i] for i in flagged)
+    return {"n": len(ids), "flag_rate": len(flagged) / len(ids) if ids else None,
+            "precision": tp / len(flagged) if flagged else None, "base_error": len(wrong) / len(ids) if ids else None,
+            "recall": tp / len(wrong) if wrong else None,
+            "verdicts": dict(Counter(verdicts.values()))}
+
+
+def judge2(args):
+    """Extract camera claims from traces with an LLM, then check them against VGGT geometry in code."""
+    items = {x["id"]: x for x in read_jsonl(DATA / "items.jsonl")}
+    keys = {x["id"]: str(x["answer"]).strip().upper() for x in read_jsonl(DATA / "keys.jsonl")}
+    source_provider = args.source_provider or args.provider
+    source_model = args.source_model or args.model
+    version = prompt_version(args.source_condition)
+    sources = {x["id"]: x for x in read_jsonl(run_path(source_provider, source_model, args.source_condition))
+               if x.get("error") is None and x.get("prompt_version") == version}
+    if not sources:
+        raise SystemExit(f"No {args.source_condition} outputs for {source_model}; run `workflow.py model` first")
+    geometry = {}
+    for bundle in sorted((DATA / "vggt" / "batches").glob("*.jsonl")):
+        geometry.update({r["id"]: r["extrinsic"] for r in read_jsonl(bundle)})
+    for path in (DATA / "vggt").glob("*.json"):
+        record = json.loads(path.read_text(encoding="utf-8"))
+        geometry[record["id"]] = record["extrinsic"]
+    ids = [i for i in select_ids(args.ids, list(items.values())) if i in sources and i in geometry]
+    selected = ids[:args.limit] if args.limit else ids
+    out = run_path(args.provider, args.model, f"judge2_{args.source_condition}")
+    out.parent.mkdir(parents=True, exist_ok=True)
+
+    if not args.report_only:
+        base_url = args.base_url or (local_secret("MMML_LITELLM_BASE_URL") or CMU_GATEWAY_URL if args.provider == "litellm" else "")
+        if not base_url.startswith(("http://", "https://")):
+            raise SystemExit("--base-url must be an HTTP(S) URL")
+        key = local_secret("MMML_LITELLM_API_KEY" if args.provider == "litellm" else "MMML_API_KEY")
+        if args.provider == "litellm" and not key:
+            raise SystemExit("Set MMML_LITELLM_API_KEY in .env.local first")
+        headers = {"Content-Type": "application/json", **({"Authorization": "Bearer " + key} if key else {})}
+        endpoint = base_url.rstrip("/") + "/chat/completions"
+        done = {x["id"] for x in read_jsonl(out) if x.get("error") is None and x.get("judge_version") == JUDGE2_VERSION}
+        for pos, item_id in enumerate(selected, 1):
+            if item_id in done and not args.force:
+                continue
+            trace = sources[item_id].get("raw_output") or ""
+            n = len(items[item_id]["images"]) or len(geometry[item_id])
+            prompt = JUDGE2_PROMPT.format(n=n, trace=trace)
+            payload = {"model": args.model, "messages": [{"role": "user", "content": prompt}], "max_tokens": args.max_tokens}
+            if args.provider == "compatible":
+                payload["temperature"] = 0
+            record = {"id": item_id, "provider": args.provider, "model": args.model, "source_model": source_model,
+                      "source_condition": args.source_condition, "judge_version": JUDGE2_VERSION, "n_images": n}
+            try:
+                body = post_json(endpoint, payload, headers, args.timeout, args.retries)
+                raw = body["choices"][0]["message"].get("content", "")
+                claims, dropped = parse_claims(raw, trace, n)
+                record.update(raw_output=raw, claims=claims, claims_dropped=dropped, usage=body.get("usage"), error=None)
+            except (urllib.error.URLError, ValueError, KeyError, TimeoutError) as exc:
+                record["error"] = str(exc).replace(key, "[REDACTED]") if key else str(exc)
+            with out.open("a", encoding="utf-8") as f:
+                f.write(json.dumps(record, ensure_ascii=False) + "\n")
+            shown = record["error"] or ("unparsed" if record["claims"] is None else f"{len(record['claims'])} claims")
+            print(f"{pos}/{len(selected)} {item_id}: {shown}", flush=True)
+            if record["error"]:
+                raise SystemExit("Extraction request failed; inspect the last record and resume after fixing the endpoint")
+
+    extracted = {x["id"]: x for x in read_jsonl(out)
+                 if x.get("error") is None and x.get("judge_version") == JUDGE2_VERSION and x["id"] in set(selected)}
+    if not extracted:
+        raise SystemExit(f"No judge v2 extractions in {out}")
+    correct = {i: sources[i]["parsed_answer"] == keys[i] for i in extracted}
+    th = {"rot_deg": args.rot_deg, "trans_frac": args.trans_frac, "min_baseline": args.min_baseline}
+    verdict_at = lambda geom, **kw: {i: item_verdict(extracted[i]["claims"], geom[i], **{**th, **kw}) for i in extracted}
+    chosen = verdict_at(geometry)
+    summary = {"judge_version": JUDGE2_VERSION, "extractor": args.model, "source_model": source_model,
+               "source_condition": args.source_condition, "ids": args.ids, "thresholds": th,
+               "claims": {"kept": sum(len(x["claims"] or []) for x in extracted.values()),
+                          "dropped": sum(x.get("claims_dropped", 0) for x in extracted.values())},
+               "overall": _detector_stats(chosen, correct), "by_category": {}}
+    groups = defaultdict(list)
+    for i in extracted:
+        groups[items[i]["question_type"]].append(i)
+    for name, members in sorted(groups.items()):
+        summary["by_category"][name] = _detector_stats({i: chosen[i] for i in members}, correct)
+
+    # Midterm judge (v1) on the same traces, for comparison.
+    v1 = {x["id"]: x["inconsistent"] for x in read_jsonl(run_path(args.provider, args.model, f"judge_{args.source_condition}"))
+          if x.get("error") is None and x.get("judge_version") == JUDGE_VERSION and x["id"] in extracted}
+    if v1:
+        v1_verdicts = {i: {True: "inconsistent", False: "consistent", None: "unparsed"}[v] for i, v in v1.items()}
+        summary["judge_v1_same_ids"] = _detector_stats(v1_verdicts, {i: correct[i] for i in v1})
+
+    # Dead-zone sweep: with both thresholds at 0, every 1-degree wobble counts as a direction.
+    summary["sweep"] = [{"rot_deg": r, "trans_frac": f, **_detector_stats(verdict_at(geometry, rot_deg=r, trans_frac=f), correct)}
+                        for r in (0.0, 2.0, 5.0, 10.0, 15.0) for f in (0.0, 0.3, 0.5)]
+
+    # Wrong-geometry control: each item is checked against another item's cameras (same image count).
+    rng = random.Random(args.seed)
+    by_count = defaultdict(list)
+    for i in extracted:
+        by_count[len(geometry[i])].append(i)
+    swapped = {}
+    for members in by_count.values():
+        if len(members) < 2:
+            continue
+        shuffled = members[:]
+        while any(a == b for a, b in zip(members, shuffled)):
+            rng.shuffle(shuffled)
+        swapped.update({a: geometry[b] for a, b in zip(members, shuffled)})
+    if swapped:
+        kept = {i: extracted[i] for i in swapped}
+        summary["wrong_geometry"] = _detector_stats(
+            {i: item_verdict(kept[i]["claims"], swapped[i], **th) for i in kept}, {i: correct[i] for i in kept})
+
+    # Pose-jitter robustness: how often does a small perturbation of the cameras change the verdict?
+    jitter = {}
+    for label, kw in (("dead_zone", {}), ("no_dead_zone", {"rot_deg": 0.0, "trans_frac": 0.0})):
+        base = verdict_at(geometry, **kw)
+        flips = 0
+        for draw in range(args.jitter_draws):
+            rng = random.Random(args.seed * 1000 + draw)
+            noisy = {i: _jitter(geometry[i], rng, args.jitter_deg, args.jitter_trans) for i in extracted}
+            now = verdict_at(noisy, **kw)
+            flips += sum(now[i] != base[i] for i in extracted)
+        jitter[label] = flips / (len(extracted) * args.jitter_draws) if args.jitter_draws else None
+    summary["jitter"] = {"rot_sigma_deg": args.jitter_deg, "trans_sigma": args.jitter_trans,
+                         "draws": args.jitter_draws, "verdict_flip_rate": jitter}
+
+    fmt = lambda v: f"{v:.3f}" if isinstance(v, float) else ("-" if v is None else str(v))
+    row = lambda name, s: print(f"{name:<40} {s['n']:>4} {fmt(s['flag_rate']):>6} {fmt(s['precision']):>6} "
+                                f"{fmt(s['base_error']):>6} {fmt(s['recall']):>6}  {s['verdicts']}")
+    print(f"Claims kept {summary['claims']['kept']}, dropped {summary['claims']['dropped']} (quote not in trace or invalid)")
+    print(f"{'':<40} {'n':>4} {'flag':>6} {'prec':>6} {'err':>6} {'recall':>6}  verdicts")
+    row("judge v2", summary["overall"])
+    if v1:
+        row("judge v1 (midterm), same traces", summary["judge_v1_same_ids"])
+    if swapped:
+        row("judge v2, wrong geometry", summary["wrong_geometry"])
+    for name, s in sorted(summary["by_category"].items()):
+        row("  " + name, s)
+    print("\nDead-zone sweep (rotation degrees x share of baseline):")
+    for s in summary["sweep"]:
+        row(f"  rot {s['rot_deg']:>4.0f}  trans {s['trans_frac']:.1f}", s)
+    print(f"\nVerdict flip rate under pose jitter (rotation sigma {args.jitter_deg} deg, {args.jitter_draws} draws): "
+          f"with dead zone {fmt(jitter['dead_zone'])}, without {fmt(jitter['no_dead_zone'])}")
+    REPORTS.mkdir(exist_ok=True)
+    report_path = REPORTS / f"judge2_{re.sub(r'[^A-Za-z0-9_.-]', '_', args.model)}_{args.source_condition}_{ids_tag(args.ids)}.json"
     report_path.write_text(json.dumps(summary, indent=2), encoding="utf-8")
     print(f"Wrote {report_path}")
 
@@ -916,10 +1349,29 @@ def main():
     x = sub.add_parser("prepare"); x.add_argument("--force", action="store_true"); x.add_argument("--sample-only", action="store_true"); x.set_defaults(func=prepare)
     x = sub.add_parser("sample"); x.add_argument("--seed", type=int, default=777); x.add_argument("--reviewers", nargs=4, default=["R1", "R2", "R3", "R4"]); x.add_argument("--force", action="store_true"); x.set_defaults(func=sample)
     x = sub.add_parser("gateway-models"); x.add_argument("--base-url"); x.set_defaults(func=gateway_models)
-    x = sub.add_parser("model"); x.add_argument("--provider", choices=["openai", "gemini", "litellm", "compatible"], required=True); x.add_argument("--model"); x.add_argument("--base-url"); x.add_argument("--condition", choices=CONDITIONS, default="images"); x.add_argument("--ids", choices=["sample", "all"], default="sample"); x.add_argument("--temperature", type=float); x.add_argument("--max-tokens", type=int, default=4096); x.add_argument("--timeout", type=int, default=180); x.add_argument("--retries", type=int, default=3); x.add_argument("--delay", type=float, default=0); x.add_argument("--limit", type=int); x.add_argument("--force", action="store_true"); x.set_defaults(func=model_run)
-    x = sub.add_parser("vggt"); x.add_argument("--ids", choices=["sample", "all"], default="sample"); x.add_argument("--model", default=VGGT_MODEL); x.add_argument("--limit", type=int); x.add_argument("--batch-size", type=int, default=100); x.add_argument("--force", action="store_true"); x.set_defaults(func=vggt_run)
-    x = sub.add_parser("judge"); x.add_argument("--provider", choices=["litellm", "compatible"], required=True); x.add_argument("--model", required=True); x.add_argument("--base-url"); x.add_argument("--source-provider"); x.add_argument("--source-model"); x.add_argument("--source-condition", choices=CONDITIONS, default="images"); x.add_argument("--ids", choices=["sample", "all"], default="sample"); x.add_argument("--max-tokens", type=int, default=512); x.add_argument("--timeout", type=int, default=180); x.add_argument("--retries", type=int, default=3); x.add_argument("--limit", type=int); x.add_argument("--force", action="store_true"); x.set_defaults(func=judge)
-    x = sub.add_parser("score"); x.add_argument("--provider", choices=["openai", "gemini", "litellm", "compatible"], required=True); x.add_argument("--model", required=True); x.add_argument("--ids", choices=["sample", "all"], default="sample"); x.add_argument("--conditions", nargs="+", choices=CONDITIONS, default=list(CONDITIONS)); x.set_defaults(func=score)
+    x = sub.add_parser("model"); x.add_argument("--provider", choices=["openai", "gemini", "litellm", "compatible"], required=True); x.add_argument("--model"); x.add_argument("--base-url"); x.add_argument("--condition", choices=CONDITIONS, default="images"); x.add_argument("--ids", type=ids_arg, default="sample"); x.add_argument("--temperature", type=float); x.add_argument("--max-tokens", type=int, default=4096); x.add_argument("--timeout", type=int, default=180); x.add_argument("--retries", type=int, default=3); x.add_argument("--delay", type=float, default=0); x.add_argument("--limit", type=int); x.add_argument("--force", action="store_true"); x.set_defaults(func=model_run)
+    x = sub.add_parser("vggt"); x.add_argument("--ids", type=ids_arg, default="sample"); x.add_argument("--model", default=VGGT_MODEL); x.add_argument("--limit", type=int); x.add_argument("--batch-size", type=int, default=100); x.add_argument("--force", action="store_true"); x.add_argument("--reverse", action="store_true", help="feed images in reverse order (for subset's pose check)"); x.set_defaults(func=vggt_run)
+    x = sub.add_parser("judge"); x.add_argument("--provider", choices=["litellm", "compatible"], required=True); x.add_argument("--model", required=True); x.add_argument("--base-url"); x.add_argument("--source-provider"); x.add_argument("--source-model"); x.add_argument("--source-condition", choices=CONDITIONS, default="images"); x.add_argument("--ids", type=ids_arg, default="sample"); x.add_argument("--max-tokens", type=int, default=512); x.add_argument("--timeout", type=int, default=180); x.add_argument("--retries", type=int, default=3); x.add_argument("--limit", type=int); x.add_argument("--force", action="store_true"); x.set_defaults(func=judge)
+    x = sub.add_parser("judge2", help="judge v2: LLM extracts camera claims, code checks them against VGGT")
+    x.add_argument("--provider", choices=["litellm", "compatible"], required=True); x.add_argument("--model", required=True)
+    x.add_argument("--base-url"); x.add_argument("--source-provider"); x.add_argument("--source-model")
+    x.add_argument("--source-condition", choices=CONDITIONS, default="images_vggt"); x.add_argument("--ids", type=ids_arg, default="sample")
+    x.add_argument("--max-tokens", type=int, default=1024); x.add_argument("--timeout", type=int, default=180)
+    x.add_argument("--retries", type=int, default=3); x.add_argument("--limit", type=int); x.add_argument("--force", action="store_true")
+    x.add_argument("--report-only", action="store_true", help="recompute verdicts and analyses from saved claims")
+    x.add_argument("--rot-deg", type=float, default=JUDGE2_DEFAULTS["rot_deg"], help="rotation dead zone (degrees)")
+    x.add_argument("--trans-frac", type=float, default=JUDGE2_DEFAULTS["trans_frac"], help="a move direction counts if it is at least this share of the baseline")
+    x.add_argument("--min-baseline", type=float, default=JUDGE2_DEFAULTS["min_baseline"], help="below this camera distance, move claims are uncertain")
+    x.add_argument("--jitter-deg", type=float, default=2.0); x.add_argument("--jitter-trans", type=float, default=0.02)
+    x.add_argument("--jitter-draws", type=int, default=20); x.add_argument("--seed", type=int, default=0)
+    x.set_defaults(func=judge2)
+    x = sub.add_parser("score"); x.add_argument("--provider", choices=["openai", "gemini", "litellm", "compatible"], required=True); x.add_argument("--model", required=True); x.add_argument("--ids", type=ids_arg, default="sample"); x.add_argument("--conditions", nargs="+", choices=CONDITIONS, default=list(CONDITIONS)); x.set_defaults(func=score)
+    x = sub.add_parser("subset", help="freeze a multimodal evaluation subset into protocol/subsets/<name>.json")
+    x.add_argument("--name", default="camgeo-v1"); x.add_argument("--categories", nargs="+", default=list(CAMERA_CATEGORIES))
+    x.add_argument("--blind-csv", help="05_circular_questions.csv from analyses/language (blind Qwen2.5-VL-7B, 4 option rotations)")
+    x.add_argument("--max-rotation-deg", type=float, default=10.0); x.add_argument("--max-translation-deg", type=float, default=45.0)
+    x.add_argument("--min-baseline", type=float, default=0.05, help="skip the translation check below this camera distance (VGGT units)")
+    x.add_argument("--force", action="store_true"); x.set_defaults(func=subset)
     x = sub.add_parser("serve"); x.add_argument("--host", default="127.0.0.1"); x.add_argument("--port", type=int, default=8766); x.add_argument("--provider", choices=["openai", "gemini", "litellm", "compatible"]); x.add_argument("--model"); x.set_defaults(func=serve)
     x = sub.add_parser("export-review"); x.add_argument("--reviewer", required=True); x.add_argument("--out", required=True); x.add_argument("--force", action="store_true"); x.set_defaults(func=export_review)
     x = sub.add_parser("import-review"); x.add_argument("--path", required=True); x.set_defaults(func=import_review)

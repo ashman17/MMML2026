@@ -18,6 +18,7 @@ MODEL="${MODEL:-Qwen/Qwen2.5-VL-7B-Instruct}"
 CONDITIONS="${CONDITIONS-images}"     # may be set to "" to only run the judge
 IDS="${IDS:-sample}"
 JUDGE_SOURCES="${JUDGE_SOURCES:-}"   # e.g. "images images_vggt": judge those traces against VGGT
+JUDGE2_SOURCES="${JUDGE2_SOURCES:-}" # same, with judge v2 (claim extraction + geometric checks)
 command -v vllm >/dev/null || { echo 'vLLM missing: run bash ncsa/setup_env.sh first' >&2; exit 1; }
 nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 if [[ " $CONDITIONS " == *" images_vggt "* ]]; then
@@ -58,5 +59,9 @@ if [ -n "$CONDITIONS" ]; then
 fi
 for source in $JUDGE_SOURCES; do
   python workflow.py judge --provider compatible --model "$MODEL" \
+    --base-url http://127.0.0.1:8000/v1 --source-condition "$source" --ids "$IDS" --timeout 600
+done
+for source in $JUDGE2_SOURCES; do
+  python workflow.py judge2 --provider compatible --model "$MODEL" \
     --base-url http://127.0.0.1:8000/v1 --source-condition "$source" --ids "$IDS" --timeout 600
 done

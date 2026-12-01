@@ -17,10 +17,11 @@ fi
 source "$MMML_VENV/bin/activate"
 python -m pip install --upgrade pip
 python -m pip install vllm            # brings its own CUDA-enabled torch
-python -m pip install einops huggingface_hub safetensors pillow
+python -m pip install einops huggingface_hub safetensors pillow accelerate pandas   # last two: blind run
 python -m pip install --no-deps git+https://github.com/facebookresearch/vggt
 
 python -c 'import torch, vllm, vggt; print("torch", torch.__version__, "| vllm", vllm.__version__, "| vggt ok")'
 huggingface-cli download Qwen/Qwen2.5-VL-7B-Instruct >/dev/null
 huggingface-cli download facebook/VGGT-1B >/dev/null
+huggingface-cli download IDEA-Research/grounding-dino-tiny >/dev/null
 echo "Setup done. Weights are in $HF_HOME."

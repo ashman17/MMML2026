@@ -107,6 +107,17 @@ class GroundedTests(unittest.TestCase):
         self.assertEqual(g.parse_objects('```json\n[{"image": 1, "label": "Chair"}, {"image": 1, "label": "chair"},'
                                          ' {"image": 3, "label": "x"}]\n```', 2), [{"image": 1, "label": "Chair"}])
         self.assertIsNone(g.parse_objects("no idea", 2))
+        many = json.dumps([{"image": 1, "label": f"thing {n}"} for n in range(30)] + [{"image": 2, "label": "chair"}])
+        capped = g.parse_objects(many, 2, "Where is the chair?", max_labels=20)
+        self.assertEqual(len(capped), 20)
+        self.assertIn({"image": 2, "label": "chair"}, capped)          # question-named objects are kept first
+        self.assertEqual(capped[0], {"image": 1, "label": "thing 0"})  # otherwise original order
+        self.assertEqual(g.wilson(0, 0), (None, None))
+        lo, hi = g.wilson(5, 10)
+        self.assertLess(lo, 0.5); self.assertGreater(hi, 0.5)
+        tally = g.Running({"1": "A", "2": "B"})
+        tally.add("1", "A")
+        self.assertIn("running 1/2 = 50%", tally.add("2", None))
         self.assertTrue(g.is_structured("P1: a [image 1]\nI1: P1 implies b\nFinal answer: A"))
         self.assertFalse(g.is_structured("STRUCTURED: no\nP1: a\nI1: b"))
         self.assertTrue(g.mentioned("black chairs", "Where is the chair?"))
@@ -143,9 +154,12 @@ class GroundedTests(unittest.TestCase):
                 with patch.object(wf, "DATA", data), patch.object(wf, "RUNS", runs), patch.object(wf, "REPORTS", reports), \
                         patch.object(g, "load_models", lambda args: (fake_detect, fake_reconstruct, lambda p: FakeImage())), \
                         contextlib.redirect_stdout(open(os.devnull, "w")):
-                    g.objects(Namespace(**llm, per_image=8, max_tokens=256))
+                    g.objects(Namespace(**llm, per_image=8, max_tokens=256, max_labels=20, repetition_penalty=1.15))
+                    objects_call = [b for b in Mock.received if "for a detector" in json.dumps(b)][-1]
+                    self.assertEqual(objects_call["repetition_penalty"], 1.15)
+                    self.assertIn("at most 20 entries", json.dumps(objects_call))
                     g.ground(Namespace(**{k: llm[k] for k in ("ids", "limit", "force")}))
-                    self.assertTrue((data / "grounded" / "ground" / "1.json").exists())
+                    self.assertTrue((data / "grounded" / g.GROUND_VERSION / "1.json").exists())
                     g.reason(Namespace(**llm, conditions=["g_cot", "g_struct"], max_tokens=256))
                     prompt = [b for b in Mock.received if "Write your reasoning as an argument" in json.dumps(b)][-1]
                     self.assertIn("E1 chair", json.dumps(prompt))
@@ -165,6 +179,11 @@ class GroundedTests(unittest.TestCase):
                     self.assertEqual(summary["rows"]["all"]["g_struct_verified"]["accuracy"], 1.0)
                     self.assertEqual(summary["elimination"]["wrong_to_right"], 1)
                     self.assertEqual(summary["n_grounded_ok"], 1)
+                    g.progress(Namespace(**llm))
+                    progress = json.loads(next(reports.glob("progress_*.json")).read_text())
+                    self.assertEqual(progress["conditions"]["g_struct"]["accuracy"], 0.0)
+                    self.assertEqual(progress["conditions"]["g_struct_verified"]["accuracy"], 1.0)
+                    self.assertEqual(progress["stages"], {"objects_done": 1, "objects_unparsed": 0, "grounded": 1})
             finally:
                 server.shutdown()
                 server.server_close()

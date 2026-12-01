@@ -20,9 +20,9 @@ python -m pip install einops huggingface_hub safetensors pillow accelerate panda
 python -m pip install --no-deps git+https://github.com/facebookresearch/vggt
 python -c 'import torch, vllm, vggt, transformers; print("torch", torch.__version__, "| vllm", vllm.__version__, "| transformers", transformers.__version__)'
 
-huggingface-cli download "$MODEL" >/dev/null
-huggingface-cli download facebook/VGGT-1B >/dev/null
-huggingface-cli download IDEA-Research/grounding-dino-tiny >/dev/null
+hf download "$MODEL" >/dev/null
+hf download facebook/VGGT-1B >/dev/null
+hf download IDEA-Research/grounding-dino-tiny >/dev/null
 
 python workflow.py download
 [ -f data/items.jsonl ] || python workflow.py prepare

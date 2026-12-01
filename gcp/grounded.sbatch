@@ -16,11 +16,13 @@ STAGES="${STAGES:-objects ground reason verify}"
 CONTROLS="${CONTROLS:-1}"
 EXTRA=(--ids "$IDS" ${LIMIT:+--limit "$LIMIT"})
 has() { [[ " $STAGES " == *" $1 "* ]]; }
+progress() { python grounded.py progress --model "$MODEL" --ids "$IDS" || true; }   # running accuracy + early flags
 show_gpu
 
 if has objects; then
   start_vllm
   python grounded.py objects "${LLM_ARGS[@]}" "${EXTRA[@]}"
+  progress
 fi
 if has ground; then
   stop_vllm                                   # Grounding DINO + VGGT need the GPU memory vLLM holds
@@ -31,6 +33,7 @@ if has reason; then
   start_vllm
   conditions="g_cot g_struct"; [ "$CONTROLS" = 1 ] && conditions="$conditions g_struct_wronggeo"
   python grounded.py reason "${LLM_ARGS[@]}" "${EXTRA[@]}" --conditions $conditions
+  progress
 fi
 if has verify; then
   start_vllm
@@ -38,4 +41,5 @@ if has verify; then
   if [ "$CONTROLS" = 1 ]; then
     python grounded.py verify "${LLM_ARGS[@]}" "${EXTRA[@]}" --source g_struct --wrong-geometry
   fi
+  progress
 fi

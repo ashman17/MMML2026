@@ -14,6 +14,7 @@ start_vllm
 for condition in images images_vggt; do
   python workflow.py model --provider compatible "${LLM_ARGS[@]}" --condition "$condition" --ids "$IDS" --timeout 600
 done
+python grounded.py progress --model "$MODEL" --ids "$IDS" || true   # baseline accuracy so far
 for source in images images_vggt; do
   python workflow.py judge --provider compatible "${LLM_ARGS[@]}" --source-condition "$source" --ids "$IDS" --timeout 600
   python workflow.py judge2 --provider compatible "${LLM_ARGS[@]}" --source-condition "$source" --ids "$IDS" --timeout 600

@@ -417,6 +417,7 @@ def subset(args):
     if out.exists() and not args.force:
         raise SystemExit(f"{out} already exists; use --force to replace it (only before any results use it)")
     items = {x["id"]: x for x in read_jsonl(DATA / "items.jsonl")}
+    no_vggt_check = getattr(args, "no_vggt_check", False)
     split = json.loads(TEAM_SPLIT.read_text(encoding="utf-8"))
     split_of = {str(i): name for name, key in (("dev", "explore"), ("test", "confirm")) for i in split[key]}
     unknown = set(args.categories) - {x["question_type"] for x in items.values()}
@@ -432,13 +433,16 @@ def subset(args):
             raise SystemExit(f"{len(missing)} questions missing from {args.blind_csv}, e.g. {missing[:3]}")
 
     kept, excluded, pose = {"dev": [], "test": []}, {}, {}
-    have_reverse = (vggt_dir(True) / "batches").exists() or any(vggt_dir(True).glob("*.json"))
+    have_reverse = not no_vggt_check and ((vggt_dir(True) / "batches").exists() or any(vggt_dir(True).glob("*.json")))
     for item_id in sorted(items, key=lambda i: (len(i), i)):
         item = items[item_id]
         if item["question_type"] not in args.categories:
             continue
         if blind is not None and blind[item_id]:
             excluded[item_id] = "text_only_correct_all_rotations"
+            continue
+        if no_vggt_check:
+            kept[split_of[item_id]].append(item_id)
             continue
         forward = load_vggt(item_id)
         if forward is None:
@@ -471,6 +475,7 @@ def subset(args):
             "pose_filter": (f"drop if reversed-order VGGT disagrees by > {args.max_rotation_deg} deg rotation or "
                             f"> {args.max_translation_deg} deg translation direction (baseline >= {args.min_baseline})"
                             if have_reverse else "not applied"),
+            "vggt_required": not no_vggt_check,
         },
         "counts": {"dev": len(kept["dev"]), "test": len(kept["test"]), "by_category": counts,
                    "excluded": dict(reasons)},
@@ -1371,6 +1376,8 @@ def main():
     x.add_argument("--blind-csv", help="05_circular_questions.csv from analyses/language (blind Qwen2.5-VL-7B, 4 option rotations)")
     x.add_argument("--max-rotation-deg", type=float, default=10.0); x.add_argument("--max-translation-deg", type=float, default=45.0)
     x.add_argument("--min-baseline", type=float, default=0.05, help="skip the translation check below this camera distance (VGGT units)")
+    x.add_argument("--no-vggt-check", action="store_true",
+                   help="keep every question of the categories, without requiring VGGT outputs (category-only subsets)")
     x.add_argument("--force", action="store_true"); x.set_defaults(func=subset)
     x = sub.add_parser("serve"); x.add_argument("--host", default="127.0.0.1"); x.add_argument("--port", type=int, default=8766); x.add_argument("--provider", choices=["openai", "gemini", "litellm", "compatible"]); x.add_argument("--model"); x.set_defaults(func=serve)
     x = sub.add_parser("export-review"); x.add_argument("--reviewer", required=True); x.add_argument("--out", required=True); x.add_argument("--force", action="store_true"); x.set_defaults(func=export_review)

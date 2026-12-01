@@ -10,6 +10,7 @@ Stages, each resumable and run by its own subcommand:
   verify   Qwen extracts the trace's camera and object-relation claims (without seeing the geometry); code checks
            them against the 3D grounding; an option whose trace is contradicted is eliminated and Qwen re-answers.
   report   Ablation ladder, McNemar tests, elimination statistics and confidence calibration.
+  progress Running accuracy and early-warning flags while jobs are still writing (read-only).
 
 Stitching (merging detections across views and computing relations) is deterministic code, run on the fly.
 Coordinates: world = Image 1's camera, OpenCV axes (x right, y down, z forward), VGGT's arbitrary scale.
@@ -26,10 +27,15 @@ from pathlib import Path
 
 import workflow as wf
 
-GROUNDED_VERSION = "grounded-v1"
-OBJECTS_VERSION = "objects-v1"
-GROUND_VERSION = "ground-v1"
-EXTRACT_VERSION = "verify-extract-v1"
+# v2 (after the first Orchard run): letter instruction instead of the "X" placeholder, a format example and a
+# camera-section pointer in the reasoning prompts; objects capped at MAX_LABELS with a repetition penalty;
+# "quote" first in the extractor's fields, with an example. v1 outputs stay in their files and directories.
+GROUNDED_VERSION = "grounded-v2"
+OBJECTS_VERSION = "objects-v2"
+GROUND_VERSION = "ground-v2"
+EXTRACT_VERSION = "verify-extract-v2"
+MAX_LABELS = 20
+REPETITION_PENALTY = 1.15   # Qwen2.5-VL's own default (1.05) did not stop the label loops seen with objects-v1
 DINO_MODEL = "IDEA-Research/grounding-dino-tiny"
 REASON_CONDITIONS = ("g_cot", "g_struct", "g_struct_wronggeo")
 LETTERS = "ABCD"
@@ -40,6 +46,11 @@ DEFAULTS = {"merge_frac": 0.15, "rel_frac": 0.3, "min_sep_frac": 0.05, "rot_deg"
 
 def gdir():
     return wf.DATA / "grounded"
+
+
+def ground_dir():
+    """One directory per grounding version (v1 used data/grounded/ground), so older grounding is never overwritten."""
+    return gdir() / ("ground" if GROUND_VERSION == "ground-v1" else GROUND_VERSION)
 
 
 # ----------------------------------------------------------------------------------------------- shared helpers
@@ -58,10 +69,12 @@ class Endpoint:
             raise SystemExit("Set MMML_LITELLM_API_KEY in .env.local first")
         self.timeout, self.retries = args.timeout, args.retries
 
-    def chat(self, content, max_tokens):
+    def chat(self, content, max_tokens, repetition_penalty=None):
         payload = {"model": self.model, "messages": [{"role": "user", "content": content}], "max_tokens": max_tokens}
         if self.provider == "compatible":
             payload["temperature"] = 0
+            if repetition_penalty:            # vLLM sampling extension; not sent to the LiteLLM gateway
+                payload["repetition_penalty"] = repetition_penalty
         headers = {"Content-Type": "application/json", **({"Authorization": "Bearer " + self.key} if self.key else {})}
         try:
             body = wf.post_json(self.base_url.rstrip("/") + "/chat/completions", payload, headers, self.timeout, self.retries)
@@ -146,6 +159,27 @@ def load_keys():
     return {x["id"]: str(x["answer"]).strip().upper() for x in wf.read_jsonl(wf.DATA / "keys.jsonl")}
 
 
+def wilson(k, n, z=1.96):
+    """95% Wilson interval for k successes out of n."""
+    if n == 0:
+        return None, None
+    p, d = k / n, 1 + z * z / n
+    mid, half = (p + z * z / (2 * n)) / d, z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
+    return max(0.0, mid - half), min(1.0, mid + half)
+
+
+class Running:
+    """Running accuracy for the job logs: an unparsed answer counts as wrong."""
+
+    def __init__(self, keys):
+        self.keys, self.n, self.k = keys, 0, 0
+
+    def add(self, item_id, answer):
+        ok = answer is not None and answer == self.keys.get(item_id)
+        self.n, self.k = self.n + 1, self.k + ok
+        return f"[{'right' if ok else 'wrong'}; running {self.k}/{self.n} = {self.k / self.n:.0%}]"
+
+
 # -------------------------------------------------------------------------------------------- stage 1: objects
 
 OBJECTS_PROMPT = (
@@ -153,13 +187,16 @@ OBJECTS_PROMPT = (
     "- Include every object named in the question or the answer options if it is visible, using the same words.\n"
     "- Add other clearly visible objects that help locate things (furniture, doors, windows, large items), up to "
     "{per_image} objects per image.\n"
+    "- List at most {max_labels} entries in total, and each object at most once per image.\n"
     "- Labels are short noun phrases with a color or type only when needed to tell objects apart "
     "(\"black chair\", \"door\").\n"
     "Answer with only a JSON array of {{\"image\": <image number>, \"label\": \"...\"}} entries.\n\n"
     "Question (do not answer it):\n{question}")
 
 
-def parse_objects(raw, n_images):
+def parse_objects(raw, n_images, question="", max_labels=None):
+    """Valid (image, label) entries; repeats of the same label in the same image count once (as in v1).
+    With max_labels, keep at most that many, objects named in the question first."""
     entries = json_array(raw)
     if entries is None:
         return None
@@ -173,6 +210,10 @@ def parse_objects(raw, n_images):
         if 1 <= image <= n_images and key[1] and key not in seen:
             seen.add(key)
             out.append({"image": image, "label": label})
+    if max_labels is not None and len(out) > max_labels:
+        named = [o for o in out if mentioned(o["label"], question)]
+        keep = {id(o) for o in (named + [o for o in out if o not in named])[:max_labels]}
+        out = [o for o in out if id(o) in keep]
     return out
 
 
@@ -185,11 +226,13 @@ def objects(args):
         if item_id in done and not args.force:
             continue
         item = items[item_id]
-        record = {"id": item_id, "objects_version": OBJECTS_VERSION, "model": args.model}
+        record = {"id": item_id, "objects_version": OBJECTS_VERSION, "model": args.model,
+                  "max_labels": args.max_labels, "repetition_penalty": args.repetition_penalty}
         try:
-            raw = endpoint.chat(image_content(item, OBJECTS_PROMPT.format(per_image=args.per_image,
-                                                                           question=item["question"])), args.max_tokens)
-            record.update(raw_output=raw, objects=parse_objects(raw, len(item["images"])), error=None)
+            prompt = OBJECTS_PROMPT.format(per_image=args.per_image, max_labels=args.max_labels, question=item["question"])
+            raw = endpoint.chat(image_content(item, prompt), args.max_tokens, args.repetition_penalty)
+            record.update(raw_output=raw, objects=parse_objects(raw, len(item["images"]), item["question"], args.max_labels),
+                          error=None)
         except RuntimeError as exc:
             record["error"] = str(exc)
         append_jsonl(path, record)
@@ -328,7 +371,7 @@ def load_models(args):   # pragma: no cover - needs a GPU environment
 def ground(args):
     items = load_items()
     found = latest(gdir() / "objects.jsonl", "objects_version", OBJECTS_VERSION)
-    out_dir = gdir() / "ground"
+    out_dir = ground_dir()
     out_dir.mkdir(parents=True, exist_ok=True)
     ids = [i for i in wf.select_ids(args.ids, list(items.values())) if i in found and found[i]["objects"] is not None]
     ids = ids[:args.limit] if args.limit else ids
@@ -344,7 +387,7 @@ def ground(args):
 
 
 def load_ground(item_id):
-    path = gdir() / "ground" / f"{item_id}.json"
+    path = ground_dir() / f"{item_id}.json"
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
 
@@ -498,20 +541,32 @@ class Grounding:
 
 # --------------------------------------------------------------------------------------------- stage 3: reason
 
+ANSWER_LINE = ("End with a last line 'Final answer: ' followed by the letter of the option you choose (A, B, C or D), "
+               "not a placeholder.")
+CAMERA_POINTER = ("The 'Cameras' section says how the camera moved and turned between the images: rely on it for "
+                  "questions about the camera or viewpoint. Use 'Objects' and 'Relations' for where things are.")
 COT_PROMPT = ("Answer this spatial reasoning multiple-choice question using the supplied images and the grounding "
-              "below. Briefly explain the evidence you used. Always end with 'Final answer: X', where X is one of "
-              "the option letters.\n\n{grounding}\n\n{question}")
+              "below. " + CAMERA_POINTER + " Briefly explain the evidence you used. " + ANSWER_LINE +
+              "\n\n{grounding}\n\n{question}")
 STRUCT_PROMPT = (
-    "Answer this spatial reasoning multiple-choice question using the supplied images and the grounding below.\n"
-    "Write your reasoning as an argument:\n"
-    "Premises:\nP1: <one fact> [source: grounding E<n>, camera, or image <k>]\nP2: ...\n"
+    "Answer this spatial reasoning multiple-choice question using the supplied images and the grounding below. "
+    + CAMERA_POINTER + "\n"
+    "Write your reasoning as an argument, with these headings and line labels:\n"
+    "Premises:\nP1: <one fact> [source: camera, grounding E<n>, or image <k>]\nP2: ...\n"
     "Inferences:\nI1: P1 and P2 imply <conclusion>\nI2: ...\n"
-    "Then end with 'Final answer: X', where X is one of the option letters.\n"
+    "Then the final answer line (see the last instruction).\n\n"
+    "Example of the format, for a different question:\n"
+    "Premises:\n"
+    "P1: From Image 1 to Image 2 the camera turned about 40 degrees right. [source: camera]\n"
+    "P2: As seen from Image 1, E2 lamp is left of E1 sofa. [source: grounding E1, E2]\n"
+    "Inferences:\n"
+    "I1: P1 implies objects on the left of Image 1 move further left or out of view in Image 2.\n"
+    "I2: P2 and I1 imply the lamp is less likely to be visible in Image 2 than the sofa.\n\n"
     "Refer to objects by their E-number when they are in the grounding. When you state that something is left of, "
     "right of, in front of, behind, above or below something else, say from which image's viewpoint "
     "(\"as seen from Image 1\").\n"
     "If the grounding does not let you build such an argument, write 'STRUCTURED: no' on the first line, then "
-    "reason freely, still using the grounding where it helps, and end with 'Final answer: X'.\n\n"
+    "reason freely, still using the grounding where it helps.\n" + ANSWER_LINE + "\n\n"
     "{grounding}\n\n{question}")
 
 
@@ -534,7 +589,7 @@ def reason_prompt(condition, grounding, question):
 
 
 def reason(args):
-    items, endpoint = load_items(), Endpoint(args)
+    items, endpoint, keys = load_items(), Endpoint(args), load_keys()
     ids = wf.select_ids(args.ids, list(items.values()))
     th = {k: getattr(args, k) for k in DEFAULTS}
     grounding = Grounding(items, ids, th, args.seed)
@@ -543,8 +598,10 @@ def reason(args):
     for condition in args.conditions:
         out = wf.run_path(args.provider, args.model, condition)
         done = latest(out, "prompt_version", f"{GROUNDED_VERSION}+{condition}")
+        tally = Running(keys)
         for pos, item_id in enumerate(ids, 1):
             if item_id in done and not args.force:
+                tally.add(item_id, done[item_id].get("parsed_answer"))
                 continue
             wrong = condition.endswith("_wronggeo")
             if wrong and item_id not in grounding.donor:
@@ -559,7 +616,9 @@ def reason(args):
             except RuntimeError as exc:
                 record["error"] = str(exc)
             append_jsonl(out, record)
-            print(f"{condition} {pos}/{len(ids)} {item_id}: {record.get('parsed_answer') or record['error']}", flush=True)
+            mark = tally.add(item_id, record.get("parsed_answer")) if not record["error"] else ""
+            print(f"{condition} {pos}/{len(ids)} {item_id}: {record.get('parsed_answer') or record['error']} {mark}",
+                  flush=True)
             if record["error"]:
                 raise SystemExit("Request failed; inspect the last record and resume")
 
@@ -569,17 +628,23 @@ def reason(args):
 EXTRACT_PROMPT = (
     "Below is a model's reasoning about a question with {n} images (Image 1 to Image {n}). The objects it could "
     "refer to are:\n{entities}\n\n"
-    "List every explicit spatial claim in the reasoning of these two kinds:\n"
+    "List every explicit spatial claim in the reasoning of these two kinds. Every claim starts with \"quote\": "
+    "the exact words of the claim, copied character for character from the reasoning (a short continuous span). "
+    "A claim without a quote is discarded.\n"
     "1. Camera claims: how the camera (viewpoint, photographer, \"you\") moved or turned between two images. "
-    "Fields: \"type\": \"camera\", \"from\", \"to\" (image numbers; the camera of \"to\" relative to that of "
-    "\"from\"), \"motion\" (\"turn\", \"tilt\" or \"move\"), \"direction\" (turn: left/right; tilt: up/down; "
-    "move: left/right/forward/backward/up/down).\n"
-    "2. Object relations between two listed objects. Fields: \"type\": \"relation\", \"subject\" and \"object\" "
-    "(E-numbers), \"relation\" (left, right, above, below, front, behind: the subject is <relation> of the "
-    "object), \"view\" (the image whose viewpoint the claim uses, or 0 if it uses another reference such as a "
-    "person's facing direction or compass directions, or doesn't say).\n"
-    "Every claim needs \"quote\": the exact words from the reasoning. Split combined claims into one claim per "
-    "direction. Ignore claims about anything else. If there are none, answer [].\n"
+    "Fields, in this order: \"quote\", \"type\": \"camera\", \"from\", \"to\" (image numbers; the camera of \"to\" "
+    "relative to that of \"from\"), \"motion\" (\"turn\", \"tilt\" or \"move\"), \"direction\" (turn: left/right; "
+    "tilt: up/down; move: left/right/forward/backward/up/down).\n"
+    "2. Object relations between two listed objects. Fields, in this order: \"quote\", \"type\": \"relation\", "
+    "\"subject\" and \"object\" (E-numbers), \"relation\" (left, right, above, below, front, behind: the subject is "
+    "<relation> of the object), \"view\" (the image whose viewpoint the claim uses, or 0 if it uses another "
+    "reference such as a person's facing direction or compass directions, or doesn't say).\n"
+    "Split combined claims into one claim per direction, each with the same quote. Ignore claims about anything "
+    "else. If there are none, answer [].\n"
+    "Example of the shape of the answer (for a different reasoning):\n"
+    "[{{\"quote\": \"the camera turned right from Image 1 to Image 2\", \"type\": \"camera\", \"from\": 1, \"to\": 2, "
+    "\"motion\": \"turn\", \"direction\": \"right\"}}, {{\"quote\": \"E3 is behind E1 as seen from Image 2\", "
+    "\"type\": \"relation\", \"subject\": \"E3\", \"object\": \"E1\", \"relation\": \"behind\", \"view\": 2}}]\n"
     "Answer with only a JSON array.\n\nReasoning:\n{trace}")
 
 
@@ -660,8 +725,10 @@ def verify(args):
             and (not args.wrong_geometry or i in grounding.donor)]
     todo = todo[:args.limit] if args.limit else todo
     reasoner_wrong = args.source.endswith("_wronggeo")
+    tally = Running(load_keys())
     for pos, item_id in enumerate(todo, 1):
         if item_id in done and not args.force:
+            tally.add(item_id, done[item_id]["parsed_answer"])
             continue
         item = items[item_id]
         record, entities, text = grounding.get(item_id, reasoner_wrong)          # what the reasoner saw
@@ -700,8 +767,10 @@ def verify(args):
         except RuntimeError as exc:
             out_record = {"id": item_id, "condition": tag, "prompt_version": version, "error": str(exc)}
         append_jsonl(out, out_record)
+        mark = tally.add(item_id, out_record["parsed_answer"]) if not out_record["error"] else ""
         print(f"{tag} {pos}/{len(todo)} {item_id}: {out_record.get('first_answer')} -> {out_record.get('parsed_answer')} "
-              f"({len(rounds)} round{'s' if len(rounds) != 1 else ''}){' ' + out_record['error'] if out_record['error'] else ''}", flush=True)
+              f"({len(rounds)} round{'s' if len(rounds) != 1 else ''}){' ' + out_record['error'] if out_record['error'] else ''} "
+              f"{mark}", flush=True)
         if out_record["error"]:
             raise SystemExit("Request failed; inspect the last record and resume")
 
@@ -727,11 +796,8 @@ def auroc(scores, labels):
     return sum((p > q) + 0.5 * (p == q) for p in pos for q in neg) / (len(pos) * len(neg))
 
 
-def report(args):
-    items, keys = load_items(), load_keys()
-    ids = wf.select_ids(args.ids, list(items.values()))
-    th = {k: getattr(args, k) for k in DEFAULTS}
-    found = latest(gdir() / "objects.jsonl", "objects_version", OBJECTS_VERSION)
+def ladder_conditions():
+    """(condition, label, prompt version) for the ablation ladder and for the controls."""
     ladder = [("images", "images (midterm baseline)", wf.PROMPT_VERSION),
               ("images_vggt", "+ camera hints (midterm)", wf.prompt_version("images_vggt")),
               ("g_cot", "+ 3D object grounding, free CoT", f"{GROUNDED_VERSION}+g_cot"),
@@ -740,6 +806,15 @@ def report(args):
     controls = [("g_struct_wronggeo", "control: structured, wrong geometry", f"{GROUNDED_VERSION}+g_struct_wronggeo"),
                 ("g_struct_verified_wronggeo", "control: elimination, judge on wrong geometry",
                  f"{GROUNDED_VERSION}+g_struct_verified_wronggeo+{EXTRACT_VERSION}")]
+    return ladder, controls
+
+
+def report(args):
+    items, keys = load_items(), load_keys()
+    ids = wf.select_ids(args.ids, list(items.values()))
+    th = {k: getattr(args, k) for k in DEFAULTS}
+    found = latest(gdir() / "objects.jsonl", "objects_version", OBJECTS_VERSION)
+    ladder, controls = ladder_conditions()
     rows = {}
     for cond, label, version in ladder + controls:
         runs = latest(wf.run_path(args.provider, args.model, cond), "prompt_version", version)
@@ -824,6 +899,109 @@ def report(args):
     print(f"\nWrote {path}")
 
 
+FLAG_MIN_N = 10        # don't raise early flags on fewer questions than this
+FLAG_MIN_PAIRED = 20   # ...or compare a condition with the camera-hint baseline on fewer shared questions
+
+
+def progress(args):
+    """Running accuracy of every condition on the questions finished so far, safe to run while jobs write.
+    Unparsed answers count as wrong. Prints early-warning flags for the failure modes of the first Orchard run."""
+    items, keys = load_items(), load_keys()
+    ids = wf.select_ids(args.ids, list(items.values()))
+    wanted = set(ids)
+    flags, summary = [], {"ids": args.ids, "n_ids": len(ids), "stages": {}, "conditions": {}}
+
+    objs = {i: r for i, r in latest(gdir() / "objects.jsonl", "objects_version", OBJECTS_VERSION).items() if i in wanted}
+    unparsed = sum(r["objects"] is None for r in objs.values())
+    grounded = sum((ground_dir() / f"{i}.json").exists() for i in ids)
+    summary["stages"] = {"objects_done": len(objs), "objects_unparsed": unparsed, "grounded": grounded}
+    print(f"{args.ids}: {len(ids)} questions | objects {len(objs)} done, {unparsed} unparsed | grounded {grounded}")
+    if len(objs) >= FLAG_MIN_N and unparsed / len(objs) > 0.05:
+        flags.append(f"objects: {unparsed}/{len(objs)} outputs unparsed (label loops? check raw_output)")
+
+    ladder, controls = ladder_conditions()
+    cats = sorted({items[i]["question_type"] for i in ids})
+    runs = {}
+    print(f"\n{'condition':<28} {'done':>9} {'unparsed':>8} {'accuracy':>9} {'95% CI':>13}")
+    for cond, _, version in ladder + controls:
+        found = {i: r for i, r in latest(wf.run_path(args.provider, args.model, cond), "prompt_version", version).items()
+                 if i in wanted}
+        if not found:
+            continue
+        runs[cond] = found
+        n, k = len(found), sum(r.get("parsed_answer") == keys[i] for i, r in found.items())
+        miss = sum(not r.get("parsed_answer") for r in found.values())
+        lo, hi = wilson(k, n)
+        print(f"{cond:<28} {n:>4}/{len(ids):<4} {miss:>8} {k / n:>9.1%} {f'{lo:.0%}-{hi:.0%}':>13}")
+        summary["conditions"][cond] = {"n": n, "correct": k, "unparsed": miss, "accuracy": k / n, "ci95": [lo, hi],
+                                       "by_category": {}}
+        if n >= FLAG_MIN_N and miss / n > 0.05:
+            flags.append(f"{cond}: {miss}/{n} answers unparsed")
+        for cat in cats:
+            sub = [i for i in found if items[i]["question_type"] == cat]
+            if sub:
+                summary["conditions"][cond]["by_category"][cat] = {
+                    "n": len(sub), "accuracy": sum(found[i].get("parsed_answer") == keys[i] for i in sub) / len(sub)}
+
+    if len(cats) > 1 and runs:
+        print(f"\n{'category':<42}" + "".join(f" {c[:14]:>14}" for c in runs))
+        for cat in cats:
+            cells = [summary["conditions"][c]["by_category"].get(cat) for c in runs]
+            print(f"{cat:<42}" + "".join(f" {'-':>14}" if v is None else f" {v['accuracy']:>6.0%} (n={v['n']:>3})" for v in cells))
+
+    if "images_vggt" in runs:
+        ref = runs["images_vggt"]
+        print("\nPaired with images_vggt on the questions both have finished (exploratory, re-check in the final report):")
+        for cond, found in runs.items():
+            if cond in ("images", "images_vggt"):
+                continue
+            shared = [i for i in found if i in ref]
+            if not shared:
+                continue
+            a = [ref[i].get("parsed_answer") == keys[i] for i in shared]
+            b = [found[i].get("parsed_answer") == keys[i] for i in shared]
+            delta = (sum(b) - sum(a)) / len(shared)
+            p = mcnemar(a, b)
+            print(f"  {cond:<28} n={len(shared):>3}  {sum(b) / len(shared):.1%} vs {sum(a) / len(shared):.1%}  "
+                  f"({delta:+.1%}, McNemar p = {p:.3f})")
+            summary["conditions"][cond]["vs_images_vggt"] = {"n": len(shared), "delta": delta, "mcnemar": p}
+            if len(shared) >= FLAG_MIN_PAIRED and delta <= -0.10:
+                flags.append(f"{cond}: {delta:+.0%} behind images_vggt on {len(shared)} shared questions")
+            for cat in cats if len(cats) > 1 else []:
+                sc = [i for i in shared if items[i]["question_type"] == cat]
+                if len(sc) >= FLAG_MIN_PAIRED:
+                    d = (sum(found[i].get("parsed_answer") == keys[i] for i in sc)
+                         - sum(ref[i].get("parsed_answer") == keys[i] for i in sc)) / len(sc)
+                    if d <= -0.10:
+                        flags.append(f"{cond}: {d:+.0%} behind images_vggt on {cat} ({len(sc)} shared questions)")
+
+    if "g_struct_verified" in runs:
+        ver = runs["g_struct_verified"].values()
+        kept = sum(len(r["rounds"][0]["claims"] or []) for r in ver)
+        dropped = sum(r["rounds"][0]["dropped"] for r in ver)
+        verdicts = Counter(r["rounds"][0]["verdict"] for r in ver)
+        structured = sum(r["rounds"][0]["structured"] for r in ver)
+        print(f"\nVerify: first-round verdicts {dict(verdicts)}; claims kept {kept}, dropped {dropped}; "
+              f"structured traces {structured}/{len(ver)}")
+        summary["verify"] = {"verdicts": dict(verdicts), "claims_kept": kept, "claims_dropped": dropped,
+                             "structured": structured}
+        if len(ver) >= FLAG_MIN_N:
+            if kept + dropped and dropped / (kept + dropped) > 0.5:
+                flags.append(f"verify: {dropped}/{kept + dropped} extracted claims dropped (missing or non-verbatim quotes?)")
+            if verdicts["no_claims"] / len(ver) > 0.7:
+                flags.append(f"verify: {verdicts['no_claims']}/{len(ver)} traces with no checkable claims")
+            if structured / len(ver) < 0.3:
+                flags.append(f"g_struct: only {structured}/{len(ver)} traces follow the structured format")
+
+    summary["flags"] = flags
+    print("\nEarly flags:" if flags else "\nEarly flags: none")
+    for f in flags:
+        print("  ! " + f)
+    wf.REPORTS.mkdir(exist_ok=True)
+    path = wf.REPORTS / f"progress_{re.sub(r'[^A-Za-z0-9_.-]', '_', args.model)}_{wf.ids_tag(args.ids)}.json"
+    path.write_text(json.dumps(summary, indent=2), encoding="utf-8")
+
+
 def ground_stats(args):
     """Coverage of the grounding stage, without any answers: how much of each question's named objects got boxed."""
     items = load_items()
@@ -865,6 +1043,9 @@ def main(argv=None):
 
     x = sub.add_parser("objects", help="Qwen lists objects per image")
     common(x); x.add_argument("--per-image", type=int, default=8); x.add_argument("--max-tokens", type=int, default=1024)
+    x.add_argument("--max-labels", type=int, default=MAX_LABELS, help="cap on (image, label) entries per question")
+    x.add_argument("--repetition-penalty", type=float, default=REPETITION_PENALTY,
+                   help="vLLM repetition penalty for the objects call (0 = model default)")
     x.set_defaults(func=objects)
     x = sub.add_parser("ground", help="Grounding DINO boxes + VGGT 3D points (GPU, no vLLM)")
     common(x, llm=False); x.add_argument("--dino-model", default=DINO_MODEL); x.add_argument("--vggt-model", default=wf.VGGT_MODEL)
@@ -882,6 +1063,8 @@ def main(argv=None):
     x.add_argument("--extract-tokens", type=int, default=1536); x.set_defaults(func=verify)
     x = sub.add_parser("report", help="ablation ladder, controls, elimination and confidence")
     common(x); x.set_defaults(func=report)
+    x = sub.add_parser("progress", help="running accuracy and early-warning flags while jobs run (CPU, read-only)")
+    common(x); x.set_defaults(func=progress)
     args = p.parse_args(argv)
     args.func(args)
 

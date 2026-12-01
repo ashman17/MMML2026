@@ -14,5 +14,6 @@ for source in images images_vggt; do
 done
 python grounded.py ground-stats --ids "$IDS" || status=1
 python grounded.py report --model "$MODEL" --ids "$IDS" || status=1
+python grounded.py progress --model "$MODEL" --ids "$IDS" || status=1
 echo "Reports are in reports/; package everything with: bash gcp/pack_results.sh"
 exit $status

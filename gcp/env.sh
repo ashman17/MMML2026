@@ -8,7 +8,7 @@ export HF_HOME="${HF_HOME:-$MMML_WORKDIR/.hf}"        # ~25 GB of weights: point
 export PIP_CACHE_DIR="${PIP_CACHE_DIR:-$MMML_WORKDIR/.pip-cache}"
 export VLLM_CACHE_ROOT="${VLLM_CACHE_ROOT:-$MMML_WORKDIR/.vllm-cache}"
 export MODEL="${MODEL:-Qwen/Qwen2.5-VL-7B-Instruct}"
-export IDS="${IDS:-subset:camgeo-v0:dev}"            # 167 camera-geometry questions; :test only for final numbers
+export IDS="${IDS:-subset:motion-v0}"                 # Motion (Cam.) + Motion (Obj.), 150 questions (dev and test)
 if [ -f "$MMML_VENV/bin/activate" ]; then
   # shellcheck disable=SC1091
   source "$MMML_VENV/bin/activate"

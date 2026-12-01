@@ -51,6 +51,32 @@ GPU_SBATCH="-p <gpu-partition>" bash gcp/submit_all.sh
 Every stage resumes from where it stopped. If a job hits its time limit or a node is preempted, resubmit the same
 script, e.g. `sbatch -p <gpu-partition> gcp/grounded.sbatch`, then `sbatch gcp/report.sbatch`.
 
+## 3b. Motion run (current experiment)
+
+Run it in the same checkout as the camgeo-v0 run (or unpack that run's results archive into the repository root
+first), so its VGGT poses and baselines for the 37 shared Motion (Cam.) questions are reused.
+
+```bash
+git pull
+GPU_SBATCH="-p <gpu-partition>" bash gcp/submit_motion.sh
+```
+
+Phase 1 runs all 74 Motion (Cam.) questions; phase 2 (all 76 Motion (Obj.) questions) starts when phase 1's GPU
+jobs end; then a combined report and the results archive (`PACK=0` skips it). `PHASES=cam` submits phase 1 only.
+Smoke test first with `LIMIT=5 PHASES=cam`. Older outputs (camgeo-v0, including Cam.–Obj.) are kept: the new
+pipeline writes v2 records next to them and its grounding to `data/grounded/ground-v2/`.
+
+**Early checks while it runs** (login node, a few seconds, read-only):
+
+```bash
+source gcp/env.sh && python grounded.py progress --model "$MODEL" --ids subset:motion-cam-v0
+```
+
+It prints each condition's accuracy so far with a 95% interval, accuracy by category, a paired comparison with the
+camera-hint baseline (`images_vggt`), and early flags (unparsed objects or answers, a condition 10+ points behind
+`images_vggt`, dropped claims, unstructured traces). The job logs show the same table after each stage, and every
+reason/verify line shows the running accuracy. Send a screenshot of any flags.
+
 ## 4. Send the results back
 
 ```bash
@@ -70,6 +96,5 @@ MB to a few hundred MB; no weights or images). Please send that file back.
 | `MMML_WORKDIR=... is not the repository root` | Submit from the repository root (the scripts locate it from the submit directory) |
 | Grounding DINO error about `threshold`/`box_threshold` | Send the log back: it's a transformers version difference |
 
-Other settings (environment variables, all optional): `IDS` (default `subset:camgeo-v0:dev`; don't use the
-`:test` split without asking), `MODEL`, `CONTROLS=0` (skip the wrong-geometry controls), `REVERSE=1`
+Other settings (environment variables, all optional): `IDS` (default `subset:motion-v0`), `MODEL`, `CONTROLS=0` (skip the wrong-geometry controls), `REVERSE=1`
 (also run reversed-order VGGT), `STAGES` for `grounded.sbatch` (e.g. `"reason verify"`).

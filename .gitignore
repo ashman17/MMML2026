@@ -6,3 +6,10 @@ runs/
 reports/
 exports/
 __pycache__/
+.venv-gcp/
+.venv-ncsa/
+.hf/
+.pip-cache/
+.vllm-cache/
+mmml-*.out
+mmml_results_*.tgz

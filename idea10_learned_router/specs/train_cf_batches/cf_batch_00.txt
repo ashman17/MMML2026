@@ -1,0 +1,984 @@
+id: tc-0000
+style: formal
+kind: compass
+locate: compass direction of "hutch" from "mailbox"
+compass fact: "pillow" lies SOUTH of "mailbox"
+state the fact as: heading
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0004
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: a person stands at "vase"; asks whether "sideboard" is to their left/right or in front/behind; orientation never given
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0008
+style: question-first
+kind: compass
+locate: compass direction of "aquarium" from "filing cabinet"
+compass fact: "laundry basket" lies NORTH of "aquarium"
+state the fact as: as-is
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0012
+style: irrelevant-detail
+kind: person in the room
+person stands at: "entertainment center"
+orientation fact: "pillow" is at the person's BACK
+state the fact as: behind-you
+locate: "desk lamp" relative to the person
+also mention (irrelevant): "mailbox"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0016
+style: formal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right (or nearer/farther) of "back door" relative to "painting" from 'the camera' / 'the photographer' / 'the viewer' WITHOUT saying which of the two photos
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0020
+style: coreference
+kind: compass
+locate: compass direction of "whiteboard" from "aquarium"
+compass fact: "window seat" lies SOUTHWEST of "aquarium"
+state the fact as: inverted
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0024
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: says which compass direction "rocking chair" itself faces (its front points e.g. south) and asks compass direction of "laptop" from "rocking chair"; nothing else fixes north
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0028
+style: plain
+kind: compass
+locate: compass direction of "bookcase" from "toilet"
+compass fact: "ottoman" lies SOUTHWEST of "toilet"
+state the fact as: inverted
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0032
+style: mini-scenario
+kind: compass
+locate: compass direction of "water heater" from "towel rack"
+compass fact: "buffet" lies NORTHEAST of "water heater"
+state the fact as: treat-as
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0036
+style: coreference
+kind: compass
+locate: compass direction of "mailbox" from "refrigerator"
+compass fact: "ottoman" lies NORTH of "refrigerator"
+state the fact as: inverted
+also mention (irrelevant): "cello"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0040
+style: wordy
+kind: person in the room
+person stands at: "standing fan"
+orientation fact: "chair" is at the person's FRONT
+state the fact as: looking toward
+locate: "dog bed" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0044
+style: wordy
+kind: person in the room
+person stands at: "ceiling fan"
+orientation fact: "armchair" is at the person's FRONT
+state the fact as: any
+locate: "sofa table" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0048
+style: question-first
+kind: person in the room
+person stands at: "laptop"
+orientation fact: "speaker" is at the person's FRONT
+state the fact as: looking toward
+locate: "bookshelf unit" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0052
+style: minimal
+kind: camera viewpoint
+locate: "piano" relative to "plant"
+viewpoint: camera of photo 1 (of two photos)
+also mention (irrelevant): "entertainment center"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0056
+style: formal
+kind: compass
+locate: compass direction of "cello" from "guitar"
+compass fact: "pantry door" lies NORTHWEST of "cello"
+state the fact as: heading
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0060
+style: question-first
+kind: camera viewpoint
+locate: "treadmill" relative to "radiator"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0064
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right (or nearer/farther) of "dining table" relative to "heater" from 'the camera' / 'the photographer' / 'the viewer' WITHOUT saying which of the two photos
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0068
+style: minimal
+kind: camera viewpoint
+locate: "washing machine" relative to "coffee table"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0072
+style: plain
+kind: person in the room
+person stands at: "laptop"
+orientation fact: "hall tree" is at the person's LEFT
+state the fact as: on-left
+locate: "floor lamp" relative to the person
+also mention (irrelevant): "guitar"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0076
+style: chatty
+kind: compass
+locate: compass direction of "sofa table" from "side table"
+compass fact: "dishwasher" lies NORTH of "side table"
+state the fact as: treat-as
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0080
+style: coreference
+kind: compass
+locate: compass direction of "crib" from "sofa table"
+compass fact: "china cabinet" lies SOUTHWEST of "sofa table"
+state the fact as: heading
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0084
+style: plain
+kind: NOT ANSWERABLE AS STATED
+write a question that: a person stands at "towel rack"; asks whether "cabinet" is to their left/right or in front/behind; orientation never given
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0088
+style: chatty
+kind: compass
+locate: compass direction of "sculpture" from "office chair"
+compass fact: "shoe rack" lies NORTH of "office chair"
+state the fact as: any
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0092
+style: question-first
+kind: camera viewpoint
+locate: "stove" relative to "speaker"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0096
+style: plain
+kind: compass
+locate: compass direction of "shelf" from "bed"
+compass fact: "standing fan" lies EAST of "bed"
+state the fact as: any
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0100
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "workbench" from "pantry door"
+compass fact: "bookcase" lies NORTH of "pantry door"
+state the fact as: as-is
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0104
+style: formal
+kind: NOT ANSWERABLE AS STATED
+write a question that: says which compass direction "shower" itself faces (its front points e.g. south) and asks compass direction of "ironing board" from "shower"; nothing else fixes north
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0108
+style: plain
+kind: camera viewpoint
+locate: "lamp" relative to "tv stand"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0112
+style: plain
+kind: compass
+locate: compass direction of "dining table" from "picture frame"
+compass fact: "stove" lies SOUTHEAST of "picture frame"
+state the fact as: as-is
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0116
+style: wordy
+kind: camera viewpoint
+locate: "bay window" relative to "easel"
+viewpoint: camera of photo 2 (of two photos)
+also mention (irrelevant): "dining table"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0120
+style: mini-scenario
+kind: compass
+locate: compass direction of "futon" from "aquarium"
+compass fact: "laundry basket" lies WEST of "futon"
+state the fact as: treat-as
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0124
+style: coreference
+kind: person in the room
+person stands at: "mailbox"
+orientation fact: "tv stand" is at the person's FRONT
+state the fact as: looking toward
+locate: "cello" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0128
+style: minimal
+kind: person in the room
+person stands at: "globe"
+orientation fact: "potted plant" is at the person's RIGHT
+state the fact as: clock-position
+locate: "entertainment center" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0132
+style: minimal
+kind: person in the room
+person stands at: "workbench"
+orientation fact: "high chair" is at the person's RIGHT
+state the fact as: any
+locate: "chest of drawers" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0136
+style: irrelevant-detail
+kind: camera viewpoint
+locate: "microwave" relative to "workbench"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0140
+style: lowercase-with-small-typos
+kind: person in the room
+person stands at: "bookcase"
+orientation fact: "rocking chair" is at the person's LEFT
+state the fact as: on-left
+locate: "bed" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0144
+style: mini-scenario
+kind: camera viewpoint
+locate: "shower" relative to "armchair"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0148
+style: minimal
+kind: NOT ANSWERABLE AS STATED
+write a question that: a person stands at "door"; asks whether "mirror" is to their left/right or in front/behind; orientation never given
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0152
+style: formal
+kind: compass
+locate: compass direction of "ceiling fan" from "microwave"
+compass fact: "couch" lies NORTH of "microwave"
+state the fact as: treat-as
+also mention (irrelevant): "sink"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0156
+style: wordy
+kind: person in the room
+person stands at: "crib"
+orientation fact: "dining table" is at the person's BACK
+state the fact as: behind-you
+locate: "wardrobe" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0160
+style: formal
+kind: camera viewpoint
+locate: "air conditioner" relative to "toilet"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0164
+style: formal
+kind: person in the room
+person stands at: "umbrella stand"
+orientation fact: "sculpture" is at the person's LEFT
+state the fact as: clock-position
+locate: "globe" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0168
+style: minimal
+kind: NOT ANSWERABLE AS STATED
+write a question that: says which compass direction "water heater" itself faces (its front points e.g. south) and asks compass direction of "bathtub" from "water heater"; nothing else fixes north
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0172
+style: wordy
+kind: person in the room
+person stands at: "chandelier"
+orientation fact: "computer monitor" is at the person's FRONT
+state the fact as: looking toward
+locate: "mailbox" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0176
+style: minimal
+kind: compass
+locate: compass direction of "filing cabinet" from "toolbox"
+compass fact: "skylight lamp" lies NORTHWEST of "toolbox"
+state the fact as: treat-as
+also mention (irrelevant): "bay window"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0180
+style: mini-scenario
+kind: compass
+locate: compass direction of "fireplace" from "bean bag"
+compass fact: "recliner" lies NORTHWEST of "fireplace"
+state the fact as: heading
+also mention (irrelevant): "bench"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0184
+style: question-first
+kind: person in the room
+person stands at: "mirror"
+orientation fact: "shower" is at the person's FRONT
+state the fact as: facing
+locate: "shelf" relative to the person
+also mention (irrelevant): "toilet"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0188
+style: coreference
+kind: person in the room
+person stands at: "back door"
+orientation fact: "hall tree" is at the person's FRONT
+state the fact as: facing
+locate: "hutch" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0192
+style: question-first
+kind: compass
+locate: compass direction of "hall tree" from "curtain"
+compass fact: "dog bed" lies SOUTH of "curtain"
+state the fact as: as-is
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0196
+style: question-first
+kind: compass
+locate: compass direction of "mailbox" from "tv stand"
+compass fact: "cello" lies EAST of "mailbox"
+state the fact as: as-is
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0200
+style: minimal
+kind: NOT ANSWERABLE AS STATED
+write a question that: says which compass direction "buffet" itself faces (its front points e.g. south) and asks compass direction of "loveseat" from "buffet"; nothing else fixes north
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0204
+style: plain
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "stove" is between "workbench" and "laptop"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0208
+style: minimal
+kind: compass
+locate: compass direction of "shoe rack" from "bay window"
+compass fact: "rocking chair" lies SOUTHEAST of "bay window"
+state the fact as: heading
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0212
+style: formal
+kind: NOT ANSWERABLE AS STATED
+write a question that: a person stands at "chandelier"; asks whether "door" is to their left/right or in front/behind; orientation never given
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0216
+style: wordy
+kind: compass
+locate: compass direction of "office chair" from "bookshelf"
+compass fact: "nightstand" lies NORTHWEST of "bookshelf"
+state the fact as: any
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0220
+style: chatty
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "vase" is between "trash can" and "lamp"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0224
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right (or nearer/farther) of "sideboard" relative to "printer" from 'the camera' / 'the photographer' / 'the viewer' WITHOUT saying which of the two photos
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0228
+style: plain
+kind: compass
+locate: compass direction of "floor lamp" from "chandelier"
+compass fact: "lamp" lies SOUTHWEST of "chandelier"
+state the fact as: as-is
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0232
+style: coreference
+kind: compass
+locate: compass direction of "treadmill" from "chandelier"
+compass fact: "drum kit" lies NORTHWEST of "treadmill"
+state the fact as: inverted
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0236
+style: chatty
+kind: person in the room
+person stands at: "desk lamp"
+orientation fact: "back door" is at the person's RIGHT
+state the fact as: clock-position
+locate: "whiteboard" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0240
+style: lowercase-with-small-typos
+kind: person in the room
+person stands at: "piano"
+orientation fact: "end table" is at the person's FRONT
+state the fact as: any
+locate: "dining table" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0244
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: a person stands at "bookshelf"; asks whether "ironing board" is to their left/right or in front/behind; orientation never given
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0248
+style: wordy
+kind: person in the room
+person stands at: "painting"
+orientation fact: "dog bed" is at the person's RIGHT
+state the fact as: on-right
+locate: "bar stool" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0252
+style: wordy
+kind: compass
+locate: compass direction of "bed" from "shower"
+compass fact: "easel" lies NORTHWEST of "shower"
+state the fact as: any
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0256
+style: plain
+kind: person in the room
+person stands at: "radiator"
+orientation fact: "window" is at the person's LEFT
+state the fact as: on-left
+locate: "coat rack" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0260
+style: formal
+kind: person in the room
+person stands at: "cello"
+orientation fact: "armchair" is at the person's BACK
+state the fact as: any
+locate: "chandelier" relative to the person
+also mention (irrelevant): "speaker"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0264
+style: irrelevant-detail
+kind: person in the room
+person stands at: "washing machine"
+orientation fact: "water heater" is at the person's FRONT
+state the fact as: looking toward
+locate: "sink" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0268
+style: wordy
+kind: camera viewpoint
+locate: "mailbox" relative to "file box"
+viewpoint: camera of photo 2 (of two photos)
+also mention (irrelevant): "towel rack"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0272
+style: formal
+kind: camera viewpoint
+locate: "standing fan" relative to "curtain"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0276
+style: wordy
+kind: camera viewpoint
+locate: "dishwasher" relative to "trash can"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0280
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: says which compass direction "fish tank" itself faces (its front points e.g. south) and asks compass direction of "pantry door" from "fish tank"; nothing else fixes north
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0284
+style: mini-scenario
+kind: person in the room
+person stands at: "file box"
+orientation fact: "ironing board" is at the person's LEFT
+state the fact as: on-left
+locate: "shower" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0288
+style: wordy
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right (or nearer/farther) of "water heater" relative to "laptop" from 'the camera' / 'the photographer' / 'the viewer' WITHOUT saying which of the two photos
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0292
+style: formal
+kind: compass
+locate: compass direction of "buffet" from "aquarium"
+compass fact: "bathtub" lies WEST of "aquarium"
+state the fact as: inverted
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0296
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "printer" from "cabinet"
+compass fact: "desk" lies EAST of "cabinet"
+state the fact as: any
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0300
+style: coreference
+kind: person in the room
+person stands at: "shelf"
+orientation fact: "pantry door" is at the person's RIGHT
+state the fact as: clock-position
+locate: "heater" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0304
+style: minimal
+kind: compass
+locate: compass direction of "speaker" from "dining table"
+compass fact: "recliner" lies WEST of "speaker"
+state the fact as: any
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0308
+style: chatty
+kind: NOT ANSWERABLE AS STATED
+write a question that: a person stands at "vase"; asks whether "chest of drawers" is to their left/right or in front/behind; orientation never given
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0312
+style: formal
+kind: camera viewpoint
+locate: "coat rack" relative to "wine rack"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0316
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "standing fan" is between "shower" and "side table"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0320
+style: coreference
+kind: person in the room
+person stands at: "vacuum cleaner"
+orientation fact: "umbrella stand" is at the person's FRONT
+state the fact as: looking toward
+locate: "ottoman" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0324
+style: irrelevant-detail
+kind: camera viewpoint
+locate: "lamp" relative to "office chair"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0328
+style: chatty
+kind: camera viewpoint
+locate: "door" relative to "console table"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0332
+style: mini-scenario
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "dining table" is between "plant" and "bar cart"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0336
+style: mini-scenario
+kind: person in the room
+person stands at: "filing cabinet"
+orientation fact: "desk lamp" is at the person's BACK
+state the fact as: behind-you
+locate: "workbench" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0340
+style: chatty
+kind: person in the room
+person stands at: "refrigerator"
+orientation fact: "sideboard" is at the person's LEFT
+state the fact as: any
+locate: "potted plant" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0344
+style: question-first
+kind: compass
+locate: compass direction of "window" from "trash can"
+compass fact: "vacuum cleaner" lies WEST of "window"
+state the fact as: treat-as
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0348
+style: question-first
+kind: camera viewpoint
+locate: "laptop" relative to "pillow"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0352
+style: chatty
+kind: person in the room
+person stands at: "piano"
+orientation fact: "desk" is at the person's FRONT
+state the fact as: looking toward
+locate: "vacuum cleaner" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0356
+style: mini-scenario
+kind: NOT ANSWERABLE AS STATED
+write a question that: a person stands at "vase"; asks whether "counter" is to their left/right or in front/behind; orientation never given
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0360
+style: irrelevant-detail
+kind: camera viewpoint
+locate: "workbench" relative to "heater"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0364
+style: minimal
+kind: person in the room
+person stands at: "fridge"
+orientation fact: "sofa table" is at the person's RIGHT
+state the fact as: any
+locate: "futon" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0368
+style: formal
+kind: person in the room
+person stands at: "chandelier"
+orientation fact: "end table" is at the person's FRONT
+state the fact as: looking toward
+locate: "file box" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0372
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "cabinet" from "sculpture"
+compass fact: "ceiling fan" lies SOUTH of "cabinet"
+state the fact as: as-is
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0376
+style: wordy
+kind: camera viewpoint
+locate: "chair" relative to "mailbox"
+viewpoint: camera of photo 2 (of two photos)
+also mention (irrelevant): "bookcase"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0380
+style: chatty
+kind: compass
+locate: compass direction of "painting" from "globe"
+compass fact: "bay window" lies SOUTHEAST of "globe"
+state the fact as: heading
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0384
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right (or nearer/farther) of "buffet" relative to "skylight lamp" from 'the camera' / 'the photographer' / 'the viewer' WITHOUT saying which of the two photos
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0388
+style: lowercase-with-small-typos
+kind: person in the room
+person stands at: "chandelier"
+orientation fact: "tv stand" is at the person's LEFT
+state the fact as: clock-position
+locate: "door" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0392
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: says which compass direction "printer" itself faces (its front points e.g. south) and asks compass direction of "bunk bed" from "printer"; nothing else fixes north
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0396
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "whiteboard" is between "chair" and "bunk bed"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0400
+style: wordy
+kind: camera viewpoint
+locate: "bean bag" relative to "rocking chair"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0404
+style: minimal
+kind: compass
+locate: compass direction of "armchair" from "bench"
+compass fact: "radiator" lies WEST of "armchair"
+state the fact as: any
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0408
+style: plain
+kind: NOT ANSWERABLE AS STATED
+write a question that: says which compass direction "printer" itself faces (its front points e.g. south) and asks compass direction of "stool" from "printer"; nothing else fixes north
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0412
+style: formal
+kind: person in the room
+person stands at: "buffet"
+orientation fact: "microwave" is at the person's FRONT
+state the fact as: looking toward
+locate: "bathtub" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0416
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "bunk bed" from "bookcase"
+compass fact: "treadmill" lies SOUTH of "bookcase"
+state the fact as: heading
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0420
+style: formal
+kind: camera viewpoint
+locate: "door" relative to "oven"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0424
+style: minimal
+kind: NOT ANSWERABLE AS STATED
+write a question that: says which compass direction "fish tank" itself faces (its front points e.g. south) and asks compass direction of "aquarium" from "fish tank"; nothing else fixes north
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0428
+style: minimal
+kind: compass
+locate: compass direction of "umbrella stand" from "speaker"
+compass fact: "rocking chair" lies SOUTHEAST of "speaker"
+state the fact as: inverted
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0432
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right (or nearer/farther) of "pillow" relative to "changing table" from 'the camera' / 'the photographer' / 'the viewer' WITHOUT saying which of the two photos
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0436
+style: mini-scenario
+kind: camera viewpoint
+locate: "microwave" relative to "china cabinet"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0440
+style: irrelevant-detail
+kind: camera viewpoint
+locate: "bookshelf" relative to "shelf"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0444
+style: formal
+kind: compass
+locate: compass direction of "sofa" from "heater"
+compass fact: "side table" lies NORTHEAST of "heater"
+state the fact as: treat-as
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0448
+style: question-first
+kind: person in the room
+person stands at: "bench"
+orientation fact: "piano" is at the person's FRONT
+state the fact as: any
+locate: "rug" relative to the person
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0452
+style: minimal
+kind: camera viewpoint
+locate: "sideboard" relative to "table"
+viewpoint: camera of photo 2 (of two photos)
+also mention (irrelevant): "ceiling fan"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0456
+style: wordy
+kind: camera viewpoint
+locate: "drum kit" relative to "computer monitor"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0460
+style: chatty
+kind: person in the room
+person stands at: "rocking chair"
+orientation fact: "ceiling fan" is at the person's RIGHT
+state the fact as: any
+locate: "hutch" relative to the person
+also mention (irrelevant): "TV"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0464
+style: wordy
+kind: compass
+locate: compass direction of "stove" from "wardrobe"
+compass fact: "microwave" lies NORTHEAST of "wardrobe"
+state the fact as: heading
+also mention (irrelevant): "cabinet"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0468
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: a person stands at "microwave"; asks whether "hall tree" is to their left/right or in front/behind; orientation never given
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0472
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: says which compass direction "painting" itself faces (its front points e.g. south) and asks compass direction of "stool" from "painting"; nothing else fixes north
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0476
+style: minimal
+kind: camera viewpoint
+locate: "heater" relative to "bean bag"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0480
+style: mini-scenario
+kind: compass
+locate: compass direction of "wine rack" from "skylight lamp"
+compass fact: "computer monitor" lies NORTH of "skylight lamp"
+state the fact as: inverted
+also mention (irrelevant): "drum kit"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0484
+style: plain
+kind: person in the room
+person stands at: "side table"
+orientation fact: "mirror" is at the person's BACK
+state the fact as: behind-you
+locate: "buffet" relative to the person
+also mention (irrelevant): "desk"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0488
+style: mini-scenario
+kind: compass
+locate: compass direction of "pantry door" from "bar cart"
+compass fact: "back door" lies NORTHWEST of "bar cart"
+state the fact as: inverted
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0492
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "bar cart" is between "loveseat" and "door"
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)
+
+id: tc-0496
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right (or nearer/farther) of "kitchen island" relative to "coat rack" from 'the camera' / 'the photographer' / 'the viewer' WITHOUT saying which of the two photos
+answer options: DO NOT mention them (no 'left or right', 'front or behind', 'nearer or farther', compass-word lists)

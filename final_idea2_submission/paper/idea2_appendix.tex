@@ -1,0 +1,80 @@
+% =====================================================================
+% Idea 2 -- appendix slice (ungraded; ~1.5-2 pages of the team's 5-page appendix)
+% \input{idea2_appendix} after \appendix in the team paper.
+% =====================================================================
+\section{Idea 2: Additional Results}
+\label{app:idea2}
+
+
+
+\subsection{Full MMSI-Bench breakdown (RQ1)}
+Table~\ref{tab:idea2-mmsi-full} lists all eleven categories. The two Midterm v1 columns are the submitted Qwen2.5-VL-7B run with its explanation prompt; the remaining columns are matched Qwen3-VL-8B runs with direct answers on the same 1,000 items. On camera--object questions the adapter \emph{without} test-time pose text (``ad.'') scores 55.8\% and 50.0\% (47.7\% and 51.2\% with it), so this gain is learned from the geometry-derived labels rather than read from the hint.
+
+\begin{table*}[h]
+\centering\footnotesize
+\caption{MMSI-Bench accuracy (\%) by category. ``ad.'' is the adapter without pose text; ``ad.+p.'' adds pose text at test time; suffixes are seeds.}
+\label{tab:idea2-mmsi-full}
+\input{generated/tab_mmsi_full}
+\end{table*}
+
+
+
+\subsection{Reader deadband and the single-object grounder (RQ2)}
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=\columnwidth]{figA1_reader_deadband.pdf}
+  \caption{Reader ladder on 24 frame-balanced MOVi pairs. Gray: images only; orange: frozen Qwen3-VL reading verified coordinates; green: routed and clamped; blue: same reader on predicted evidence (the flow--mask variant adds one pair).}
+  \label{fig:idea2-reader}
+\end{figure}
+The flow--mask agreement variant of the grounder gives identical predictions on the 48 fresh audit scenes. A lower scene deadband (0.02 instead of 0.05), fixed before fresh inference, raises pair accuracy from 29/48 to 32/48 but lowers true-still recall from 9/12 to 6/12, so it failed its pre-registered preservation criterion. Replacing VGGT's $K$ by the simulator $K$ in the lift moves the median magnitude ratio from 0.53 to 0.99, but all 7 sign errors remain. Magnitude and sign are separate problems; local depth errors cause the signs.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=\columnwidth]{figA2_focal_dose.pdf}
+  \caption{VGGT focal over-estimate vs.\ input resolution (median, IQR). Clean renders are calibrated at $\ge$256\,px; black padding and real video add a smaller bias.}
+  \label{fig:idea2-focal}
+\end{figure}
+A single correction factor does not transfer: the factor fitted on 128-px MOVi has 41--62\% median error on Hypersim, 256-px MOVi and RE10K. Table~\ref{tab:idea2-lifts} gives every pre-registered lift on the 96 fresh pairs. Scaling $f_x$ by the fitted factor $c$ rescues movers at 128\,px only by inflating all displacements, which costs 6--10 of 24 stills. The 256-px input lifts every arm without a fitted factor. The 2D image-shift shortcut gets 1/48 divergent pairs, so the gains require 3D geometry.
+
+\begin{table}[h]
+\centering\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\caption{Fresh MOVi lifts (96 pairs). div.: divergent pairs correct; stills: true stills kept; sign$\times$: wrong-sign movers.}
+\label{tab:idea2-lifts}
+\input{generated/tab_lifts}
+\end{table}
+
+\subsection{Two-object grounding (RQ3)}
+Two earlier fresh Hypersim tests, with a per-view arg-max selector, had already shown that geometry was not the limit. Oracle masks scored 18/18 and 22/23 cross-view, while predicted grounding scored 13/18 and 14/23 against the adapted VLM's 10/18 and 11/23. Neither difference was significant. The errors were wrong-view detections of look-alikes. Figure~\ref{fig:idea2-recall} shows the fix on development data: candidate recall and a 3D-identity selector are complementary. Table~\ref{tab:idea2-mmsi-transfer} details the single MMSI transfer run. On the 23 items the gate accepted, grounded answers were right 7/23 vs.\ 8/23 for raw Qwen; on the 71 fallback items raw Qwen scored 19/71. Of the items the router did parse, 31 were routed as cardinal, 7 as observer and 1 as ego.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=\columnwidth]{figA3_recall_identity.pdf}
+  \caption{Development data (57 cross-view items). Adding proposals raises recall and helps only the 3D cross-view identity selector; the locked configuration is ``+ Qwen tiles''.}
+  \label{fig:idea2-recall}
+\end{figure}
+
+\begin{table}[h]
+\centering\scriptsize
+\caption{The locked MMSI Pos.\ Obj.--Obj.\ run; Figure~\ref{fig:idea2-findings}B shows where items go. Accepted errors were attributed after scoring from the question, router parse and images; none was an option-mapping or ambiguous-gold error.}
+\label{tab:idea2-mmsi-transfer}
+\input{generated/tab_mmsi_transfer}
+\end{table}
+
+
+
+\subsection{Learned reader (RQ4)}
+Every learned or refit reader moves along one still/mover trade-off on scene questions (symbolic 45/56 stills and 79/160 movers; refit 37/56 and 109/160; multimodal LoRA 30/56 and 114/160; text-only 32/56 and 118/160). Both pre-registered gates failed. Non-inferiority to the symbolic readout held overall but not on stills ($-$12.4\,pp), and the reader did not beat the refit, text-only and swapped-image controls together. With template wording the LoRA scores 345/432, close to its blind-wording 334/432. SAT retention improved from 37/46 (frozen) to 42/46. No second seed was trained, following the lock.
+
+
+
+\begin{figure}[!tb]
+  \centering
+  \includegraphics[width=\columnwidth]{figA4_qualitative.pdf}
+  \caption{Qualitative examples chosen by a fixed rule (\texttt{make\_figures.py}): (a) motion recovered at 256\,px; (b) a cross-view item only explicit grounding solves; (c) an MMSI premise outside the locked convention.}
+  \label{fig:idea2-qual}
+\end{figure}
+
+\paragraph{Negative control: learned correspondence on real video.} Before the main study we tested whether learning a source-to-target matching head (two weights and a bias over CLIPSeg~\citep{luddecke2022clipseg} target evidence and prototype similarity) improves referring-object motion QA on Ref-DAVIS17~\citep{khoreva2019ref}. It does not: on 120 items from 30 videos (40 per label), images alone answer 45, independent localization 64 (mean mask IoU .3721), fixed correspondence 65 (.3709) and learned correspondence 64 (.3734); the learned-minus-independent IoU difference has a 95\% interval of $[-0.0008, 0.0041]$.
+
+\paragraph{Reproducibility.} The script collect\_metrics.py (folder evidence/) re-derives every number from archived result files (SHA-256 manifest included) and recounts aggregates from per-item rows. scripts/make\_figures.py and scripts/make\_tables.py regenerate all figures and tables on CPU.

@@ -1,0 +1,91 @@
+{
+ "system": {
+  "written": "2026-12-01 21:43:22",
+  "own": {
+   "PLAN.md": "0b0e83b26f74406d2b2f176237eef27f697900b8592ee7796badeb0e5a7170f8",
+   "common.py": "05da0a4702803eb4a271882eac5b96e53aa2cb729bb280faccb7e3ab307ca020",
+   "build_inputs.py": "315dff4cd9467b78b25408ae7deb198976b1f9cb1f0d2026adb9844e24366d29",
+   "modal_text.py": "032976f9bbe5a81c336f6706ba662c0836fce4d37c9c7191dd1d3927f461694c",
+   "modal_extract.py": "d3e59e17355bf5a6ddcdec74850fe5302297d1730b2e390910f10b472ead23f9",
+   "modal_vlm.py": "b97e186be584766711968c0651e23aec1cf2e05ccd3ffcb5fe39dec08fa2ca8d",
+   "score.py": "5bed817d84067bc55000fdaa1b67ab08753068f4d3b183b6920916133dd75dbf",
+   "make_lock.py": "ce1cae8fa2e34e83d35f73373118d99788b822af5f1b8d3bdc2a8e5806be2e2d",
+   "run_explicit.sh": "4d8633148aea2b2e19611f97ed2247d2d61e16cd2c3ea619ce53da713802590c",
+   "run_test.sh": "570cad74bb4866b64a3c2a16994f576d5423d1c7a7e100fb46e433381451f8d3",
+   "results/dev_rules.json": "7c06d29f96ddcdcd4f911440b2cf82a652ba689d65979309cc6c53a2ed7b6130",
+   "results/dev_runs.json": "bffc046406e4142600aa49fe5af88284ab64cfe656a164613ac9a454a270e812",
+   "results/dev_report.json": "751dae923909ac79ef55b6e48862eed7caf9d51fb78a45ac8491751f30f17d5d",
+   "results/dev_noise.json": "944c9d0ce9caec374db7fec2b0ff08df7a6d6454cadfffdc68ef15e5c4ea7f01",
+   "results/dev_explicit_p2.json": "4a8ee92c4cd5196a3de680ea7cc730f4e44a95783a029a226b3498334905db3f"
+  },
+  "upstream_read_only": {
+   "idea10_convention_router/frames_v3.py": "cd0abba247ee8294a53159c5d751219b32f91eac0756c2ee104cd4e9889c4484",
+   "idea10_convention_router/router_v3.py": "2de91f95cff783fe52633a0d90beb380ab14246d21ccf642c257f7dddc1d0d15",
+   "idea10_convention_router/framefit.py": "d97d6023466502718f0a50ebbbbdea6f9f2612ee80b9dd025efa720e92778275",
+   "idea10_convention_router/pipeline_v3.py": "8a0615f980b3ce1da969148ffb6e7eaf494876cd3f70feb303b6343bf75ea34e",
+   "idea10_convention_router/orientation.py": "01e5921c3c26899ec11247ef7de36ae0adc5aa0185cb9498b6128e6ce5cf017c",
+   "idea10_convention_router/stats.py": "ed7e0079eac17db3405d209e5bc6a316f78625d6f5cb35ff41a274e8a85ac8d9",
+   "idea10_convention_router/modal_extract.py": "9394d400b53ee43f3b3c6b43fac179f883f663ca62a668a4265fce6718137203",
+   "idea10_convention_router/dev/orientation_payload.py": "6bb719a479e527130e49e8c37a1a5117be1377808d73d3c46760089f4c26d2be",
+   "idea10_convention_router/lock.json": "1abc4a61722fb6b6cbfaa36604006707f0ca66d2da933bb5799277097f93a90d",
+   "idea8_two_obj_routing/analyze.py": "47f13364106fa461144792dfceb9c40d14a1fce762c1e6ad91fbfd4aa847d6ea",
+   "idea8_two_obj_routing/identity.py": "bb238aca262aacada83c4f7b7cb15469df97dd6f18f2b86c199cc859471b2333",
+   "idea8_two_obj_routing/recall/analyze_recall.py": "633ef0b376f0de975365eeadc95ef5e59afa415dabc50101a22ab6606615c7a1",
+   "idea8_two_obj_routing/modal_pilot.py": "1c486672207381e30180bde06e060434880067757a117324e99ada69a4797acd",
+   "idea8_two_obj_routing/router_v2.py": "a013c3aac17be3f55dcd535045c106d53cd9709c48b143cfa7fa2b6caf868607",
+   "idea8_two_obj_routing/router.py": "a6c986bf9cf0a81f0322ecd4c37f673cfb43574f082e19c40bb2c2bbd68a959f",
+   "idea8_two_obj_routing/idea6_compat.py": "39b3e3c9c8ffcd0100b5d6a5ccf7d3673d308d958374b122e899a5363c9726e6",
+   "idea7_ref_frame_grounder/geometry_utils.py": "8c1a9856a99f63d9f4ed9cdadcf508ae965cd8201f3808612b03ee588e4af928",
+   "idea10_learned_router/prompts.py": "9c7427b54134045547e25b5b9dc19f6ae8bdc95e29d14ec7c14a9c944bc3c39f",
+   "idea10_learned_router/schema.py": "ad5f6aa8bfea12e30d9eb061d19605e12e431bdb03a0c7e70bd445f05a3ebf7a",
+   "idea10_multiview_adapter/mv_common.py": "e62391675154e117b6102bfcfd16a4a0577e30954dcd510558e0249a9d6063dc",
+   "idea6_geoground_vggt/__init__.py": "c31119d094e941eb60f82d56b9f63e1e2054ed162fdb3340d6c22446136e7d70",
+   "idea6_geoground_vggt/labels.py": "11bad3f2ef509a2b52f24dd4b43fe16cc851608d62dc6d1380a3cb44cadee5f8",
+   "idea6_geoground_vggt/model.py": "278d14026d931ab917a6c803d9c7eed0e751d6bab6176ec8d5f87f5dd043117f",
+   "idea6_geoground_vggt/vggt_projector.py": "ee49c2c74bf203aaa0927d8529644245dcd1e1ff5cbf1b278b59240ea891bed8",
+   "idea10_proxy_bench/lock.json": "e0c3d72f90e75a203fda08243d50106c242c510e179e8eee4110eb31f62bcf2c"
+  },
+  "models": {
+   "qwen": "Qwen/Qwen3-VL-8B-Instruct@0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+   "vggt": "facebook/VGGT-1B@860abec7937da0a4c03c41d3c269c366e82abdf9",
+   "orig_adapter": "volume mmml-idea6-geoground-vggt:/act6_models/boot_lora_pose_text_seed42",
+   "c_adapter": "volume mmml-idea10-multiview-adapter:/models/c_seed42",
+   "l8_router": "volume mmml-idea10-learned-router:/runs/lora8_s42/adapter",
+   "extractor_models": "P1 volume mmml-idea10-p1 HF cache (SAM2.1-hiera-large, grounding-dino-base, owlv2-large) + idea6 volume"
+  },
+  "dev_rules": {
+   "adapter2": "c",
+   "adapter3": "c",
+   "router_rule": "v3",
+   "step1_adapters": {
+    "2": {
+     "scores": {
+      "orig": "34/75",
+      "c": "41/75"
+     },
+     "chosen": "c"
+    },
+    "3+": {
+     "scores": {
+      "orig": "8/25",
+      "c": "13/25"
+     },
+     "chosen": "c"
+    }
+   },
+   "step2_router_rules": {
+    "v3": "58/100",
+    "l8": "56/100",
+    "v3>l8": "58/100",
+    "l8>v3": "58/100"
+   },
+   "no_explicit": "54/100",
+   "vlm_run": "results/dev_vlm_run1_full_20261201_203137"
+  },
+  "p0_sealed_test": {
+   "items.jsonl": "e9cdf106229ae7ccf68b47ef039977a7cd4b32c64484da3e6fbe003161a501cd",
+   "n_items": 302,
+   "images_manifest_sha256": "3d604089fdc9c413d98b37a937b645325307e4627f210f7fa3b6cac99aec00f6"
+  }
+ }
+}

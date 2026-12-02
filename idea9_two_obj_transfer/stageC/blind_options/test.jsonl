@@ -1,0 +1,161 @@
+{"frame": "ego", "label": "left and nearer", "text": "Left, closer to camera"}
+{"frame": "ego", "label": "left and nearer", "text": "nearer the viewer, on the left"}
+{"frame": "ego", "label": "left and nearer", "text": "The bottle is closer to the camera and left of the cup."}
+{"frame": "ego", "label": "left and nearer", "text": "Left and in front (closer to the camera)"}
+{"frame": "ego", "label": "left and nearer", "text": "left & nearer"}
+{"frame": "ego", "label": "left and nearer", "text": "Toward the left and toward the camera"}
+{"frame": "ego", "label": "left and farther", "text": "Left and further away"}
+{"frame": "ego", "label": "left and farther", "text": "farther from camera, left side"}
+{"frame": "ego", "label": "left and farther", "text": "The poster is on the left and deeper in the scene than the bed."}
+{"frame": "ego", "label": "left and farther", "text": "Behind and to the left from the camera's perspective"}
+{"frame": "ego", "label": "left and farther", "text": "LEFT, FARTHER"}
+{"frame": "ego", "label": "left and farther", "text": "left and more distant from the viewer"}
+{"frame": "ego", "label": "right and nearer", "text": "Right, closer to the viewer"}
+{"frame": "ego", "label": "right and nearer", "text": "nearer to camera and rightward"}
+{"frame": "ego", "label": "right and nearer", "text": "The towel is in the foreground, to the right of the mirror."}
+{"frame": "ego", "label": "right and nearer", "text": "right & nearer"}
+{"frame": "ego", "label": "right and nearer", "text": "In front and to the right, from the camera's view"}
+{"frame": "ego", "label": "right and nearer", "text": "Closer to the camera on the right side"}
+{"frame": "ego", "label": "right and farther", "text": "Right and more distant"}
+{"frame": "ego", "label": "right and farther", "text": "further back from the camera, to the right"}
+{"frame": "ego", "label": "right and farther", "text": "The wardrobe is right of the bed and farther from the camera."}
+{"frame": "ego", "label": "right and farther", "text": "right & farther"}
+{"frame": "ego", "label": "right and farther", "text": "Toward the right and away from the camera"}
+{"frame": "ego", "label": "right and farther", "text": "Right, farther from viewer"}
+{"frame": "ego", "label": "left", "text": "Left side of the image"}
+{"frame": "ego", "label": "left", "text": "To the left in the photo"}
+{"frame": "ego", "label": "left", "text": "The keyboard is left of the monitor from the viewer's perspective."}
+{"frame": "ego", "label": "left", "text": "left of it"}
+{"frame": "ego", "label": "left", "text": "Leftward"}
+{"frame": "ego", "label": "left", "text": "On the camera's left"}
+{"frame": "ego", "label": "right", "text": "Right side of the picture"}
+{"frame": "ego", "label": "right", "text": "to the right in the image"}
+{"frame": "ego", "label": "right", "text": "The sofa appears to the right of the lamp in the photo."}
+{"frame": "ego", "label": "right", "text": "right of it"}
+{"frame": "ego", "label": "right", "text": "Right-hand side of the frame"}
+{"frame": "ego", "label": "right", "text": "On the camera's right"}
+{"frame": "ego", "label": "nearer", "text": "Closer"}
+{"frame": "ego", "label": "nearer", "text": "nearer to the viewer"}
+{"frame": "ego", "label": "nearer", "text": "The box is nearer to the camera than the shelf."}
+{"frame": "ego", "label": "nearer", "text": "Toward the camera"}
+{"frame": "ego", "label": "nearer", "text": "In the foreground"}
+{"frame": "ego", "label": "nearer", "text": "Closer to the camera than the bed"}
+{"frame": "ego", "label": "farther", "text": "Further"}
+{"frame": "ego", "label": "farther", "text": "farther from the viewer"}
+{"frame": "ego", "label": "farther", "text": "The bookshelf is further away from the camera than the desk."}
+{"frame": "ego", "label": "farther", "text": "Away from the camera"}
+{"frame": "ego", "label": "farther", "text": "In the background"}
+{"frame": "ego", "label": "farther", "text": "Deeper in the scene"}
+{"frame": "observer", "label": "front-left", "text": "Left-front"}
+{"frame": "observer", "label": "front-left", "text": "to the front and left"}
+{"frame": "observer", "label": "front-left", "text": "Standing at the bed facing the window, the chair is front-left."}
+{"frame": "observer", "label": "front-left", "text": "forward-left"}
+{"frame": "observer", "label": "front-left", "text": "Front-left of the observer"}
+{"frame": "observer", "label": "front-left", "text": "ahead, on the left-hand side"}
+{"frame": "observer", "label": "front-right", "text": "Right-front"}
+{"frame": "observer", "label": "front-right", "text": "to the front and right"}
+{"frame": "observer", "label": "front-right", "text": "The ottoman is front-right of the armchair."}
+{"frame": "observer", "label": "front-right", "text": "forward-right"}
+{"frame": "observer", "label": "front-right", "text": "In front, to the right-hand side"}
+{"frame": "observer", "label": "front-right", "text": "front/right"}
+{"frame": "observer", "label": "back-left", "text": "Rear-left"}
+{"frame": "observer", "label": "back-left", "text": "to the back and left"}
+{"frame": "observer", "label": "back-left", "text": "The lamp is behind you on your left."}
+{"frame": "observer", "label": "back-left", "text": "backward-left"}
+{"frame": "observer", "label": "back-left", "text": "Behind, on the left-hand side"}
+{"frame": "observer", "label": "back-left", "text": "BACK LEFT"}
+{"frame": "observer", "label": "back-right", "text": "Right-rear"}
+{"frame": "observer", "label": "back-right", "text": "to the back and right"}
+{"frame": "observer", "label": "back-right", "text": "If you stand at the desk facing the door, the bin is back-right."}
+{"frame": "observer", "label": "back-right", "text": "backward-right"}
+{"frame": "observer", "label": "back-right", "text": "Behind and on the right-hand side"}
+{"frame": "observer", "label": "back-right", "text": "rear right"}
+{"frame": "observer", "label": "front", "text": "Forward"}
+{"frame": "observer", "label": "front", "text": "in front"}
+{"frame": "observer", "label": "front", "text": "Facing the TV from the sofa, the table is in front."}
+{"frame": "observer", "label": "front", "text": "Ahead of the observer"}
+{"frame": "observer", "label": "front", "text": "Directly ahead"}
+{"frame": "observer", "label": "front", "text": "In front of you"}
+{"frame": "observer", "label": "back", "text": "Backward"}
+{"frame": "observer", "label": "back", "text": "behind the observer"}
+{"frame": "observer", "label": "back", "text": "The plant is directly behind the chair."}
+{"frame": "observer", "label": "back", "text": "To the rear"}
+{"frame": "observer", "label": "back", "text": "Behind you"}
+{"frame": "observer", "label": "back", "text": "at the back"}
+{"frame": "observer", "label": "left", "text": "Left-hand"}
+{"frame": "observer", "label": "left", "text": "to the observer's left"}
+{"frame": "observer", "label": "left", "text": "The bin is on your left side."}
+{"frame": "observer", "label": "left", "text": "Directly left"}
+{"frame": "observer", "label": "left", "text": "To the left-hand side"}
+{"frame": "observer", "label": "left", "text": "Off to the left"}
+{"frame": "observer", "label": "right", "text": "Right-hand"}
+{"frame": "observer", "label": "right", "text": "to the observer's right"}
+{"frame": "observer", "label": "right", "text": "The sink is on your right."}
+{"frame": "observer", "label": "right", "text": "Directly right"}
+{"frame": "observer", "label": "right", "text": "Off to the right"}
+{"frame": "observer", "label": "right", "text": "Right of the observer"}
+{"frame": "cardinal", "label": "north", "text": "Directly north"}
+{"frame": "cardinal", "label": "north", "text": "Northward"}
+{"frame": "cardinal", "label": "north", "text": "Toward the north"}
+{"frame": "cardinal", "label": "north", "text": "The gate is due north of the fountain."}
+{"frame": "cardinal", "label": "north", "text": "In the north direction"}
+{"frame": "cardinal", "label": "northeast", "text": "Toward the northeast"}
+{"frame": "cardinal", "label": "northeast", "text": "Northeasterly"}
+{"frame": "cardinal", "label": "northeast", "text": "to the northeast"}
+{"frame": "cardinal", "label": "northeast", "text": "The tower is northeast of the bridge."}
+{"frame": "cardinal", "label": "northeast", "text": "northeastward"}
+{"frame": "cardinal", "label": "east", "text": "Directly east"}
+{"frame": "cardinal", "label": "east", "text": "Toward the east"}
+{"frame": "cardinal", "label": "east", "text": "east of it"}
+{"frame": "cardinal", "label": "east", "text": "The garage lies east of the shed."}
+{"frame": "cardinal", "label": "east", "text": "In the east direction"}
+{"frame": "cardinal", "label": "southeast", "text": "Toward the southeast"}
+{"frame": "cardinal", "label": "southeast", "text": "Southeasterly"}
+{"frame": "cardinal", "label": "southeast", "text": "to the southeast"}
+{"frame": "cardinal", "label": "southeast", "text": "The pond is southeast of the barn."}
+{"frame": "cardinal", "label": "southeast", "text": "southeastward"}
+{"frame": "cardinal", "label": "south", "text": "Directly south"}
+{"frame": "cardinal", "label": "south", "text": "Toward the south"}
+{"frame": "cardinal", "label": "south", "text": "south of it"}
+{"frame": "cardinal", "label": "south", "text": "The bench is due south of the statue."}
+{"frame": "cardinal", "label": "south", "text": "In the south direction"}
+{"frame": "cardinal", "label": "southwest", "text": "Toward the southwest"}
+{"frame": "cardinal", "label": "southwest", "text": "Southwesterly"}
+{"frame": "cardinal", "label": "southwest", "text": "to the southwest"}
+{"frame": "cardinal", "label": "southwest", "text": "The kiosk is southwest of the station."}
+{"frame": "cardinal", "label": "southwest", "text": "southwestward"}
+{"frame": "cardinal", "label": "west", "text": "Directly west"}
+{"frame": "cardinal", "label": "west", "text": "Toward the west"}
+{"frame": "cardinal", "label": "west", "text": "west of it"}
+{"frame": "cardinal", "label": "west", "text": "The porch is directly west of the kitchen."}
+{"frame": "cardinal", "label": "west", "text": "In the west direction"}
+{"frame": "cardinal", "label": "northwest", "text": "Toward the northwest"}
+{"frame": "cardinal", "label": "northwest", "text": "Northwesterly"}
+{"frame": "cardinal", "label": "northwest", "text": "to the northwest"}
+{"frame": "cardinal", "label": "northwest", "text": "The shed is northwest of the house."}
+{"frame": "cardinal", "label": "northwest", "text": "northwestward"}
+{"frame": "none", "label": null, "text": "Directly above"}
+{"frame": "none", "label": null, "text": "Beneath"}
+{"frame": "none", "label": null, "text": "On the shelf"}
+{"frame": "none", "label": null, "text": "Underneath the table"}
+{"frame": "none", "label": null, "text": "4 meters"}
+{"frame": "none", "label": null, "text": "Roughly 1.5 m"}
+{"frame": "none", "label": null, "text": "Sofa"}
+{"frame": "none", "label": null, "text": "True"}
+{"frame": "none", "label": null, "text": "False"}
+{"frame": "none", "label": null, "text": "They are at the same location"}
+{"frame": "none", "label": null, "text": "Not enough information"}
+{"frame": "none", "label": null, "text": "In between the bed and the desk"}
+{"frame": "none", "label": null, "text": "Beside the lamp"}
+{"frame": "none", "label": null, "text": "At 7 o'clock"}
+{"frame": "none", "label": null, "text": "around 11 o'clock"}
+{"frame": "none", "label": null, "text": "Below and to the right"}
+{"frame": "none", "label": null, "text": "above and behind"}
+{"frame": "none", "label": null, "text": "The cup is on top of the book."}
+{"frame": "none", "label": null, "text": "Lower than the counter"}
+{"frame": "none", "label": null, "text": "Inside the drawer"}
+{"frame": "none", "label": null, "text": "Adjacent to the window"}
+{"frame": "none", "label": null, "text": "Touching"}
+{"frame": "none", "label": null, "text": "All of the above"}
+{"frame": "none", "label": null, "text": "Over and to the left"}
+{"frame": "none", "label": null, "text": "chair"}

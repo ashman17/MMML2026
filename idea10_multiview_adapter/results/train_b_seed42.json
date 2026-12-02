@@ -1,0 +1,55 @@
+{
+ "cond": "b",
+ "seed": 42,
+ "n_train": 3604,
+ "kinds": {
+  "boot_obj_obj": 452,
+  "boot_cam_obj": 452,
+  "mv": 1800,
+  "sat_cam": 500,
+  "sat_obj": 400
+ },
+ "train_seconds": 1915.8,
+ "loss": [
+  {
+   "step": 400,
+   "loss_mean_last": 0.323
+  },
+  {
+   "step": 800,
+   "loss_mean_last": 0.1741
+  },
+  {
+   "step": 1200,
+   "loss_mean_last": 0.1818
+  },
+  {
+   "step": 1600,
+   "loss_mean_last": 0.1536
+  },
+  {
+   "step": 2000,
+   "loss_mean_last": 0.1528
+  },
+  {
+   "step": 2400,
+   "loss_mean_last": 0.1604
+  },
+  {
+   "step": 2800,
+   "loss_mean_last": 0.1486
+  },
+  {
+   "step": 3200,
+   "loss_mean_last": 0.1532
+  },
+  {
+   "step": 3600,
+   "loss_mean_last": 0.1405
+  },
+  {
+   "step": 3604,
+   "loss_mean_last": 0.1293
+  }
+ ]
+}

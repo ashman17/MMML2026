@@ -1,0 +1,6 @@
+__pycache__/
+source_cache/
+offline_truth/
+holdout/images/
+runs/*/*.npz
+*.log

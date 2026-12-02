@@ -1,0 +1,1393 @@
+id: tr-0007
+style: formal
+kind: compass
+locate: compass direction of "ceiling fan" from "entertainment center"
+compass fact: "desk" lies EAST of "ceiling fan"
+state the fact as: as-is
+also mention (irrelevant): "toilet"
+
+id: tr-0015
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "cello" is visible in photo 1 or what color "fireplace" is
+
+id: tr-0023
+style: irrelevant-detail
+kind: person in the room
+person stands at: "tv stand"
+orientation fact: "washing machine" is at the person's BACK
+state the fact as: any
+locate: "couch" relative to the person (front/back + left/right)
+also mention (irrelevant): "office chair"
+
+id: tr-0031
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "washing machine" from "nightstand"
+compass fact: "side table" lies NORTHWEST of "washing machine"
+state the fact as: heading
+
+id: tr-0039
+style: chatty
+kind: camera viewpoint
+locate: "plant" relative to "dresser"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0047
+style: minimal
+kind: camera viewpoint
+locate: "microwave" relative to "bunk bed"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0055
+style: wordy
+kind: compass
+locate: compass direction of "back door" from "toolbox"
+compass fact: "shoe rack" lies NORTHWEST of "back door"
+state the fact as: as-is
+also mention (irrelevant): "toilet"
+
+id: tr-0063
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "office chair" from "ceiling fan"
+compass fact: "desk lamp" lies SOUTHEAST of "ceiling fan"
+state the fact as: treat-as
+also mention (irrelevant): "kitchen island"
+
+id: tr-0071
+style: minimal
+kind: compass
+locate: compass direction of "armchair" from "stool"
+compass fact: "china cabinet" lies SOUTHWEST of "armchair"
+state the fact as: as-is
+
+id: tr-0079
+style: wordy
+kind: compass
+locate: compass direction of "sink" from "kitchen island"
+compass fact: "oven" lies NORTH of "kitchen island"
+state the fact as: as-is
+also mention (irrelevant): "toilet"
+
+id: tr-0087
+style: coreference
+kind: person in the room
+person stands at: "oven"
+orientation fact: "back door" is at the person's RIGHT
+state the fact as: any
+locate: "bathtub" relative to the person (front/back + left/right)
+
+id: tr-0095
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "sideboard" is visible in photo 1 or what color "water heater" is
+
+id: tr-0103
+style: minimal
+kind: camera viewpoint
+locate: "tv stand" relative to "sofa"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0111
+style: wordy
+kind: compass
+locate: compass direction of "bean bag" from "tv stand"
+compass fact: "vase" lies NORTH of "bean bag"
+state the fact as: as-is
+also mention (irrelevant): "china cabinet"
+
+id: tr-0119
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "desk" from photo 1's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-0127
+style: minimal
+kind: person in the room
+person stands at: "wall clock"
+orientation fact: "heater" is at the person's LEFT
+state the fact as: any
+locate: "chandelier" relative to the person (front/back + left/right)
+
+id: tr-0135
+style: question-first
+kind: person in the room
+person stands at: "sculpture"
+orientation fact: "stool" is at the person's RIGHT
+state the fact as: any
+locate: "refrigerator" relative to the person (front/back + left/right)
+also mention (irrelevant): "buffet"
+
+id: tr-0143
+style: irrelevant-detail
+kind: camera viewpoint
+locate: "window seat" relative to "entertainment center"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "buffet"
+
+id: tr-0151
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "wardrobe" from photo 2's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-0159
+style: mini-scenario
+kind: camera viewpoint
+locate: "wardrobe" relative to "bunk bed"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "bed"
+
+id: tr-0167
+style: mini-scenario
+kind: person in the room
+person stands at: "pillow"
+orientation fact: "lamp" is at the person's LEFT
+state the fact as: on-left
+locate: "toolbox" relative to the person (front/back + left/right)
+
+id: tr-0175
+style: plain
+kind: person in the room
+person stands at: "TV"
+orientation fact: "china cabinet" is at the person's RIGHT
+state the fact as: any
+locate: "coat rack" relative to the person (front/back + left/right)
+
+id: tr-0183
+style: formal
+kind: person in the room
+person stands at: "printer"
+orientation fact: "shoe rack" is at the person's BACK
+state the fact as: back-to
+locate: "nightstand" relative to the person (front/back + left/right)
+also mention (irrelevant): "bed"
+
+id: tr-0191
+style: question-first
+kind: person in the room
+person stands at: "computer monitor"
+orientation fact: "mirror" is at the person's BACK
+state the fact as: any
+locate: "shower" relative to the person (front/back + left/right)
+
+id: tr-0199
+style: chatty
+kind: person in the room
+person stands at: "kitchen island"
+orientation fact: "futon" is at the person's RIGHT
+state the fact as: any
+locate: "skylight lamp" relative to the person (front/back + left/right)
+
+id: tr-0207
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "plant" from "stool"
+compass fact: "shelf" lies NORTHWEST of "stool"
+state the fact as: treat-as
+also mention (irrelevant): "sculpture"
+
+id: tr-0215
+style: formal
+kind: camera viewpoint
+locate: "desk lamp" relative to "mailbox"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0223
+style: lowercase-with-small-typos
+kind: person in the room
+person stands at: "bathtub"
+orientation fact: "heater" is at the person's BACK
+state the fact as: any
+locate: "skylight lamp" relative to the person (front/back + left/right)
+
+id: tr-0231
+style: formal
+kind: person in the room
+person stands at: "storage bin"
+orientation fact: "bar stool" is at the person's FRONT
+state the fact as: looking toward
+locate: "piano" relative to the person (front/back + left/right)
+
+id: tr-0239
+style: plain
+kind: camera viewpoint
+locate: "armchair" relative to "cabinet"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "curtain"
+
+id: tr-0247
+style: formal
+kind: compass
+locate: compass direction of "mirror" from "lamp"
+compass fact: "chair" lies SOUTHEAST of "lamp"
+state the fact as: heading
+
+id: tr-0255
+style: coreference
+kind: person in the room
+person stands at: "console table"
+orientation fact: "mailbox" is at the person's FRONT
+state the fact as: looking toward
+locate: "television" relative to the person (front/back + left/right)
+also mention (irrelevant): "pantry door"
+
+id: tr-0263
+style: chatty
+kind: compass
+locate: compass direction of "toilet" from "easel"
+compass fact: "bathtub" lies NORTH of "easel"
+state the fact as: as-is
+
+id: tr-0271
+style: lowercase-with-small-typos
+kind: person in the room
+person stands at: "shower"
+orientation fact: "television" is at the person's FRONT
+state the fact as: looking toward
+locate: "vase" relative to the person (front/back + left/right)
+
+id: tr-0279
+style: mini-scenario
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "dresser" from photo 2's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-0287
+style: irrelevant-detail
+kind: camera viewpoint
+locate: "cello" relative to "floor lamp"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "sink"
+
+id: tr-0295
+style: wordy
+kind: camera viewpoint
+locate: "air conditioner" relative to "table"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "pillow"
+
+id: tr-0303
+style: plain
+kind: compass
+locate: compass direction of "kitchen island" from "office chair"
+compass fact: "bookshelf" lies NORTHEAST of "office chair"
+state the fact as: heading
+
+id: tr-0311
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "guitar" from photo 2's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-0319
+style: minimal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "changing table" is visible in photo 1 or what color "radiator" is
+
+id: tr-0327
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "aquarium" from "coat rack"
+compass fact: "high chair" lies NORTH of "aquarium"
+state the fact as: as-is
+
+id: tr-0335
+style: minimal
+kind: camera viewpoint
+locate: "china cabinet" relative to "bean bag"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0343
+style: formal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "kitchen island" from photo 2's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-0351
+style: mini-scenario
+kind: camera viewpoint
+locate: "mirror" relative to "bean bag"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "bed"
+
+id: tr-0359
+style: mini-scenario
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "fireplace" from photo 2's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-0367
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "bean bag" is visible in photo 2 or what color "microwave" is
+
+id: tr-0375
+style: wordy
+kind: compass
+locate: compass direction of "desk" from "radiator"
+compass fact: "recliner" lies NORTH of "desk"
+state the fact as: treat-as
+also mention (irrelevant): "side table"
+
+id: tr-0383
+style: chatty
+kind: camera viewpoint
+locate: "loveseat" relative to "ottoman"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0391
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "pillow" from "wine rack"
+compass fact: "cupboard" lies NORTH of "wine rack"
+state the fact as: any
+also mention (irrelevant): "office chair"
+
+id: tr-0399
+style: plain
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "bar cart" is visible in photo 1 or what color "umbrella stand" is
+
+id: tr-0407
+style: minimal
+kind: person in the room
+person stands at: "trash can"
+orientation fact: "bed" is at the person's LEFT
+state the fact as: on-left
+locate: "laptop" relative to the person (front/back + left/right)
+
+id: tr-0415
+style: coreference
+kind: compass
+locate: compass direction of "air conditioner" from "storage bin"
+compass fact: "plant" lies SOUTH of "storage bin"
+state the fact as: heading
+also mention (irrelevant): "fridge"
+
+id: tr-0423
+style: question-first
+kind: compass
+locate: compass direction of "stool" from "water heater"
+compass fact: "fish tank" lies SOUTHWEST of "water heater"
+state the fact as: heading
+
+id: tr-0431
+style: formal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "tv stand" is visible in photo 2 or what color "high chair" is
+
+id: tr-0439
+style: minimal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "heater" from photo 1's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-0447
+style: minimal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "guitar" is visible in photo 1 or what color "tv stand" is
+
+id: tr-0455
+style: chatty
+kind: compass
+locate: compass direction of "painting" from "treadmill"
+compass fact: "water heater" lies SOUTHEAST of "treadmill"
+state the fact as: as-is
+
+id: tr-0463
+style: question-first
+kind: compass
+locate: compass direction of "laundry basket" from "plant"
+compass fact: "pantry door" lies WEST of "plant"
+state the fact as: as-is
+also mention (irrelevant): "shelf"
+
+id: tr-0471
+style: wordy
+kind: compass
+locate: compass direction of "recliner" from "toilet"
+compass fact: "bench" lies SOUTH of "toilet"
+state the fact as: as-is
+also mention (irrelevant): "armchair"
+
+id: tr-0479
+style: plain
+kind: person in the room
+person stands at: "desk lamp"
+orientation fact: "curtain" is at the person's FRONT
+state the fact as: looking toward
+locate: "dining table" relative to the person (front/back + left/right)
+
+id: tr-0487
+style: formal
+kind: compass
+locate: compass direction of "skylight lamp" from "bean bag"
+compass fact: "potted plant" lies NORTH of "skylight lamp"
+state the fact as: heading
+
+id: tr-0495
+style: minimal
+kind: compass
+locate: compass direction of "sofa" from "microwave"
+compass fact: "dog bed" lies SOUTHEAST of "microwave"
+state the fact as: inverted
+also mention (irrelevant): "bar stool"
+
+id: tr-0503
+style: minimal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "bunk bed" from photo 1's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-0511
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "rocking chair" is visible in photo 1 or what color "globe" is
+
+id: tr-0519
+style: mini-scenario
+kind: compass
+locate: compass direction of "washing machine" from "picture frame"
+compass fact: "computer monitor" lies EAST of "picture frame"
+state the fact as: inverted
+
+id: tr-0527
+style: mini-scenario
+kind: compass
+locate: compass direction of "television" from "easel"
+compass fact: "microwave" lies SOUTH of "easel"
+state the fact as: any
+
+id: tr-0535
+style: question-first
+kind: person in the room
+person stands at: "air conditioner"
+orientation fact: "crib" is at the person's RIGHT
+state the fact as: any
+locate: "rug" relative to the person (front/back + left/right)
+
+id: tr-0543
+style: chatty
+kind: camera viewpoint
+locate: "chair" relative to "bookcase"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0551
+style: plain
+kind: compass
+locate: compass direction of "end table" from "stove"
+compass fact: "mirror" lies SOUTH of "stove"
+state the fact as: any
+
+id: tr-0559
+style: wordy
+kind: compass
+locate: compass direction of "umbrella stand" from "high chair"
+compass fact: "skylight lamp" lies SOUTHEAST of "high chair"
+state the fact as: inverted
+also mention (irrelevant): "bed"
+
+id: tr-0567
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "lamp" from photo 1's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-0575
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "stool" is visible in photo 1 or what color "toilet" is
+
+id: tr-0583
+style: plain
+kind: person in the room
+person stands at: "futon"
+orientation fact: "rug" is at the person's FRONT
+state the fact as: any
+locate: "bathtub" relative to the person (front/back + left/right)
+
+id: tr-0591
+style: formal
+kind: person in the room
+person stands at: "bed"
+orientation fact: "aquarium" is at the person's FRONT
+state the fact as: facing
+locate: "counter" relative to the person (front/back + left/right)
+
+id: tr-0599
+style: plain
+kind: person in the room
+person stands at: "desk lamp"
+orientation fact: "painting" is at the person's RIGHT
+state the fact as: any
+locate: "cat tree" relative to the person (front/back + left/right)
+
+id: tr-0607
+style: chatty
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "treadmill" is visible in photo 1 or what color "back door" is
+
+id: tr-0615
+style: chatty
+kind: person in the room
+person stands at: "workbench"
+orientation fact: "umbrella stand" is at the person's FRONT
+state the fact as: looking toward
+locate: "bean bag" relative to the person (front/back + left/right)
+
+id: tr-0623
+style: mini-scenario
+kind: camera viewpoint
+locate: "stove" relative to "nightstand"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0631
+style: formal
+kind: camera viewpoint
+locate: "sofa" relative to "bean bag"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0639
+style: irrelevant-detail
+kind: camera viewpoint
+locate: "buffet" relative to "bean bag"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "vase"
+
+id: tr-0647
+style: irrelevant-detail
+kind: camera viewpoint
+locate: "fish tank" relative to "recliner"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "curtain"
+
+id: tr-0655
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "file box" is visible in photo 1 or what color "changing table" is
+
+id: tr-0663
+style: coreference
+kind: camera viewpoint
+locate: "towel rack" relative to "bar cart"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0671
+style: plain
+kind: camera viewpoint
+locate: "cupboard" relative to "bench"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0679
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "cupboard" from photo 2's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-0687
+style: question-first
+kind: compass
+locate: compass direction of "toolbox" from "bay window"
+compass fact: "mirror" lies NORTHWEST of "bay window"
+state the fact as: heading
+
+id: tr-0695
+style: irrelevant-detail
+kind: camera viewpoint
+locate: "nightstand" relative to "computer monitor"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "cupboard"
+
+id: tr-0703
+style: coreference
+kind: compass
+locate: compass direction of "rug" from "shower"
+compass fact: "bathtub" lies NORTH of "shower"
+state the fact as: as-is
+
+id: tr-0711
+style: irrelevant-detail
+kind: person in the room
+person stands at: "kitchen island"
+orientation fact: "picture frame" is at the person's LEFT
+state the fact as: clock-position
+locate: "easel" relative to the person (front/back + left/right)
+also mention (irrelevant): "tv stand"
+
+id: tr-0719
+style: irrelevant-detail
+kind: person in the room
+person stands at: "chandelier"
+orientation fact: "dog bed" is at the person's FRONT
+state the fact as: any
+locate: "couch" relative to the person (front/back + left/right)
+also mention (irrelevant): "pantry door"
+
+id: tr-0727
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "stove" from photo 2's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-0735
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "mailbox" is visible in photo 1 or what color "piano" is
+
+id: tr-0743
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "chest of drawers" from "washing machine"
+compass fact: "plant" lies WEST of "chest of drawers"
+state the fact as: inverted
+also mention (irrelevant): "television"
+
+id: tr-0751
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "buffet" from "door"
+compass fact: "window" lies NORTHWEST of "door"
+state the fact as: as-is
+also mention (irrelevant): "nightstand"
+
+id: tr-0759
+style: question-first
+kind: camera viewpoint
+locate: "picture frame" relative to "rug"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0767
+style: formal
+kind: compass
+locate: compass direction of "printer" from "aquarium"
+compass fact: "dining table" lies NORTH of "aquarium"
+state the fact as: any
+
+id: tr-0775
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "wine rack" from "chair"
+compass fact: "dresser" lies EAST of "wine rack"
+state the fact as: treat-as
+also mention (irrelevant): "high chair"
+
+id: tr-0783
+style: question-first
+kind: camera viewpoint
+locate: "dining table" relative to "toilet"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0791
+style: coreference
+kind: compass
+locate: compass direction of "dresser" from "workbench"
+compass fact: "whiteboard" lies SOUTH of "workbench"
+state the fact as: any
+
+id: tr-0799
+style: wordy
+kind: camera viewpoint
+locate: "china cabinet" relative to "wine rack"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "bunk bed"
+
+id: tr-0807
+style: minimal
+kind: compass
+locate: compass direction of "hutch" from "loveseat"
+compass fact: "lamp" lies NORTH of "loveseat"
+state the fact as: as-is
+
+id: tr-0815
+style: wordy
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "TV" is visible in photo 1 or what color "picture frame" is
+
+id: tr-0823
+style: formal
+kind: person in the room
+person stands at: "bathtub"
+orientation fact: "dining table" is at the person's BACK
+state the fact as: back-to
+locate: "floor lamp" relative to the person (front/back + left/right)
+
+id: tr-0831
+style: wordy
+kind: person in the room
+person stands at: "printer"
+orientation fact: "window" is at the person's LEFT
+state the fact as: any
+locate: "fridge" relative to the person (front/back + left/right)
+also mention (irrelevant): "dresser"
+
+id: tr-0839
+style: wordy
+kind: compass
+locate: compass direction of "rocking chair" from "laptop"
+compass fact: "lamp" lies NORTH of "laptop"
+state the fact as: heading
+also mention (irrelevant): "pillow"
+
+id: tr-0847
+style: minimal
+kind: camera viewpoint
+locate: "oven" relative to "bar stool"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0855
+style: lowercase-with-small-typos
+kind: person in the room
+person stands at: "nightstand"
+orientation fact: "recliner" is at the person's BACK
+state the fact as: back-to
+locate: "shower" relative to the person (front/back + left/right)
+
+id: tr-0863
+style: irrelevant-detail
+kind: camera viewpoint
+locate: "sideboard" relative to "dresser"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "heater"
+
+id: tr-0871
+style: plain
+kind: camera viewpoint
+locate: "table" relative to "hutch"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0879
+style: mini-scenario
+kind: compass
+locate: compass direction of "bench" from "stool"
+compass fact: "hutch" lies NORTH of "stool"
+state the fact as: as-is
+
+id: tr-0887
+style: wordy
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "fish tank" from photo 1's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-0895
+style: lowercase-with-small-typos
+kind: camera viewpoint
+locate: "floor lamp" relative to "office chair"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0903
+style: mini-scenario
+kind: compass
+locate: compass direction of "fireplace" from "vase"
+compass fact: "treadmill" lies NORTH of "vase"
+state the fact as: heading
+
+id: tr-0911
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "filing cabinet" is visible in photo 1 or what color "curtain" is
+
+id: tr-0919
+style: coreference
+kind: person in the room
+person stands at: "file box"
+orientation fact: "water heater" is at the person's FRONT
+state the fact as: any
+locate: "window seat" relative to the person (front/back + left/right)
+
+id: tr-0927
+style: lowercase-with-small-typos
+kind: camera viewpoint
+locate: "recliner" relative to "dog bed"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0935
+style: wordy
+kind: person in the room
+person stands at: "chandelier"
+orientation fact: "armchair" is at the person's LEFT
+state the fact as: on-left
+locate: "mirror" relative to the person (front/back + left/right)
+also mention (irrelevant): "fireplace"
+
+id: tr-0943
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "fridge" from "chandelier"
+compass fact: "computer monitor" lies SOUTH of "fridge"
+state the fact as: treat-as
+
+id: tr-0951
+style: mini-scenario
+kind: person in the room
+person stands at: "sofa table"
+orientation fact: "fireplace" is at the person's FRONT
+state the fact as: facing
+locate: "file box" relative to the person (front/back + left/right)
+
+id: tr-0959
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "nightstand" from "door"
+compass fact: "fish tank" lies NORTH of "nightstand"
+state the fact as: treat-as
+
+id: tr-0967
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "umbrella stand" from "printer"
+compass fact: "globe" lies NORTH of "umbrella stand"
+state the fact as: any
+also mention (irrelevant): "cabinet"
+
+id: tr-0975
+style: chatty
+kind: person in the room
+person stands at: "vase"
+orientation fact: "mailbox" is at the person's FRONT
+state the fact as: any
+locate: "curtain" relative to the person (front/back + left/right)
+
+id: tr-0983
+style: chatty
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "loveseat" from photo 1's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-0991
+style: formal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "chandelier" is visible in photo 1 or what color "sculpture" is
+
+id: tr-0999
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "stool" from photo 1's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-1007
+style: lowercase-with-small-typos
+kind: person in the room
+person stands at: "bar stool"
+orientation fact: "counter" is at the person's LEFT
+state the fact as: clock-position
+locate: "coffee table" relative to the person (front/back + left/right)
+
+id: tr-1015
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "dishwasher" from photo 1's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-1023
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "cello" is visible in photo 1 or what color "wall clock" is
+
+id: tr-1031
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "easel" from "coffee table"
+compass fact: "towel rack" lies NORTH of "coffee table"
+state the fact as: any
+also mention (irrelevant): "cat tree"
+
+id: tr-1039
+style: question-first
+kind: compass
+locate: compass direction of "office chair" from "wall clock"
+compass fact: "file box" lies EAST of "wall clock"
+state the fact as: heading
+
+id: tr-1047
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "ironing board" from photo 2's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-1055
+style: formal
+kind: compass
+locate: compass direction of "dishwasher" from "easel"
+compass fact: "toilet" lies NORTH of "easel"
+state the fact as: heading
+
+id: tr-1063
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "end table" from "floor lamp"
+compass fact: "ceiling fan" lies SOUTH of "floor lamp"
+state the fact as: heading
+also mention (irrelevant): "laundry basket"
+
+id: tr-1071
+style: minimal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "dishwasher" is visible in photo 1 or what color "television" is
+
+id: tr-1079
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "table" from photo 2's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-1087
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "desk" from "chair"
+compass fact: "bathtub" lies NORTHEAST of "chair"
+state the fact as: treat-as
+also mention (irrelevant): "recliner"
+
+id: tr-1095
+style: mini-scenario
+kind: person in the room
+person stands at: "recliner"
+orientation fact: "refrigerator" is at the person's RIGHT
+state the fact as: clock-position
+locate: "table" relative to the person (front/back + left/right)
+also mention (irrelevant): "door"
+
+id: tr-1103
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "dishwasher" is visible in photo 2 or what color "ceiling fan" is
+
+id: tr-1111
+style: minimal
+kind: compass
+locate: compass direction of "trash can" from "rocking chair"
+compass fact: "vase" lies NORTHWEST of "trash can"
+state the fact as: as-is
+
+id: tr-1119
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "refrigerator" is visible in photo 2 or what color "bookshelf" is
+
+id: tr-1127
+style: wordy
+kind: person in the room
+person stands at: "lamp"
+orientation fact: "desk" is at the person's LEFT
+state the fact as: on-left
+locate: "tv stand" relative to the person (front/back + left/right)
+also mention (irrelevant): "ironing board"
+
+id: tr-1135
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "sink" from "toolbox"
+compass fact: "ironing board" lies WEST of "toolbox"
+state the fact as: inverted
+also mention (irrelevant): "water heater"
+
+id: tr-1143
+style: formal
+kind: person in the room
+person stands at: "vacuum cleaner"
+orientation fact: "back door" is at the person's RIGHT
+state the fact as: on-right
+locate: "shoe rack" relative to the person (front/back + left/right)
+
+id: tr-1151
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "bed" from "desk lamp"
+compass fact: "whiteboard" lies NORTHWEST of "desk lamp"
+state the fact as: any
+also mention (irrelevant): "coffee table"
+
+id: tr-1159
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "skylight lamp" from "piano"
+compass fact: "high chair" lies SOUTHWEST of "piano"
+state the fact as: treat-as
+
+id: tr-1167
+style: plain
+kind: compass
+locate: compass direction of "window" from "bookshelf unit"
+compass fact: "speaker" lies SOUTHWEST of "bookshelf unit"
+state the fact as: treat-as
+
+id: tr-1175
+style: chatty
+kind: compass
+locate: compass direction of "chair" from "dog bed"
+compass fact: "cabinet" lies WEST of "dog bed"
+state the fact as: treat-as
+
+id: tr-1183
+style: coreference
+kind: compass
+locate: compass direction of "window" from "side table"
+compass fact: "aquarium" lies SOUTH of "side table"
+state the fact as: any
+
+id: tr-1191
+style: formal
+kind: compass
+locate: compass direction of "window seat" from "bench"
+compass fact: "easel" lies NORTH of "bench"
+state the fact as: inverted
+
+id: tr-1199
+style: chatty
+kind: person in the room
+person stands at: "toolbox"
+orientation fact: "table" is at the person's FRONT
+state the fact as: looking toward
+locate: "treadmill" relative to the person (front/back + left/right)
+
+id: tr-1207
+style: coreference
+kind: compass
+locate: compass direction of "fish tank" from "TV"
+compass fact: "window seat" lies NORTH of "TV"
+state the fact as: treat-as
+
+id: tr-1215
+style: coreference
+kind: camera viewpoint
+locate: "toolbox" relative to "toilet"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1223
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "crib" from photo 1's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-1231
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "tv stand" is visible in photo 1 or what color "buffet" is
+
+id: tr-1239
+style: irrelevant-detail
+kind: camera viewpoint
+locate: "floor lamp" relative to "window seat"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "laundry basket"
+
+id: tr-1247
+style: minimal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "futon" is visible in photo 2 or what color "stove" is
+
+id: tr-1255
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "sofa" from "shower"
+compass fact: "bathtub" lies NORTH of "sofa"
+state the fact as: inverted
+also mention (irrelevant): "window"
+
+id: tr-1263
+style: minimal
+kind: compass
+locate: compass direction of "chandelier" from "drum kit"
+compass fact: "desk lamp" lies NORTH of "drum kit"
+state the fact as: heading
+
+id: tr-1271
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "couch" from photo 1's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-1279
+style: irrelevant-detail
+kind: camera viewpoint
+locate: "console table" relative to "water heater"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "trash can"
+
+id: tr-1287
+style: chatty
+kind: camera viewpoint
+locate: "trash can" relative to "washing machine"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1295
+style: question-first
+kind: camera viewpoint
+locate: "china cabinet" relative to "counter"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1303
+style: formal
+kind: person in the room
+person stands at: "toolbox"
+orientation fact: "end table" is at the person's FRONT
+state the fact as: facing
+locate: "skylight lamp" relative to the person (front/back + left/right)
+
+id: tr-1311
+style: wordy
+kind: compass
+locate: compass direction of "chest of drawers" from "water heater"
+compass fact: "heater" lies EAST of "chest of drawers"
+state the fact as: as-is
+also mention (irrelevant): "fridge"
+
+id: tr-1319
+style: formal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "plant" from photo 2's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-1327
+style: chatty
+kind: person in the room
+person stands at: "bar cart"
+orientation fact: "chandelier" is at the person's LEFT
+state the fact as: on-left
+locate: "crib" relative to the person (front/back + left/right)
+
+id: tr-1335
+style: plain
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "cat tree" from photo 1's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-1343
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "china cabinet" is visible in photo 1 or what color "sofa" is
+
+id: tr-1351
+style: question-first
+kind: compass
+locate: compass direction of "china cabinet" from "side table"
+compass fact: "drum kit" lies NORTH of "side table"
+state the fact as: any
+
+id: tr-1359
+style: minimal
+kind: person in the room
+person stands at: "shoe rack"
+orientation fact: "ironing board" is at the person's FRONT
+state the fact as: facing
+locate: "coat rack" relative to the person (front/back + left/right)
+
+id: tr-1367
+style: formal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "fish tank" from photo 1's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-1375
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "printer" from "shower"
+compass fact: "wine rack" lies SOUTH of "shower"
+state the fact as: any
+
+id: tr-1383
+style: chatty
+kind: compass
+locate: compass direction of "standing fan" from "stool"
+compass fact: "drum kit" lies NORTHWEST of "stool"
+state the fact as: inverted
+
+id: tr-1391
+style: coreference
+kind: compass
+locate: compass direction of "bookshelf unit" from "bench"
+compass fact: "towel rack" lies NORTH of "bench"
+state the fact as: any
+
+id: tr-1399
+style: formal
+kind: camera viewpoint
+locate: "mailbox" relative to "console table"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1407
+style: formal
+kind: camera viewpoint
+locate: "shelf" relative to "stool"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1415
+style: minimal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "painting" from photo 2's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-1423
+style: wordy
+kind: compass
+locate: compass direction of "treadmill" from "ceiling fan"
+compass fact: "curtain" lies NORTH of "ceiling fan"
+state the fact as: any
+also mention (irrelevant): "guitar"
+
+id: tr-1431
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "vacuum cleaner" from photo 1's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-1439
+style: wordy
+kind: compass
+locate: compass direction of "plant" from "bookcase"
+compass fact: "sink" lies NORTHEAST of "plant"
+state the fact as: as-is
+also mention (irrelevant): "computer monitor"
+
+id: tr-1447
+style: minimal
+kind: camera viewpoint
+locate: "ironing board" relative to "stool"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "toolbox"
+
+id: tr-1455
+style: question-first
+kind: compass
+locate: compass direction of "tv stand" from "chest of drawers"
+compass fact: "cat tree" lies NORTH of "chest of drawers"
+state the fact as: inverted
+
+id: tr-1463
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "stool" from photo 1's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-1471
+style: mini-scenario
+kind: person in the room
+person stands at: "armchair"
+orientation fact: "end table" is at the person's FRONT
+state the fact as: facing
+locate: "refrigerator" relative to the person (front/back + left/right)
+
+id: tr-1479
+style: irrelevant-detail
+kind: person in the room
+person stands at: "air conditioner"
+orientation fact: "curtain" is at the person's FRONT
+state the fact as: any
+locate: "file box" relative to the person (front/back + left/right)
+also mention (irrelevant): "high chair"
+
+id: tr-1487
+style: chatty
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "printer" is visible in photo 1 or what color "mirror" is
+
+id: tr-1495
+style: formal
+kind: person in the room
+person stands at: "lamp"
+orientation fact: "television" is at the person's LEFT
+state the fact as: on-left
+locate: "pantry door" relative to the person (front/back + left/right)
+
+id: tr-1503
+style: chatty
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "printer" is visible in photo 1 or what color "desk lamp" is
+
+id: tr-1511
+style: lowercase-with-small-typos
+kind: camera viewpoint
+locate: "cello" relative to "window seat"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1519
+style: irrelevant-detail
+kind: person in the room
+person stands at: "toolbox"
+orientation fact: "hall tree" is at the person's FRONT
+state the fact as: any
+locate: "TV" relative to the person (front/back + left/right)
+also mention (irrelevant): "floor lamp"
+
+id: tr-1527
+style: wordy
+kind: person in the room
+person stands at: "bathtub"
+orientation fact: "fish tank" is at the person's FRONT
+state the fact as: looking toward
+locate: "TV" relative to the person (front/back + left/right)
+also mention (irrelevant): "entertainment center"
+
+id: tr-1535
+style: mini-scenario
+kind: camera viewpoint
+locate: "sideboard" relative to "aquarium"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "dishwasher"
+
+id: tr-1543
+style: mini-scenario
+kind: compass
+locate: compass direction of "potted plant" from "toilet"
+compass fact: "fireplace" lies SOUTH of "toilet"
+state the fact as: treat-as
+
+id: tr-1551
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "washing machine" is visible in photo 1 or what color "wardrobe" is
+
+id: tr-1559
+style: minimal
+kind: camera viewpoint
+locate: "office chair" relative to "rug"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1567
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks whether "computer monitor" is visible in photo 2 or what color "heater" is
+
+id: tr-1575
+style: mini-scenario
+kind: camera viewpoint
+locate: "vacuum cleaner" relative to "treadmill"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1583
+style: coreference
+kind: compass
+locate: compass direction of "TV" from "dishwasher"
+compass fact: "counter" lies EAST of "dishwasher"
+state the fact as: inverted
+
+id: tr-1591
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks for left/right of "piano" from photo 1's camera relative to 'something' / 'the other object' that is never named
+
+id: tr-1599
+style: chatty
+kind: compass
+locate: compass direction of "mirror" from "sofa table"
+compass fact: "rocking chair" lies NORTH of "mirror"
+state the fact as: as-is
+also mention (irrelevant): "tv stand"

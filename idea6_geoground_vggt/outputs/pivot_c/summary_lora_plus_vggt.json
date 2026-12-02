@@ -1,0 +1,38 @@
+{
+  "condition": "lora_plus_vggt",
+  "pilot": false,
+  "n_train": 2400,
+  "train_seconds": 804.0,
+  "geo_scale_final": 0.0986,
+  "loss_log": [
+    0.989,
+    0.1446,
+    0.1261,
+    0.2376,
+    0.1964,
+    0.1236,
+    0.273,
+    0.0055,
+    0.6326,
+    0.0581,
+    0.0257,
+    0.3975
+  ],
+  "sat_val_4opt_100": {
+    "cam_acc": 0.74,
+    "cam_n": 50,
+    "obj_acc": 0.76,
+    "obj_n": 50
+  },
+  "sat_test_real_4opt": {
+    "cam_acc": 0.7391,
+    "cam_n": 23,
+    "obj_acc": 0.3913,
+    "obj_n": 23
+  },
+  "blink_mv_real": {
+    "acc": 0.2556,
+    "n": 133
+  },
+  "mmsi_eval_seconds": 96.7
+}

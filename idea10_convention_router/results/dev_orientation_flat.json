@@ -1,0 +1,268 @@
+[
+ {
+  "key": "i8c:h8-calib-000",
+  "object": "chair",
+  "selected": true,
+  "flat": false,
+  "ratio": 0.889,
+  "view": 1,
+  "oracle_flat": true,
+  "oracle_err_deg": 3.5
+ },
+ {
+  "key": "i8c:h8-calib-005",
+  "object": "cabinet",
+  "selected": true,
+  "flat": false,
+  "ratio": 0.454,
+  "view": 2,
+  "oracle_flat": false
+ },
+ {
+  "key": "i8c:h8-calib-006",
+  "object": "shelves",
+  "selected": true,
+  "flat": true,
+  "ratio": 0.019,
+  "view": 1,
+  "err_deg": 89.9,
+  "oracle_flat": false
+ },
+ {
+  "key": "i8c:h8-calib-007",
+  "object": "sofa",
+  "selected": true,
+  "flat": false,
+  "ratio": 0.535,
+  "view": 1,
+  "oracle_flat": true,
+  "oracle_err_deg": 1.0
+ },
+ {
+  "key": "i8c:h8-calib-018",
+  "object": "bookshelf",
+  "selected": true,
+  "flat": false,
+  "ratio": 0.531,
+  "view": 1,
+  "oracle_flat": true,
+  "oracle_err_deg": 2.7
+ },
+ {
+  "key": "i8c:h8-test-028",
+  "object": "television",
+  "selected": true,
+  "flat": true,
+  "ratio": 0.006,
+  "view": 2,
+  "err_deg": 0.5,
+  "oracle_flat": true,
+  "oracle_err_deg": 0.5
+ },
+ {
+  "key": "i8c:h8-test-033",
+  "object": "chair",
+  "selected": true,
+  "flat": true,
+  "ratio": 0.084,
+  "view": 1,
+  "err_deg": 3.7,
+  "oracle_flat": true,
+  "oracle_err_deg": 2.8
+ },
+ {
+  "key": "i8c:h8-test-042",
+  "object": "sofa",
+  "selected": true,
+  "flat": false,
+  "ratio": 0.48,
+  "view": 2,
+  "oracle_flat": false
+ },
+ {
+  "key": "i8c:h8-test-043",
+  "object": "sofa",
+  "selected": true,
+  "flat": false,
+  "ratio": 0.407,
+  "view": 2,
+  "oracle_flat": false
+ },
+ {
+  "key": "i8c:h8-test-046",
+  "object": "picture",
+  "selected": true,
+  "flat": true,
+  "ratio": 0.304,
+  "view": 2,
+  "err_deg": 5.2,
+  "oracle_flat": false
+ },
+ {
+  "key": "i8v2:h8r-test-001",
+  "object": "dresser",
+  "selected": true,
+  "flat": true,
+  "ratio": 0.25,
+  "view": 2,
+  "err_deg": 2.1,
+  "oracle_flat": true,
+  "oracle_err_deg": 3.8
+ },
+ {
+  "key": "i8v2:h8r-test-006",
+  "object": "refrigerator",
+  "selected": true,
+  "flat": true,
+  "ratio": 0.257,
+  "view": 1,
+  "err_deg": 4.0,
+  "oracle_flat": true,
+  "oracle_err_deg": 2.1
+ },
+ {
+  "key": "i8v2:h8r-test-007",
+  "object": "picture",
+  "selected": true,
+  "flat": true,
+  "ratio": 0.022,
+  "view": 2,
+  "err_deg": 1.8,
+  "oracle_flat": true,
+  "oracle_err_deg": 1.3
+ },
+ {
+  "key": "i8v2:h8r-test-011",
+  "object": "picture",
+  "selected": true,
+  "flat": true,
+  "ratio": 0.03,
+  "view": 1,
+  "err_deg": 0.4,
+  "oracle_flat": true,
+  "oracle_err_deg": 1.4
+ },
+ {
+  "key": "i8v2:h8r-test-012",
+  "object": "sofa",
+  "selected": true,
+  "flat": false,
+  "ratio": 0.37,
+  "view": 2,
+  "oracle_flat": true,
+  "oracle_err_deg": 0.2
+ },
+ {
+  "key": "i8v2:h8r-test-023",
+  "object": "shelves",
+  "selected": true,
+  "flat": true,
+  "ratio": 0.297,
+  "view": 1,
+  "err_deg": 77.5,
+  "oracle_flat": false
+ },
+ {
+  "key": "i8v2:h8r-test-025",
+  "object": "shelves",
+  "selected": true,
+  "flat": false,
+  "ratio": 0.387,
+  "view": 1,
+  "oracle_flat": true,
+  "oracle_err_deg": 86.6
+ },
+ {
+  "key": "i8v2:h8r-test-030",
+  "object": "television",
+  "selected": true,
+  "flat": true,
+  "ratio": 0.025,
+  "view": 2,
+  "err_deg": 0.7,
+  "oracle_flat": true,
+  "oracle_err_deg": 2.8
+ },
+ {
+  "key": "i9b:h9b-test-000",
+  "object": "sink",
+  "selected": true,
+  "flat": false,
+  "ratio": 0.776,
+  "view": 2,
+  "oracle_flat": false
+ },
+ {
+  "key": "i9b:h9b-test-004",
+  "object": "cabinet",
+  "selected": true,
+  "flat": true,
+  "ratio": 0.093,
+  "view": 2,
+  "err_deg": 0.6,
+  "oracle_flat": true,
+  "oracle_err_deg": 1.4
+ },
+ {
+  "key": "i9b:h9b-test-005",
+  "object": "cabinet",
+  "selected": true,
+  "flat": true,
+  "ratio": 0.328,
+  "view": 2,
+  "err_deg": 2.5,
+  "oracle_flat": true,
+  "oracle_err_deg": 1.3
+ },
+ {
+  "key": "i9b:h9b-test-014",
+  "object": "fireplace",
+  "selected": true,
+  "flat": true,
+  "ratio": 0.123,
+  "view": 1,
+  "err_deg": 1.5,
+  "oracle_flat": true,
+  "oracle_err_deg": 2.4
+ },
+ {
+  "key": "i9b:h9b-test-015",
+  "object": "chair",
+  "selected": true,
+  "flat": false,
+  "ratio": 0.825,
+  "view": 1,
+  "oracle_flat": false
+ },
+ {
+  "key": "i9v3:h9-test-002",
+  "object": "television",
+  "selected": true,
+  "flat": true,
+  "ratio": 0.156,
+  "view": 1,
+  "err_deg": 2.2,
+  "oracle_flat": true,
+  "oracle_err_deg": 0.6
+ },
+ {
+  "key": "i9v3:h9-test-023",
+  "object": "toilet",
+  "selected": true,
+  "flat": false,
+  "ratio": 0.511,
+  "view": 2,
+  "oracle_flat": false
+ },
+ {
+  "key": "i9v3:h9-test-024",
+  "object": "cabinet",
+  "selected": true,
+  "flat": true,
+  "ratio": 0.179,
+  "view": 1,
+  "err_deg": 171.2,
+  "oracle_flat": true,
+  "oracle_err_deg": 4.7
+ }
+]

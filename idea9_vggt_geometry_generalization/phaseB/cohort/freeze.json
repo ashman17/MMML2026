@@ -1,0 +1,29 @@
+{
+ "pairs_256": "adb98b21843f4b5503d4ef445628a0fd01ff10cf19578dbfb2a7abb6bca35e02",
+ "pairs_128": "fa234b2a630273c64b7df02278876ba0fa9bdc485267898fd89deca764c13959",
+ "plan": "eef098a8285cb8da247949ef9da0d08114ac4f7d291665b1a1db33fb0f348e38",
+ "joint_dev": "ef0bd6407d979f38bf2f7119c15df9ae7f96e82a16da1bbc53377a9467a8dc88",
+ "selector": "b65dadc892c91a2b2f9d1e1214d5b187cf670d1b6bb2e18a85224d8fed27e369",
+ "report": {
+  "pool_scenes": 125,
+  "excluded_seen": 0,
+  "filled": 96,
+  "divergent": 48,
+  "stills": 24,
+  "static": 32,
+  "per_slot": {
+   "moving|left|nondiv": 12,
+   "moving|left|div": 12,
+   "moving|right|nondiv": 12,
+   "moving|right|div": 12,
+   "moving|still|nondiv": 8,
+   "moving|still|div": 8,
+   "static|left|nondiv": 6,
+   "static|left|div": 6,
+   "static|right|nondiv": 6,
+   "static|right|div": 6,
+   "static|still|nondiv": 4,
+   "static|still|div": 4
+  }
+ }
+}

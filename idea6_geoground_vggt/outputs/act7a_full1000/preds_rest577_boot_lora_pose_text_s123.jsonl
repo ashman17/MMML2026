@@ -1,0 +1,577 @@
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 6, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 7, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 8, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 9, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 10, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 11, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 12, "category": "MSR", "n_imgs": 3, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 13, "category": "MSR", "n_imgs": 4, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 19, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 20, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 21, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 22, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 23, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 24, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 25, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 26, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 27, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 55, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 56, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 57, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 58, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 59, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 60, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 61, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 62, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 63, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 64, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 65, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 66, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 67, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 68, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 69, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 70, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 71, "category": "MSR", "n_imgs": 3, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 72, "category": "MSR", "n_imgs": 5, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 73, "category": "MSR", "n_imgs": 5, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 74, "category": "MSR", "n_imgs": 4, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 75, "category": "MSR", "n_imgs": 6, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 76, "category": "MSR", "n_imgs": 4, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 77, "category": "MSR", "n_imgs": 7, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 78, "category": "MSR", "n_imgs": 3, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 79, "category": "MSR", "n_imgs": 6, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 80, "category": "MSR", "n_imgs": 5, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 99, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 100, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 101, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 102, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 103, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 104, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 105, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 106, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 107, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 108, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 109, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 110, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 111, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 112, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 113, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 114, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 115, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 116, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 117, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 118, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 119, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 120, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 121, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 122, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 123, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 124, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 125, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 126, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 127, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 128, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 134, "category": "MSR", "n_imgs": 4, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 135, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 136, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 137, "category": "MSR", "n_imgs": 4, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 138, "category": "MSR", "n_imgs": 4, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 139, "category": "MSR", "n_imgs": 4, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 140, "category": "MSR", "n_imgs": 10, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 141, "category": "MSR", "n_imgs": 4, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 142, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 143, "category": "MSR", "n_imgs": 3, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 144, "category": "MSR", "n_imgs": 4, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 145, "category": "MSR", "n_imgs": 3, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 146, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 150, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 151, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 152, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 153, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 154, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 155, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 156, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 157, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 158, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 160, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 161, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 162, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 163, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 175, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 183, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 184, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 185, "category": "MSR", "n_imgs": 4, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 186, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 187, "category": "MSR", "n_imgs": 4, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 188, "category": "MSR", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 189, "category": "MSR", "n_imgs": 7, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 190, "category": "MSR", "n_imgs": 6, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 191, "category": "MSR", "n_imgs": 6, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 192, "category": "MSR", "n_imgs": 7, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 193, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 194, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 195, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 196, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 203, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 204, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 205, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 206, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 207, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 208, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 209, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 214, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 215, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 216, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 217, "category": "MSR", "n_imgs": 4, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 218, "category": "MSR", "n_imgs": 3, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 219, "category": "MSR", "n_imgs": 3, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 220, "category": "MSR", "n_imgs": 5, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 221, "category": "MSR", "n_imgs": 6, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 222, "category": "MSR", "n_imgs": 6, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 223, "category": "MSR", "n_imgs": 8, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 224, "category": "MSR", "n_imgs": 7, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 225, "category": "MSR", "n_imgs": 6, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 226, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 227, "category": "MSR", "n_imgs": 3, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 228, "category": "MSR", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 231, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 232, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 233, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 234, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 235, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 236, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 237, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 259, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 260, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 261, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 262, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 263, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 264, "category": "MSR", "n_imgs": 4, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 265, "category": "MSR", "n_imgs": 9, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 266, "category": "MSR", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 267, "category": "MSR", "n_imgs": 7, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 268, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 269, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 270, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 271, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 277, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 278, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 279, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 280, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 281, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 282, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 283, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 284, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 290, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 291, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 292, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 293, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 294, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 295, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 296, "category": "MSR", "n_imgs": 5, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 297, "category": "MSR", "n_imgs": 6, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 298, "category": "MSR", "n_imgs": 8, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 299, "category": "MSR", "n_imgs": 8, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 300, "category": "MSR", "n_imgs": 3, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 301, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 302, "category": "MSR", "n_imgs": 5, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 306, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 6, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 307, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 308, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 309, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 310, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 311, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 312, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 313, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 314, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 315, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 325, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 335, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 336, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 337, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 338, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 339, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 340, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 341, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 342, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 343, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 344, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 345, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 346, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 347, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 355, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 356, "category": "MSR", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 357, "category": "MSR", "n_imgs": 3, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 358, "category": "MSR", "n_imgs": 4, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 359, "category": "MSR", "n_imgs": 6, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 360, "category": "MSR", "n_imgs": 6, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 387, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 388, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 389, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 390, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 391, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 392, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 393, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 394, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 395, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 396, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 397, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 398, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 399, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 400, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 401, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 402, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 403, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 404, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 405, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 406, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 407, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 408, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 409, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 410, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 411, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 412, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 413, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 414, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 415, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 416, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 417, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 429, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 430, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 431, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 432, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 433, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 434, "category": "MSR", "n_imgs": 4, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 435, "category": "MSR", "n_imgs": 6, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 436, "category": "MSR", "n_imgs": 7, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 437, "category": "MSR", "n_imgs": 4, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 438, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 439, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 440, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 447, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 448, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 449, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 450, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 451, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 452, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 459, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 460, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 461, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 462, "category": "MSR", "n_imgs": 4, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 463, "category": "MSR", "n_imgs": 3, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 464, "category": "MSR", "n_imgs": 6, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 465, "category": "MSR", "n_imgs": 4, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 466, "category": "MSR", "n_imgs": 5, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 467, "category": "MSR", "n_imgs": 5, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 468, "category": "MSR", "n_imgs": 7, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 469, "category": "MSR", "n_imgs": 6, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 470, "category": "MSR", "n_imgs": 5, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 471, "category": "MSR", "n_imgs": 3, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 472, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 473, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 474, "category": "MSR", "n_imgs": 3, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 478, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 479, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 480, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 481, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 482, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 483, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 484, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 485, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 486, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 487, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 496, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 508, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 509, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 510, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 511, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 512, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 513, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 514, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 515, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 516, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 517, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 518, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 519, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 520, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 521, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 522, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 523, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 524, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 533, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 534, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 535, "category": "MSR", "n_imgs": 5, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 536, "category": "MSR", "n_imgs": 8, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 537, "category": "MSR", "n_imgs": 3, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 538, "category": "MSR", "n_imgs": 6, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 576, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 577, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 578, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 589, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 590, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 591, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 592, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 593, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 594, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 595, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 596, "category": "MSR", "n_imgs": 3, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 597, "category": "MSR", "n_imgs": 4, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 598, "category": "MSR", "n_imgs": 3, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 599, "category": "MSR", "n_imgs": 3, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 600, "category": "MSR", "n_imgs": 3, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 601, "category": "MSR", "n_imgs": 4, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 602, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 603, "category": "MSR", "n_imgs": 4, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 604, "category": "MSR", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 605, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 606, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 607, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 608, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 609, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 610, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 618, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 619, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 620, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 621, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 622, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 623, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 624, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 625, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 632, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 633, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 634, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 635, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 636, "category": "MSR", "n_imgs": 4, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 637, "category": "MSR", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 638, "category": "MSR", "n_imgs": 3, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 639, "category": "MSR", "n_imgs": 4, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 640, "category": "MSR", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 641, "category": "MSR", "n_imgs": 6, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 642, "category": "MSR", "n_imgs": 5, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 643, "category": "MSR", "n_imgs": 6, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 644, "category": "MSR", "n_imgs": 10, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 645, "category": "MSR", "n_imgs": 5, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 646, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 647, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 648, "category": "MSR", "n_imgs": 3, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 649, "category": "MSR", "n_imgs": 3, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 653, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 654, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 655, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 656, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 657, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 658, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 659, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 660, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 661, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 662, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 663, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 664, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 665, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 676, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 684, "category": "MSR", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 685, "category": "MSR", "n_imgs": 3, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 686, "category": "MSR", "n_imgs": 4, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 687, "category": "MSR", "n_imgs": 5, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 688, "category": "MSR", "n_imgs": 4, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 689, "category": "MSR", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 690, "category": "MSR", "n_imgs": 3, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 691, "category": "MSR", "n_imgs": 5, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 692, "category": "MSR", "n_imgs": 6, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 693, "category": "MSR", "n_imgs": 6, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 694, "category": "MSR", "n_imgs": 4, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 695, "category": "MSR", "n_imgs": 6, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 696, "category": "MSR", "n_imgs": 6, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 697, "category": "MSR", "n_imgs": 5, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 698, "category": "MSR", "n_imgs": 6, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 699, "category": "MSR", "n_imgs": 6, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 700, "category": "MSR", "n_imgs": 4, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 715, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 716, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 717, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 718, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 719, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 720, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 721, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 722, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 723, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 724, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 731, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 732, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 733, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 734, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 735, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 736, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 737, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 738, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 739, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 740, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 741, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 742, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 743, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 744, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 745, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 746, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 747, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 748, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 749, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 750, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 751, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 752, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 753, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 754, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 755, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 756, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 757, "category": "MSR", "n_imgs": 8, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 758, "category": "MSR", "n_imgs": 8, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 759, "category": "MSR", "n_imgs": 8, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 760, "category": "MSR", "n_imgs": 8, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 761, "category": "MSR", "n_imgs": 8, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 762, "category": "MSR", "n_imgs": 8, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 763, "category": "MSR", "n_imgs": 7, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 764, "category": "MSR", "n_imgs": 7, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 765, "category": "MSR", "n_imgs": 7, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 766, "category": "MSR", "n_imgs": 7, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 767, "category": "MSR", "n_imgs": 7, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 768, "category": "MSR", "n_imgs": 7, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 769, "category": "MSR", "n_imgs": 8, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 770, "category": "MSR", "n_imgs": 8, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 771, "category": "MSR", "n_imgs": 8, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 772, "category": "MSR", "n_imgs": 6, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 773, "category": "MSR", "n_imgs": 6, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 774, "category": "MSR", "n_imgs": 6, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 775, "category": "MSR", "n_imgs": 6, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 776, "category": "MSR", "n_imgs": 5, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 777, "category": "MSR", "n_imgs": 5, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 778, "category": "MSR", "n_imgs": 6, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 779, "category": "MSR", "n_imgs": 8, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 780, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 782, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 783, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 784, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 785, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 788, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 790, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 791, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 792, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 793, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 794, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 795, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 801, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 4, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 802, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 4, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 808, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 809, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 810, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 819, "category": "MSR", "n_imgs": 6, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 820, "category": "MSR", "n_imgs": 3, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 823, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 824, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 826, "category": "MSR", "n_imgs": 6, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 827, "category": "MSR", "n_imgs": 4, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 828, "category": "MSR", "n_imgs": 4, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 831, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 832, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 833, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 835, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 838, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 848, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 849, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 850, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 851, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 852, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 853, "category": "MSR", "n_imgs": 4, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 854, "category": "MSR", "n_imgs": 4, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 855, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 856, "category": "MSR", "n_imgs": 4, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 857, "category": "MSR", "n_imgs": 4, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 858, "category": "MSR", "n_imgs": 9, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 859, "category": "MSR", "n_imgs": 3, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 860, "category": "MSR", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 861, "category": "MSR", "n_imgs": 6, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 862, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 863, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 864, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 865, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 870, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 871, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 872, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 873, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 874, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 875, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 876, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 877, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 878, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 885, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 886, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 887, "category": "MSR", "n_imgs": 3, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 888, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 889, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 890, "category": "MSR", "n_imgs": 6, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 891, "category": "MSR", "n_imgs": 4, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 892, "category": "MSR", "n_imgs": 4, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 893, "category": "MSR", "n_imgs": 7, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 894, "category": "MSR", "n_imgs": 6, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 895, "category": "MSR", "n_imgs": 8, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 896, "category": "MSR", "n_imgs": 3, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 897, "category": "MSR", "n_imgs": 3, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 898, "category": "MSR", "n_imgs": 3, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 899, "category": "MSR", "n_imgs": 4, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 901, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 902, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 903, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 904, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 905, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 906, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 907, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 908, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 909, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 910, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 917, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 930, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 931, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 932, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 933, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 934, "category": "Positional Relationship (Cam.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 935, "category": "MSR", "n_imgs": 4, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 936, "category": "MSR", "n_imgs": 3, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 937, "category": "MSR", "n_imgs": 5, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 938, "category": "MSR", "n_imgs": 6, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 939, "category": "MSR", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 940, "category": "MSR", "n_imgs": 6, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 941, "category": "MSR", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 942, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 943, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 944, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 945, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 951, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 952, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 953, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 954, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 955, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 956, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 957, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 958, "category": "Attribute (Meas.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 965, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 966, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 967, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 968, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 969, "category": "MSR", "n_imgs": 3, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 970, "category": "MSR", "n_imgs": 3, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 971, "category": "MSR", "n_imgs": 3, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 972, "category": "MSR", "n_imgs": 6, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 973, "category": "MSR", "n_imgs": 6, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 974, "category": "MSR", "n_imgs": 6, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 975, "category": "MSR", "n_imgs": 10, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 976, "category": "MSR", "n_imgs": 5, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 977, "category": "MSR", "n_imgs": 4, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 978, "category": "MSR", "n_imgs": 7, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 979, "category": "MSR", "n_imgs": 3, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 980, "category": "MSR", "n_imgs": 3, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 981, "category": "MSR", "n_imgs": 3, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 984, "category": "Positional Relationship (Reg.\u2013Reg.)", "n_imgs": 2, "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 985, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 986, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 987, "category": "Positional Relationship (Obj.\u2013Reg.)", "n_imgs": 2, "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 988, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 989, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "seed": 123, "id": 990, "category": "Attribute (Appr.)", "n_imgs": 2, "response_text": "``C``"}

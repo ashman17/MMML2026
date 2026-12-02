@@ -1,0 +1,12 @@
+{
+ "reviewed": "2026-12-01",
+ "reviewer": "P2 agent (main session), by hand, every item, before any round-2 test inference",
+ "n_items": 200,
+ "exclusions": [],
+ "result": "All 200 v2 test questions read against their specs. Cardinal premises (straight, inverted with opposite direction, heading form, pivot measured from the target) all state the spec's relation; observer items state standing object and pivot side; ego items name photo 1/2; abstain items lack exactly what their kind removes or ask an unsupported quantity. Regex check: 0/120 cue-free answerable items contain an answer-space list ('left or right', 'nearer or farther', 'in front or behind', 'which/what compass direction', 'north, ...'); 36/40 cued items do; 1/40 abstain items ('Which compass direction is the table from the cabinet?', u_card_no_premise).",
+ "author_choices_noted": {
+  "left_right_only_briefs": "u_obs_no_facing items asked 'which side' instead of 'left or right' (t2-062, 085, 102, 103 and similar)",
+  "n_count_size": "author used 'which is larger/bigger, X or Y' (t2-053, 063, 071)",
+  "coreference": "t2-076 and t2-129 refer to the anchor as 'it' after naming it"
+ }
+}

@@ -1,0 +1,699 @@
+id: dev-000
+objects (canonical names): lamp, sofa, table
+what to write: Two photos of one room. Ask where the sofa is relative to the table, as seen from the camera that took photo 2 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: As short as possible while keeping every fact.
+
+id: dev-001
+objects (canonical names): door, picture, television
+what to write: A room is given an imaginary compass. Fact to state: the picture is due north of the door. Ask for the compass direction (north, northeast, ...) of the television as seen from the door. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Casual, conversational tone.
+
+id: dev-002
+objects (canonical names): bathtub, shelves, toilet
+what to write: A person stands at the bathtub; they are facing the shelves. Ask where the toilet is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Casual, conversational tone.
+
+id: dev-003
+objects (canonical names): refrigerator, sofa
+what to write: Two photos of one room. Ask where the sofa is relative to the refrigerator, as seen from the camera that took photo 2 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: Formal, precise wording.
+
+id: dev-004
+objects (canonical names): cabinet, picture, table
+what to write: A room is given an imaginary compass. Fact to state: the picture is due north of the table. Ask for the compass direction (north, northeast, ...) of the cabinet as seen from the table. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: As short as possible while keeping every fact.
+
+id: dev-005
+objects (canonical names): bed, cabinet, desk
+what to write: A person stands at the cabinet; they are facing the desk. Ask where the bed is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-006
+objects (canonical names): lamp, window
+what to write: Two photos of one room. Ask where the lamp is relative to the window, as seen from the camera that took photo 1 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: As short as possible while keeping every fact.
+
+id: dev-007
+objects (canonical names): cabinet, picture, television
+what to write: A room is given an imaginary compass. Fact to state: the television is due north of the cabinet. Ask for the compass direction (north, northeast, ...) of the picture as seen from the cabinet. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Plain, direct question.
+
+id: dev-008
+objects (canonical names): chair, table, television
+what to write: A person stands at the television; they are facing the table. Ask where the chair is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Plain, direct question.
+
+id: dev-009
+objects (canonical names): chair, door, pillow
+what to write: Two photos of one room. Ask where the door is relative to the pillow, as seen from the camera that took photo 2 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-010
+objects (canonical names): door, picture, television
+what to write: A room is given an imaginary compass. Fact to state: the door is due north of the picture. Ask for the compass direction (north, northeast, ...) of the television as seen from the picture. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Casual, conversational tone.
+
+id: dev-011
+objects (canonical names): cabinet, picture, television
+what to write: A person stands at the television; they are facing the picture. Ask where the cabinet is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Casual, conversational tone.
+
+id: dev-012
+objects (canonical names): chair, table, television
+what to write: Two photos of one room. Ask where the chair is relative to the television, as seen from the camera that took photo 2 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: Formal, precise wording.
+
+id: dev-013
+objects (canonical names): door, television, window
+what to write: A room is given an imaginary compass. Fact to state: the window is due north of the television. Ask for the compass direction (north, northeast, ...) of the door as seen from the television. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-014
+objects (canonical names): sofa, table, television
+what to write: A person stands at the television; they are facing the table. Ask where the sofa is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-015
+objects (canonical names): refrigerator, sofa, television
+what to write: Two photos of one room. Ask where the sofa is relative to the refrigerator, as seen from the camera that took photo 1 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: Formal, precise wording.
+
+id: dev-016
+objects (canonical names): desk, door, pillow
+what to write: A room is given an imaginary compass. Fact to state: the desk is due north of the door. Ask for the compass direction (north, northeast, ...) of the pillow as seen from the door. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Formal, precise wording.
+
+id: dev-017
+objects (canonical names): cabinet, picture, television
+what to write: A person stands at the cabinet; they are facing the television. Ask where the picture is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Plain, direct question.
+
+id: dev-018
+objects (canonical names): bathtub, shelves, toilet
+what to write: Two photos of one room. Ask where the toilet is relative to the bathtub, as seen from the camera that took photo 2 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: Casual, conversational tone.
+
+id: dev-019
+objects (canonical names): cabinet, picture, television
+what to write: A room is given an imaginary compass. Fact to state: the television is due north of the cabinet. Ask for the compass direction (north, northeast, ...) of the picture as seen from the cabinet. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-020
+objects (canonical names): sofa, television, window
+what to write: A person stands at the sofa; they are facing the window. Ask where the television is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Plain, direct question.
+
+id: dev-021
+objects (canonical names): desk, sofa, table
+what to write: Two photos of one room. Ask where the table is relative to the sofa, as seen from the camera that took photo 2 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: As short as possible while keeping every fact.
+
+id: dev-022
+objects (canonical names): door, television, window
+what to write: A room is given an imaginary compass. Fact to state: the window is due north of the door. Ask for the compass direction (north, northeast, ...) of the television as seen from the door. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Casual, conversational tone.
+
+id: dev-023
+objects (canonical names): bed, cabinet, desk
+what to write: A person stands at the cabinet; they are facing the bed. Ask where the desk is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Formal, precise wording.
+
+id: dev-024
+objects (canonical names): bed, cabinet, desk
+what to write: Two photos of one room. Ask where the cabinet is relative to the desk, as seen from the camera that took photo 2 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: Plain, direct question.
+
+id: dev-025
+objects (canonical names): door, table, television
+what to write: A room is given an imaginary compass. Fact to state: the door is due north of the table. Ask for the compass direction (north, northeast, ...) of the television as seen from the table. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-026
+objects (canonical names): chair, table, television
+what to write: A person stands at the chair; they are facing the table. Ask where the television is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Formal, precise wording.
+
+id: dev-027
+objects (canonical names): cabinet, chair, window
+what to write: Two photos of one room. Ask where the cabinet is relative to the chair, as seen from the camera that took photo 2 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: Plain, direct question.
+
+id: dev-028
+objects (canonical names): sofa, television, window
+what to write: A room is given an imaginary compass. Fact to state: the television is due north of the sofa. Ask for the compass direction (north, northeast, ...) of the window as seen from the sofa. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Plain, direct question.
+
+id: dev-029
+objects (canonical names): desk, door, pillow
+what to write: A person stands at the pillow; they are facing the desk. Ask where the door is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-030
+objects (canonical names): cabinet, picture, table
+what to write: A room is given an imaginary compass. Fact to state: the cabinet is due northwest of the table. Ask for the compass direction (north, northeast, ...) of the picture as seen from the table. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Casual, conversational tone.
+
+id: dev-031
+objects (canonical names): door, picture, television
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the television to the door means heading west. Ask for the compass direction (north, northeast, ...) of the picture as seen from the television. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Formal, precise wording.
+
+id: dev-032
+objects (canonical names): cabinet, chair, window
+what to write: A person stands at the chair; the cabinet is directly behind them (their back is turned to it). Ask where the window is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: As short as possible while keeping every fact.
+
+id: dev-033
+objects (canonical names): chair, dresser, sofa
+what to write: A room is given an imaginary compass. Fact to state: the dresser is due southeast of the sofa. Ask for the compass direction (north, northeast, ...) of the chair as seen from the sofa. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Plain, direct question.
+
+id: dev-034
+objects (canonical names): door, television, window
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the door to the television means heading northeast. Ask for the compass direction (north, northeast, ...) of the door as seen from the window. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-035
+objects (canonical names): door, picture, window
+what to write: A person stands at the window; the picture is directly to their left. Ask where the door is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-036
+objects (canonical names): desk, sofa, table
+what to write: A room is given an imaginary compass. Fact to state: the table is due northeast of the sofa. Ask for the compass direction (north, northeast, ...) of the desk as seen from the table. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Formal, precise wording.
+
+id: dev-037
+objects (canonical names): bed, cabinet, desk
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the bed to the cabinet means heading southwest. Ask for the compass direction (north, northeast, ...) of the desk as seen from the bed. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Formal, precise wording.
+
+id: dev-038
+objects (canonical names): chair, table, television
+what to write: A person stands at the television; the table is directly to their left. Ask where the chair is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Casual, conversational tone.
+
+id: dev-039
+objects (canonical names): cabinet, picture, television
+what to write: A room is given an imaginary compass. Fact to state: the picture is due north of the cabinet. Ask for the compass direction (north, northeast, ...) of the picture as seen from the television. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Plain, direct question.
+
+id: dev-040
+objects (canonical names): cabinet, picture, television
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the cabinet to the picture means heading north. Ask for the compass direction (north, northeast, ...) of the television as seen from the cabinet. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Plain, direct question.
+
+id: dev-041
+objects (canonical names): cabinet, picture, table
+what to write: A person stands at the cabinet; the picture is directly to their right. Ask where the table is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Formal, precise wording.
+
+id: dev-042
+objects (canonical names): desk, sofa, table
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the sofa to the table means heading west. Ask for the compass direction (north, northeast, ...) of the desk as seen from the sofa. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Plain, direct question.
+
+id: dev-043
+objects (canonical names): chair, dresser, sofa
+what to write: A room is given an imaginary compass. Fact to state: the dresser is due east of the sofa. Ask for the compass direction (north, northeast, ...) of the sofa as seen from the chair. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-044
+objects (canonical names): bathtub, shelves, toilet
+what to write: A person stands at the toilet; the bathtub is directly behind them (their back is turned to it). Ask where the shelves is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Plain, direct question.
+
+id: dev-045
+objects (canonical names): desk, sofa, table
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the sofa to the desk means heading northeast. Ask for the compass direction (north, northeast, ...) of the sofa as seen from the table. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Plain, direct question.
+
+id: dev-046
+objects (canonical names): door, television, window
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the door to the television means heading north. Ask for the compass direction (north, northeast, ...) of the window as seen from the door. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Formal, precise wording.
+
+id: dev-047
+objects (canonical names): desk, door, pillow
+what to write: A person stands at the pillow; the door is directly to their left. Ask where the desk is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-048
+objects (canonical names): lamp, sofa, table
+what to write: A room is given an imaginary compass. Fact to state: the sofa is due southwest of the lamp. Ask for the compass direction (north, northeast, ...) of the table as seen from the sofa. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Formal, precise wording.
+
+id: dev-049
+objects (canonical names): door, pillow, television
+what to write: A room is given an imaginary compass. Fact to state: the television is due northeast of the pillow. Ask for the compass direction (north, northeast, ...) of the pillow as seen from the door. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-050
+objects (canonical names): chair, desk, door
+what to write: A person stands at the chair; the desk is directly to their right. Ask where the door is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Formal, precise wording.
+
+id: dev-051
+objects (canonical names): chair, dresser, sofa
+what to write: A room is given an imaginary compass. Fact to state: the sofa is due south of the dresser. Ask for the compass direction (north, northeast, ...) of the chair as seen from the sofa. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Plain, direct question.
+
+id: dev-052
+objects (canonical names): refrigerator, sofa, television
+what to write: A room is given an imaginary compass. Fact to state: the sofa is due southwest of the refrigerator. Ask for the compass direction (north, northeast, ...) of the refrigerator as seen from the television. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Formal, precise wording.
+
+id: dev-053
+objects (canonical names): chair, door, pillow
+what to write: A person stands at the pillow; the chair is directly to their left. Ask where the door is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: As short as possible while keeping every fact.
+
+id: dev-054
+objects (canonical names): door, pillow, television
+what to write: A room is given an imaginary compass. Fact to state: the television is due southwest of the door. Ask for the compass direction (north, northeast, ...) of the television as seen from the pillow. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Formal, precise wording.
+
+id: dev-055
+objects (canonical names): sofa, table, television
+what to write: A room is given an imaginary compass. Fact to state: the table is due east of the sofa. Ask for the compass direction (north, northeast, ...) of the television as seen from the sofa. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: As short as possible while keeping every fact.
+
+id: dev-056
+objects (canonical names): sofa, television, window
+what to write: A person stands at the window; the sofa is directly behind them (their back is turned to it). Ask where the television is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Formal, precise wording.
+
+id: dev-057
+objects (canonical names): sofa, television, window
+what to write: A room is given an imaginary compass. Fact to state: the television is due northwest of the sofa. Ask for the compass direction (north, northeast, ...) of the window as seen from the sofa. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Formal, precise wording.
+
+id: dev-058
+objects (canonical names): door, picture, window
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the picture to the door means heading northwest. Ask for the compass direction (north, northeast, ...) of the window as seen from the picture. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Formal, precise wording.
+
+id: dev-059
+objects (canonical names): chair, dresser, sofa
+what to write: A person stands at the dresser; the chair is directly to their left. Ask where the sofa is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Formal, precise wording.
+
+id: dev-060
+objects (canonical names): bathtub, shelves, toilet
+what to write: A room is given an imaginary compass. Fact to state: the shelves is due south of the bathtub. Ask for the compass direction (north, northeast, ...) of the toilet as seen from the bathtub. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-061
+objects (canonical names): bed, cabinet, desk
+what to write: A room is given an imaginary compass. Fact to state: the bed is due northwest of the desk. Ask for the compass direction (north, northeast, ...) of the cabinet as seen from the bed. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Formal, precise wording.
+
+id: dev-062
+objects (canonical names): door, television, window
+what to write: A person stands at the television; the window is directly behind them (their back is turned to it). Ask where the door is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Plain, direct question.
+
+id: dev-063
+objects (canonical names): lamp, sofa, table
+what to write: A room is given an imaginary compass. Fact to state: the sofa is due east of the table. Ask for the compass direction (north, northeast, ...) of the lamp as seen from the sofa. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: As short as possible while keeping every fact.
+
+id: dev-064
+objects (canonical names): door, pillow, television
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the pillow to the door means heading south. Ask for the compass direction (north, northeast, ...) of the television as seen from the pillow. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Formal, precise wording.
+
+id: dev-065
+objects (canonical names): cabinet, chair, window
+what to write: A person stands at the window; the cabinet is directly to their left. Ask where the chair is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Plain, direct question.
+
+id: dev-066
+objects (canonical names): door, television, window
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the door to the window means heading west. Ask for the compass direction (north, northeast, ...) of the television as seen from the door. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: As short as possible while keeping every fact.
+
+id: dev-067
+objects (canonical names): door, picture, window
+what to write: A room is given an imaginary compass. Fact to state: the window is due south of the picture. Ask for the compass direction (north, northeast, ...) of the door as seen from the picture. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: As short as possible while keeping every fact.
+
+id: dev-068
+objects (canonical names): sink, toilet, window
+what to write: A person stands at the sink; the toilet is directly behind them (their back is turned to it). Ask where the window is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Formal, precise wording.
+
+id: dev-069
+objects (canonical names): sink, toilet, window
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the sink to the window means heading southeast. Ask for the compass direction (north, northeast, ...) of the toilet as seen from the sink. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Formal, precise wording.
+
+id: dev-070
+objects (canonical names): door, picture, window
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the picture to the window means heading west. Ask for the compass direction (north, northeast, ...) of the door as seen from the picture. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: As short as possible while keeping every fact.
+
+id: dev-071
+objects (canonical names): door, table, television
+what to write: A person stands at the door; the table is directly to their right. Ask where the television is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Formal, precise wording.
+
+id: dev-072
+objects (canonical names): chair, table, television
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the chair to the television means heading north. Ask for the compass direction (north, northeast, ...) of the chair as seen from the table. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: As short as possible while keeping every fact.
+
+id: dev-073
+objects (canonical names): desk, sofa, table
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the table to the sofa means heading southeast. Ask for the compass direction (north, northeast, ...) of the table as seen from the desk. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: As short as possible while keeping every fact.
+
+id: dev-074
+objects (canonical names): bathtub, shelves, toilet
+what to write: A person stands at the bathtub; the shelves is directly behind them (their back is turned to it). Ask where the toilet is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Formal, precise wording.
+
+id: dev-075
+objects (canonical names): sofa, television, window
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the television to the window means heading southwest. Ask for the compass direction (north, northeast, ...) of the sofa as seen from the television. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Casual, conversational tone.
+
+id: dev-076
+objects (canonical names): sofa, television, window
+what to write: A room is given an imaginary compass. Fact to state: the sofa is due northwest of the window. Ask for the compass direction (north, northeast, ...) of the television as seen from the sofa. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Plain, direct question.
+
+id: dev-077
+objects (canonical names): chair, dresser, sofa
+what to write: A person stands at the dresser; the sofa is directly behind them (their back is turned to it). Ask where the chair is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Formal, precise wording.
+
+id: dev-078
+objects (canonical names): cabinet, picture, television
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the television to the cabinet means heading south. Ask for the compass direction (north, northeast, ...) of the picture as seen from the television. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Casual, conversational tone.
+
+id: dev-079
+objects (canonical names): cabinet, picture, table
+what to write: A room is given an imaginary compass. Fact to state: the table is due northwest of the cabinet. Ask for the compass direction (north, northeast, ...) of the cabinet as seen from the picture. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Formal, precise wording.
+
+id: dev-080
+objects (canonical names): door, sofa
+what to write: Two photos of one room. Ask where the sofa is relative to the door, as seen from the camera that took photo 2 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: Put the actual question first and the setup facts after it.
+
+id: dev-081
+objects (canonical names): door, table, television
+what to write: A room is given an imaginary compass. Fact to state: the television is due north of the table. Ask for the compass direction (north, northeast, ...) of the door as seen from the table. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: dev-082
+objects (canonical names): door, television, window
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the window to the television means heading northeast. Ask for the compass direction (north, northeast, ...) of the window as seen from the door. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Add one irrelevant clause that mentions the ottoman (it must not change what is asked).
+
+id: dev-083
+objects (canonical names): desk, sofa, table
+what to write: A person stands at the desk; they are facing the table. Ask where the sofa is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: dev-084
+objects (canonical names): cabinet, picture, television
+what to write: A person stands at the television; the cabinet is directly to their left. Ask where the picture is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: dev-085
+objects (canonical names): bed, chair
+what to write: Two photos of one room. Ask where the chair is relative to the bed, as seen from the camera that took photo 2 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: Put the actual question first and the setup facts after it.
+
+id: dev-086
+objects (canonical names): door, picture, television
+what to write: A room is given an imaginary compass. Fact to state: the television is due north of the door. Ask for the compass direction (north, northeast, ...) of the picture as seen from the door. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: dev-087
+objects (canonical names): cabinet, picture, television
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the cabinet to the television means heading northeast. Ask for the compass direction (north, northeast, ...) of the cabinet as seen from the picture. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Put the actual question first and the setup facts after it.
+
+id: dev-088
+objects (canonical names): refrigerator, sofa, table
+what to write: A person stands at the refrigerator; they are facing the sofa. Ask where the table is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Add one irrelevant clause that mentions the rug (it must not change what is asked).
+
+id: dev-089
+objects (canonical names): cabinet, picture, table
+what to write: A person stands at the cabinet; the picture is directly to their left. Ask where the table is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Put the actual question first and the setup facts after it.
+
+id: dev-090
+objects (canonical names): refrigerator, shelves, sink
+what to write: Two photos of one room. Ask where the refrigerator is relative to the shelves, as seen from the camera that took photo 2 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: dev-091
+objects (canonical names): sofa, table, television
+what to write: A room is given an imaginary compass. Fact to state: the television is due north of the sofa. Ask for the compass direction (north, northeast, ...) of the table as seen from the sofa. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: dev-092
+objects (canonical names): refrigerator, sofa, television
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the refrigerator to the television means heading northwest. Ask for the compass direction (north, northeast, ...) of the sofa as seen from the refrigerator. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Add one irrelevant clause that mentions the vase (it must not change what is asked).
+
+id: dev-093
+objects (canonical names): door, picture, window
+what to write: A person stands at the door; they are facing the window. Ask where the picture is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Add one irrelevant clause that mentions the rug (it must not change what is asked).
+
+id: dev-094
+objects (canonical names): door, picture, television
+what to write: A person stands at the door; the television is directly to their right. Ask where the picture is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: dev-095
+objects (canonical names): sofa, television, window
+what to write: Two photos of one room. Ask where the sofa is relative to the television, as seen from the camera that took photo 1 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: Put the actual question first and the setup facts after it.
+
+id: dev-096
+objects (canonical names): desk, sofa, table
+what to write: A room is given an imaginary compass. Fact to state: the sofa is due north of the table. Ask for the compass direction (north, northeast, ...) of the desk as seen from the table. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: dev-097
+objects (canonical names): chair, table, television
+what to write: A room is given an imaginary compass. Fact to state: the television is due south of the chair. Ask for the compass direction (north, northeast, ...) of the television as seen from the table. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Add one irrelevant clause that mentions the clock (it must not change what is asked).
+
+id: dev-098
+objects (canonical names): chair, table, television
+what to write: A person stands at the table; they are facing the television. Ask where the chair is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Put the actual question first and the setup facts after it.
+
+id: dev-099
+objects (canonical names): door, pillow, television
+what to write: A person stands at the television; the pillow is directly to their left. Ask where the door is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Put the actual question first and the setup facts after it.
+
+id: dev-100
+objects (canonical names): door, television, window
+what to write: Two photos of one room. Ask where the television is relative to the window, as seen from the camera that took photo 2 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: dev-101
+objects (canonical names): bed, cabinet, desk
+what to write: A room is given an imaginary compass. Fact to state: the desk is due north of the bed. Ask for the compass direction (north, northeast, ...) of the cabinet as seen from the bed. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: dev-102
+objects (canonical names): chair, door, pillow
+what to write: A room is given an imaginary compass. Fact to state: the door is due southeast of the pillow. Ask for the compass direction (north, northeast, ...) of the chair as seen from the door. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Add one irrelevant clause that mentions the laundry basket (it must not change what is asked).
+
+id: dev-103
+objects (canonical names): cabinet, picture, table
+what to write: A person stands at the picture; they are facing the table. Ask where the cabinet is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Add one irrelevant clause that mentions the nightstand (it must not change what is asked).
+
+id: dev-104
+objects (canonical names): bed, cabinet, desk
+what to write: A person stands at the cabinet; the bed is directly behind them (their back is turned to it). Ask where the desk is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Put the actual question first and the setup facts after it.
+
+id: dev-105
+objects (canonical names): desk, sofa, table
+what to write: Ask where the desk is relative to the table 'from the camera's point of view' or 'as the photographer saw it', but do NOT say which of the two photos is meant (the question must be ambiguous between them).
+style: Formal, precise wording.
+
+id: dev-106
+objects (canonical names): chair, dresser, sofa
+what to write: Ask for the compass direction (north, east, ...) of the sofa from the dresser, but give NO information that fixes where north is (no object is said to be north/south/... of anything).
+style: As short as possible while keeping every fact.
+
+id: dev-107
+objects (canonical names): sofa, television, window
+what to write: Say that someone is facing the television and ask where the sofa is relative to them (front/back, left/right), but do NOT say where the person is standing.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-108
+objects (canonical names): door, picture, television
+what to write: Say that someone is standing at the picture and ask whether the television is on their left or right, but do NOT say which way they are facing or what is in front of/behind them.
+style: Casual, conversational tone.
+
+id: dev-109
+objects (canonical names): door, table, television
+what to write: Ask where 'it' (or 'that thing') is relative to the table as seen from the camera of photo 1, without ever saying what 'it' refers to. No earlier sentence may name the object.
+style: Formal, precise wording.
+
+id: dev-110
+objects (canonical names): refrigerator, sofa, table
+what to write: There are only two photos. Ask where the table is relative to the sofa as seen from the camera of a THIRD or fourth photo (one that does not exist).
+style: Put the actual question first and the setup facts after it.
+
+id: dev-111
+objects (canonical names): door, picture, window
+what to write: State which compass direction the door itself FACES (its front side points, e.g., west) and ask for the compass direction of the window from the door. No other object is said to be north/south/... of anything.
+style: Plain, direct question.
+
+id: dev-112
+objects (canonical names): chair, table, television
+what to write: Ask whether the chair is to the television's own left or right, as defined by the way the television itself is oriented (its front), not by any camera or person.
+style: Casual, conversational tone.
+
+id: dev-113
+objects (canonical names): sofa, table, television
+what to write: Combine two conventions: state that the television is due north of the sofa, then say a person stands at the sofa facing east (a compass direction, not an object), and ask whether the table is on their left or right.
+style: Formal, precise wording.
+
+id: dev-114
+objects (canonical names): chair, desk, door
+what to write: Ask how far apart the door and the chair are (a distance, in meters or steps), not a direction.
+style: As short as possible while keeping every fact.
+
+id: dev-115
+objects (canonical names): cabinet, picture, television
+what to write: Ask whether the picture lies between the television and the cabinet.
+style: Casual, conversational tone.
+
+id: dev-116
+objects (canonical names): refrigerator, sofa, television
+what to write: Ask which is larger, the television or the sofa, or how many televisions are in the room.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-117
+objects (canonical names): cabinet, picture, television
+what to write: Ask where the picture is relative to the cabinet 'from the camera's point of view' or 'as the photographer saw it', but do NOT say which of the two photos is meant (the question must be ambiguous between them).
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-118
+objects (canonical names): door, picture, window
+what to write: Ask for the compass direction (north, east, ...) of the window from the door, but give NO information that fixes where north is (no object is said to be north/south/... of anything).
+style: As short as possible while keeping every fact.
+
+id: dev-119
+objects (canonical names): sofa, table, television
+what to write: Say that someone is facing the table and ask where the television is relative to them (front/back, left/right), but do NOT say where the person is standing.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-120
+objects (canonical names): door, television, window
+what to write: Say that someone is standing at the door and ask whether the television is on their left or right, but do NOT say which way they are facing or what is in front of/behind them.
+style: Put the actual question first and the setup facts after it.
+
+id: dev-121
+objects (canonical names): sofa, table, television
+what to write: Ask where 'it' (or 'that thing') is relative to the sofa as seen from the camera of photo 1, without ever saying what 'it' refers to. No earlier sentence may name the object.
+style: As short as possible while keeping every fact.
+
+id: dev-122
+objects (canonical names): door, pillow, television
+what to write: There are only two photos. Ask where the door is relative to the television as seen from the camera of a THIRD or fourth photo (one that does not exist).
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-123
+objects (canonical names): sink, toilet, window
+what to write: State which compass direction the toilet itself FACES (its front side points, e.g., west) and ask for the compass direction of the sink from the toilet. No other object is said to be north/south/... of anything.
+style: Put the actual question first and the setup facts after it.
+
+id: dev-124
+objects (canonical names): chair, table, television
+what to write: Ask whether the television is to the table's own left or right, as defined by the way the table itself is oriented (its front), not by any camera or person.
+style: Casual, conversational tone.
+
+id: dev-125
+objects (canonical names): door, television, window
+what to write: Combine two conventions: state that the television is due north of the door, then say a person stands at the door facing east (a compass direction, not an object), and ask whether the window is on their left or right.
+style: Formal, precise wording.
+
+id: dev-126
+objects (canonical names): chair, door, pillow
+what to write: Ask how far apart the pillow and the chair are (a distance, in meters or steps), not a direction.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-127
+objects (canonical names): lamp, sofa, table
+what to write: Ask whether the sofa lies between the lamp and the table.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: dev-128
+objects (canonical names): chair, table, television
+what to write: Ask which is larger, the table or the chair, or how many tables are in the room.
+style: As short as possible while keeping every fact.
+
+id: dev-129
+objects (canonical names): door, television, window
+what to write: Ask where the window is relative to the door 'from the camera's point of view' or 'as the photographer saw it', but do NOT say which of the two photos is meant (the question must be ambiguous between them).
+style: Casual, conversational tone.
+
+id: dev-130
+objects (canonical names): lamp, sofa, table
+what to write: Ask for the compass direction (north, east, ...) of the lamp from the sofa, but give NO information that fixes where north is (no object is said to be north/south/... of anything).
+style: Formal, precise wording.
+
+id: dev-131
+objects (canonical names): chair, dresser, sofa
+what to write: Say that someone is facing the chair and ask where the dresser is relative to them (front/back, left/right), but do NOT say where the person is standing.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: dev-132
+objects (canonical names): cabinet, picture, television
+what to write: Say that someone is standing at the television and ask whether the picture is on their left or right, but do NOT say which way they are facing or what is in front of/behind them.
+style: Plain, direct question.
+
+id: dev-133
+objects (canonical names): chair, desk, door
+what to write: Ask where 'it' (or 'that thing') is relative to the door as seen from the camera of photo 1, without ever saying what 'it' refers to. No earlier sentence may name the object.
+style: Formal, precise wording.
+
+id: dev-134
+objects (canonical names): door, picture, window
+what to write: There are only two photos. Ask where the window is relative to the door as seen from the camera of a THIRD or fourth photo (one that does not exist).
+style: Casual, conversational tone.
+
+id: dev-135
+objects (canonical names): refrigerator, sofa, television
+what to write: State which compass direction the television itself FACES (its front side points, e.g., west) and ask for the compass direction of the refrigerator from the television. No other object is said to be north/south/... of anything.
+style: Formal, precise wording.
+
+id: dev-136
+objects (canonical names): bed, cabinet, desk
+what to write: Ask whether the bed is to the desk's own left or right, as defined by the way the desk itself is oriented (its front), not by any camera or person.
+style: Casual, conversational tone.
+
+id: dev-137
+objects (canonical names): refrigerator, shelves, sink
+what to write: Combine two conventions: state that the shelves is due north of the sink, then say a person stands at the sink facing east (a compass direction, not an object), and ask whether the refrigerator is on their left or right.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: dev-138
+objects (canonical names): desk, sofa, table
+what to write: Ask how far apart the desk and the sofa are (a distance, in meters or steps), not a direction.
+style: Formal, precise wording.
+
+id: dev-139
+objects (canonical names): sofa, table, television
+what to write: Ask whether the table lies between the television and the sofa.
+style: As short as possible while keeping every fact.

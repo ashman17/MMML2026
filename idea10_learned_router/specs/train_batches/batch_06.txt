@@ -1,0 +1,1392 @@
+id: tr-0006
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-0014
+style: chatty
+kind: compass
+locate: compass direction of "sink" from "guitar"
+compass fact: "ottoman" lies NORTH of "guitar"
+state the fact as: heading
+
+id: tr-0022
+style: mini-scenario
+kind: camera viewpoint
+locate: "potted plant" relative to "bean bag"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0030
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-0038
+style: plain
+kind: person in the room
+person stands at: "bed"
+orientation fact: "vacuum cleaner" is at the person's LEFT
+state the fact as: any
+locate: "chest of drawers" relative to the person (front/back + left/right)
+also mention (irrelevant): "cat tree"
+
+id: tr-0046
+style: minimal
+kind: camera viewpoint
+locate: "ceiling fan" relative to "bay window"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "recliner"
+
+id: tr-0054
+style: minimal
+kind: person in the room
+person stands at: "china cabinet"
+orientation fact: "pillow" is at the person's RIGHT
+state the fact as: clock-position
+locate: "side table" relative to the person (front/back + left/right)
+
+id: tr-0062
+style: mini-scenario
+kind: person in the room
+person stands at: "umbrella stand"
+orientation fact: "tv stand" is at the person's LEFT
+state the fact as: on-left
+locate: "TV" relative to the person (front/back + left/right)
+
+id: tr-0070
+style: chatty
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-0078
+style: chatty
+kind: compass
+locate: compass direction of "bay window" from "end table"
+compass fact: "workbench" lies SOUTH of "end table"
+state the fact as: any
+
+id: tr-0086
+style: minimal
+kind: compass
+locate: compass direction of "printer" from "sofa table"
+compass fact: "rug" lies WEST of "sofa table"
+state the fact as: inverted
+
+id: tr-0094
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-0102
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-0110
+style: coreference
+kind: compass
+locate: compass direction of "aquarium" from "cello"
+compass fact: "sideboard" lies NORTHWEST of "cello"
+state the fact as: treat-as
+
+id: tr-0118
+style: irrelevant-detail
+kind: person in the room
+person stands at: "bookcase"
+orientation fact: "bay window" is at the person's LEFT
+state the fact as: clock-position
+locate: "futon" relative to the person (front/back + left/right)
+also mention (irrelevant): "refrigerator"
+
+id: tr-0126
+style: chatty
+kind: compass
+locate: compass direction of "bathtub" from "drum kit"
+compass fact: "plant" lies WEST of "drum kit"
+state the fact as: inverted
+
+id: tr-0134
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-0142
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "towel rack" from "console table"
+compass fact: "tv stand" lies SOUTH of "towel rack"
+state the fact as: treat-as
+also mention (irrelevant): "dresser"
+
+id: tr-0150
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-0158
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-0166
+style: formal
+kind: camera viewpoint
+locate: "plant" relative to "bed"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0174
+style: mini-scenario
+kind: camera viewpoint
+locate: "bathtub" relative to "coffee table"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0182
+style: chatty
+kind: compass
+locate: compass direction of "sofa" from "coffee table"
+compass fact: "TV" lies NORTH of "coffee table"
+state the fact as: treat-as
+
+id: tr-0190
+style: formal
+kind: compass
+locate: compass direction of "bench" from "dresser"
+compass fact: "tv stand" lies NORTH of "dresser"
+state the fact as: as-is
+also mention (irrelevant): "desk"
+
+id: tr-0198
+style: lowercase-with-small-typos
+kind: camera viewpoint
+locate: "door" relative to "ottoman"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0206
+style: formal
+kind: compass
+locate: compass direction of "console table" from "futon"
+compass fact: "office chair" lies NORTHWEST of "console table"
+state the fact as: any
+
+id: tr-0214
+style: wordy
+kind: compass
+locate: compass direction of "trash can" from "entertainment center"
+compass fact: "storage bin" lies NORTHWEST of "entertainment center"
+state the fact as: as-is
+also mention (irrelevant): "bookshelf unit"
+
+id: tr-0222
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "dishwasher" from "bar cart"
+compass fact: "potted plant" lies SOUTH of "bar cart"
+state the fact as: as-is
+
+id: tr-0230
+style: plain
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-0238
+style: question-first
+kind: compass
+locate: compass direction of "rug" from "buffet"
+compass fact: "nightstand" lies NORTHEAST of "buffet"
+state the fact as: as-is
+
+id: tr-0246
+style: plain
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-0254
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-0262
+style: chatty
+kind: compass
+locate: compass direction of "bar stool" from "armchair"
+compass fact: "standing fan" lies EAST of "bar stool"
+state the fact as: inverted
+
+id: tr-0270
+style: plain
+kind: compass
+locate: compass direction of "standing fan" from "toilet"
+compass fact: "recliner" lies SOUTHWEST of "standing fan"
+state the fact as: treat-as
+
+id: tr-0278
+style: formal
+kind: compass
+locate: compass direction of "mirror" from "pillow"
+compass fact: "coffee table" lies NORTHWEST of "pillow"
+state the fact as: as-is
+
+id: tr-0286
+style: mini-scenario
+kind: person in the room
+person stands at: "laundry basket"
+orientation fact: "standing fan" is at the person's RIGHT
+state the fact as: on-right
+locate: "bench" relative to the person (front/back + left/right)
+
+id: tr-0294
+style: lowercase-with-small-typos
+kind: person in the room
+person stands at: "vase"
+orientation fact: "shelf" is at the person's BACK
+state the fact as: back-to
+locate: "radiator" relative to the person (front/back + left/right)
+also mention (irrelevant): "sideboard"
+
+id: tr-0302
+style: chatty
+kind: person in the room
+person stands at: "nightstand"
+orientation fact: "stove" is at the person's RIGHT
+state the fact as: any
+locate: "recliner" relative to the person (front/back + left/right)
+
+id: tr-0310
+style: minimal
+kind: person in the room
+person stands at: "bathtub"
+orientation fact: "bookshelf" is at the person's FRONT
+state the fact as: facing
+locate: "chair" relative to the person (front/back + left/right)
+
+id: tr-0318
+style: minimal
+kind: compass
+locate: compass direction of "bar cart" from "desk lamp"
+compass fact: "bunk bed" lies NORTH of "desk lamp"
+state the fact as: as-is
+
+id: tr-0326
+style: plain
+kind: compass
+locate: compass direction of "bunk bed" from "shelf"
+compass fact: "vacuum cleaner" lies SOUTH of "bunk bed"
+state the fact as: as-is
+
+id: tr-0334
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-0342
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-0350
+style: mini-scenario
+kind: person in the room
+person stands at: "wardrobe"
+orientation fact: "sculpture" is at the person's BACK
+state the fact as: back-to
+locate: "oven" relative to the person (front/back + left/right)
+
+id: tr-0358
+style: wordy
+kind: compass
+locate: compass direction of "bed" from "changing table"
+compass fact: "mailbox" lies SOUTHEAST of "changing table"
+state the fact as: heading
+also mention (irrelevant): "ironing board"
+
+id: tr-0366
+style: question-first
+kind: person in the room
+person stands at: "chandelier"
+orientation fact: "desk" is at the person's FRONT
+state the fact as: any
+locate: "towel rack" relative to the person (front/back + left/right)
+
+id: tr-0374
+style: plain
+kind: person in the room
+person stands at: "chest of drawers"
+orientation fact: "bean bag" is at the person's LEFT
+state the fact as: any
+locate: "console table" relative to the person (front/back + left/right)
+
+id: tr-0382
+style: chatty
+kind: compass
+locate: compass direction of "printer" from "workbench"
+compass fact: "cat tree" lies NORTH of "workbench"
+state the fact as: inverted
+
+id: tr-0390
+style: mini-scenario
+kind: person in the room
+person stands at: "sideboard"
+orientation fact: "heater" is at the person's FRONT
+state the fact as: facing
+locate: "pillow" relative to the person (front/back + left/right)
+
+id: tr-0398
+style: coreference
+kind: camera viewpoint
+locate: "curtain" relative to "changing table"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0406
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-0414
+style: question-first
+kind: person in the room
+person stands at: "shoe rack"
+orientation fact: "door" is at the person's RIGHT
+state the fact as: on-right
+locate: "office chair" relative to the person (front/back + left/right)
+
+id: tr-0422
+style: plain
+kind: camera viewpoint
+locate: "sofa table" relative to "kitchen island"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "tv stand"
+
+id: tr-0430
+style: mini-scenario
+kind: compass
+locate: compass direction of "pantry door" from "couch"
+compass fact: "wall clock" lies NORTH of "couch"
+state the fact as: treat-as
+
+id: tr-0438
+style: question-first
+kind: compass
+locate: compass direction of "nightstand" from "guitar"
+compass fact: "table" lies NORTHWEST of "guitar"
+state the fact as: any
+
+id: tr-0446
+style: coreference
+kind: person in the room
+person stands at: "chair"
+orientation fact: "sideboard" is at the person's BACK
+state the fact as: any
+locate: "heater" relative to the person (front/back + left/right)
+
+id: tr-0454
+style: coreference
+kind: camera viewpoint
+locate: "radiator" relative to "shelf"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0462
+style: chatty
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-0470
+style: mini-scenario
+kind: person in the room
+person stands at: "bed"
+orientation fact: "floor lamp" is at the person's BACK
+state the fact as: behind-you
+locate: "ottoman" relative to the person (front/back + left/right)
+
+id: tr-0478
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "bay window" from "stove"
+compass fact: "toolbox" lies NORTH of "stove"
+state the fact as: any
+
+id: tr-0486
+style: wordy
+kind: person in the room
+person stands at: "stove"
+orientation fact: "TV" is at the person's RIGHT
+state the fact as: clock-position
+locate: "pantry door" relative to the person (front/back + left/right)
+also mention (irrelevant): "pillow"
+
+id: tr-0494
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "trash can" from "wall clock"
+compass fact: "toilet" lies WEST of "wall clock"
+state the fact as: as-is
+also mention (irrelevant): "chair"
+
+id: tr-0502
+style: irrelevant-detail
+kind: person in the room
+person stands at: "loveseat"
+orientation fact: "pantry door" is at the person's FRONT
+state the fact as: looking toward
+locate: "bed" relative to the person (front/back + left/right)
+also mention (irrelevant): "bookshelf unit"
+
+id: tr-0510
+style: formal
+kind: compass
+locate: compass direction of "water heater" from "console table"
+compass fact: "table" lies NORTH of "console table"
+state the fact as: any
+
+id: tr-0518
+style: question-first
+kind: compass
+locate: compass direction of "television" from "sculpture"
+compass fact: "chair" lies NORTH of "television"
+state the fact as: any
+
+id: tr-0526
+style: wordy
+kind: compass
+locate: compass direction of "fridge" from "heater"
+compass fact: "office chair" lies NORTH of "fridge"
+state the fact as: heading
+also mention (irrelevant): "fireplace"
+
+id: tr-0534
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-0542
+style: chatty
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-0550
+style: wordy
+kind: compass
+locate: compass direction of "washing machine" from "standing fan"
+compass fact: "speaker" lies NORTH of "standing fan"
+state the fact as: treat-as
+also mention (irrelevant): "vacuum cleaner"
+
+id: tr-0558
+style: minimal
+kind: person in the room
+person stands at: "towel rack"
+orientation fact: "lamp" is at the person's LEFT
+state the fact as: on-left
+locate: "chest of drawers" relative to the person (front/back + left/right)
+
+id: tr-0566
+style: irrelevant-detail
+kind: camera viewpoint
+locate: "towel rack" relative to "bathtub"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "shelf"
+
+id: tr-0574
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-0582
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "vase" from "curtain"
+compass fact: "refrigerator" lies NORTH of "vase"
+state the fact as: inverted
+
+id: tr-0590
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-0598
+style: minimal
+kind: person in the room
+person stands at: "air conditioner"
+orientation fact: "counter" is at the person's BACK
+state the fact as: behind-you
+locate: "desk lamp" relative to the person (front/back + left/right)
+also mention (irrelevant): "dining table"
+
+id: tr-0606
+style: chatty
+kind: compass
+locate: compass direction of "bookshelf" from "high chair"
+compass fact: "storage bin" lies NORTH of "high chair"
+state the fact as: as-is
+
+id: tr-0614
+style: minimal
+kind: compass
+locate: compass direction of "rocking chair" from "desk lamp"
+compass fact: "stool" lies NORTHWEST of "rocking chair"
+state the fact as: heading
+
+id: tr-0622
+style: minimal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-0630
+style: coreference
+kind: compass
+locate: compass direction of "pillow" from "couch"
+compass fact: "umbrella stand" lies SOUTHWEST of "couch"
+state the fact as: as-is
+
+id: tr-0638
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-0646
+style: question-first
+kind: compass
+locate: compass direction of "treadmill" from "printer"
+compass fact: "bathtub" lies NORTH of "treadmill"
+state the fact as: as-is
+
+id: tr-0654
+style: question-first
+kind: compass
+locate: compass direction of "rug" from "aquarium"
+compass fact: "picture frame" lies NORTH of "rug"
+state the fact as: heading
+also mention (irrelevant): "desk lamp"
+
+id: tr-0662
+style: irrelevant-detail
+kind: camera viewpoint
+locate: "air conditioner" relative to "window seat"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "whiteboard"
+
+id: tr-0670
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "laptop" from "microwave"
+compass fact: "radiator" lies NORTHEAST of "microwave"
+state the fact as: as-is
+
+id: tr-0678
+style: plain
+kind: camera viewpoint
+locate: "sideboard" relative to "toolbox"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0686
+style: wordy
+kind: person in the room
+person stands at: "cabinet"
+orientation fact: "toilet" is at the person's FRONT
+state the fact as: facing
+locate: "wall clock" relative to the person (front/back + left/right)
+also mention (irrelevant): "chandelier"
+
+id: tr-0694
+style: mini-scenario
+kind: camera viewpoint
+locate: "cabinet" relative to "washing machine"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "window seat"
+
+id: tr-0702
+style: chatty
+kind: camera viewpoint
+locate: "washing machine" relative to "sofa"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0710
+style: question-first
+kind: person in the room
+person stands at: "heater"
+orientation fact: "chair" is at the person's FRONT
+state the fact as: looking toward
+locate: "china cabinet" relative to the person (front/back + left/right)
+
+id: tr-0718
+style: chatty
+kind: compass
+locate: compass direction of "cabinet" from "bookshelf"
+compass fact: "stove" lies NORTH of "bookshelf"
+state the fact as: as-is
+
+id: tr-0726
+style: formal
+kind: camera viewpoint
+locate: "standing fan" relative to "vacuum cleaner"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0734
+style: mini-scenario
+kind: person in the room
+person stands at: "mirror"
+orientation fact: "umbrella stand" is at the person's FRONT
+state the fact as: looking toward
+locate: "towel rack" relative to the person (front/back + left/right)
+also mention (irrelevant): "computer monitor"
+
+id: tr-0742
+style: wordy
+kind: person in the room
+person stands at: "door"
+orientation fact: "potted plant" is at the person's BACK
+state the fact as: behind-you
+locate: "mirror" relative to the person (front/back + left/right)
+also mention (irrelevant): "hutch"
+
+id: tr-0750
+style: wordy
+kind: camera viewpoint
+locate: "vase" relative to "sculpture"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "coat rack"
+
+id: tr-0758
+style: question-first
+kind: compass
+locate: compass direction of "desk lamp" from "plant"
+compass fact: "dining table" lies NORTH of "plant"
+state the fact as: treat-as
+
+id: tr-0766
+style: coreference
+kind: compass
+locate: compass direction of "pantry door" from "fish tank"
+compass fact: "trash can" lies SOUTHEAST of "fish tank"
+state the fact as: heading
+
+id: tr-0774
+style: minimal
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-0782
+style: lowercase-with-small-typos
+kind: camera viewpoint
+locate: "umbrella stand" relative to "dishwasher"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0790
+style: minimal
+kind: compass
+locate: compass direction of "trash can" from "sink"
+compass fact: "stove" lies NORTH of "sink"
+state the fact as: heading
+
+id: tr-0798
+style: mini-scenario
+kind: compass
+locate: compass direction of "sofa" from "high chair"
+compass fact: "heater" lies EAST of "high chair"
+state the fact as: as-is
+
+id: tr-0806
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "tv stand" from "aquarium"
+compass fact: "wall clock" lies NORTH of "tv stand"
+state the fact as: treat-as
+also mention (irrelevant): "bookcase"
+
+id: tr-0814
+style: irrelevant-detail
+kind: person in the room
+person stands at: "vacuum cleaner"
+orientation fact: "bay window" is at the person's BACK
+state the fact as: back-to
+locate: "guitar" relative to the person (front/back + left/right)
+also mention (irrelevant): "sofa table"
+
+id: tr-0822
+style: question-first
+kind: camera viewpoint
+locate: "dining table" relative to "umbrella stand"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0830
+style: chatty
+kind: person in the room
+person stands at: "oven"
+orientation fact: "toilet" is at the person's FRONT
+state the fact as: facing
+locate: "chair" relative to the person (front/back + left/right)
+
+id: tr-0838
+style: plain
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-0846
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-0854
+style: mini-scenario
+kind: compass
+locate: compass direction of "coat rack" from "china cabinet"
+compass fact: "fireplace" lies NORTH of "coat rack"
+state the fact as: treat-as
+
+id: tr-0862
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-0870
+style: mini-scenario
+kind: person in the room
+person stands at: "toolbox"
+orientation fact: "counter" is at the person's LEFT
+state the fact as: any
+locate: "refrigerator" relative to the person (front/back + left/right)
+
+id: tr-0878
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "desk lamp" from "water heater"
+compass fact: "chandelier" lies WEST of "water heater"
+state the fact as: treat-as
+also mention (irrelevant): "bench"
+
+id: tr-0886
+style: chatty
+kind: camera viewpoint
+locate: "stool" relative to "standing fan"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0894
+style: plain
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-0902
+style: question-first
+kind: camera viewpoint
+locate: "desk lamp" relative to "nightstand"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0910
+style: lowercase-with-small-typos
+kind: camera viewpoint
+locate: "rug" relative to "hutch"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0918
+style: coreference
+kind: person in the room
+person stands at: "painting"
+orientation fact: "workbench" is at the person's LEFT
+state the fact as: clock-position
+locate: "vacuum cleaner" relative to the person (front/back + left/right)
+
+id: tr-0926
+style: minimal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-0934
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "wall clock" from "bench"
+compass fact: "toilet" lies SOUTH of "bench"
+state the fact as: treat-as
+
+id: tr-0942
+style: plain
+kind: compass
+locate: compass direction of "curtain" from "standing fan"
+compass fact: "futon" lies NORTHWEST of "standing fan"
+state the fact as: treat-as
+
+id: tr-0950
+style: chatty
+kind: compass
+locate: compass direction of "shoe rack" from "bench"
+compass fact: "piano" lies NORTH of "bench"
+state the fact as: treat-as
+also mention (irrelevant): "fish tank"
+
+id: tr-0958
+style: mini-scenario
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-0966
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "workbench" from "table"
+compass fact: "drum kit" lies NORTHEAST of "table"
+state the fact as: any
+
+id: tr-0974
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "entertainment center" from "shelf"
+compass fact: "laundry basket" lies NORTHWEST of "shelf"
+state the fact as: treat-as
+also mention (irrelevant): "office chair"
+
+id: tr-0982
+style: question-first
+kind: compass
+locate: compass direction of "whiteboard" from "vacuum cleaner"
+compass fact: "office chair" lies NORTH of "vacuum cleaner"
+state the fact as: treat-as
+
+id: tr-0990
+style: lowercase-with-small-typos
+kind: camera viewpoint
+locate: "radiator" relative to "heater"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0998
+style: lowercase-with-small-typos
+kind: person in the room
+person stands at: "chandelier"
+orientation fact: "fireplace" is at the person's LEFT
+state the fact as: any
+locate: "hall tree" relative to the person (front/back + left/right)
+also mention (irrelevant): "high chair"
+
+id: tr-1006
+style: question-first
+kind: compass
+locate: compass direction of "mirror" from "hall tree"
+compass fact: "bar stool" lies EAST of "mirror"
+state the fact as: inverted
+
+id: tr-1014
+style: question-first
+kind: person in the room
+person stands at: "crib"
+orientation fact: "bar stool" is at the person's RIGHT
+state the fact as: any
+locate: "rug" relative to the person (front/back + left/right)
+also mention (irrelevant): "globe"
+
+id: tr-1022
+style: coreference
+kind: person in the room
+person stands at: "oven"
+orientation fact: "washing machine" is at the person's BACK
+state the fact as: any
+locate: "dishwasher" relative to the person (front/back + left/right)
+
+id: tr-1030
+style: minimal
+kind: person in the room
+person stands at: "air conditioner"
+orientation fact: "bay window" is at the person's LEFT
+state the fact as: on-left
+locate: "sideboard" relative to the person (front/back + left/right)
+also mention (irrelevant): "window"
+
+id: tr-1038
+style: question-first
+kind: person in the room
+person stands at: "television"
+orientation fact: "water heater" is at the person's FRONT
+state the fact as: any
+locate: "treadmill" relative to the person (front/back + left/right)
+
+id: tr-1046
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-1054
+style: minimal
+kind: compass
+locate: compass direction of "TV" from "washing machine"
+compass fact: "entertainment center" lies NORTH of "washing machine"
+state the fact as: as-is
+
+id: tr-1062
+style: minimal
+kind: compass
+locate: compass direction of "workbench" from "fridge"
+compass fact: "window seat" lies WEST of "fridge"
+state the fact as: as-is
+
+id: tr-1070
+style: mini-scenario
+kind: person in the room
+person stands at: "globe"
+orientation fact: "umbrella stand" is at the person's RIGHT
+state the fact as: on-right
+locate: "desk" relative to the person (front/back + left/right)
+
+id: tr-1078
+style: formal
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-1086
+style: coreference
+kind: compass
+locate: compass direction of "counter" from "laptop"
+compass fact: "ceiling fan" lies SOUTHEAST of "laptop"
+state the fact as: as-is
+
+id: tr-1094
+style: minimal
+kind: person in the room
+person stands at: "console table"
+orientation fact: "sculpture" is at the person's RIGHT
+state the fact as: on-right
+locate: "bookshelf unit" relative to the person (front/back + left/right)
+
+id: tr-1102
+style: minimal
+kind: person in the room
+person stands at: "ottoman"
+orientation fact: "door" is at the person's BACK
+state the fact as: any
+locate: "plant" relative to the person (front/back + left/right)
+
+id: tr-1110
+style: coreference
+kind: compass
+locate: compass direction of "dog bed" from "cello"
+compass fact: "vacuum cleaner" lies SOUTHWEST of "cello"
+state the fact as: any
+
+id: tr-1118
+style: plain
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-1126
+style: formal
+kind: person in the room
+person stands at: "whiteboard"
+orientation fact: "fireplace" is at the person's LEFT
+state the fact as: clock-position
+locate: "dishwasher" relative to the person (front/back + left/right)
+
+id: tr-1134
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "high chair" from "whiteboard"
+compass fact: "ironing board" lies NORTHWEST of "high chair"
+state the fact as: as-is
+also mention (irrelevant): "fireplace"
+
+id: tr-1142
+style: minimal
+kind: person in the room
+person stands at: "shoe rack"
+orientation fact: "bookshelf" is at the person's LEFT
+state the fact as: clock-position
+locate: "chair" relative to the person (front/back + left/right)
+also mention (irrelevant): "desk lamp"
+
+id: tr-1150
+style: wordy
+kind: camera viewpoint
+locate: "bookcase" relative to "shelf"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "pillow"
+
+id: tr-1158
+style: irrelevant-detail
+kind: camera viewpoint
+locate: "sink" relative to "plant"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "rug"
+
+id: tr-1166
+style: wordy
+kind: compass
+locate: compass direction of "rug" from "kitchen island"
+compass fact: "wine rack" lies SOUTHWEST of "kitchen island"
+state the fact as: heading
+also mention (irrelevant): "bench"
+
+id: tr-1174
+style: formal
+kind: person in the room
+person stands at: "globe"
+orientation fact: "towel rack" is at the person's FRONT
+state the fact as: any
+locate: "bookshelf unit" relative to the person (front/back + left/right)
+
+id: tr-1182
+style: minimal
+kind: compass
+locate: compass direction of "nightstand" from "bench"
+compass fact: "desk" lies NORTH of "nightstand"
+state the fact as: treat-as
+
+id: tr-1190
+style: chatty
+kind: compass
+locate: compass direction of "umbrella stand" from "shower"
+compass fact: "window seat" lies NORTHWEST of "shower"
+state the fact as: any
+
+id: tr-1198
+style: mini-scenario
+kind: compass
+locate: compass direction of "cupboard" from "wall clock"
+compass fact: "whiteboard" lies WEST of "wall clock"
+state the fact as: inverted
+
+id: tr-1206
+style: wordy
+kind: camera viewpoint
+locate: "file box" relative to "bookshelf unit"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "nightstand"
+
+id: tr-1214
+style: wordy
+kind: person in the room
+person stands at: "chandelier"
+orientation fact: "fireplace" is at the person's FRONT
+state the fact as: facing
+locate: "sofa table" relative to the person (front/back + left/right)
+also mention (irrelevant): "door"
+
+id: tr-1222
+style: question-first
+kind: compass
+locate: compass direction of "pantry door" from "rocking chair"
+compass fact: "ottoman" lies NORTH of "rocking chair"
+state the fact as: any
+
+id: tr-1230
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-1238
+style: irrelevant-detail
+kind: person in the room
+person stands at: "sculpture"
+orientation fact: "buffet" is at the person's LEFT
+state the fact as: any
+locate: "china cabinet" relative to the person (front/back + left/right)
+also mention (irrelevant): "futon"
+
+id: tr-1246
+style: wordy
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-1254
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "dining table" from "painting"
+compass fact: "window" lies NORTH of "dining table"
+state the fact as: inverted
+
+id: tr-1262
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-1270
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "hutch" from "bathtub"
+compass fact: "painting" lies NORTH of "hutch"
+state the fact as: as-is
+
+id: tr-1278
+style: minimal
+kind: camera viewpoint
+locate: "futon" relative to "rug"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1286
+style: wordy
+kind: compass
+locate: compass direction of "speaker" from "couch"
+compass fact: "rocking chair" lies SOUTHWEST of "speaker"
+state the fact as: any
+also mention (irrelevant): "fish tank"
+
+id: tr-1294
+style: minimal
+kind: person in the room
+person stands at: "potted plant"
+orientation fact: "tv stand" is at the person's LEFT
+state the fact as: clock-position
+locate: "easel" relative to the person (front/back + left/right)
+
+id: tr-1302
+style: minimal
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-1310
+style: plain
+kind: compass
+locate: compass direction of "bookcase" from "bench"
+compass fact: "floor lamp" lies SOUTHWEST of "bench"
+state the fact as: any
+also mention (irrelevant): "dog bed"
+
+id: tr-1318
+style: formal
+kind: compass
+locate: compass direction of "window" from "hall tree"
+compass fact: "bunk bed" lies NORTH of "hall tree"
+state the fact as: treat-as
+
+id: tr-1326
+style: formal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-1334
+style: formal
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-1342
+style: minimal
+kind: camera viewpoint
+locate: "aquarium" relative to "easel"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1350
+style: wordy
+kind: compass
+locate: compass direction of "potted plant" from "dog bed"
+compass fact: "speaker" lies WEST of "dog bed"
+state the fact as: as-is
+also mention (irrelevant): "coat rack"
+
+id: tr-1358
+style: wordy
+kind: person in the room
+person stands at: "trash can"
+orientation fact: "window" is at the person's BACK
+state the fact as: back-to
+locate: "crib" relative to the person (front/back + left/right)
+also mention (irrelevant): "curtain"
+
+id: tr-1366
+style: chatty
+kind: camera viewpoint
+locate: "heater" relative to "storage bin"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "console table"
+
+id: tr-1374
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-1382
+style: minimal
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-1390
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "office chair" from "television"
+compass fact: "fridge" lies NORTH of "television"
+state the fact as: inverted
+
+id: tr-1398
+style: question-first
+kind: camera viewpoint
+locate: "drum kit" relative to "speaker"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1406
+style: minimal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-1414
+style: lowercase-with-small-typos
+kind: camera viewpoint
+locate: "nightstand" relative to "water heater"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1422
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-1430
+style: mini-scenario
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-1438
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-1446
+style: plain
+kind: person in the room
+person stands at: "curtain"
+orientation fact: "floor lamp" is at the person's BACK
+state the fact as: behind-you
+locate: "lamp" relative to the person (front/back + left/right)
+
+id: tr-1454
+style: wordy
+kind: person in the room
+person stands at: "refrigerator"
+orientation fact: "sculpture" is at the person's FRONT
+state the fact as: any
+locate: "end table" relative to the person (front/back + left/right)
+also mention (irrelevant): "bean bag"
+
+id: tr-1462
+style: formal
+kind: person in the room
+person stands at: "chest of drawers"
+orientation fact: "whiteboard" is at the person's FRONT
+state the fact as: looking toward
+locate: "painting" relative to the person (front/back + left/right)
+
+id: tr-1470
+style: minimal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-1478
+style: mini-scenario
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-1486
+style: minimal
+kind: person in the room
+person stands at: "sculpture"
+orientation fact: "bunk bed" is at the person's FRONT
+state the fact as: looking toward
+locate: "fish tank" relative to the person (front/back + left/right)
+also mention (irrelevant): "TV"
+
+id: tr-1494
+style: mini-scenario
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-1502
+style: mini-scenario
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-1510
+style: chatty
+kind: compass
+locate: compass direction of "dining table" from "bookshelf"
+compass fact: "lamp" lies NORTH of "bookshelf"
+state the fact as: any
+also mention (irrelevant): "ceiling fan"
+
+id: tr-1518
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-1526
+style: coreference
+kind: compass
+locate: compass direction of "sofa table" from "changing table"
+compass fact: "cupboard" lies NORTHWEST of "sofa table"
+state the fact as: as-is
+
+id: tr-1534
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "laundry basket" from "heater"
+compass fact: "toilet" lies NORTH of "heater"
+state the fact as: as-is
+also mention (irrelevant): "speaker"
+
+id: tr-1542
+style: formal
+kind: camera viewpoint
+locate: "shelf" relative to "stove"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1550
+style: chatty
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-1558
+style: formal
+kind: compass
+locate: compass direction of "side table" from "shoe rack"
+compass fact: "buffet" lies NORTH of "shoe rack"
+state the fact as: inverted
+
+id: tr-1566
+style: wordy
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks how the camera moved (turned left/right, moved forward) between photo 1 and photo 2
+
+id: tr-1574
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: two photos exist but the question uses the viewpoint of photo 3, 4 or 'the last-but-two' photo (non-existent)
+
+id: tr-1582
+style: chatty
+kind: camera viewpoint
+locate: "armchair" relative to "crib"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1590
+style: chatty
+kind: camera viewpoint
+locate: "desk lamp" relative to "loveseat"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1598
+style: plain
+kind: person in the room
+person stands at: "treadmill"
+orientation fact: "shoe rack" is at the person's FRONT
+state the fact as: facing
+locate: "bookshelf" relative to the person (front/back + left/right)

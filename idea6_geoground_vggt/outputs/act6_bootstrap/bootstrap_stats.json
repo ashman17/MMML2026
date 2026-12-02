@@ -1,0 +1,211 @@
+{
+  "n_scenes": 2500,
+  "n_images_queried": 3700,
+  "n_images_parsed": 3503,
+  "n_cam_obj": 5990,
+  "cam_obj_quad_counts": {
+    "front right": 3035,
+    "front left": 2955
+  },
+  "n_obj_obj": 4532,
+  "obj_obj_quad_counts": {
+    "southwest": 1460,
+    "northeast": 828,
+    "southeast": 1126,
+    "northwest": 1118
+  },
+  "sample_cam_obj": [
+    {
+      "cache_pos": 1,
+      "gidx": 127406,
+      "source_view": 1,
+      "query_cam": 2,
+      "label": "plant",
+      "center_rc": [
+        3,
+        4
+      ],
+      "X_in_query_cam": [
+        0.6586,
+        0.0085,
+        1.5971
+      ],
+      "quadrant": "front right",
+      "conf": 1.041
+    },
+    {
+      "cache_pos": 1,
+      "gidx": 127406,
+      "source_view": 1,
+      "query_cam": 2,
+      "label": "cabinet",
+      "center_rc": [
+        3,
+        7
+      ],
+      "X_in_query_cam": [
+        1.1295,
+        -0.0412,
+        1.7346
+      ],
+      "quadrant": "front right",
+      "conf": 1.004
+    },
+    {
+      "cache_pos": 2,
+      "gidx": 127411,
+      "source_view": 1,
+      "query_cam": 2,
+      "label": "door",
+      "center_rc": [
+        2,
+        1
+      ],
+      "X_in_query_cam": [
+        -1.0181,
+        0.0443,
+        0.4873
+      ],
+      "quadrant": "front left",
+      "conf": 1.164
+    },
+    {
+      "cache_pos": 5,
+      "gidx": 127462,
+      "source_view": 1,
+      "query_cam": 2,
+      "label": "tv stand",
+      "center_rc": [
+        4,
+        4
+      ],
+      "X_in_query_cam": [
+        -0.1816,
+        0.0124,
+        0.9832
+      ],
+      "quadrant": "front left",
+      "conf": 1.516
+    },
+    {
+      "cache_pos": 5,
+      "gidx": 127462,
+      "source_view": 1,
+      "query_cam": 2,
+      "label": "box",
+      "center_rc": [
+        4,
+        2
+      ],
+      "X_in_query_cam": [
+        -0.6084,
+        0.2031,
+        0.8433
+      ],
+      "quadrant": "front left",
+      "conf": 1.938
+    }
+  ],
+  "sample_obj_obj": [
+    {
+      "cache_pos": 1,
+      "gidx": 127406,
+      "source_view": 1,
+      "target_label": "plant",
+      "anchor_label": "cabinet",
+      "target_rc": [
+        3,
+        4
+      ],
+      "anchor_rc": [
+        3,
+        7
+      ],
+      "delta_xz": [
+        -0.3522,
+        -0.3078
+      ],
+      "cardinal": "southwest"
+    },
+    {
+      "cache_pos": 1,
+      "gidx": 127406,
+      "source_view": 1,
+      "target_label": "plant",
+      "anchor_label": "picture",
+      "target_rc": [
+        3,
+        4
+      ],
+      "anchor_rc": [
+        2,
+        1
+      ],
+      "delta_xz": [
+        0.2426,
+        1.1722
+      ],
+      "cardinal": "northeast"
+    },
+    {
+      "cache_pos": 1,
+      "gidx": 127406,
+      "source_view": 1,
+      "target_label": "cabinet",
+      "anchor_label": "picture",
+      "target_rc": [
+        3,
+        7
+      ],
+      "anchor_rc": [
+        2,
+        1
+      ],
+      "delta_xz": [
+        0.5948,
+        1.4799
+      ],
+      "cardinal": "northeast"
+    },
+    {
+      "cache_pos": 5,
+      "gidx": 127462,
+      "source_view": 1,
+      "target_label": "tv",
+      "anchor_label": "tv stand",
+      "target_rc": [
+        2,
+        4
+      ],
+      "anchor_rc": [
+        4,
+        4
+      ],
+      "delta_xz": [
+        0.0961,
+        -0.1677
+      ],
+      "cardinal": "southeast"
+    },
+    {
+      "cache_pos": 5,
+      "gidx": 127462,
+      "source_view": 1,
+      "target_label": "tv",
+      "anchor_label": "box",
+      "target_rc": [
+        2,
+        4
+      ],
+      "anchor_rc": [
+        4,
+        2
+      ],
+      "delta_xz": [
+        0.5709,
+        -0.1649
+      ],
+      "cardinal": "southeast"
+    }
+  ]
+}

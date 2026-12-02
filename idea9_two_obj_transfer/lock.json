@@ -1,0 +1,57 @@
+{
+ "note": "idea9 Stage A lock; written before any cohort_v3 inference",
+ "modal_pilot_py_sha256": "1c486672207381e30180bde06e060434880067757a117324e99ada69a4797acd",
+ "margin_signal": {
+  "name": "identity margin (min over roles; competitor lifted > 0.15*|X| from selected point and mate)",
+  "rule": "locked stability gate AND margin >= t",
+  "t": 1.0,
+  "dev": {
+   "signal": "margin",
+   "t": 1.0,
+   "coverage": 38,
+   "n": 79,
+   "accepted_correct": 35,
+   "acc": 0.9211,
+   "hybrid_f2": 57,
+   "pure_grounded": 68,
+   "random_p95": 0.9211
+  },
+  "dev_auroc": {
+   "s1": 0.5754560530679934,
+   "margin": 0.5804311774461028
+  },
+  "margin_dev_py_sha256": "621262121b40eeba747f1df92fb1cca66f01c59f47b2053d3f8259677c0f60bb"
+ },
+ "plan_md_sha256": "d44253dcdfb94cc4b8c2f49a165abf256324dbe87d9a3306d9ba9ed0ecea92a5",
+ "questions": {
+  "questions_v3": "32974dc6b0431d1b493e7c1414e960fc49a0b4fb84fb0aa3b59ca980a3941a9b",
+  "questions_b": "a07e6ad228b94b48ecbe7d2c7b6e7946de7cbada53ab522deba18fb5f79588c0"
+ },
+ "locked_at": "2026-11-30T06:14:07",
+ "questions_locked_at": "2026-11-30T06:21:26",
+ "plan_md_sha256_addendum_B1": "eb592eb48dedfd04e28a22c0313bcecf51d2b5623a4e1ab7e7aa5b4339752b07",
+ "stageB_build_b_py_sha256_at_B1": "bac404ea24b2f79bd12b9f3821a7ad5eae1ddd3f86314b860079ba91c7a773ea",
+ "cohort_b_items_sha256": "d28a507eb0092fa939ea4d53af22595b55a828b25b41d72ea27532feeb526fa6",
+ "plan_md_sha256_addendum_B4": "752e83f5a0546d34ecb0f2e741d3fce393ce3f0679eaacf70c23d0a78bf598f9",
+ "stageC": {
+  "frozen_at": "2026-11-30T12:25:38",
+  "files": {
+   "stageC/adapter.py": "137cad5c489ca6250c0c4657a4c0547eb4f3790467aa98c16595501f28b7ce73",
+   "stageC/test_adapter.py": "7e7732a889a772b4b614f8b9bb452a4a15df02c9fb04bbaf0c2e785745230781",
+   "run_stageC.py": "6695e997f6b28bac86d1cb7fa0d5886fb7e2a2c20058bb771b0d9e9f94f22f9a",
+   "score_stageC.py": "91c2fd52526eb21451700c3e541d40eb995c20d061b9aab667472006cece0017",
+   "stageC/blind_options/dev.jsonl": "dce127bdc54d37eb1124dbd41049e7f8a10a6528a100129f4ca9fd99b8896786",
+   "stageC/blind_options/test.jsonl": "b8f48898d682a835ae511ed252a6afb275167eeed2085acbac11d7977d8634a0",
+   "STAGE_C_PROPOSAL.md": "fdf03de22cb702023cd668b7e426ff3653bb0c62f8b8e4e9d79093fe9943e952",
+   "PLAN.md": "42d431ab1e3a8342fbec04ced924582f899cec31f97eb38eb2a58118fee6ca62"
+  },
+  "adapter_v1_preblind_sha256": "f89e82fe103adb1fa8d622ee7f41c002b954ed972f12b34074accb7be027cde2",
+  "blind_test": "159/161 (ego 46/48, observer 48/48, cardinal 40/40, none 25/25)",
+  "replay": "41/41 identical (canonical, blind-dev, blind-test wordings)",
+  "success_criterion": "hybrid_f1 - f1 >= 0.10 and exact McNemar p < 0.05 (n=94)",
+  "fallback": "F1 raw Qwen3-VL-8B (best published arm on this category; disclosed)",
+  "bundle_sha256": "64690a6aad10d515e49b8d7cfc889cb2e1fa6f22864335ce7e2e4f43006f1a50",
+  "bundle_created": "2026-11-30T12:26:35",
+  "predictions_sha256": "b10aaa787eba66ddf7edf0c7fcb992dbd128ccfcee0cbfce46f56a4d0c49cdae"
+ }
+}

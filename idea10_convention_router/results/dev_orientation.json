@@ -1,0 +1,444 @@
+[
+ {
+  "key": "i8c:h8-calib-000",
+  "obj": "chair",
+  "letter": "C",
+  "p": 0.556,
+  "vlm_err": 99.6,
+  "vlm_snap_err": 118.1,
+  "snapped": true,
+  "flat": false,
+  "flat_err": null,
+  "combined_err": 118.1,
+  "facing_vec": [
+   0.9460631693397284,
+   0.06078871621548522,
+   0.31822823821864327
+  ]
+ },
+ {
+  "key": "i8c:h8-calib-005",
+  "obj": "cabinet",
+  "letter": "A",
+  "p": 0.948,
+  "vlm_err": 79.2,
+  "vlm_snap_err": 62.2,
+  "snapped": true,
+  "flat": false,
+  "flat_err": null,
+  "combined_err": 62.2,
+  "facing_vec": [
+   0.7271987748137843,
+   -0.07135920664452625,
+   -0.6827077013893978
+  ]
+ },
+ {
+  "key": "i8c:h8-calib-006",
+  "obj": "shelves",
+  "letter": "E",
+  "p": 0.708,
+  "vlm_err": 111.1,
+  "vlm_snap_err": 90.1,
+  "snapped": true,
+  "flat": true,
+  "flat_err": 89.9,
+  "combined_err": 89.9,
+  "facing_vec": [
+   -0.35819978114633294,
+   0.10726864499275252,
+   -0.9274623197672982
+  ]
+ },
+ {
+  "key": "i8c:h8-calib-007",
+  "obj": "sofa",
+  "letter": "A",
+  "p": 0.976,
+  "vlm_err": 9.7,
+  "vlm_snap_err": 7.1,
+  "snapped": true,
+  "flat": false,
+  "flat_err": null,
+  "combined_err": 7.1,
+  "facing_vec": [
+   -0.05724513491201587,
+   0.1361271040990342,
+   -0.9890360994718624
+  ]
+ },
+ {
+  "key": "i8c:h8-calib-018",
+  "obj": "bookshelf",
+  "letter": "A",
+  "p": 0.997,
+  "vlm_err": 10.4,
+  "vlm_snap_err": 14.9,
+  "snapped": true,
+  "flat": false,
+  "flat_err": null,
+  "combined_err": 14.9,
+  "facing_vec": [
+   -0.07574283253425752,
+   -0.02783038617456078,
+   -0.9967389291710557
+  ]
+ },
+ {
+  "key": "i8c:h8-test-028",
+  "obj": "television",
+  "letter": "A",
+  "p": 0.48,
+  "vlm_err": 70.1,
+  "vlm_snap_err": 90.5,
+  "snapped": true,
+  "flat": true,
+  "flat_err": 0.5,
+  "combined_err": 0.5,
+  "facing_vec": [
+   -0.9984418492754472,
+   0.04633889710929242,
+   0.031089873433638598
+  ]
+ },
+ {
+  "key": "i8c:h8-test-033",
+  "obj": "chair",
+  "letter": "A",
+  "p": 0.988,
+  "vlm_err": 2.9,
+  "vlm_snap_err": 3.7,
+  "snapped": true,
+  "flat": true,
+  "flat_err": 3.7,
+  "combined_err": 3.7,
+  "facing_vec": [
+   -0.11395689308312477,
+   -0.012131379661603776,
+   -0.9934116247288167
+  ]
+ },
+ {
+  "key": "i8c:h8-test-042",
+  "obj": "sofa",
+  "letter": "E",
+  "p": 0.641,
+  "vlm_err": 108.1,
+  "vlm_snap_err": 108.1,
+  "snapped": false,
+  "flat": false,
+  "flat_err": null,
+  "combined_err": 108.1,
+  "facing_vec": [
+   0.7930875659792309,
+   -0.007347413233269181,
+   0.609063320359976
+  ]
+ },
+ {
+  "key": "i8c:h8-test-043",
+  "obj": "sofa",
+  "letter": "B",
+  "p": 0.543,
+  "vlm_err": 12.7,
+  "vlm_snap_err": 8.9,
+  "snapped": true,
+  "flat": false,
+  "flat_err": null,
+  "combined_err": 8.9,
+  "facing_vec": [
+   -0.16530714480626224,
+   0.06066387852543136,
+   -0.9843746449996837
+  ]
+ },
+ {
+  "key": "i8c:h8-test-046",
+  "obj": "picture",
+  "letter": "A",
+  "p": 0.84,
+  "vlm_err": 18.7,
+  "vlm_snap_err": 5.2,
+  "snapped": true,
+  "flat": true,
+  "flat_err": 5.2,
+  "combined_err": 5.2,
+  "facing_vec": [
+   -0.14613149017403776,
+   0.29648959819101645,
+   -0.9437899690842475
+  ]
+ },
+ {
+  "key": "i8v2:h8r-test-001",
+  "obj": "dresser",
+  "letter": "A",
+  "p": 0.959,
+  "vlm_err": 46.8,
+  "vlm_snap_err": 46.8,
+  "snapped": false,
+  "flat": true,
+  "flat_err": 2.1,
+  "combined_err": 2.1,
+  "facing_vec": [
+   -0.4642654166596863,
+   0.17243495902883868,
+   -0.8687484145588589
+  ]
+ },
+ {
+  "key": "i8v2:h8r-test-006",
+  "obj": "refrigerator",
+  "letter": "E",
+  "p": 0.829,
+  "vlm_err": 166.3,
+  "vlm_snap_err": 176.0,
+  "snapped": true,
+  "flat": true,
+  "flat_err": 4.0,
+  "combined_err": 4.0,
+  "facing_vec": [
+   0.14731307865219634,
+   0.3311349846858336,
+   -0.9320131322975682
+  ]
+ },
+ {
+  "key": "i8v2:h8r-test-007",
+  "obj": "picture",
+  "letter": "E",
+  "p": 0.892,
+  "vlm_err": 146.9,
+  "vlm_snap_err": 146.9,
+  "snapped": false,
+  "flat": true,
+  "flat_err": 1.8,
+  "combined_err": 1.8,
+  "facing_vec": [
+   -0.8368311860586266,
+   0.03580795507565958,
+   -0.5462887115738455
+  ]
+ },
+ {
+  "key": "i8v2:h8r-test-011",
+  "obj": "picture",
+  "letter": "A",
+  "p": 0.595,
+  "vlm_err": 3.0,
+  "vlm_snap_err": 0.4,
+  "snapped": true,
+  "flat": true,
+  "flat_err": 0.4,
+  "combined_err": 0.4,
+  "facing_vec": [
+   -0.028084239854647024,
+   0.17428668752693183,
+   -0.984294379757741
+  ]
+ },
+ {
+  "key": "i8v2:h8r-test-012",
+  "obj": "sofa",
+  "letter": "A",
+  "p": 0.86,
+  "vlm_err": 16.0,
+  "vlm_snap_err": 9.8,
+  "snapped": true,
+  "flat": false,
+  "flat_err": null,
+  "combined_err": 9.8,
+  "facing_vec": [
+   -0.25002387476648724,
+   -0.0008015630941430685,
+   0.9682393400101847
+  ]
+ },
+ {
+  "key": "i8v2:h8r-test-023",
+  "obj": "shelves",
+  "letter": "A",
+  "p": 0.987,
+  "vlm_err": 65.1,
+  "vlm_snap_err": 77.5,
+  "snapped": true,
+  "flat": true,
+  "flat_err": 77.5,
+  "combined_err": 77.5,
+  "facing_vec": [
+   0.21550313376434543,
+   -0.039570080840552795,
+   -0.975701085394507
+  ]
+ },
+ {
+  "key": "i8v2:h8r-test-025",
+  "obj": "shelves",
+  "letter": "E",
+  "p": 0.891,
+  "vlm_err": 93.3,
+  "vlm_snap_err": 78.9,
+  "snapped": true,
+  "flat": false,
+  "flat_err": null,
+  "combined_err": 78.9,
+  "facing_vec": [
+   0.25873482087679234,
+   -0.11324553775641512,
+   0.9592871002177162
+  ]
+ },
+ {
+  "key": "i8v2:h8r-test-030",
+  "obj": "television",
+  "letter": "E",
+  "p": 0.886,
+  "vlm_err": 155.8,
+  "vlm_snap_err": 179.3,
+  "snapped": true,
+  "flat": true,
+  "flat_err": 0.7,
+  "combined_err": 0.7,
+  "facing_vec": [
+   0.9664587028102666,
+   -0.17121130316006603,
+   -0.19142691929958297
+  ]
+ },
+ {
+  "key": "i9b:h9b-test-000",
+  "obj": "sink",
+  "letter": "A",
+  "p": 0.535,
+  "vlm_err": 55.9,
+  "vlm_snap_err": 45.2,
+  "snapped": true,
+  "flat": false,
+  "flat_err": null,
+  "combined_err": 45.2,
+  "facing_vec": [
+   -0.5603748575281637,
+   0.3456267942129273,
+   -0.7526766491478164
+  ]
+ },
+ {
+  "key": "i9b:h9b-test-004",
+  "obj": "cabinet",
+  "letter": "A",
+  "p": 0.898,
+  "vlm_err": 14.4,
+  "vlm_snap_err": 0.6,
+  "snapped": true,
+  "flat": true,
+  "flat_err": 0.6,
+  "combined_err": 0.6,
+  "facing_vec": [
+   -0.7532924632119369,
+   0.2829422658223158,
+   -0.5937121685458591
+  ]
+ },
+ {
+  "key": "i9b:h9b-test-005",
+  "obj": "cabinet",
+  "letter": "A",
+  "p": 0.988,
+  "vlm_err": 11.9,
+  "vlm_snap_err": 2.5,
+  "snapped": true,
+  "flat": true,
+  "flat_err": 2.5,
+  "combined_err": 2.5,
+  "facing_vec": [
+   -0.7836577755475005,
+   0.25352761316622374,
+   -0.5671016136339071
+  ]
+ },
+ {
+  "key": "i9b:h9b-test-014",
+  "obj": "fireplace",
+  "letter": "A",
+  "p": 0.984,
+  "vlm_err": 14.8,
+  "vlm_snap_err": 1.5,
+  "snapped": true,
+  "flat": true,
+  "flat_err": 1.5,
+  "combined_err": 1.5,
+  "facing_vec": [
+   0.22869876738827077,
+   0.3429467085637258,
+   -0.9110896931040284
+  ]
+ },
+ {
+  "key": "i9b:h9b-test-015",
+  "obj": "chair",
+  "letter": "C",
+  "p": 0.449,
+  "vlm_err": 38.6,
+  "vlm_snap_err": 22.3,
+  "snapped": true,
+  "flat": false,
+  "flat_err": null,
+  "combined_err": 22.3,
+  "facing_vec": [
+   0.9603865699073271,
+   0.040888553719633305,
+   -0.2756551514417167
+  ]
+ },
+ {
+  "key": "i9v3:h9-test-002",
+  "obj": "television",
+  "letter": "E",
+  "p": 0.646,
+  "vlm_err": 104.5,
+  "vlm_snap_err": 92.2,
+  "snapped": true,
+  "flat": true,
+  "flat_err": 2.2,
+  "combined_err": 2.2,
+  "facing_vec": [
+   -0.86219946349654,
+   -0.4603348227128786,
+   -0.21143305357531253
+  ]
+ },
+ {
+  "key": "i9v3:h9-test-023",
+  "obj": "toilet",
+  "letter": "C",
+  "p": 0.741,
+  "vlm_err": 86.2,
+  "vlm_snap_err": 71.1,
+  "snapped": true,
+  "flat": false,
+  "flat_err": null,
+  "combined_err": 71.1,
+  "facing_vec": [
+   0.7598571157091176,
+   -0.055737743813134566,
+   -0.6476962772942594
+  ]
+ },
+ {
+  "key": "i9v3:h9-test-024",
+  "obj": "cabinet",
+  "letter": "A",
+  "p": 0.88,
+  "vlm_err": 175.8,
+  "vlm_snap_err": 171.2,
+  "snapped": true,
+  "flat": true,
+  "flat_err": 171.2,
+  "combined_err": 171.2,
+  "facing_vec": [
+   0.33369076128927466,
+   -0.2151971928586584,
+   -0.917791176693227
+  ]
+ }
+]

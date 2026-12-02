@@ -1,0 +1,1118 @@
+{
+  "SAT_test.parquet": {
+    "total_rows": 150,
+    "scanned_rows": 150,
+    "columns": [
+      "image_bytes",
+      "question",
+      "answers",
+      "question_type",
+      "correct_answer"
+    ],
+    "question_types": {
+      "action_conseq": 37,
+      "goal_aim": 34,
+      "perspective": 33,
+      "obj_movement": 23,
+      "ego_movement": 23
+    },
+    "n_images": {
+      "1": 104,
+      "2": 46
+    },
+    "qtype_by_nimgs": {
+      "action_conseq|n=1": 37,
+      "goal_aim|n=1": 34,
+      "perspective|n=1": 33,
+      "obj_movement|n=2": 23,
+      "ego_movement|n=2": 23
+    },
+    "top_answers_by_qtype": {
+      "obj_movement|n=2": {
+        "chair was moved left and away from the camera": 2,
+        "chair was moved right and away from the camera": 2,
+        "silver mug was moved left and away from the camera": 1,
+        "chair was moved right and towards the camera": 1,
+        "bottle was moved left and towards the camera": 1,
+        "paper bag was moved left and towards the camera": 1,
+        "coffee mug was moved right and towards the camera": 1,
+        "houseplant was moved right and towards the camera": 1,
+        "remote was moved left and towards the camera": 1,
+        "side table was moved right and towards the camera": 1,
+        "cardboard box was moved left and away from the camera": 1,
+        "bowl was moved right": 1,
+        "soap bottle was moved left and towards the camera": 1,
+        "bowl was moved right and towards the camera": 1,
+        "kettle was moved left and towards the camera": 1
+      },
+      "ego_movement|n=2": {
+        "rotated right": 12,
+        "rotated left": 11
+      },
+      "action_conseq|n=1": {
+        "yes": 23,
+        "no": 9,
+        "left": 3,
+        "smaller": 1,
+        "right": 1
+      },
+      "perspective|n=1": {
+        "right": 14,
+        "left": 9,
+        "no": 4,
+        "yes": 3,
+        "top left": 1,
+        "behind": 1,
+        "parking sign": 1
+      },
+      "goal_aim|n=1": {
+        "right": 14,
+        "left": 9,
+        "yes": 4,
+        "rotate left": 2,
+        "rotate right": 2,
+        "rotate left by 90 degrees": 1,
+        "rotate right by 20 degrees": 1,
+        "look straight": 1
+      }
+    },
+    "top_option_sets_by_qtype": {
+      "obj_movement|n=2": {
+        "chair was moved left and away from the camera | chair was moved right and away from the camera": 4,
+        "silver mug was moved left and away from the camera | silver mug was moved right and away from the camera": 1,
+        "chair was moved left and away from the camera | chair was moved right and towards the camera": 1,
+        "bottle was moved left and towards the camera | bottle was moved right and towards the camera": 1,
+        "paper bag was moved left and towards the camera | paper bag was moved right and towards the camera": 1,
+        "coffee mug was moved left and away from the camera | coffee mug was moved right and towards the camera": 1,
+        "houseplant was moved left and towards the camera | houseplant was moved right and towards the camera": 1,
+        "remote was moved left and towards the camera | remote was moved right and towards the camera": 1,
+        "side table was moved left and away from the camera | side table was moved right and towards the camera": 1,
+        "cardboard box was moved left and away from the camera | no object moved": 1
+      },
+      "ego_movement|n=2": {
+        "rotated left | rotated right": 23
+      },
+      "action_conseq|n=1": {
+        "no | yes": 32,
+        "left | right": 4,
+        "bigger | smaller": 1
+      },
+      "perspective|n=1": {
+        "left | right": 23,
+        "no | yes": 7,
+        "top left | top right": 1,
+        "behind | in front": 1,
+        "parking sign | two people walking": 1
+      },
+      "goal_aim|n=1": {
+        "left | right": 23,
+        "no | yes": 4,
+        "rotate left | rotate right": 4,
+        "rotate left by 90 degrees | rotate right by 90 degrees": 1,
+        "rotate left by 45 degrees | rotate right by 20 degrees": 1,
+        "look straight | rotate right": 1
+      }
+    },
+    "examples": {
+      "obj_movement|n=2": [
+        {
+          "question": "were any of the objects in the initial frame that you can still see in the second frame moved from their original positions?",
+          "answers": [
+            "chair was moved left and away from the camera",
+            "chair was moved right and away from the camera"
+          ],
+          "correct_answer": "chair was moved left and away from the camera",
+          "n_images": 2
+        },
+        {
+          "question": "were any of the objects in the initial frame that you can still see in the second frame moved from their original positions?",
+          "answers": [
+            "chair was moved left and away from the camera",
+            "chair was moved right and away from the camera"
+          ],
+          "correct_answer": "chair was moved left and away from the camera",
+          "n_images": 2
+        },
+        {
+          "question": "were any of the objects in the initial frame that you can still see in the second frame moved from their original positions?",
+          "answers": [
+            "silver mug was moved left and away from the camera",
+            "silver mug was moved right and away from the camera"
+          ],
+          "correct_answer": "silver mug was moved left and away from the camera",
+          "n_images": 2
+        },
+        {
+          "question": "were any of the objects in the initial frame that you can still see in the second frame moved from their original positions?",
+          "answers": [
+            "chair was moved right and towards the camera",
+            "chair was moved left and away from the camera"
+          ],
+          "correct_answer": "chair was moved right and towards the camera",
+          "n_images": 2
+        }
+      ],
+      "ego_movement|n=2": [
+        {
+          "question": "how did the camera likely rotate when shooting the video?",
+          "answers": [
+            "rotated left",
+            "rotated right"
+          ],
+          "correct_answer": "rotated left",
+          "n_images": 2
+        },
+        {
+          "question": "how did the camera likely rotate when shooting the video?",
+          "answers": [
+            "rotated right",
+            "rotated left"
+          ],
+          "correct_answer": "rotated right",
+          "n_images": 2
+        },
+        {
+          "question": "how did the camera likely rotate when shooting the video?",
+          "answers": [
+            "rotated left",
+            "rotated right"
+          ],
+          "correct_answer": "rotated left",
+          "n_images": 2
+        },
+        {
+          "question": "how did the camera likely rotate when shooting the video?",
+          "answers": [
+            "rotated right",
+            "rotated left"
+          ],
+          "correct_answer": "rotated right",
+          "n_images": 2
+        }
+      ],
+      "action_conseq|n=1": [
+        {
+          "question": "i need to go to the counter. if i turn left, will i be facing away from it?",
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "correct_answer": "yes",
+          "n_images": 1
+        },
+        {
+          "question": "if i rotate right and move forward, will i get closer to the tv?",
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "correct_answer": "yes",
+          "n_images": 1
+        },
+        {
+          "question": "if i enter the car that has \"b.l.a.s. 0305\", would i be able to see the luggage in the car next to it?",
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "correct_answer": "no",
+          "n_images": 1
+        },
+        {
+          "question": "if i climbed on top of the mountain on the left, would the people in the scene appear bigger or smaller?",
+          "answers": [
+            "smaller",
+            "bigger"
+          ],
+          "correct_answer": "smaller",
+          "n_images": 1
+        }
+      ],
+      "perspective|n=1": [
+        {
+          "question": "for someone at the soft-toy facing right by 90 degrees, will the cellphone be to his left or right?",
+          "answers": [
+            "right",
+            "left"
+          ],
+          "correct_answer": "right",
+          "n_images": 1
+        },
+        {
+          "question": "for the person in the picture, is the baseball bat to his right or left?",
+          "answers": [
+            "left",
+            "right"
+          ],
+          "correct_answer": "left",
+          "n_images": 1
+        },
+        {
+          "question": "from the perspective of the person, are the kitchen mitten and the guitar on the same side?",
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "correct_answer": "no",
+          "n_images": 1
+        },
+        {
+          "question": "if i stand where the woman is and face the same way as her, is the truck to her left or right?",
+          "answers": [
+            "right",
+            "left"
+          ],
+          "correct_answer": "right",
+          "n_images": 1
+        }
+      ],
+      "goal_aim|n=1": [
+        {
+          "question": "i need to go to the houseplant. which direction should i rotate to face it?",
+          "answers": [
+            "left",
+            "right"
+          ],
+          "correct_answer": "left",
+          "n_images": 1
+        },
+        {
+          "question": "i need to go to the houseplant. if i turn right by 100 degrees, will i facing away from it?",
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "correct_answer": "yes",
+          "n_images": 1
+        },
+        {
+          "question": "which direction does the elephant need to turn to face the zebra?",
+          "answers": [
+            "left",
+            "right"
+          ],
+          "correct_answer": "left",
+          "n_images": 1
+        },
+        {
+          "question": "how should i orient the camera to see the entire street?",
+          "answers": [
+            "rotate left",
+            "rotate right"
+          ],
+          "correct_answer": "rotate left",
+          "n_images": 1
+        }
+      ]
+    }
+  },
+  "SAT_val.parquet": {
+    "total_rows": 4001,
+    "scanned_rows": 4001,
+    "columns": [
+      "image_bytes",
+      "question",
+      "answers",
+      "question_type",
+      "correct_answer"
+    ],
+    "question_types": {
+      "action_consequence": 1336,
+      "perspective": 779,
+      "obj_movement": 647,
+      "action_sequence": 647,
+      "goal_aim": 592
+    },
+    "n_images": {
+      "1": 2707,
+      "2": 1294
+    },
+    "qtype_by_nimgs": {
+      "action_consequence|n=1": 1336,
+      "perspective|n=1": 779,
+      "obj_movement|n=2": 647,
+      "action_sequence|n=2": 647,
+      "goal_aim|n=1": 592
+    },
+    "top_answers_by_qtype": {
+      "obj_movement|n=2": {
+        "no objects moved": 416,
+        "chair was moved left and towards the camera in the first frame": 18,
+        "chair was moved right and towards the camera in the first frame": 17,
+        "chair was moved left and away from the camera in the first frame": 15,
+        "dresser was moved left and towards the camera in the first frame": 11,
+        "houseplant was moved left and towards the camera in the first frame": 10,
+        "garbagecan was moved left and towards the camera in the first frame": 9,
+        "houseplant was moved right and towards the camera in the first frame": 8,
+        "chair was moved right and away from the camera in the first frame": 8,
+        "garbagecan was moved right and towards the camera in the first frame": 6,
+        "houseplant was moved left and away from the camera in the first frame": 6,
+        "tied black garbage bag was moved right and towards the camera in the first frame": 5,
+        "dresser was moved left and away from the camera in the first frame": 5,
+        "armchair was moved right and towards the camera in the first frame": 4,
+        "shelvingunit was moved right and towards the camera in the first frame": 4
+      },
+      "action_sequence|n=2": {
+        "rotated left": 169,
+        "rotated right": 154,
+        "rotated left and moved forward": 129,
+        "rotated right and moved forward": 106,
+        "did not move": 89
+      },
+      "goal_aim|n=1": {
+        "look straight": 111,
+        "left by 16 degrees": 14,
+        "left by 18 degrees": 10,
+        "right by 33 degrees": 10,
+        "left by 41 degrees": 9,
+        "right by 17 degrees": 9,
+        "left by 34 degrees": 9,
+        "right by 13 degrees": 9,
+        "right by 16 degrees": 8,
+        "left by 22 degrees": 8,
+        "left by 30 degrees": 8,
+        "right by 11 degrees": 8,
+        "left by 46 degrees": 8,
+        "left by 26 degrees": 8,
+        "right by 22 degrees": 7
+      },
+      "action_consequence|n=1": {
+        "yes": 665,
+        "no": 653,
+        "dresser(marked 19 in the image)": 1,
+        "houseplant(near the mark 3 in the image)": 1,
+        "houseplant(marked 0 in the image)": 1,
+        "blue and silver cone-shaped bat(marked 7 in the image)": 1,
+        "sofa(marked 0 in the image)": 1,
+        "oval dog bed in gray fabric(near the mark 5 in the image)": 1,
+        "dresser(marked 10 in the image)": 1,
+        "countertop(marked 5 in the image)": 1,
+        "stool(near the mark 11 in the image)": 1,
+        "houseplant(marked 9 in the image)": 1,
+        "chair(marked 9 in the image)": 1,
+        "countertop(near the mark 5 in the image)": 1,
+        "doorway(marked 1 in the image)": 1
+      },
+      "perspective|n=1": {
+        "right": 296,
+        "closer": 207,
+        "left": 178,
+        "roughly straight ahead": 98
+      }
+    },
+    "top_option_sets_by_qtype": {
+      "obj_movement|n=2": {
+        "chair was moved left and away from the camera in the first frame | chair was moved right and towards the camera in the first frame": 32,
+        "chair was moved left and towards the camera in the first frame | chair was moved right and away from the camera in the first frame": 26,
+        "diningtable was moved left and towards the camera in the first frame | no objects moved": 18,
+        "chair was moved left and away from the camera in the first frame | no objects moved": 17,
+        "chair was moved right and towards the camera in the first frame | no objects moved": 15,
+        "chair was moved right and away from the camera in the first frame | no objects moved": 14,
+        "houseplant was moved left and away from the camera in the first frame | houseplant was moved right and towards the camera in the first frame": 14,
+        "houseplant was moved left and towards the camera in the first frame | houseplant was moved right and away from the camera in the first frame": 14,
+        "bed was moved left and away from the camera in the first frame | no objects moved": 12,
+        "no objects moved | sofa was moved right and towards the camera in the first frame": 12
+      },
+      "action_sequence|n=2": {
+        "rotated left | rotated right": 216,
+        "did not move | rotated right": 84,
+        "did not move | rotated left": 78,
+        "rotated left and moved forward | rotated right and moved forward": 75,
+        "did not move | rotated left and moved forward": 52,
+        "did not move | rotated right and moved forward": 52,
+        "rotated left and moved forward | rotated right and rotated right": 50,
+        "rotated left and rotated left | rotated right and moved forward": 40
+      },
+      "goal_aim|n=1": {
+        "look straight | right by 30 degrees": 27,
+        "left by 50 degrees | look straight": 23,
+        "look straight | right by 40 degrees": 23,
+        "left by 40 degrees | look straight": 20,
+        "left by 30 degrees | look straight": 20,
+        "look straight | right by 50 degrees": 18,
+        "left by 16 degrees | right by 16 degrees": 15,
+        "left by 17 degrees | right by 17 degrees": 12,
+        "left by 41 degrees | right by 41 degrees": 11,
+        "left by 44 degrees | right by 44 degrees": 9
+      },
+      "action_consequence|n=1": {
+        "no | yes": 1318,
+        "chair(near the mark 7 in the image) | dresser(marked 19 in the image)": 1,
+        "dresser(near the mark 19 in the image) | houseplant(near the mark 3 in the image)": 1,
+        "doorframe(near the mark 6 in the image) | houseplant(marked 0 in the image)": 1,
+        "bed(near the mark 3 in the image) | blue and silver cone-shaped bat(marked 7 in the image)": 1,
+        "oval dog bed in gray fabric(near the mark 5 in the image) | sofa(marked 0 in the image)": 1,
+        "oval dog bed in gray fabric(near the mark 5 in the image) | sofa(near the mark 0 in the image)": 1,
+        "dresser(marked 10 in the image) | twotiered metal cart(near the mark 2 in the image)": 1,
+        "countertop(marked 5 in the image) | doorframe(near the mark 14 in the image)": 1,
+        "countertop(near the mark 5 in the image) | stool(near the mark 11 in the image)": 1
+      },
+      "perspective|n=1": {
+        "left | right": 474,
+        "closer | further": 207,
+        "right | roughly straight ahead": 50,
+        "left | roughly straight ahead": 48
+      }
+    },
+    "examples": {
+      "obj_movement|n=2": [
+        {
+          "question": "Were any of the objects in the initial frame that you can still see in the second frame moved from their original positions?",
+          "answers": [
+            "Chair was moved left and towards the camera in the first frame",
+            "Chair was moved right and away from the camera in the first frame"
+          ],
+          "correct_answer": "Chair was moved left and towards the camera in the first frame",
+          "n_images": 2
+        },
+        {
+          "question": "Were any of the objects in the initial frame that you can still see in the second frame moved from their original positions?",
+          "answers": [
+            "no objects moved",
+            "Pot was moved right and towards the camera in the first frame"
+          ],
+          "correct_answer": "no objects moved",
+          "n_images": 2
+        },
+        {
+          "question": "Were any of the objects in the initial frame that you can still see in the second frame moved from their original positions?",
+          "answers": [
+            "no objects moved",
+            "sofa was moved left and away from the camera in the first frame"
+          ],
+          "correct_answer": "no objects moved",
+          "n_images": 2
+        },
+        {
+          "question": "Were any of the objects in the initial frame that you can still see in the second frame moved from their original positions?",
+          "answers": [
+            "no objects moved",
+            "Chair was moved right and away from the camera in the first frame"
+          ],
+          "correct_answer": "no objects moved",
+          "n_images": 2
+        }
+      ],
+      "action_sequence|n=2": [
+        {
+          "question": "The first image is from the beginning of the video and the second image is from the end. How did the camera likely move when shooting the video?",
+          "answers": [
+            "did not move",
+            "rotated left"
+          ],
+          "correct_answer": "did not move",
+          "n_images": 2
+        },
+        {
+          "question": "The first image is from the beginning of the video and the second image is from the end. How did the camera likely move when shooting the video?",
+          "answers": [
+            "rotated left",
+            "did not move"
+          ],
+          "correct_answer": "rotated left",
+          "n_images": 2
+        },
+        {
+          "question": "The first image is from the beginning of the video and the second image is from the end. How did the camera likely move when shooting the video?",
+          "answers": [
+            "rotated left",
+            "did not move"
+          ],
+          "correct_answer": "rotated left",
+          "n_images": 2
+        },
+        {
+          "question": "The first image is from the beginning of the video and the second image is from the end. How did the camera likely move when shooting the video?",
+          "answers": [
+            "rotated right",
+            "rotated left"
+          ],
+          "correct_answer": "rotated right",
+          "n_images": 2
+        }
+      ],
+      "goal_aim|n=1": [
+        {
+          "question": "I need to go to Chair (near the mark 7 in the image). Which direction should I turn to face the object?",
+          "answers": [
+            "look straight",
+            "left by 40 degrees"
+          ],
+          "correct_answer": "look straight",
+          "n_images": 1
+        },
+        {
+          "question": "I need to go to HousePlant (near the mark 2 in the image). Which direction should I turn to face the object?",
+          "answers": [
+            "left by 36 degrees",
+            "look straight"
+          ],
+          "correct_answer": "left by 36 degrees",
+          "n_images": 1
+        },
+        {
+          "question": "I need to go to Bed (near the mark 2 in the image). Which direction should I turn to face the object?",
+          "answers": [
+            "right by 29 degrees",
+            "look straight"
+          ],
+          "correct_answer": "right by 29 degrees",
+          "n_images": 1
+        },
+        {
+          "question": "I need to go to Laptop (near the mark 1 in the image). Which direction should I turn to face the object?",
+          "answers": [
+            "right by 44 degrees",
+            "left by 44 degrees"
+          ],
+          "correct_answer": "right by 44 degrees",
+          "n_images": 1
+        }
+      ],
+      "action_consequence|n=1": [
+        {
+          "question": "If I turn left by 40 degrees, will I be facing away from Chair (near the mark 7 in the image)?",
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "correct_answer": "yes",
+          "n_images": 1
+        },
+        {
+          "question": "If I look straight, will I be facing away from Chair (near the mark 7 in the image)?",
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "correct_answer": "no",
+          "n_images": 1
+        },
+        {
+          "question": "If I look straight, will I be facing away from HousePlant (near the mark 2 in the image)?",
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "correct_answer": "yes",
+          "n_images": 1
+        },
+        {
+          "question": "If I turn left by 36 degrees, will I be facing away from HousePlant (near the mark 2 in the image)?",
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "correct_answer": "no",
+          "n_images": 1
+        }
+      ],
+      "perspective|n=1": [
+        {
+          "question": "If I move to the 'X' marked point in the image and turned left by 90 degrees, will the Newspaper (near marked 0) get closer or further away?",
+          "answers": [
+            "Closer",
+            "Further"
+          ],
+          "correct_answer": "Closer",
+          "n_images": 1
+        },
+        {
+          "question": "If I move to the 'X' marked point in the image and turned left by 90 degrees, will the KeyChain (near marked 5) get closer or further away?",
+          "answers": [
+            "Closer",
+            "Further"
+          ],
+          "correct_answer": "Closer",
+          "n_images": 1
+        },
+        {
+          "question": "If I move to the 'X' marked point in the image and turned left by 90 degrees, will the Newspaper (near marked 0) be to my left or right?",
+          "answers": [
+            "right",
+            "left"
+          ],
+          "correct_answer": "right",
+          "n_images": 1
+        },
+        {
+          "question": "For someone at the 'X' marked point in the image and facing 90 degrees to the left, will the Newspaper (near marked 0) be to their left or right?",
+          "answers": [
+            "right",
+            "left"
+          ],
+          "correct_answer": "right",
+          "n_images": 1
+        }
+      ]
+    }
+  },
+  "SAT_train.parquet": {
+    "total_rows": 172384,
+    "scanned_rows": 172384,
+    "columns": [
+      "image_bytes",
+      "question",
+      "answers",
+      "question_type",
+      "correct_answer"
+    ],
+    "question_types": {
+      "other": 130765,
+      "action_consequence": 15100,
+      "action_sequence": 10370,
+      "obj_movement": 6930,
+      "goal_aim": 6765,
+      "perspective": 2454
+    },
+    "n_images": {
+      "1": 151724,
+      "2": 20660
+    },
+    "qtype_by_nimgs": {
+      "other|n=1": 127405,
+      "action_consequence|n=1": 15100,
+      "action_sequence|n=2": 10370,
+      "obj_movement|n=2": 6930,
+      "goal_aim|n=1": 6765,
+      "other|n=2": 3360,
+      "perspective|n=1": 2454
+    },
+    "top_answers_by_qtype": {
+      "other|n=1": {
+        "1": 18438,
+        "right": 12526,
+        "above": 12436,
+        "below": 12294,
+        "no": 12253,
+        "left": 12204,
+        "yes": 12202,
+        "b": 4182,
+        "2": 3729,
+        "c": 2129,
+        "a": 2125,
+        "in front": 2056,
+        "further away": 1970,
+        "3": 1137,
+        "4": 750
+      },
+      "obj_movement|n=2": {
+        "no objects moved": 4576,
+        "houseplant was moved left and towards the camera in the first frame": 58,
+        "houseplant was moved right and towards the camera in the first frame": 53,
+        "television was moved left and towards the camera in the first frame": 31,
+        "statue was moved right and towards the camera in the first frame": 24,
+        "blue translucent garbage bag was moved left and towards the camera in the first frame": 23,
+        "statue was moved left and towards the camera in the first frame": 18,
+        "houseplant was moved right and away from the camera in the first frame": 17,
+        "television was moved right and towards the camera in the first frame": 17,
+        "laptop was moved left and towards the camera in the first frame": 16,
+        "pillow was moved right and towards the camera in the first frame": 15,
+        "blue translucent garbage bag was moved right and towards the camera in the first frame": 15,
+        "green colour houseplant  shape plant was moved right and towards the camera in the first frame": 14,
+        "espresso shelving unit was moved right and towards the camera in the first frame": 14,
+        "irregular black plastic garbage was moved right and towards the camera in the first frame": 14
+      },
+      "action_sequence|n=2": {
+        "moved left": 1753,
+        "moved right": 1687,
+        "rotated left": 1663,
+        "rotated right": 1645,
+        "rotated right and moved forward": 1439,
+        "rotated left and moved forward": 1319,
+        "did not move": 864
+      },
+      "goal_aim|n=1": {
+        "look straight": 1276,
+        "right by 12 degrees": 84,
+        "left by 31 degrees": 79,
+        "right by 30 degrees": 79,
+        "right by 35 degrees": 78,
+        "left by 12 degrees": 78,
+        "right by 18 degrees": 77,
+        "left by 18 degrees": 77,
+        "right by 19 degrees": 76,
+        "right by 26 degrees": 76,
+        "right by 25 degrees": 76,
+        "right by 36 degrees": 75,
+        "right by 42 degrees": 73,
+        "right by 21 degrees": 72,
+        "right by 31 degrees": 72
+      },
+      "action_consequence|n=1": {
+        "no": 7467,
+        "yes": 7462,
+        "doorway(marked 0 in the image)": 8,
+        "spraybottle(marked 0 in the image)": 3,
+        "window(near the mark 0 in the image)": 2,
+        "vase(marked 0 in the image)": 2,
+        "doorway(near the mark 3 in the image)": 2,
+        "houseplant(marked 2 in the image)": 2,
+        "doorframe(marked 1 in the image)": 2,
+        "television(marked 2 in the image)": 2,
+        "white rectangular dining table(marked 2 in the image)": 2,
+        "soapbottle(marked 0 in the image)": 2,
+        "window(marked 0 in the image)": 2,
+        "modern stainless steel refrigerator(marked 0 in the image)": 1,
+        "twotiered metal cart(near the mark 8 in the image)": 1
+      },
+      "other|n=2": {
+        "moved left": 1684,
+        "moved right": 1676
+      },
+      "perspective|n=1": {
+        "left": 760,
+        "right": 750,
+        "closer": 615,
+        "roughly straight ahead": 329
+      }
+    },
+    "top_option_sets_by_qtype": {
+      "other|n=1": {
+        "left | right": 24730,
+        "above | below": 24730,
+        "no | yes": 24455,
+        "0 | 1 | 2 | 3 | 4": 15891,
+        "a | b": 4218,
+        "b | c": 4218,
+        "further away | in front": 4026,
+        "0 | 2 | 2 | 3 | 4": 1662,
+        "0 | 2 | 3 | 4 | 5": 1074,
+        "1 | 2 | 3 | 4 | 5": 933
+      },
+      "obj_movement|n=2": {
+        "houseplant was moved left and towards the camera in the first frame | houseplant was moved right and away from the camera in the first frame": 75,
+        "cup was moved right and towards the camera in the first frame | no objects moved": 71,
+        "houseplant was moved left and away from the camera in the first frame | houseplant was moved right and towards the camera in the first frame": 64,
+        "no objects moved | sofa was moved left and towards the camera in the first frame": 60,
+        "no objects moved | table was moved left and away from the camera in the first frame": 59,
+        "no objects moved | sofa was moved left and away from the camera in the first frame": 57,
+        "cup was moved left and away from the camera in the first frame | no objects moved": 54,
+        "no objects moved | table was moved right and towards the camera in the first frame": 52,
+        "no objects moved | table was moved right and away from the camera in the first frame": 52,
+        "cup was moved right and away from the camera in the first frame | no objects moved": 51
+      },
+      "action_sequence|n=2": {
+        "moved left | moved right": 3440,
+        "rotated left | rotated right": 2259,
+        "rotated left and moved forward | rotated right and moved forward": 1001,
+        "did not move | rotated left": 774,
+        "did not move | rotated right": 685,
+        "did not move | rotated right and moved forward": 637,
+        "did not move | rotated left and moved forward": 602,
+        "rotated left and rotated left | rotated right and moved forward": 507,
+        "rotated left and moved forward | rotated right and rotated right": 465
+      },
+      "goal_aim|n=1": {
+        "look straight | right by 30 degrees": 280,
+        "look straight | right by 40 degrees": 255,
+        "left by 40 degrees | look straight": 254,
+        "left by 30 degrees | look straight": 236,
+        "look straight | right by 50 degrees": 217,
+        "left by 50 degrees | look straight": 207,
+        "left by 18 degrees | right by 18 degrees": 81,
+        "left by 12 degrees | right by 12 degrees": 81,
+        "left by 16 degrees | right by 16 degrees": 79,
+        "left by 26 degrees | right by 26 degrees": 77
+      },
+      "action_consequence|n=1": {
+        "no | yes": 14929,
+        "blue colour sofa(near the mark 6 in the image) | modern stainless steel refrigerator(marked 0 in the image)": 1,
+        "modern stainless steel refrigerator(near the mark 0 in the image) | twotiered metal cart(near the mark 8 in the image)": 1,
+        "black color shelving unit(near the mark 2 in the image) | doorway(near the mark 4 in the image)": 1,
+        "black color shelving unit(marked 2 in the image) | doorway(near the mark 4 in the image)": 1,
+        "doorway(near the mark 16 in the image) | houseplant(near the mark 11 in the image)": 1,
+        "lshaped dark countertop(near the mark 9 in the image) | potted houseplant with lush green foliage(marked 5 in the image)": 1,
+        "chair(marked 6 in the image) | sixdrawer dresser in gray(near the mark 8 in the image)": 1,
+        "black granite l-shaped countertop(marked 8 in the image) | black square chair(near the mark 6 in the image)": 1,
+        "black square chair(near the mark 6 in the image) | doorframe(marked 0 in the image)": 1
+      },
+      "other|n=2": {
+        "moved left | moved right": 3360
+      },
+      "perspective|n=1": {
+        "left | right": 1510,
+        "closer | further": 615,
+        "right | roughly straight ahead": 172,
+        "left | roughly straight ahead": 157
+      }
+    },
+    "examples": {
+      "other|n=1": [
+        {
+          "question": "How many Chairs are visible in the scene?",
+          "answers": [
+            "3",
+            "0",
+            "6",
+            "4",
+            "5"
+          ],
+          "correct_answer": "3",
+          "n_images": 1
+        },
+        {
+          "question": "How many DiningTables are visible in the scene?",
+          "answers": [
+            "1",
+            "0",
+            "6",
+            "4",
+            "5"
+          ],
+          "correct_answer": "1",
+          "n_images": 1
+        },
+        {
+          "question": "How many Sofas are visible in the scene?",
+          "answers": [
+            "1",
+            "0",
+            "6",
+            "4",
+            "5"
+          ],
+          "correct_answer": "1",
+          "n_images": 1
+        },
+        {
+          "question": "Which point is closer to the camera taking this photo, point A  or point B?",
+          "answers": [
+            "B",
+            "A"
+          ],
+          "correct_answer": "B",
+          "n_images": 1
+        }
+      ],
+      "obj_movement|n=2": [
+        {
+          "question": "Were any of the objects in the initial frame that you can still see in the second frame moved from their original positions?",
+          "answers": [
+            "green tapered square potted houseplant was moved right and towards the camera in the first frame",
+            "green tapered square potted houseplant was moved left and away from the camera in the first frame"
+          ],
+          "correct_answer": "green tapered square potted houseplant was moved right and towards the camera in the first frame",
+          "n_images": 2
+        },
+        {
+          "question": "Were any of the objects in the initial frame that you can still see in the second frame moved from their original positions?",
+          "answers": [
+            "TeddyBear was moved left and towards the camera in the first frame",
+            "TeddyBear was moved right and away from the camera in the first frame"
+          ],
+          "correct_answer": "TeddyBear was moved left and towards the camera in the first frame",
+          "n_images": 2
+        },
+        {
+          "question": "Were any of the objects in the initial frame that you can still see in the second frame moved from their original positions?",
+          "answers": [
+            "no objects moved",
+            "lowprofile bed with blue bedding was moved right and towards the camera in the first frame"
+          ],
+          "correct_answer": "no objects moved",
+          "n_images": 2
+        },
+        {
+          "question": "Were any of the objects in the initial frame that you can still see in the second frame moved from their original positions?",
+          "answers": [
+            "no objects moved",
+            "black wooden oblique shelving unit was moved right and away from the camera in the first frame"
+          ],
+          "correct_answer": "no objects moved",
+          "n_images": 2
+        }
+      ],
+      "action_sequence|n=2": [
+        {
+          "question": "The first image is from the beginning of the video and the second image is from the end. How did the camera rotate from the first image to the second image?",
+          "answers": [
+            "rotated left",
+            "rotated right"
+          ],
+          "correct_answer": "rotated left",
+          "n_images": 2
+        },
+        {
+          "question": "The first image is from the beginning of the video and the second image is from the end. How did the camera rotate from the first image to the second image?",
+          "answers": [
+            "rotated right and moved forward",
+            "rotated left and rotated left"
+          ],
+          "correct_answer": "rotated right and moved forward",
+          "n_images": 2
+        },
+        {
+          "question": "The first image is from the beginning of the video and the second image is from the end. How did the camera rotate from the first image to the second image?",
+          "answers": [
+            "rotated left and moved forward",
+            "rotated right and moved forward"
+          ],
+          "correct_answer": "rotated left and moved forward",
+          "n_images": 2
+        },
+        {
+          "question": "The first image is from the beginning of the video and the second image is from the end. How did the camera rotate from the first image to the second image?",
+          "answers": [
+            "rotated right and moved forward",
+            "rotated left and rotated left"
+          ],
+          "correct_answer": "rotated right and moved forward",
+          "n_images": 2
+        }
+      ],
+      "goal_aim|n=1": [
+        {
+          "question": "I need to go to green tapered square potted houseplant (near the mark 2 in the image). Which direction should I turn to face the object?",
+          "answers": [
+            "right by 18 degrees",
+            "look straight"
+          ],
+          "correct_answer": "right by 18 degrees",
+          "n_images": 1
+        },
+        {
+          "question": "I need to go to TeddyBear (near the mark 2 in the image). Which direction should I turn to face the object?",
+          "answers": [
+            "right by 49 degrees",
+            "left by 49 degrees"
+          ],
+          "correct_answer": "right by 49 degrees",
+          "n_images": 1
+        },
+        {
+          "question": "I need to go to sleek white platform bed (near the mark 1 in the image). Which direction should I turn to face the object?",
+          "answers": [
+            "right by 53 degrees",
+            "left by 53 degrees"
+          ],
+          "correct_answer": "right by 53 degrees",
+          "n_images": 1
+        },
+        {
+          "question": "I need to go to lowprofile bed with blue bedding (near the mark 3 in the image). Which direction should I turn to face the object?",
+          "answers": [
+            "left by 40 degrees",
+            "look straight"
+          ],
+          "correct_answer": "left by 40 degrees",
+          "n_images": 1
+        }
+      ],
+      "action_consequence|n=1": [
+        {
+          "question": "If I look straight, will I be facing away from green tapered square potted houseplant (near the mark 2 in the image)?",
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "correct_answer": "yes",
+          "n_images": 1
+        },
+        {
+          "question": "If I turn right by 18 degrees, will I be facing away from green tapered square potted houseplant (near the mark 2 in the image)?",
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "correct_answer": "no",
+          "n_images": 1
+        },
+        {
+          "question": "If I turn left by 49 degrees, will I be facing away from TeddyBear (near the mark 2 in the image)?",
+          "answers": [
+            "yes",
+            "no"
+          ],
+          "correct_answer": "yes",
+          "n_images": 1
+        },
+        {
+          "question": "If I turn right by 49 degrees, will I be facing away from TeddyBear (near the mark 2 in the image)?",
+          "answers": [
+            "no",
+            "yes"
+          ],
+          "correct_answer": "no",
+          "n_images": 1
+        }
+      ],
+      "other|n=2": [
+        {
+          "question": "The first image is from the beginning of the video and the second image is from the end. Did the camera move left or right when shooting the video?",
+          "answers": [
+            "moved left",
+            "moved right"
+          ],
+          "correct_answer": "moved left",
+          "n_images": 2
+        },
+        {
+          "question": "The first image is from the beginning of the video and the second image is from the end. Did the camera move left or right when shooting the video?",
+          "answers": [
+            "moved right",
+            "moved left"
+          ],
+          "correct_answer": "moved right",
+          "n_images": 2
+        },
+        {
+          "question": "The first image is from the beginning of the video and the second image is from the end. Did the camera move left or right when shooting the video?",
+          "answers": [
+            "moved left",
+            "moved right"
+          ],
+          "correct_answer": "moved left",
+          "n_images": 2
+        },
+        {
+          "question": "The first image is from the beginning of the video and the second image is from the end. Did the camera move left or right when shooting the video?",
+          "answers": [
+            "moved right",
+            "moved left"
+          ],
+          "correct_answer": "moved right",
+          "n_images": 2
+        }
+      ],
+      "perspective|n=1": [
+        {
+          "question": "If I move to the 'X' marked point in the image and turned right by 90 degrees, will the TennisRacket (near marked 1) get closer or further away?",
+          "answers": [
+            "Closer",
+            "Further"
+          ],
+          "correct_answer": "Closer",
+          "n_images": 1
+        },
+        {
+          "question": "If I move to the 'X' marked point in the image and turned right by 90 degrees, will the maple baseball bat with black grip (near marked 6) be to my left or right?",
+          "answers": [
+            "roughly straight ahead",
+            "right"
+          ],
+          "correct_answer": "roughly straight ahead",
+          "n_images": 1
+        },
+        {
+          "question": "If I move to the 'X' marked point in the image and turned left by 90 degrees, will the black chair (near marked 3) get closer or further away?",
+          "answers": [
+            "Closer",
+            "Further"
+          ],
+          "correct_answer": "Closer",
+          "n_images": 1
+        },
+        {
+          "question": "If I move to the 'X' marked point in the image and turned left by 90 degrees, will the Doorway (near marked 10) be to my left or right?",
+          "answers": [
+            "right",
+            "left"
+          ],
+          "correct_answer": "right",
+          "n_images": 1
+        }
+      ]
+    }
+  }
+}

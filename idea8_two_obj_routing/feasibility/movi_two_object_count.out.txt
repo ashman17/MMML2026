@@ -1,0 +1,6 @@
+# conda run -n 11777-project python -I movi_two_object_count.py /private/tmp/idea7-movi /private/tmp/idea7-movi-eval24
+# Run 2026-11-29 on the already-cached (previously used) MOVi-D/E scenes. Feasibility only; these scenes are NOT a cohort.
+{'scenes': 234, 'static_unique_objs': 1290, 'pairs_static_cam': 243, 'pairs_moving_cam': 693, 'AB_covis': 4807, 'AB_partial': 612, 'AB_cross': 1}
+{'covis/agree': 4352, 'covis/diverge': 220, 'cross/agree': 1, 'partial/agree': 529, 'partial/diverge': 39}
+cardinal 8-way samples 5380 frac margin>=10deg 0.555
+scenes with >=1 cross-view AB 1 of 234

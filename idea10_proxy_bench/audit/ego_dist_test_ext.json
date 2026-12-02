@@ -1,0 +1,144 @@
+{
+ "rows": [
+  {
+   "qid": "p0-test-0420",
+   "gold": "left and farther",
+   "dist_diff_3d": 6.162,
+   "dist_diff_ground": 6.199,
+   "pass_distance_reading": true,
+   "bearing_A_deg": -116.1,
+   "bearing_B_deg": -24.6,
+   "pass_angle_reading": false,
+   "pass": false
+  },
+  {
+   "qid": "p0-test-0421",
+   "gold": "left and farther",
+   "dist_diff_3d": -0.257,
+   "dist_diff_ground": -0.271,
+   "pass_distance_reading": false,
+   "bearing_A_deg": 46.3,
+   "bearing_B_deg": 1.5,
+   "pass_angle_reading": true,
+   "pass": false
+  },
+  {
+   "qid": "p0-test-0422",
+   "gold": "right and nearer",
+   "dist_diff_3d": -4.546,
+   "dist_diff_ground": -4.765,
+   "pass_distance_reading": true,
+   "bearing_A_deg": -21.0,
+   "bearing_B_deg": -156.3,
+   "pass_angle_reading": false,
+   "pass": false
+  },
+  {
+   "qid": "p0-test-0423",
+   "gold": "left and nearer",
+   "dist_diff_3d": -2.196,
+   "dist_diff_ground": -2.319,
+   "pass_distance_reading": true,
+   "bearing_A_deg": 39.4,
+   "bearing_B_deg": 0.0,
+   "pass_angle_reading": true,
+   "pass": true
+  },
+  {
+   "qid": "p0-test-0424",
+   "gold": "right and nearer",
+   "dist_diff_3d": -0.745,
+   "dist_diff_ground": -0.942,
+   "pass_distance_reading": true,
+   "bearing_A_deg": -22.0,
+   "bearing_B_deg": 40.0,
+   "pass_angle_reading": true,
+   "pass": true
+  },
+  {
+   "qid": "p0-test-0425",
+   "gold": "right and nearer",
+   "dist_diff_3d": -0.149,
+   "dist_diff_ground": -0.336,
+   "pass_distance_reading": false,
+   "bearing_A_deg": -10.9,
+   "bearing_B_deg": 66.1,
+   "pass_angle_reading": true,
+   "pass": false
+  },
+  {
+   "qid": "p0-test-0426",
+   "gold": "right and farther",
+   "dist_diff_3d": 1.545,
+   "dist_diff_ground": 1.578,
+   "pass_distance_reading": true,
+   "bearing_A_deg": -22.5,
+   "bearing_B_deg": 15.5,
+   "pass_angle_reading": true,
+   "pass": true
+  },
+  {
+   "qid": "p0-test-0427",
+   "gold": "right and nearer",
+   "dist_diff_3d": -1.387,
+   "dist_diff_ground": -1.564,
+   "pass_distance_reading": true,
+   "bearing_A_deg": -25.0,
+   "bearing_B_deg": 83.1,
+   "pass_angle_reading": true,
+   "pass": true
+  },
+  {
+   "qid": "p0-test-0428",
+   "gold": "right and nearer",
+   "dist_diff_3d": 1.344,
+   "dist_diff_ground": 1.502,
+   "pass_distance_reading": false,
+   "bearing_A_deg": 28.9,
+   "bearing_B_deg": 101.7,
+   "pass_angle_reading": false,
+   "pass": false
+  },
+  {
+   "qid": "p0-test-0429",
+   "gold": "left and nearer",
+   "dist_diff_3d": -0.11,
+   "dist_diff_ground": -0.098,
+   "pass_distance_reading": false,
+   "bearing_A_deg": -8.1,
+   "bearing_B_deg": -22.5,
+   "pass_angle_reading": true,
+   "pass": false
+  },
+  {
+   "qid": "p0-test-0430",
+   "gold": "right and nearer",
+   "dist_diff_3d": -1.721,
+   "dist_diff_ground": -1.654,
+   "pass_distance_reading": true,
+   "bearing_A_deg": -4.9,
+   "bearing_B_deg": 24.0,
+   "pass_angle_reading": true,
+   "pass": true
+  },
+  {
+   "qid": "p0-test-0431",
+   "gold": "right and nearer",
+   "dist_diff_3d": -3.808,
+   "dist_diff_ground": -3.923,
+   "pass_distance_reading": true,
+   "bearing_A_deg": -18.3,
+   "bearing_B_deg": 67.0,
+   "pass_angle_reading": true,
+   "pass": true
+  }
+ ],
+ "drop": [
+  "p0-test-0420",
+  "p0-test-0421",
+  "p0-test-0422",
+  "p0-test-0425",
+  "p0-test-0428",
+  "p0-test-0429"
+ ]
+}

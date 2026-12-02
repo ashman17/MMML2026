@@ -1,0 +1,329 @@
+{"condition": "lora_no_vggt", "id": 0, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 1, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 2, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 3, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 4, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 5, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 14, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 15, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 16, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 17, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 18, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 30, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 31, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 32, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 33, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 34, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 35, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 36, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 37, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 38, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 39, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 40, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 41, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 42, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 43, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 44, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 45, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 46, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 47, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 48, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 49, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 50, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 51, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 52, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 53, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 54, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 81, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 82, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 83, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 84, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 85, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 86, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 87, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 88, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 89, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 90, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 91, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 92, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 93, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 94, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 95, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 96, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 97, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 98, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 159, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 164, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 165, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 166, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 167, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 168, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 169, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 170, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 171, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 172, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 173, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 174, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 181, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 182, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 197, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 198, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 199, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 200, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 201, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 202, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 210, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 211, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 212, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 213, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 238, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 239, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 240, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 241, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 242, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 243, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 244, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 245, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 246, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 247, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 248, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 254, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 255, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 256, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 257, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 258, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 272, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "A"}
+{"condition": "lora_no_vggt", "id": 273, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 274, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 275, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 276, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 285, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 286, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 287, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 288, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 289, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 316, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 317, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 318, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 319, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 320, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 321, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 322, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 323, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 324, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 326, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 327, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 328, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 329, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 330, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 331, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 332, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 333, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 334, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 348, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 349, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 350, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 351, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 352, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 353, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 354, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 361, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 362, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 363, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 364, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 365, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 366, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 367, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 368, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 369, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 370, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 371, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 372, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 373, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 374, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 375, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 376, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 424, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 425, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 426, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 427, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 428, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 441, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 442, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 443, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 444, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 445, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 446, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 453, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 454, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 455, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 456, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 457, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 458, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 488, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 489, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 490, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 491, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 492, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 493, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 494, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 495, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 497, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 498, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 499, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 500, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 501, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 502, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 503, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 504, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 505, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 506, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 507, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 525, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 526, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 527, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 528, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 529, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 530, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 531, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 532, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 539, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 540, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 541, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 542, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 543, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 544, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 545, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 546, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 547, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 548, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 549, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 550, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 551, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 552, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 553, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 554, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 555, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 556, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 557, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 558, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 559, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 584, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 585, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 586, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 587, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 588, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 611, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 612, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 613, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 614, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 615, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 616, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 617, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 626, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 627, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 628, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 629, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 630, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 631, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 666, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 667, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 668, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 669, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 670, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 671, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 672, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 673, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 674, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 675, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 677, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 678, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 679, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 680, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 681, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 682, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 683, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 701, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 702, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 703, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 704, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 705, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 706, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 707, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 725, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 726, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 727, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 728, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 729, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 730, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 781, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 796, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 797, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 798, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 799, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 800, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 803, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 804, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 805, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 811, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 812, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 813, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 814, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 815, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 816, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 817, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 818, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 821, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 822, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 825, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 829, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 830, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 834, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 836, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 837, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 844, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 845, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 846, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 847, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 866, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 867, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 868, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 869, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 879, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 880, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 881, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 882, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 883, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 884, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 911, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 912, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 913, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 914, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 915, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 916, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 924, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 925, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 926, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 927, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 928, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 929, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 946, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 947, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 948, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 949, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 950, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 959, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 960, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 961, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 962, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 963, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 964, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 991, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 992, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_no_vggt", "id": 993, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 994, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 995, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "lora_no_vggt", "id": 996, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 997, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "lora_no_vggt", "id": 998, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "lora_no_vggt", "id": 999, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}

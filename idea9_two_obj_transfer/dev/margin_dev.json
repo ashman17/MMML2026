@@ -1,0 +1,239 @@
+{
+ "n": 79,
+ "auroc": {
+  "s1": 0.5754560530679934,
+  "margin": 0.5804311774461028
+ },
+ "table": [
+  {
+   "signal": "s1",
+   "t": -2.0,
+   "coverage": 76,
+   "n": 79,
+   "accepted_correct": 67,
+   "acc": 0.8816,
+   "hybrid_f2": 68,
+   "pure_grounded": 68,
+   "random_p95": 0.8684
+  },
+  {
+   "signal": "s1",
+   "t": 0.0,
+   "coverage": 74,
+   "n": 79,
+   "accepted_correct": 65,
+   "acc": 0.8784,
+   "hybrid_f2": 66,
+   "pure_grounded": 68,
+   "random_p95": 0.8784
+  },
+  {
+   "signal": "s1",
+   "t": 1.0,
+   "coverage": 70,
+   "n": 79,
+   "accepted_correct": 63,
+   "acc": 0.9,
+   "hybrid_f2": 65,
+   "pure_grounded": 68,
+   "random_p95": 0.8857
+  },
+  {
+   "signal": "s1",
+   "t": 2.0,
+   "coverage": 64,
+   "n": 79,
+   "accepted_correct": 57,
+   "acc": 0.8906,
+   "hybrid_f2": 64,
+   "pure_grounded": 68,
+   "random_p95": 0.8906
+  },
+  {
+   "signal": "s1",
+   "t": 3.0,
+   "coverage": 62,
+   "n": 79,
+   "accepted_correct": 55,
+   "acc": 0.8871,
+   "hybrid_f2": 63,
+   "pure_grounded": 68,
+   "random_p95": 0.9032
+  },
+  {
+   "signal": "s1",
+   "t": 4.0,
+   "coverage": 59,
+   "n": 79,
+   "accepted_correct": 53,
+   "acc": 0.8983,
+   "hybrid_f2": 64,
+   "pure_grounded": 68,
+   "random_p95": 0.8983
+  },
+  {
+   "signal": "s1",
+   "t": 5.0,
+   "coverage": 57,
+   "n": 79,
+   "accepted_correct": 51,
+   "acc": 0.8947,
+   "hybrid_f2": 64,
+   "pure_grounded": 68,
+   "random_p95": 0.9123
+  },
+  {
+   "signal": "margin",
+   "t": -1000000000.0,
+   "coverage": 76,
+   "n": 79,
+   "accepted_correct": 67,
+   "acc": 0.8816,
+   "hybrid_f2": 68,
+   "pure_grounded": 68,
+   "random_p95": 0.8684
+  },
+  {
+   "signal": "margin",
+   "t": 0.0,
+   "coverage": 70,
+   "n": 79,
+   "accepted_correct": 62,
+   "acc": 0.8857,
+   "hybrid_f2": 66,
+   "pure_grounded": 68,
+   "random_p95": 0.8857
+  },
+  {
+   "signal": "margin",
+   "t": 0.5,
+   "coverage": 51,
+   "n": 79,
+   "accepted_correct": 44,
+   "acc": 0.8627,
+   "hybrid_f2": 57,
+   "pure_grounded": 68,
+   "random_p95": 0.902
+  },
+  {
+   "signal": "margin",
+   "t": 1.0,
+   "coverage": 38,
+   "n": 79,
+   "accepted_correct": 35,
+   "acc": 0.9211,
+   "hybrid_f2": 57,
+   "pure_grounded": 68,
+   "random_p95": 0.9211
+  },
+  {
+   "signal": "margin",
+   "t": 2.0,
+   "coverage": 29,
+   "n": 79,
+   "accepted_correct": 27,
+   "acc": 0.931,
+   "hybrid_f2": 52,
+   "pure_grounded": 68,
+   "random_p95": 0.931
+  },
+  {
+   "signal": "margin",
+   "t": 3.0,
+   "coverage": 20,
+   "n": 79,
+   "accepted_correct": 20,
+   "acc": 1.0,
+   "hybrid_f2": 50,
+   "pure_grounded": 68,
+   "random_p95": 0.95
+  },
+  {
+   "signal": "margin",
+   "t": 4.0,
+   "coverage": 17,
+   "n": 79,
+   "accepted_correct": 17,
+   "acc": 1.0,
+   "hybrid_f2": 48,
+   "pure_grounded": 68,
+   "random_p95": 1.0
+  }
+ ],
+ "chosen": {
+  "signal": "margin",
+  "t": 1.0,
+  "coverage": 38,
+  "n": 79,
+  "accepted_correct": 35,
+  "acc": 0.9211,
+  "hybrid_f2": 57,
+  "pure_grounded": 68,
+  "random_p95": 0.9211
+ },
+ "dev_wrong_accepted_or_not": [
+  {
+   "id": "h8-calib-003",
+   "stratum": "covis",
+   "s4": 1.0,
+   "s1": 7.624993324279785,
+   "margin": 9.5367431640625e-07
+  },
+  {
+   "id": "h8-calib-005",
+   "stratum": "covis",
+   "s4": 1.0,
+   "s1": 12.749951362609863,
+   "margin": 2.499940872192383
+  },
+  {
+   "id": "h8-test-029",
+   "stratum": "covis",
+   "s4": 1.0,
+   "s1": 8.99992561340332,
+   "margin": 0.500004768371582
+  },
+  {
+   "id": "h8-test-035",
+   "stratum": "cross",
+   "s4": 1.0,
+   "s1": 3.000006914138794,
+   "margin": 0.7499885559082031
+  },
+  {
+   "id": "h8r-test-006",
+   "stratum": "covis",
+   "s4": 1.0,
+   "s1": 9.249991416931152,
+   "margin": 0.75
+  },
+  {
+   "id": "h8r-test-013",
+   "stratum": "cross",
+   "s4": 1.0,
+   "s1": 0.2500174045562744,
+   "margin": 0.9998722076416016
+  },
+  {
+   "id": "h8r-test-014",
+   "stratum": "cross",
+   "s4": 1.0,
+   "s1": 0.2500174045562744,
+   "margin": 1.999912977218628
+  },
+  {
+   "id": "h8r-test-017",
+   "stratum": "cross",
+   "s4": 1.0,
+   "s1": 6.999989986419678,
+   "margin": -5.750007152557373
+  },
+  {
+   "id": "h8r-test-026",
+   "stratum": "cross",
+   "s4": 1.0,
+   "s1": 9.499999046325684,
+   "margin": 2.2499990463256836
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{'covis': 4150, 'cross': 1481, 'div_covis_cardinal': 322, 'div_covis_ego': 762, 'div_covis_observer': 440, 'div_cross_cardinal': 931, 'div_cross_ego': 1417, 'div_cross_observer': 1119, 'lab_covis_cardinal': 3417, 'lab_covis_ego': 4668, 'lab_covis_observer': 4036, 'lab_cross_cardinal': 1880, 'lab_cross_ego': 2056, 'lab_cross_observer': 1971}
+{'calib/covis': (1600, 26), 'calib/cross': (941, 23), 'test/covis': (10521, 40), 'test/cross': (4966, 35)}
+
+network bytes this stage: 0.63 GB
+
+{
+ "n_items": 56,
+ "filled": {
+  "calib/covis/cardinal": 2,
+  "calib/covis/ego": 2,
+  "calib/covis/observer": 2,
+  "calib/cross/cardinal/div": 3,
+  "calib/cross/cardinal/nondiv": 3,
+  "calib/cross/ego/div": 3,
+  "calib/cross/ego/nondiv": 3,
+  "calib/cross/observer/div": 3,
+  "calib/cross/observer/nondiv": 3,
+  "test/covis/cardinal": 3,
+  "test/covis/ego": 3,
+  "test/covis/observer": 2,
+  "test/cross/cardinal/div": 4,
+  "test/cross/cardinal/nondiv": 4,
+  "test/cross/ego/div": 4,
+  "test/cross/ego/nondiv": 4,
+  "test/cross/observer/div": 4,
+  "test/cross/observer/nondiv": 4
+ },
+ "quota_short": {},
+ "rejections": {
+  "shortcut_flip_under_centroid": 6,
+  "low_overlap": 179,
+  "centroid_vs_bbox_disagree": 6,
+  "dup_pair": 62
+ },
+ "scenes": {
+  "calib": 15,
+  "test": 19
+ },
+ "unfilled_slots": {}
+}
+

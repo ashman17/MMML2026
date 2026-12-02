@@ -1,0 +1,67 @@
+{
+ "llm": {
+  "tuple": "95/96",
+  "tuple_wilson": [
+   0.943,
+   0.998
+  ],
+  "frame": "95/96",
+  "under_flagged": "14/15",
+  "tuple_rate": 0.99,
+  "frame_rate": 0.99,
+  "under_rate": 0.933
+ },
+ "rule": {
+  "tuple": "22/96",
+  "tuple_wilson": [
+   0.156,
+   0.323
+  ],
+  "frame": "45/96",
+  "under_flagged": "15/15",
+  "tuple_rate": 0.229,
+  "frame_rate": 0.469,
+  "under_rate": 1.0
+ },
+ "G1_pass": true,
+ "failure_slots": {
+  "frame_type+ego_view": 1,
+  "frame_type+target+anchor+premise": 1
+ },
+ "failures": [
+  [
+   "h8-test-040#2",
+   [
+    "frame_type",
+    "ego_view"
+   ],
+   "Taking the camera of image 2 as the observer, is the bookcase left or right of the chair, and is it nearer or farther?",
+   {
+    "frame_type": "unknown",
+    "ego_view": null,
+    "target": "bookcase",
+    "anchor": "chair",
+    "premise": null,
+    "guard": "missing_premise"
+   }
+  ],
+  [
+   "under-13#1",
+   [
+    "frame_type",
+    "target",
+    "anchor",
+    "premise"
+   ],
+   "Facing the cabinet, where is the chair relative to the desk?",
+   {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "chair",
+    "anchor": "desk",
+    "premise": "cabinet",
+    "guard": null
+   }
+  ]
+ ]
+}

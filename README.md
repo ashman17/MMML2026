@@ -1,5 +1,16 @@
 # MMSI-Bench human vs model evaluation
 
+**Idea 2 final results:** see [RESULTS.md](RESULTS.md) for a map of every experiment folder, its headline result and the final-report package.
+
+The current Qwen3-VL baseline and world state graph implementation plan is in
+[idea4_world_state/IMPLEMENTATION_PLAN.md](idea4_world_state/IMPLEMENTATION_PLAN.md).
+It specifies a full-dataset raw baseline and an automatically sampled,
+two-image graph comparison across all task categories.
+
+The visual intermediate reasoning pilot is documented in
+[idea4_visual_reasoning/README.md](idea4_visual_reasoning/README.md), including
+the blinded annotation workflow, matched controls, and GPU execution commands.
+
 - 66 questions across the 11 categories; 6 per category (2 easy, medium, hard)
 - 2 sets for review (set A: R1, R2; set B: R3, R4); each reviewer has 33 queestions.
 

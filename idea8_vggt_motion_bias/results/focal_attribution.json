@@ -1,0 +1,310 @@
+{
+  "per_mover": [
+    {
+      "id": "movi-d-16",
+      "static": true,
+      "truth": 0.1821359419003339,
+      "original": 0.1900258867730598,
+      "verified_fx": 0.3336698784070018
+    },
+    {
+      "id": "movi-d-179",
+      "static": true,
+      "truth": 0.15788566153166195,
+      "original": 0.25544375763931426,
+      "verified_fx": 0.4375524325179692
+    },
+    {
+      "id": "movi-d-286",
+      "static": true,
+      "truth": 0.3267952399299292,
+      "original": -0.0003800399389310555,
+      "verified_fx": -0.0003471574812605049
+    },
+    {
+      "id": "movi-d-350",
+      "static": true,
+      "truth": -0.24551512950532328,
+      "original": 0.4939907081468056,
+      "verified_fx": 0.9193315523311321
+    },
+    {
+      "id": "movi-d-500",
+      "static": true,
+      "truth": -3.6234911061508015,
+      "original": -1.7752666717698362,
+      "verified_fx": -3.594255753429112
+    },
+    {
+      "id": "movi-d-504",
+      "static": true,
+      "truth": 0.2787450346319793,
+      "original": 0.18170320364734596,
+      "verified_fx": 0.3692053648587615
+    },
+    {
+      "id": "movi-d-522",
+      "static": true,
+      "truth": 0.20085768237918655,
+      "original": 0.1338848827076371,
+      "verified_fx": 0.28459760895439173
+    },
+    {
+      "id": "movi-d-608",
+      "static": true,
+      "truth": -0.15094759074106578,
+      "original": 0.003065707052053364,
+      "verified_fx": 0.001902138770197145
+    },
+    {
+      "id": "movi-d-628",
+      "static": true,
+      "truth": 2.5570328264510938,
+      "original": 1.683847276423482,
+      "verified_fx": 2.990733934468171
+    },
+    {
+      "id": "movi-d-71",
+      "static": true,
+      "truth": -0.15080672898508596,
+      "original": -0.07212657787201415,
+      "verified_fx": -0.14904540718253723
+    },
+    {
+      "id": "movi-d-874",
+      "static": true,
+      "truth": -1.0134499153203227,
+      "original": -0.2889940853637763,
+      "verified_fx": -0.6003731780226338
+    },
+    {
+      "id": "movi-d-961",
+      "static": true,
+      "truth": 2.486580445810894,
+      "original": 0.7684693892984689,
+      "verified_fx": 1.5626421221223297
+    },
+    {
+      "id": "movi-d-981",
+      "static": true,
+      "truth": -0.36748376080719103,
+      "original": 0.05398444421404842,
+      "verified_fx": 0.10906525502841624
+    },
+    {
+      "id": "movi-e-118",
+      "static": false,
+      "truth": 0.6500495411221807,
+      "original": 0.015420626296906092,
+      "verified_fx": 0.2320308820357055
+    },
+    {
+      "id": "movi-e-172",
+      "static": false,
+      "truth": -0.12907022097948956,
+      "original": 0.10137534620467793,
+      "verified_fx": 0.16980241199753596
+    },
+    {
+      "id": "movi-e-208",
+      "static": false,
+      "truth": 0.590141086624812,
+      "original": 0.3777922297178331,
+      "verified_fx": 0.7154805857546959
+    },
+    {
+      "id": "movi-e-235",
+      "static": false,
+      "truth": -0.6388731038790236,
+      "original": -0.302314206455277,
+      "verified_fx": -0.35866010916423924
+    },
+    {
+      "id": "movi-e-301",
+      "static": false,
+      "truth": 0.14128297426451786,
+      "original": 0.053741638574280236,
+      "verified_fx": 0.08401793512997813
+    },
+    {
+      "id": "movi-e-326",
+      "static": false,
+      "truth": -1.309093657289971,
+      "original": -0.7087099002638633,
+      "verified_fx": -1.449110331279758
+    },
+    {
+      "id": "movi-e-343",
+      "static": false,
+      "truth": 3.8221851960086917,
+      "original": 1.7117677171175743,
+      "verified_fx": 3.617515265134561
+    },
+    {
+      "id": "movi-e-382",
+      "static": false,
+      "truth": -1.4607718189854377,
+      "original": -0.9111697013750261,
+      "verified_fx": -1.6350602474973508
+    },
+    {
+      "id": "movi-e-427",
+      "static": false,
+      "truth": 0.29181284115260775,
+      "original": 0.2053968368347442,
+      "verified_fx": 0.27426455028441893
+    },
+    {
+      "id": "movi-e-456",
+      "static": false,
+      "truth": -0.20056700909106684,
+      "original": -0.14793696054850344,
+      "verified_fx": -0.3085138718128298
+    },
+    {
+      "id": "movi-e-523",
+      "static": false,
+      "truth": 0.09685789599698347,
+      "original": 0.06546694389498302,
+      "verified_fx": -0.11545194236457135
+    },
+    {
+      "id": "movi-e-527",
+      "static": false,
+      "truth": 0.1892839416277281,
+      "original": 0.08803590698800454,
+      "verified_fx": 0.13355131181312868
+    },
+    {
+      "id": "movi-e-549",
+      "static": false,
+      "truth": -0.0778063344453539,
+      "original": -0.022174821365028775,
+      "verified_fx": 0.015234152442421784
+    },
+    {
+      "id": "movi-e-571",
+      "static": false,
+      "truth": 0.31139507225430285,
+      "original": 0.21724473159356425,
+      "verified_fx": 0.3810174410218185
+    },
+    {
+      "id": "movi-e-582",
+      "static": false,
+      "truth": -0.4337465582162092,
+      "original": 0.01735738911732458,
+      "verified_fx": 0.0057583110740905335
+    },
+    {
+      "id": "movi-e-633",
+      "static": false,
+      "truth": 0.5983410636243784,
+      "original": 0.3345310406492627,
+      "verified_fx": 0.763544979001713
+    },
+    {
+      "id": "movi-e-740",
+      "static": false,
+      "truth": 0.4591134852231519,
+      "original": 1.0348147350004913,
+      "verified_fx": 1.4915756098549222
+    },
+    {
+      "id": "movi-e-744",
+      "static": false,
+      "truth": -0.06300893977308489,
+      "original": -0.0805415278354182,
+      "verified_fx": -0.37433038937806484
+    },
+    {
+      "id": "movi-e-834",
+      "static": false,
+      "truth": -3.07404020549713,
+      "original": -1.597875193598296,
+      "verified_fx": -2.6299444087161223
+    },
+    {
+      "id": "movi-e-95",
+      "static": false,
+      "truth": 0.1441874608674132,
+      "original": 0.06811393390750779,
+      "verified_fx": 0.21491326378212994
+    },
+    {
+      "id": "movi-e-952",
+      "static": false,
+      "truth": -0.09521835240606258,
+      "original": -0.06826642307765492,
+      "verified_fx": -0.15185823688556133
+    },
+    {
+      "id": "movi-e-965",
+      "static": false,
+      "truth": -0.2139170425681889,
+      "original": 0.004747142672986852,
+      "verified_fx": -0.7002615955628124
+    },
+    {
+      "id": "movi-e-991",
+      "static": false,
+      "truth": -0.23293847663510459,
+      "original": -0.06198465402206706,
+      "verified_fx": -0.12780747936652567
+    }
+  ],
+  "all": {
+    "n": 36,
+    "mean_abs_err_a": 0.679228388783213,
+    "mean_abs_err_b": 0.9333583019680192,
+    "mean_gain": -0.2541299131848061,
+    "mean_gain_ci": [
+      -0.5928189824497756,
+      0.017114812864332637
+    ],
+    "error_fraction_removed": -0.37414501128267164,
+    "median_magnitude_a": 0.5305854671097643,
+    "median_magnitude_b": 1.113134759591345,
+    "gap_closed": 1.2410124775957876,
+    "wrong_a": 7,
+    "wrong_b": 8,
+    "wins": 23,
+    "losses": 13
+  },
+  "static": {
+    "n": 13,
+    "mean_abs_err_a": 0.7924848329503607,
+    "mean_abs_err_b": 0.9514017632886582,
+    "mean_gain": -0.15891693033829776,
+    "mean_gain_ci": [
+      -0.5456821600255705,
+      0.16793838085163096
+    ],
+    "error_fraction_removed": -0.2005299328526732,
+    "median_magnitude_a": 0.48993266983775885,
+    "median_magnitude_b": 0.9919317167159419,
+    "gap_closed": 0.9841819249990159,
+    "wrong_a": 4,
+    "wrong_b": 4,
+    "wins": 8,
+    "losses": 5
+  },
+  "moving": {
+    "n": 23,
+    "mean_abs_err_a": 0.6152138768626512,
+    "mean_abs_err_b": 0.9231598238302664,
+    "mean_gain": -0.30794594696761524,
+    "mean_gain_ci": [
+      -0.8158137562256407,
+      0.060799371505171514
+    ],
+    "error_fraction_removed": -0.5005510417580605,
+    "median_magnitude_a": 0.5413744817395295,
+    "median_magnitude_b": 1.1193125621994564,
+    "gap_closed": 1.2601524717856942,
+    "wrong_a": 3,
+    "wrong_b": 4,
+    "wins": 15,
+    "losses": 8
+  }
+}

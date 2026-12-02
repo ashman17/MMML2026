@@ -1,0 +1,1 @@
+attempt1 hung locally before app creation (~20 min, no Modal app listed); killed and rerun once

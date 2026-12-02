@@ -1,0 +1,15 @@
+{
+  "manifest": "40aeb69007f3a29d82101c5a36230dc1e40c857dde210bfbb9899aa3f4161961",
+  "protocol": "38247b4da863963c774dcc176cdb0cec3abcc438e7e3fb68e3d95ffb673a1955",
+  "code": {
+    "idea7_ref_frame_reader/eval_24/modal_eval24_transfer.py": "006c6fe2f917ed9fa620e5b351066f07ea868139eadd6841b80959062d40401a",
+    "idea7_ref_frame_reader/eval_24/eval24_reader.py": "a7cb9b90101a33137c46ad24f977577a9251a954b2e7d586fc48cd12aa31519a",
+    "idea7_ref_frame_reader/eval_24/config.py": "8aa2b13b9bb002b9d87e3b80aff49054cd4f2c7d68a461e9c8afb5095114c449",
+    "idea7_ref_frame_grounder/geometry_utils.py": "8c1a9856a99f63d9f4ed9cdadcf508ae965cd8201f3808612b03ee588e4af928",
+    "idea7_ref_frame_grounder/modal_movi_grounder.py": "c9037b9da74182d395b53360df61bd0cf207d2b38241f5963a0a98ac5566de30",
+    "idea7_ref_frame_grounder/modal_grounder_v2.py": "ad0462dff3a985276027c721b6b00247877d6801326b4fd8f56f39787f9ae036",
+    "idea7_displacement_audit/names.json": "fc24e1c1efe6c6cd3925e4ceea1bd25e5a41251aa5ae17ec2ca29fc0951d01ff",
+    "idea7_displacement_audit/prepare.py": "7f9a1e76401c29548684cd8ea6f852201eb625e134dba44fcbdafecc479107c7",
+    "idea7_displacement_audit/infer.py": "35c5798eacb1c12bad0379153c4c1716c05ca4b33ad5e79e0a2b33f31d78dfb1"
+  }
+}

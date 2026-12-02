@@ -1,0 +1,5 @@
+{"arm": "c", "seed": 42, "set": "fmtcheck", "item_id": "fmt_48458447_0_0", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "scene": "48458447", "type": "fmtcheck", "family": "rotation"}
+{"arm": "c", "seed": 42, "set": "fmtcheck", "item_id": "fmt_48458447_0_1", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "scene": "48458447", "type": "fmtcheck", "family": "rotation"}
+{"arm": "c", "seed": 42, "set": "fmtcheck", "item_id": "fmt_48458447_1_0", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "scene": "48458447", "type": "fmtcheck", "family": "rotation"}
+{"arm": "c", "seed": 42, "set": "fmtcheck", "item_id": "fmt_48458447_1_1", "n_images": 5, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "scene": "48458447", "type": "fmtcheck", "family": "rotation"}
+{"arm": "c", "seed": 42, "set": "fmtcheck", "item_id": "fmt_48458447_2_0", "n_images": 2, "gold": "C", "pred": "D", "correct": false, "response": "``D``", "scene": "48458447", "type": "fmtcheck", "family": "rotation"}

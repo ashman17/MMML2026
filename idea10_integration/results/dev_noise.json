@@ -1,0 +1,54 @@
+{
+ "explicit_items": {
+  "v3": "26/28 eligible items identical (accept flag and letter)",
+  "l8": "26/28 eligible items identical (accept flag and letter)"
+ },
+ "eligible_pass1": 28,
+ "eligible_pass2": 28,
+ "arms": {
+  "RAW": {
+   "identical": "100/100",
+   "acc_pass1": "30/100",
+   "acc_pass2": "30/100"
+  },
+  "ORIG": {
+   "identical": "100/100",
+   "acc_pass1": "42/100",
+   "acc_pass2": "42/100"
+  },
+  "C": {
+   "identical": "100/100",
+   "acc_pass1": "54/100",
+   "acc_pass2": "54/100"
+  },
+  "P1_ALONE": {
+   "identical": "99/100",
+   "acc_pass1": "46/100",
+   "acc_pass2": "46/100"
+  },
+  "P2_ALONE": {
+   "identical": "99/100",
+   "acc_pass1": "45/100",
+   "acc_pass2": "45/100"
+  },
+  "FULL": {
+   "identical": "99/100",
+   "acc_pass1": "58/100",
+   "acc_pass2": "58/100"
+  }
+ },
+ "changed_items": {
+  "RAW": [],
+  "ORIG": [],
+  "C": [],
+  "P1_ALONE": [
+   "p0d-0094"
+  ],
+  "P2_ALONE": [
+   "p0d-0094"
+  ],
+  "FULL": [
+   "p0d-0094"
+  ]
+ }
+}

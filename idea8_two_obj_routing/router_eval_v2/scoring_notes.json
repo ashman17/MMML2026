@@ -1,0 +1,8 @@
+{
+ "created": "2026-11-30T00:11:24",
+ "paraphrases_sha256": "bba42a9e08936514a91ddf39c71e41ea37896ffc2b889bd95d74ac526bdfcf53",
+ "router_v2_sha256_at_scoring": "a013c3aac17be3f55dcd535045c106d53cd9709c48b143cfa7fa2b6caf868607",
+ "excluded_from_scoring": {},
+ "review": "All 96 item questions and 24 underspecified questions checked by hand against specs before router v2 inference; no exclusions.",
+ "written_by": "separate agent, blind to router.py/router_v2.py and to the v1 question set"
+}

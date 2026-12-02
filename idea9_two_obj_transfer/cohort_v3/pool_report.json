@@ -1,0 +1,32 @@
+{
+ "pool_total": 50222,
+ "removed": {
+  "used_obj_pair": 8118,
+  "qa_excluded": 14096,
+  "used_frame_pair": 201
+ },
+ "remaining": 27807,
+ "per_slot": {
+  "covis/cardinal": 3196,
+  "covis/ego": 4080,
+  "covis/observer": 2729,
+  "cross/cardinal/div": 2200,
+  "cross/cardinal/nondiv": 1761,
+  "cross/ego/div": 7571,
+  "cross/ego/nondiv": 2646,
+  "cross/observer/div": 2399,
+  "cross/observer/nondiv": 1225
+ },
+ "scenes_per_slot": {
+  "cross/ego/div": 40,
+  "cross/ego/nondiv": 33,
+  "cross/cardinal/nondiv": 27,
+  "covis/ego": 39,
+  "cross/cardinal/div": 28,
+  "cross/observer/div": 28,
+  "cross/observer/nondiv": 24,
+  "covis/cardinal": 27,
+  "covis/observer": 25
+ },
+ "scenes": 48
+}

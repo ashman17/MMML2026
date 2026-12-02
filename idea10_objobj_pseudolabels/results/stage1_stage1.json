@@ -1,0 +1,401 @@
+{
+ "tag": "stage1",
+ "n_pairs": 51,
+ "n_scenes": 40,
+ "n_tuples_G_resolved": 2904,
+ "n_G_margin_ok": 2234,
+ "n_G_accepted": 2234,
+ "accepted_fraction_of_margin_ok": "2234/2234 = 100.0% [99.8, 100.0]",
+ "accepted_fraction_by_stratum": {
+  "cross": "576/576 = 100.0% [99.3, 100.0]",
+  "covis": "1658/1658 = 100.0% [99.8, 100.0]"
+ },
+ "accepted_fraction_by_conv": {
+  "ego": "552/552 = 100.0% [99.3, 100.0]",
+  "rel_premise": "552/552 = 100.0% [99.3, 100.0]",
+  "cam_premise": "760/760 = 100.0% [99.5, 100.0]",
+  "observer": "370/370 = 100.0% [99.0, 100.0]"
+ },
+ "original_replay": {
+  "counts": {
+   "ambiguous_name": 45,
+   "wrong_identity": 56,
+   "correct": 10
+  },
+  "acc_excl_ambig": "10/66 = 15.2% [8.4, 25.7]",
+  "acc_ambig_wrong": "10/111 = 9.0% [5.0, 15.8]",
+  "acc_instance_relative": "47/111 = 42.3% [33.6, 51.6]"
+ },
+ "O_new_conventions_all": {
+  "all": {
+   "counts": {
+    "wrong_identity": 1564,
+    "ambiguous_name": 1016,
+    "gt_degenerate": 56,
+    "correct": 174,
+    "wrong_geometry": 54
+   },
+   "acc_excl_ambig": "174/1792 = 9.7% [8.4, 11.2]",
+   "acc_ambig_wrong": "174/2808 = 6.2% [5.4, 7.1]",
+   "acc_instance_relative": "912/2808 = 32.5% [30.8, 34.2]"
+  },
+  "cross": {
+   "counts": {
+    "wrong_identity": 364,
+    "ambiguous_name": 244,
+    "wrong_geometry": 22,
+    "correct": 70
+   },
+   "acc_excl_ambig": "70/456 = 15.4% [12.3, 18.9]",
+   "acc_ambig_wrong": "70/700 = 10.0% [8.0, 12.4]",
+   "acc_instance_relative": "277/700 = 39.6% [36.0, 43.2]"
+  },
+  "covis": {
+   "counts": {
+    "wrong_identity": 1200,
+    "ambiguous_name": 772,
+    "gt_degenerate": 56,
+    "correct": 104,
+    "wrong_geometry": 32
+   },
+   "acc_excl_ambig": "104/1336 = 7.8% [6.5, 9.3]",
+   "acc_ambig_wrong": "104/2108 = 4.9% [4.1, 5.9]",
+   "acc_instance_relative": "635/2108 = 30.1% [28.2, 32.1]"
+  },
+  "ego": {
+   "counts": {
+    "wrong_identity": 400,
+    "ambiguous_name": 316,
+    "gt_degenerate": 12,
+    "correct": 54,
+    "wrong_geometry": 22
+   },
+   "acc_excl_ambig": "54/476 = 11.3% [8.8, 14.5]",
+   "acc_ambig_wrong": "54/792 = 6.8% [5.3, 8.8]",
+   "acc_instance_relative": "290/792 = 36.6% [33.3, 40.0]"
+  },
+  "rel_premise": {
+   "counts": {
+    "wrong_identity": 382,
+    "ambiguous_name": 192,
+    "gt_degenerate": 16,
+    "wrong_geometry": 8,
+    "correct": 30
+   },
+   "acc_excl_ambig": "30/420 = 7.1% [5.1, 10.0]",
+   "acc_ambig_wrong": "30/612 = 4.9% [3.5, 6.9]",
+   "acc_instance_relative": "147/612 = 24.0% [20.8, 27.6]"
+  },
+  "cam_premise": {
+   "counts": {
+    "wrong_identity": 400,
+    "ambiguous_name": 316,
+    "gt_degenerate": 12,
+    "correct": 60,
+    "wrong_geometry": 16
+   },
+   "acc_excl_ambig": "60/476 = 12.6% [9.9, 15.9]",
+   "acc_ambig_wrong": "60/792 = 7.6% [5.9, 9.6]",
+   "acc_instance_relative": "318/792 = 40.2% [36.8, 43.6]"
+  },
+  "observer": {
+   "counts": {
+    "wrong_identity": 382,
+    "ambiguous_name": 192,
+    "gt_degenerate": 16,
+    "wrong_geometry": 8,
+    "correct": 30
+   },
+   "acc_excl_ambig": "30/420 = 7.1% [5.1, 10.0]",
+   "acc_ambig_wrong": "30/612 = 4.9% [3.5, 6.9]",
+   "acc_instance_relative": "157/612 = 25.7% [22.4, 29.3]"
+  }
+ },
+ "O_new_conventions_margin_ok": {
+  "all": {
+   "counts": {
+    "wrong_identity": 1124,
+    "ambiguous_name": 776,
+    "gt_degenerate": 20,
+    "correct": 142,
+    "wrong_geometry": 24
+   },
+   "acc_excl_ambig": "142/1290 = 11.0% [9.4, 12.8]",
+   "acc_ambig_wrong": "142/2066 = 6.9% [5.9, 8.1]",
+   "acc_instance_relative": "751/2066 = 36.4% [34.3, 38.5]"
+  },
+  "cross": {
+   "counts": {
+    "wrong_identity": 259,
+    "ambiguous_name": 204,
+    "correct": 60,
+    "wrong_geometry": 11
+   },
+   "acc_excl_ambig": "60/330 = 18.2% [14.4, 22.7]",
+   "acc_ambig_wrong": "60/534 = 11.2% [8.8, 14.2]",
+   "acc_instance_relative": "239/534 = 44.8% [40.6, 49.0]"
+  },
+  "covis": {
+   "counts": {
+    "wrong_identity": 865,
+    "ambiguous_name": 572,
+    "gt_degenerate": 20,
+    "correct": 82,
+    "wrong_geometry": 13
+   },
+   "acc_excl_ambig": "82/960 = 8.5% [6.9, 10.5]",
+   "acc_ambig_wrong": "82/1532 = 5.4% [4.3, 6.6]",
+   "acc_instance_relative": "512/1532 = 33.4% [31.1, 35.8]"
+  },
+  "ego": {
+   "counts": {
+    "wrong_identity": 286,
+    "ambiguous_name": 240,
+    "gt_degenerate": 4,
+    "correct": 42,
+    "wrong_geometry": 8
+   },
+   "acc_excl_ambig": "42/336 = 12.5% [9.4, 16.5]",
+   "acc_ambig_wrong": "42/576 = 7.3% [5.4, 9.7]",
+   "acc_instance_relative": "236/576 = 41.0% [37.0, 45.0]"
+  },
+  "rel_premise": {
+   "counts": {
+    "wrong_identity": 284,
+    "ambiguous_name": 148,
+    "gt_degenerate": 4,
+    "wrong_geometry": 4,
+    "correct": 28
+   },
+   "acc_excl_ambig": "28/316 = 8.9% [6.2, 12.5]",
+   "acc_ambig_wrong": "28/464 = 6.0% [4.2, 8.6]",
+   "acc_instance_relative": "127/464 = 27.4% [23.5, 31.6]"
+  },
+  "cam_premise": {
+   "counts": {
+    "wrong_identity": 310,
+    "ambiguous_name": 260,
+    "gt_degenerate": 6,
+    "correct": 48,
+    "wrong_geometry": 6
+   },
+   "acc_excl_ambig": "48/364 = 13.2% [10.1, 17.1]",
+   "acc_ambig_wrong": "48/624 = 7.7% [5.9, 10.1]",
+   "acc_instance_relative": "274/624 = 43.9% [40.1, 47.8]"
+  },
+  "observer": {
+   "counts": {
+    "wrong_identity": 244,
+    "ambiguous_name": 128,
+    "gt_degenerate": 6,
+    "wrong_geometry": 6,
+    "correct": 24
+   },
+   "acc_excl_ambig": "24/274 = 8.8% [6.0, 12.7]",
+   "acc_ambig_wrong": "24/402 = 6.0% [4.0, 8.7]",
+   "acc_instance_relative": "114/402 = 28.4% [24.2, 33.0]"
+  }
+ },
+ "G_all_margin_ok": {
+  "all": {
+   "counts": {
+    "wrong_identity": 826,
+    "ambiguous_name": 1204,
+    "correct": 176,
+    "wrong_geometry": 28
+   },
+   "acc_excl_ambig": "176/1030 = 17.1% [14.9, 19.5]",
+   "acc_ambig_wrong": "176/2234 = 7.9% [6.8, 9.1]",
+   "acc_instance_relative": "1152/2234 = 51.6% [49.5, 53.6]"
+  },
+  "cross": {
+   "counts": {
+    "wrong_identity": 134,
+    "ambiguous_name": 357,
+    "correct": 70,
+    "wrong_geometry": 15
+   },
+   "acc_excl_ambig": "70/219 = 32.0% [26.1, 38.4]",
+   "acc_ambig_wrong": "70/576 = 12.2% [9.7, 15.1]",
+   "acc_instance_relative": "353/576 = 61.3% [57.2, 65.2]"
+  },
+  "covis": {
+   "counts": {
+    "wrong_identity": 692,
+    "ambiguous_name": 847,
+    "correct": 106,
+    "wrong_geometry": 13
+   },
+   "acc_excl_ambig": "106/811 = 13.1% [10.9, 15.6]",
+   "acc_ambig_wrong": "106/1658 = 6.4% [5.3, 7.7]",
+   "acc_instance_relative": "799/1658 = 48.2% [45.8, 50.6]"
+  },
+  "ego": {
+   "counts": {
+    "wrong_identity": 174,
+    "ambiguous_name": 320,
+    "correct": 50,
+    "wrong_geometry": 8
+   },
+   "acc_excl_ambig": "50/232 = 21.6% [16.8, 27.3]",
+   "acc_ambig_wrong": "50/552 = 9.1% [6.9, 11.7]",
+   "acc_instance_relative": "314/552 = 56.9% [52.7, 61.0]"
+  },
+  "rel_premise": {
+   "counts": {
+    "wrong_identity": 240,
+    "ambiguous_name": 274,
+    "wrong_geometry": 4,
+    "correct": 34
+   },
+   "acc_excl_ambig": "34/278 = 12.2% [8.9, 16.6]",
+   "acc_ambig_wrong": "34/552 = 6.2% [4.4, 8.5]",
+   "acc_instance_relative": "246/552 = 44.6% [40.5, 48.7]"
+  },
+  "cam_premise": {
+   "counts": {
+    "wrong_identity": 256,
+    "ambiguous_name": 424,
+    "correct": 72,
+    "wrong_geometry": 8
+   },
+   "acc_excl_ambig": "72/336 = 21.4% [17.4, 26.1]",
+   "acc_ambig_wrong": "72/760 = 9.5% [7.6, 11.8]",
+   "acc_instance_relative": "440/760 = 57.9% [54.4, 61.4]"
+  },
+  "observer": {
+   "counts": {
+    "wrong_identity": 156,
+    "ambiguous_name": 186,
+    "wrong_geometry": 8,
+    "correct": 20
+   },
+   "acc_excl_ambig": "20/184 = 10.9% [7.1, 16.2]",
+   "acc_ambig_wrong": "20/370 = 5.4% [3.5, 8.2]",
+   "acc_instance_relative": "152/370 = 41.1% [36.2, 46.2]"
+  }
+ },
+ "G_accepted": {
+  "all": {
+   "counts": {
+    "wrong_identity": 826,
+    "ambiguous_name": 1204,
+    "correct": 176,
+    "wrong_geometry": 28
+   },
+   "acc_excl_ambig": "176/1030 = 17.1% [14.9, 19.5]",
+   "acc_ambig_wrong": "176/2234 = 7.9% [6.8, 9.1]",
+   "acc_instance_relative": "1152/2234 = 51.6% [49.5, 53.6]"
+  },
+  "cross": {
+   "counts": {
+    "wrong_identity": 134,
+    "ambiguous_name": 357,
+    "correct": 70,
+    "wrong_geometry": 15
+   },
+   "acc_excl_ambig": "70/219 = 32.0% [26.1, 38.4]",
+   "acc_ambig_wrong": "70/576 = 12.2% [9.7, 15.1]",
+   "acc_instance_relative": "353/576 = 61.3% [57.2, 65.2]"
+  },
+  "covis": {
+   "counts": {
+    "wrong_identity": 692,
+    "ambiguous_name": 847,
+    "correct": 106,
+    "wrong_geometry": 13
+   },
+   "acc_excl_ambig": "106/811 = 13.1% [10.9, 15.6]",
+   "acc_ambig_wrong": "106/1658 = 6.4% [5.3, 7.7]",
+   "acc_instance_relative": "799/1658 = 48.2% [45.8, 50.6]"
+  },
+  "ego": {
+   "counts": {
+    "wrong_identity": 174,
+    "ambiguous_name": 320,
+    "correct": 50,
+    "wrong_geometry": 8
+   },
+   "acc_excl_ambig": "50/232 = 21.6% [16.8, 27.3]",
+   "acc_ambig_wrong": "50/552 = 9.1% [6.9, 11.7]",
+   "acc_instance_relative": "314/552 = 56.9% [52.7, 61.0]"
+  },
+  "rel_premise": {
+   "counts": {
+    "wrong_identity": 240,
+    "ambiguous_name": 274,
+    "wrong_geometry": 4,
+    "correct": 34
+   },
+   "acc_excl_ambig": "34/278 = 12.2% [8.9, 16.6]",
+   "acc_ambig_wrong": "34/552 = 6.2% [4.4, 8.5]",
+   "acc_instance_relative": "246/552 = 44.6% [40.5, 48.7]"
+  },
+  "cam_premise": {
+   "counts": {
+    "wrong_identity": 256,
+    "ambiguous_name": 424,
+    "correct": 72,
+    "wrong_geometry": 8
+   },
+   "acc_excl_ambig": "72/336 = 21.4% [17.4, 26.1]",
+   "acc_ambig_wrong": "72/760 = 9.5% [7.6, 11.8]",
+   "acc_instance_relative": "440/760 = 57.9% [54.4, 61.4]"
+  },
+  "observer": {
+   "counts": {
+    "wrong_identity": 156,
+    "ambiguous_name": 186,
+    "wrong_geometry": 8,
+    "correct": 20
+   },
+   "acc_excl_ambig": "20/184 = 10.9% [7.1, 16.2]",
+   "acc_ambig_wrong": "20/370 = 5.4% [3.5, 8.2]",
+   "acc_instance_relative": "152/370 = 41.1% [36.2, 46.2]"
+  }
+ },
+ "paired_G_acc_vs_O": {
+  "n": 944,
+  "G": "176/944 = 18.6% [16.3, 21.2]",
+  "O": "150/944 = 15.9% [13.7, 18.4]",
+  "G_only": 28,
+  "O_only": 2,
+  "mcnemar_p": 8.67992639541626e-07,
+  "diff": 0.0275,
+  "scene_cluster_ci95": [
+   0.0021,
+   0.0632
+  ]
+ },
+ "paired_instance_relative_secondary": {
+  "note": "same paired tuples; correct w.r.t. each labeler's own matched instances",
+  "G": "176/944 = 18.6% [16.3, 21.2]",
+  "O": "150/944 = 15.9% [13.7, 18.4]",
+  "mcnemar": [
+   28,
+   2,
+   8.67992639541626e-07
+  ]
+ },
+ "names": {
+  "n": 172,
+  "mapped": 157,
+  "G_status": {
+   "ok": 150,
+   "unresolved": 1,
+   "bad_mask": 17,
+   "identity_split": 4
+  },
+  "O_status": {
+   "ok": 141,
+   "bad_mask": 31
+  }
+ },
+ "gate_L1": {
+  "G_acc_ge_0.85": false,
+  "diff_ge_0.10": false,
+  "p_lt_0.05": true,
+  "pass": false
+ },
+ "gate_L2_accept_ge_0.40": true
+}

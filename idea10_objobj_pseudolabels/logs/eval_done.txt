@@ -1,0 +1,6 @@
+A s123 rc=0
+A s42 rc=0
+R s0 rc=0
+D s42 rc=0
+S s42 rc=0
+D s123 rc=0

@@ -1,0 +1,47 @@
+{
+ "cond": "c",
+ "seed": 42,
+ "n_train": 3600,
+ "kinds": {
+  "mv": 3600
+ },
+ "train_seconds": 2829.2,
+ "loss": [
+  {
+   "step": 400,
+   "loss_mean_last": 0.3074
+  },
+  {
+   "step": 800,
+   "loss_mean_last": 0.148
+  },
+  {
+   "step": 1200,
+   "loss_mean_last": 0.1471
+  },
+  {
+   "step": 1600,
+   "loss_mean_last": 0.1373
+  },
+  {
+   "step": 2000,
+   "loss_mean_last": 0.128
+  },
+  {
+   "step": 2400,
+   "loss_mean_last": 0.121
+  },
+  {
+   "step": 2800,
+   "loss_mean_last": 0.1081
+  },
+  {
+   "step": 3200,
+   "loss_mean_last": 0.1112
+  },
+  {
+   "step": 3600,
+   "loss_mean_last": 0.1156
+  }
+ ]
+}

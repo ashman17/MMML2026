@@ -1,0 +1,844 @@
+{
+ "tag": "dev_smoke",
+ "n_rows": 297,
+ "current_arm": "pad@518|2",
+ "arms": {
+  "aspect@252|2": {
+   "n_pairs": 16,
+   "n_sets": 4,
+   "n_patches": 57,
+   "strat_mean": {
+    "rot_med": 7.1381677420379885,
+    "tdir_med": 23.295327206218406,
+    "abslogf_med": 0.3101858396989723,
+    "f_ratio_med": 1.384360143756866,
+    "fm_rate": 0.9349593495934959,
+    "hint_acc": 0.9629629629629629
+   },
+   "by_stratum": {
+    "arkit-portrait": {
+     "n_pairs": 4,
+     "rot_med": 11.383861870092208,
+     "tdir_med": 19.882719673070238,
+     "abslogf_med": 0.11338720531594187,
+     "f_ratio_med": 1.12006554432782,
+     "fm_rate": 1.0,
+     "hint_acc": 0.8888888888888888
+    },
+    "arkit-landscape": {
+     "n_pairs": 4,
+     "rot_med": 5.3435844883117545,
+     "tdir_med": 37.95676163403034,
+     "abslogf_med": 0.28332359047441424,
+     "f_ratio_med": 1.3275346698946806,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "re10k": {
+     "n_pairs": 8,
+     "rot_med": 4.687056867710002,
+     "tdir_med": 12.046500311554642,
+     "abslogf_med": 0.5338467233065607,
+     "f_ratio_med": 1.7054802170480976,
+     "fm_rate": 0.8048780487804879,
+     "hint_acc": 1.0
+    }
+   },
+   "hypersim": {
+    "n_pairs": 1,
+    "rot_med": 2.5063518374452647,
+    "tdir_med": 8.863841947433452,
+    "abslogf_med": 0.03589954387029362,
+    "f_ratio_med": 1.0365517132872446,
+    "fm_rate": 1.0,
+    "hint_acc": 1.0
+   }
+  },
+  "aspect@252|N": {
+   "n_pairs": 16,
+   "n_sets": 4,
+   "n_patches": 57,
+   "strat_mean": {
+    "rot_med": 7.240421937972603,
+    "tdir_med": 25.608522604571565,
+    "abslogf_med": 0.20056757694820318,
+    "f_ratio_med": 1.2140650166330307,
+    "fm_rate": 0.9512195121951219,
+    "hint_acc": 0.9583333333333334
+   },
+   "by_stratum": {
+    "arkit-portrait": {
+     "n_pairs": 4,
+     "rot_med": 8.922884227607492,
+     "tdir_med": 15.625187669203282,
+     "abslogf_med": 0.05954664033847497,
+     "f_ratio_med": 0.9421915884318368,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "arkit-landscape": {
+     "n_pairs": 4,
+     "rot_med": 7.0002708011201635,
+     "tdir_med": 45.52702778983641,
+     "abslogf_med": 0.02896325576852657,
+     "f_ratio_med": 1.0293867697544714,
+     "fm_rate": 1.0,
+     "hint_acc": 0.875
+    },
+    "re10k": {
+     "n_pairs": 8,
+     "rot_med": 5.798110785190152,
+     "tdir_med": 15.673352354675004,
+     "abslogf_med": 0.513192834737608,
+     "f_ratio_med": 1.6706166917127838,
+     "fm_rate": 0.8536585365853658,
+     "hint_acc": 1.0
+    }
+   }
+  },
+  "aspect@336|2": {
+   "n_pairs": 16,
+   "n_sets": 4,
+   "n_patches": 57,
+   "strat_mean": {
+    "rot_med": 5.286017009358743,
+    "tdir_med": 16.752431175128184,
+    "abslogf_med": 0.1868132559571294,
+    "f_ratio_med": 1.2078523113960695,
+    "fm_rate": 0.9186991869918698,
+    "hint_acc": 1.0
+   },
+   "by_stratum": {
+    "arkit-portrait": {
+     "n_pairs": 4,
+     "rot_med": 9.04977748085372,
+     "tdir_med": 7.970882055426782,
+     "abslogf_med": 0.10140533790996706,
+     "f_ratio_med": 1.1067251485174956,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "arkit-landscape": {
+     "n_pairs": 4,
+     "rot_med": 3.2755236078086334,
+     "tdir_med": 32.24994655608944,
+     "abslogf_med": 0.1202704021041642,
+     "f_ratio_med": 1.1136195985150146,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "re10k": {
+     "n_pairs": 8,
+     "rot_med": 3.5327499394138764,
+     "tdir_med": 10.036464913868329,
+     "abslogf_med": 0.3387640278572569,
+     "f_ratio_med": 1.4032121871556982,
+     "fm_rate": 0.7560975609756098,
+     "hint_acc": 1.0
+    }
+   },
+   "hypersim": {
+    "n_pairs": 1,
+    "rot_med": 7.256760386487044,
+    "tdir_med": 1.0878589915760914,
+    "abslogf_med": 0.1838867926523729,
+    "f_ratio_med": 1.2018797537753316,
+    "fm_rate": 0.625,
+    "hint_acc": 1.0
+   }
+  },
+  "aspect@336|N": {
+   "n_pairs": 16,
+   "n_sets": 4,
+   "n_patches": 57,
+   "strat_mean": {
+    "rot_med": 4.25834884501104,
+    "tdir_med": 12.52329492754644,
+    "abslogf_med": 0.12731475659153413,
+    "f_ratio_med": 1.0925341440655896,
+    "fm_rate": 0.9268292682926829,
+    "hint_acc": 1.0
+   },
+   "by_stratum": {
+    "arkit-portrait": {
+     "n_pairs": 4,
+     "rot_med": 8.24772686277675,
+     "tdir_med": 6.680470380608593,
+     "abslogf_med": 0.004175540576576209,
+     "f_ratio_med": 1.0005749552134124,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "arkit-landscape": {
+     "n_pairs": 4,
+     "rot_med": 1.7409512734645545,
+     "tdir_med": 18.83334193473353,
+     "abslogf_med": 0.07689426842504699,
+     "f_ratio_med": 0.9259877545744708,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "re10k": {
+     "n_pairs": 8,
+     "rot_med": 2.7863683987918155,
+     "tdir_med": 12.056072467297195,
+     "abslogf_med": 0.3008744607729792,
+     "f_ratio_med": 1.3510397224088855,
+     "fm_rate": 0.7804878048780488,
+     "hint_acc": 1.0
+    }
+   }
+  },
+  "aspect@518|2": {
+   "n_pairs": 16,
+   "n_sets": 4,
+   "n_patches": 57,
+   "strat_mean": {
+    "rot_med": 2.6765062020527015,
+    "tdir_med": 4.506315542546157,
+    "abslogf_med": 0.09134971650975976,
+    "f_ratio_med": 1.0971054036151788,
+    "fm_rate": 0.43191056910569103,
+    "hint_acc": 1.0
+   },
+   "by_stratum": {
+    "arkit-portrait": {
+     "n_pairs": 4,
+     "rot_med": 6.538488795921619,
+     "tdir_med": 4.794461133757647,
+     "abslogf_med": 0.08815653991484308,
+     "f_ratio_med": 1.0921590751359729,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "arkit-landscape": {
+     "n_pairs": 4,
+     "rot_med": 0.9714750290911166,
+     "tdir_med": 4.911884901832003,
+     "abslogf_med": 0.029986166611674032,
+     "f_ratio_med": 1.0304402793743912,
+     "fm_rate": 0.125,
+     "hint_acc": 1.0
+    },
+    "re10k": {
+     "n_pairs": 8,
+     "rot_med": 0.5195547811453685,
+     "tdir_med": 3.812600592048822,
+     "abslogf_med": 0.15590644300276219,
+     "f_ratio_med": 1.168716856335172,
+     "fm_rate": 0.17073170731707318,
+     "hint_acc": 1.0
+    }
+   },
+   "hypersim": {
+    "n_pairs": 1,
+    "rot_med": 0.2945990039867599,
+    "tdir_med": 0.29530648264577436,
+    "abslogf_med": 0.0075681832685820264,
+    "f_ratio_med": 1.0075968943521194,
+    "fm_rate": 0.25,
+    "hint_acc": 1.0
+   }
+  },
+  "aspect@518|N": {
+   "n_pairs": 16,
+   "n_sets": 4,
+   "n_patches": 57,
+   "strat_mean": {
+    "rot_med": 2.6976530188257892,
+    "tdir_med": 2.6346586706215263,
+    "abslogf_med": 0.08035508722201022,
+    "f_ratio_med": 1.0851211898989428,
+    "fm_rate": 0.40752032520325204,
+    "hint_acc": 1.0
+   },
+   "by_stratum": {
+    "arkit-portrait": {
+     "n_pairs": 4,
+     "rot_med": 6.633592985349726,
+     "tdir_med": 1.9833331304310613,
+     "abslogf_med": 0.06693368807913336,
+     "f_ratio_med": 1.0692245734884074,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "arkit-landscape": {
+     "n_pairs": 4,
+     "rot_med": 1.1481838468890957,
+     "tdir_med": 1.4733004939010763,
+     "abslogf_med": 0.02501356116509291,
+     "f_ratio_med": 1.0253290250863314,
+     "fm_rate": 0.125,
+     "hint_acc": 1.0
+    },
+    "re10k": {
+     "n_pairs": 8,
+     "rot_med": 0.31118222423854547,
+     "tdir_med": 4.447342387532442,
+     "abslogf_med": 0.14911801242180436,
+     "f_ratio_med": 1.1608099711220896,
+     "fm_rate": 0.0975609756097561,
+     "hint_acc": 1.0
+    }
+   }
+  },
+  "crop@252|2": {
+   "n_pairs": 16,
+   "n_sets": 4,
+   "n_patches": 57,
+   "strat_mean": {
+    "rot_med": 6.720181968659754,
+    "tdir_med": 17.21077213234774,
+    "abslogf_med": 0.23039907498443277,
+    "f_ratio_med": 1.2672238652687742,
+    "fm_rate": 0.9186991869918698,
+    "hint_acc": 1.0
+   },
+   "by_stratum": {
+    "arkit-portrait": {
+     "n_pairs": 4,
+     "rot_med": 9.039343702365585,
+     "tdir_med": 9.252837426964259,
+     "abslogf_med": 0.14558423257522274,
+     "f_ratio_med": 1.156715163575811,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "arkit-landscape": {
+     "n_pairs": 4,
+     "rot_med": 7.181073863163322,
+     "tdir_med": 31.500133462968023,
+     "abslogf_med": 0.1569108752748044,
+     "f_ratio_med": 1.1698913430099709,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "re10k": {
+     "n_pairs": 8,
+     "rot_med": 3.940128340450358,
+     "tdir_med": 10.879345507110923,
+     "abslogf_med": 0.3887021171032712,
+     "f_ratio_med": 1.4750650892205404,
+     "fm_rate": 0.7560975609756098,
+     "hint_acc": 1.0
+    }
+   },
+   "hypersim": {
+    "n_pairs": 1,
+    "rot_med": 7.07726953687196,
+    "tdir_med": 7.065001245936368,
+    "abslogf_med": 0.09856983329613318,
+    "f_ratio_med": 1.1035914691333917,
+    "fm_rate": 1.0,
+    "hint_acc": 1.0
+   }
+  },
+  "crop@252|N": {
+   "n_pairs": 16,
+   "n_sets": 4,
+   "n_patches": 57,
+   "strat_mean": {
+    "rot_med": 8.162891698303504,
+    "tdir_med": 16.509775103205552,
+    "abslogf_med": 0.19971105560490102,
+    "f_ratio_med": 1.235273148679498,
+    "fm_rate": 0.9105691056910569,
+    "hint_acc": 1.0
+   },
+   "by_stratum": {
+    "arkit-portrait": {
+     "n_pairs": 4,
+     "rot_med": 10.224617117825339,
+     "tdir_med": 6.58971048300374,
+     "abslogf_med": 0.09310861262586503,
+     "f_ratio_med": 1.097580939942385,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "arkit-landscape": {
+     "n_pairs": 4,
+     "rot_med": 9.525561776435435,
+     "tdir_med": 28.83891929285445,
+     "abslogf_med": 0.09446931948551791,
+     "f_ratio_med": 1.0990754424156803,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "re10k": {
+     "n_pairs": 8,
+     "rot_med": 4.73849620064974,
+     "tdir_med": 14.100695533758465,
+     "abslogf_med": 0.41155523470332017,
+     "f_ratio_med": 1.5091630636804285,
+     "fm_rate": 0.7317073170731707,
+     "hint_acc": 1.0
+    }
+   }
+  },
+  "crop@336|2": {
+   "n_pairs": 16,
+   "n_sets": 4,
+   "n_patches": 57,
+   "strat_mean": {
+    "rot_med": 3.965557531455561,
+    "tdir_med": 11.070716348203456,
+    "abslogf_med": 0.1050237801462442,
+    "f_ratio_med": 1.0762075344900108,
+    "fm_rate": 0.9105691056910569,
+    "hint_acc": 1.0
+   },
+   "by_stratum": {
+    "arkit-portrait": {
+     "n_pairs": 4,
+     "rot_med": 6.931746394662039,
+     "tdir_med": 5.9174664633975524,
+     "abslogf_med": 0.03387994725458425,
+     "f_ratio_med": 0.9666875511659918,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "arkit-landscape": {
+     "n_pairs": 4,
+     "rot_med": 2.3860883938275097,
+     "tdir_med": 17.707966042908495,
+     "abslogf_med": 0.027373396262115567,
+     "f_ratio_med": 0.9729978599219515,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "re10k": {
+     "n_pairs": 8,
+     "rot_med": 2.5788378058771335,
+     "tdir_med": 9.586716538304325,
+     "abslogf_med": 0.2538179969220328,
+     "f_ratio_med": 1.2889371923820894,
+     "fm_rate": 0.7317073170731707,
+     "hint_acc": 1.0
+    }
+   },
+   "hypersim": {
+    "n_pairs": 1,
+    "rot_med": 3.162454371370519,
+    "tdir_med": 1.9851869715902972,
+    "abslogf_med": 0.04191765387840198,
+    "f_ratio_med": 0.9589487430311138,
+    "fm_rate": 1.0,
+    "hint_acc": 1.0
+   }
+  },
+  "crop@336|N": {
+   "n_pairs": 16,
+   "n_sets": 4,
+   "n_patches": 57,
+   "strat_mean": {
+    "rot_med": 3.7570904787960693,
+    "tdir_med": 9.123640011675752,
+    "abslogf_med": 0.10129453943019084,
+    "f_ratio_med": 1.0458423526944334,
+    "fm_rate": 0.9105691056910569,
+    "hint_acc": 1.0
+   },
+   "by_stratum": {
+    "arkit-portrait": {
+     "n_pairs": 4,
+     "rot_med": 6.420940972901593,
+     "tdir_med": 2.656578283328429,
+     "abslogf_med": 0.04613178315312082,
+     "f_ratio_med": 0.9549161120422213,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "arkit-landscape": {
+     "n_pairs": 4,
+     "rot_med": 2.6099141673822226,
+     "tdir_med": 14.015437251107278,
+     "abslogf_med": 0.0497828704304796,
+     "f_ratio_med": 0.9514359869607685,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "re10k": {
+     "n_pairs": 8,
+     "rot_med": 2.240416296104393,
+     "tdir_med": 10.69890450059155,
+     "abslogf_med": 0.20796896470697213,
+     "f_ratio_med": 1.2311749590803107,
+     "fm_rate": 0.7317073170731707,
+     "hint_acc": 1.0
+    }
+   }
+  },
+  "crop@518|2": {
+   "n_pairs": 16,
+   "n_sets": 4,
+   "n_patches": 57,
+   "strat_mean": {
+    "rot_med": 2.0900970370886696,
+    "tdir_med": 6.5333526018336485,
+    "abslogf_med": 0.07031052576782575,
+    "f_ratio_med": 1.075600581458682,
+    "fm_rate": 0.09044715447154472,
+    "hint_acc": 1.0
+   },
+   "by_stratum": {
+    "arkit-portrait": {
+     "n_pairs": 4,
+     "rot_med": 4.307056555736721,
+     "tdir_med": 8.706989564589426,
+     "abslogf_med": 0.023350084812915124,
+     "f_ratio_med": 1.0236248323350496,
+     "fm_rate": 0.0,
+     "hint_acc": 1.0
+    },
+    "arkit-landscape": {
+     "n_pairs": 4,
+     "rot_med": 1.131258113324288,
+     "tdir_med": 6.785787963687968,
+     "abslogf_med": 0.016779456696041178,
+     "f_ratio_med": 1.0169210224700735,
+     "fm_rate": 0.125,
+     "hint_acc": 1.0
+    },
+    "re10k": {
+     "n_pairs": 8,
+     "rot_med": 0.8319764422049991,
+     "tdir_med": 4.107280277223553,
+     "abslogf_med": 0.1708020357945209,
+     "f_ratio_med": 1.1862558895709228,
+     "fm_rate": 0.14634146341463414,
+     "hint_acc": 1.0
+    }
+   },
+   "hypersim": {
+    "n_pairs": 1,
+    "rot_med": 0.22052667492590736,
+    "tdir_med": 0.27276107031133284,
+    "abslogf_med": 0.005940891584604539,
+    "f_ratio_med": 1.0059585736794752,
+    "fm_rate": 0.125,
+    "hint_acc": 1.0
+   }
+  },
+  "crop@518|N": {
+   "n_pairs": 16,
+   "n_sets": 4,
+   "n_patches": 57,
+   "strat_mean": {
+    "rot_med": 1.4784925480342743,
+    "tdir_med": 3.956312848221012,
+    "abslogf_med": 0.058625072762395404,
+    "f_ratio_med": 1.0620556628928366,
+    "fm_rate": 0.08231707317073171,
+    "hint_acc": 1.0
+   },
+   "by_stratum": {
+    "arkit-portrait": {
+     "n_pairs": 4,
+     "rot_med": 3.5801942560822475,
+     "tdir_med": 3.7786264190829555,
+     "abslogf_med": 0.02258779827445937,
+     "f_ratio_med": 1.0228448342337282,
+     "fm_rate": 0.0,
+     "hint_acc": 1.0
+    },
+    "arkit-landscape": {
+     "n_pairs": 4,
+     "rot_med": 0.4550363473825587,
+     "tdir_med": 4.9321413879733464,
+     "abslogf_med": 0.015728517910174253,
+     "f_ratio_med": 1.0158528621092855,
+     "fm_rate": 0.125,
+     "hint_acc": 1.0
+    },
+    "re10k": {
+     "n_pairs": 8,
+     "rot_med": 0.4002470406380165,
+     "tdir_med": 3.158170737606735,
+     "abslogf_med": 0.1375589021025526,
+     "f_ratio_med": 1.1474692923354963,
+     "fm_rate": 0.12195121951219512,
+     "hint_acc": 1.0
+    }
+   }
+  },
+  "pad@252|2": {
+   "n_pairs": 16,
+   "n_sets": 4,
+   "n_patches": 57,
+   "strat_mean": {
+    "rot_med": 6.357849947379738,
+    "tdir_med": 22.64769982523038,
+    "abslogf_med": 0.3272019675161405,
+    "f_ratio_med": 1.3373652712416852,
+    "fm_rate": 0.9268292682926829,
+    "hint_acc": 0.9629629629629629
+   },
+   "by_stratum": {
+    "arkit-portrait": {
+     "n_pairs": 4,
+     "rot_med": 6.675309119983522,
+     "tdir_med": 9.120005189072852,
+     "abslogf_med": 0.1270079602463629,
+     "f_ratio_med": 0.8807266617680469,
+     "fm_rate": 1.0,
+     "hint_acc": 0.8888888888888888
+    },
+    "arkit-landscape": {
+     "n_pairs": 4,
+     "rot_med": 6.755217958556017,
+     "tdir_med": 48.273361046293005,
+     "abslogf_med": 0.22152269878846348,
+     "f_ratio_med": 1.2479755754328614,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "re10k": {
+     "n_pairs": 8,
+     "rot_med": 5.643022763599676,
+     "tdir_med": 10.549733240325276,
+     "abslogf_med": 0.6330752435135951,
+     "f_ratio_med": 1.8833935765241474,
+     "fm_rate": 0.7804878048780488,
+     "hint_acc": 1.0
+    }
+   },
+   "hypersim": {
+    "n_pairs": 1,
+    "rot_med": 6.15056293204013,
+    "tdir_med": 7.909515075663406,
+    "abslogf_med": 0.22586002936787983,
+    "f_ratio_med": 1.2534002137792226,
+    "fm_rate": 0.375,
+    "hint_acc": 1.0
+   }
+  },
+  "pad@252|N": {
+   "n_pairs": 16,
+   "n_sets": 4,
+   "n_patches": 57,
+   "strat_mean": {
+    "rot_med": 7.139646963594127,
+    "tdir_med": 26.956255345900786,
+    "abslogf_med": 0.2647669629040918,
+    "f_ratio_med": 1.2500330699760178,
+    "fm_rate": 0.9186991869918698,
+    "hint_acc": 0.9583333333333334
+   },
+   "by_stratum": {
+    "arkit-portrait": {
+     "n_pairs": 4,
+     "rot_med": 7.225843202264116,
+     "tdir_med": 14.12564255933573,
+     "abslogf_med": 0.14985105810368154,
+     "f_ratio_med": 0.8608361814505557,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "arkit-landscape": {
+     "n_pairs": 4,
+     "rot_med": 6.993768047555578,
+     "tdir_med": 54.50013361773176,
+     "abslogf_med": 0.017831789161998346,
+     "f_ratio_med": 1.017991724745908,
+     "fm_rate": 1.0,
+     "hint_acc": 0.875
+    },
+    "re10k": {
+     "n_pairs": 8,
+     "rot_med": 7.199329640962688,
+     "tdir_med": 12.242989860634857,
+     "abslogf_med": 0.6266180414465954,
+     "f_ratio_med": 1.8712713037315891,
+     "fm_rate": 0.7560975609756098,
+     "hint_acc": 1.0
+    }
+   }
+  },
+  "pad@336|2": {
+   "n_pairs": 16,
+   "n_sets": 4,
+   "n_patches": 57,
+   "strat_mean": {
+    "rot_med": 4.5164114114827925,
+    "tdir_med": 16.3601925874902,
+    "abslogf_med": 0.16673247220958096,
+    "f_ratio_med": 1.1726340818029228,
+    "fm_rate": 0.8434959349593495,
+    "hint_acc": 1.0
+   },
+   "by_stratum": {
+    "arkit-portrait": {
+     "n_pairs": 4,
+     "rot_med": 5.484271820624823,
+     "tdir_med": 9.12562178978034,
+     "abslogf_med": 0.06376551991615806,
+     "f_ratio_med": 1.024016805512162,
+     "fm_rate": 0.75,
+     "hint_acc": 1.0
+    },
+    "arkit-landscape": {
+     "n_pairs": 4,
+     "rot_med": 4.337500689627236,
+     "tdir_med": 31.320743506304844,
+     "abslogf_med": 0.11716997590249768,
+     "f_ratio_med": 1.117773729894952,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "re10k": {
+     "n_pairs": 8,
+     "rot_med": 3.7274617241963184,
+     "tdir_med": 8.634212466385414,
+     "abslogf_med": 0.3192619208100871,
+     "f_ratio_med": 1.3761117100016549,
+     "fm_rate": 0.7804878048780488,
+     "hint_acc": 1.0
+    }
+   },
+   "hypersim": {
+    "n_pairs": 1,
+    "rot_med": 6.882503346695093,
+    "tdir_med": 1.58597562987147,
+    "abslogf_med": 0.16912101433602741,
+    "f_ratio_med": 1.1842634431071133,
+    "fm_rate": 0.625,
+    "hint_acc": 1.0
+   }
+  },
+  "pad@336|N": {
+   "n_pairs": 16,
+   "n_sets": 4,
+   "n_patches": 57,
+   "strat_mean": {
+    "rot_med": 3.4358509220766127,
+    "tdir_med": 12.61072750754709,
+    "abslogf_med": 0.1810459434074324,
+    "f_ratio_med": 1.0471659638493018,
+    "fm_rate": 0.9349593495934959,
+    "hint_acc": 1.0
+   },
+   "by_stratum": {
+    "arkit-portrait": {
+     "n_pairs": 4,
+     "rot_med": 5.844595724385334,
+     "tdir_med": 5.39924699920869,
+     "abslogf_med": 0.14121649870876563,
+     "f_ratio_med": 0.8683013052354212,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "arkit-landscape": {
+     "n_pairs": 4,
+     "rot_med": 1.6528010609925823,
+     "tdir_med": 18.79215915641821,
+     "abslogf_med": 0.09297894454546873,
+     "f_ratio_med": 0.9112126860914374,
+     "fm_rate": 1.0,
+     "hint_acc": 1.0
+    },
+    "re10k": {
+     "n_pairs": 8,
+     "rot_med": 2.8101559808519228,
+     "tdir_med": 13.640776367014366,
+     "abslogf_med": 0.30894238696806287,
+     "f_ratio_med": 1.361983900221047,
+     "fm_rate": 0.8048780487804879,
+     "hint_acc": 1.0
+    }
+   }
+  },
+  "pad@518|2": {
+   "n_pairs": 16,
+   "n_sets": 4,
+   "n_patches": 57,
+   "strat_mean": {
+    "rot_med": 3.4427204921680894,
+    "tdir_med": 7.3726223935058846,
+    "abslogf_med": 0.1901837734939148,
+    "f_ratio_med": 1.2095484462133552,
+    "fm_rate": 0.13922764227642276,
+    "hint_acc": 1.0
+   },
+   "by_stratum": {
+    "arkit-portrait": {
+     "n_pairs": 4,
+     "rot_med": 5.110259903640009,
+     "tdir_med": 7.204556755075087,
+     "abslogf_med": 0.19448210600547766,
+     "f_ratio_med": 1.2146817471820444,
+     "fm_rate": 0.0,
+     "hint_acc": 1.0
+    },
+    "arkit-landscape": {
+     "n_pairs": 4,
+     "rot_med": 4.408574550283906,
+     "tdir_med": 11.777601695248041,
+     "abslogf_med": 0.20132032239889228,
+     "f_ratio_med": 1.2230164686544678,
+     "fm_rate": 0.125,
+     "hint_acc": 1.0
+    },
+    "re10k": {
+     "n_pairs": 8,
+     "rot_med": 0.8093270225803526,
+     "tdir_med": 3.135708730194525,
+     "abslogf_med": 0.17474889207737443,
+     "f_ratio_med": 1.190947122803553,
+     "fm_rate": 0.2926829268292683,
+     "hint_acc": 1.0
+    }
+   },
+   "hypersim": {
+    "n_pairs": 1,
+    "rot_med": 1.923388227483847,
+    "tdir_med": 1.4386302784767726,
+    "abslogf_med": 0.12605310991726168,
+    "f_ratio_med": 1.1343424115148764,
+    "fm_rate": 0.875,
+    "hint_acc": 1.0
+   }
+  },
+  "pad@518|N": {
+   "n_pairs": 16,
+   "n_sets": 4,
+   "n_patches": 57,
+   "strat_mean": {
+    "rot_med": 3.5300822216549257,
+    "tdir_med": 7.856351404055878,
+    "abslogf_med": 0.16963077834369042,
+    "f_ratio_med": 1.1849760634292636,
+    "fm_rate": 0.09857723577235773,
+    "hint_acc": 1.0
+   },
+   "by_stratum": {
+    "arkit-portrait": {
+     "n_pairs": 4,
+     "rot_med": 5.431863216293205,
+     "tdir_med": 3.7482533771889077,
+     "abslogf_med": 0.1659716846791358,
+     "f_ratio_med": 1.1805396738903593,
+     "fm_rate": 0.0,
+     "hint_acc": 1.0
+    },
+    "arkit-landscape": {
+     "n_pairs": 4,
+     "rot_med": 4.804948973561192,
+     "tdir_med": 15.875259821361976,
+     "abslogf_med": 0.18773531620925682,
+     "f_ratio_med": 1.2065141283501122,
+     "fm_rate": 0.125,
+     "hint_acc": 1.0
+    },
+    "re10k": {
+     "n_pairs": 8,
+     "rot_med": 0.35343447511038006,
+     "tdir_med": 3.9455410136167504,
+     "abslogf_med": 0.15518533414267854,
+     "f_ratio_med": 1.1678743880473197,
+     "fm_rate": 0.17073170731707318,
+     "hint_acc": 1.0
+    }
+   }
+  }
+ }
+}

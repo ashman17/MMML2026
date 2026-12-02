@@ -1,0 +1,84 @@
+{"key": "p1t-abst-uns_between-2", "question": "Is the TV situated between the lamp and the cabinet?"}
+{"key": "p1t-045", "question": "Image 1 was taken with the camera pointing southwest. In which compass direction does the couch lie from the bookshelf?"}
+{"key": "p1t-031", "question": "If the picture is southeast of the cabinet, in what compass direction is the counter from the cabinet?"}
+{"key": "p1t-046", "question": "In which compass direction is the chair from the bed, given that the camera was facing west when the first photo was taken?"}
+{"key": "p1t-abst-unk_no_facing-2", "question": "Someone is standing at the door. Is the chair on their left or on their right?"}
+{"key": "p1t-abst-unk_no_standing-1", "question": "A person is facing the towel. Is the bathtub to their left or to their right?"}
+{"key": "p1t-019", "question": "Imagine standing at the door, facing the counter, and then turning 90 degrees to your right. Where is the fridge relative to you now: in front of or behind you, and on your left or right?"}
+{"key": "p1t-025", "question": "The picture sits due east of the pillow. Which compass direction is the door from the pillow?"}
+{"key": "p1t-003", "question": "From the viewpoint of the camera that took image 1, is the chair to the left or right of the picture, and is it nearer to or farther from that camera than the picture is?"}
+{"key": "p1t-030", "question": "Assume the picture is located west of the table. In which compass direction is the lamp from the picture?"}
+{"key": "p1t-051", "question": "Given that the couch lies northeast of the bookcase, what compass direction is the window from the couch?"}
+{"key": "p1t-abst-uns_distance-2", "question": "Which is closer to the lamp, the TV or the sofa?"}
+{"key": "p1t-015", "question": "A person stands at the bathtub facing the towel, then rotates 90\u00b0 clockwise. Relative to them, where is the toilet: toward the front or the back, and on the left or the right?"}
+{"key": "p1t-010", "question": "Picture yourself standing at the television, looking toward the table, and then turning 90 degrees to your left. Where would the lamp be relative to you, ahead or behind, and to your left or right?"}
+{"key": "p1t-abst-uns_two_premises-1", "question": "Suppose the TV is east of the sofa, and a person at the sofa is facing the TV. In which compass direction is the bookshelf from the sofa, and is it on that person's left or right?"}
+{"key": "p1t-abst-unk_no_image-0", "question": "From the camera's perspective, is the bed to the left or right of the bookshelf?"}
+{"key": "p1t-027", "question": "Someone stands at the towel, facing the sink. Where is the bathtub relative to them, in terms of front/back and left/right?"}
+{"key": "p1t-abst-uns_distance-0", "question": "Which one is nearer to the pillow: the table or the picture?"}
+{"key": "p1t-018", "question": "Suppose the towel is north of the toilet. In what compass direction does the tub lie from the toilet?"}
+{"key": "p1t-abst-uns_distance-1", "question": "Is the bathtub or the sink closer to the towel?"}
+{"key": "p1t-abst-uns_clock-0", "question": "Taking the table to be at 12 o'clock as seen from the picture, at which clock position is the chair from the picture?"}
+{"key": "p1t-abst-unk_no_image-2", "question": "Is the TV to the left or the right of the bed from the camera's perspective?"}
+{"key": "p1t-050", "question": "Looking from where the camera of the second shot stood, is the lamp to the left or right of the picture, and is it nearer to or farther from that camera than the picture?"}
+{"key": "p1t-032", "question": "The cabinet is located north of the picture. Which compass direction is the counter from the picture?"}
+{"key": "p1t-020", "question": "When image 1 was captured, the camera was facing west. What compass direction is the pillow from the door?"}
+{"key": "p1t-abst-unk_pronoun_anchor-0", "question": "As seen from image 1, where is the picture relative to it?"}
+{"key": "p1t-053", "question": "Imagine standing at the window, facing the chair, and then doing an about-face. Where is the bathtub relative to you (front or back, left or right)?"}
+{"key": "p1t-016", "question": "Image 1 was shot with the camera facing south. Going by the compass, which direction is the toilet from the towel?"}
+{"key": "p1t-029", "question": "From the point of view of the camera that took the first image, is the cabinet to the left or right of the couch, and is it closer to or farther from that camera than the couch?"}
+{"key": "p1t-abst-unk_pronoun_anchor-2", "question": "Viewed from image 1, where does the bookshelf sit relative to it?"}
+{"key": "p1t-008", "question": "The TV faces west, meaning its front points west. In which compass direction is the lamp from the cabinet?"}
+{"key": "p1t-006", "question": "If the sofa sits northwest of the window, which compass direction is the television from the window?"}
+{"key": "p1t-abst-uns_clock-2", "question": "From the bookshelf, the sofa is at 12 o'clock. At what clock position is the window, as seen from the bookshelf?"}
+{"key": "p1t-039", "question": "The table is situated to the west of the door. In which compass direction is the bathtub from the table?"}
+{"key": "p1t-abst-unk_no_standing-0", "question": "Someone is facing the window. Is the couch to their left or to their right?"}
+{"key": "p1t-abst-uns_between-1", "question": "Does the window lie between the television and the sofa?"}
+{"key": "p1t-024", "question": "Assume the second photo was taken with the camera facing southwest. What compass direction is the picture from the TV?"}
+{"key": "p1t-037", "question": "What is the compass direction of the bookcase from the pillow, given that the camera that took image 2 was pointing northeast?"}
+{"key": "p1t-034", "question": "A person stands at the TV, facing the lamp, then turns 90\u00b0 to their left. Where is the table relative to them: in front or behind, and on the left or right?"}
+{"key": "p1t-abst-uns_between-0", "question": "Is the lamp between the picture and the desk?"}
+{"key": "p1t-033", "question": "Seen from the camera that took image 1, is the door on the left or right of the tub, and is the door nearer to or farther from that camera than the tub?"}
+{"key": "p1t-001", "question": "You are standing at the chair facing the table. If you turn 90 degrees to your left, where is the door relative to you, in front or behind and on your left or right?"}
+{"key": "p1t-044", "question": "The window can be found west of the cabinet. In which compass direction is the bathtub from the cabinet?"}
+{"key": "p1t-049", "question": "In which compass direction is the table from the couch, given that the couch is northeast of the lamp?"}
+{"key": "p1t-040", "question": "Imagine standing at the towel and facing the bathtub. Where is the sink relative to you: in front or behind, to the left or right?"}
+{"key": "p1t-038", "question": "Someone stands at the bathtub, facing the sink, then turns around. Where is the door relative to them, front or back and left or right?"}
+{"key": "p1t-abst-uns_vertical-2", "question": "Is the door positioned higher up than the refrigerator?"}
+{"key": "p1t-abst-unk_no_premise-0", "question": "Using compass directions, which way is the counter from the couch?"}
+{"key": "p1t-041", "question": "The counter is southeast of the window. What compass direction is the bathtub from the window?"}
+{"key": "p1t-abst-uns_clock-1", "question": "If the picture is at 12 o'clock from the cabinet, at which clock position is the counter from the cabinet?"}
+{"key": "p1t-048", "question": "The desk faces west, with its front pointing westward. In what compass direction is the picture from the lamp?"}
+{"key": "p1t-002", "question": "Picture yourself standing at the window, looking at the TV, and then turning 90 degrees to your left. Where is the sofa relative to you (front/back, left/right)?"}
+{"key": "p1t-abst-unk_no_premise-2", "question": "What compass direction is the bathtub from the table?"}
+{"key": "p1t-000", "question": "From the viewpoint of the camera that took the first photo, is the TV to the left or right of the lamp, and is it closer to or farther from that camera than the lamp?"}
+{"key": "p1t-abst-uns_two_premises-0", "question": "The chair is east of the window, and a person at the window is facing the chair. In which compass direction is the bathtub from the window, and is it on the person's left or right?"}
+{"key": "p1t-028", "question": "Suppose the couch is northwest of the cabinet, and a person stands at the cabinet facing east. Where is the picture relative to that person, in front or behind, and to the left or right?"}
+{"key": "p1t-052", "question": "The bookshelf faces south (its front points south). Which compass direction is the sofa from the window?"}
+{"key": "p1t-007", "question": "Standing at the television and facing the window, a person turns 90 degrees to their left. Where is the lamp relative to them (front or back, left or right)?"}
+{"key": "p1t-026", "question": "Given that the TV faces southwest, with its front pointing southwest, in which compass direction is the chair from the cabinet?"}
+{"key": "p1t-abst-unk_no_standing-2", "question": "A person faces the bathtub. Is the sink on their left or their right?"}
+{"key": "p1t-036", "question": "The cabinet is northwest of the sofa. If someone stands at the sofa facing south, where is the counter relative to them in terms of front/back and left/right?"}
+{"key": "p1t-035", "question": "The bathtub lies due north of the door. In which compass direction is the table from the door?"}
+{"key": "p1t-004", "question": "In which compass direction is the window from the television, if the sofa is south of the television?"}
+{"key": "p1t-023", "question": "Taking the viewpoint of the camera behind the 2nd view, is the door left or right of the picture, and is it closer to or farther from that camera than the picture?"}
+{"key": "p1t-021", "question": "The sofa is northwest of the door, and someone stands at the door facing north. Where is the picture relative to them: front or back, left or right?"}
+{"key": "p1t-042", "question": "Suppose the bookcase is north of the couch. In which compass direction is the pillow from the bookcase?"}
+{"key": "p1t-017", "question": "From the viewpoint of the camera that took the second shot, is the door to the left or right of the fridge, and nearer to or farther from that camera than the fridge?"}
+{"key": "p1t-abst-unk_no_premise-1", "question": "Which compass direction is the toilet from the towel?"}
+{"key": "p1t-abst-uns_two_premises-2", "question": "The window is east of the television, and a person at the television is facing the window. Which compass direction is the lamp from the television, and is the lamp on the person's left or right?"}
+{"key": "p1t-043", "question": "Someone stands at the bathtub, facing the window. Where is the cabinet relative to them, front or back and left or right?"}
+{"key": "p1t-013", "question": "If the television faces south (its front points south), in which compass direction is the bookshelf from the sofa?"}
+{"key": "p1t-abst-unk_no_facing-1", "question": "A person is standing at the refrigerator. Is the pillow on their left or right?"}
+{"key": "p1t-009", "question": "The table is east of the door. What compass direction is the chair from the door?"}
+{"key": "p1t-abst-uns_vertical-0", "question": "Is the pillow higher up than the bookshelf?"}
+{"key": "p1t-011", "question": "Is the TV to the left or right of the bed, and closer to or farther from the camera than the bed, as seen from the viewpoint of the camera that took image 1?"}
+{"key": "p1t-047", "question": "Someone stands at the pillow, facing the same direction the picture faces. Where is the table relative to them: in front or behind, on the left or right?"}
+{"key": "p1t-abst-uns_vertical-1", "question": "Does the toilet sit higher up than the bathtub?"}
+{"key": "p1t-012", "question": "Suppose the couch faces north, so its front points north. In which compass direction is the bed from the bookshelf?"}
+{"key": "p1t-014", "question": "The TV is northwest of the refrigerator. In which compass direction is the pillow from the refrigerator?"}
+{"key": "p1t-abst-unk_pronoun_anchor-1", "question": "As seen from image 1, where is the refrigerator relative to it?"}
+{"key": "p1t-022", "question": "The chair faces southeast, with its front pointing southeast. In which compass direction is the television from the picture?"}
+{"key": "p1t-abst-unk_no_image-1", "question": "From the camera's perspective, is the lamp to the left or right of the TV?"}
+{"key": "p1t-005", "question": "From the viewpoint of the camera that took image 2, is the television left or right of the lamp, and closer to or farther from that camera than the lamp?"}
+{"key": "p1t-abst-unk_no_facing-0", "question": "Someone stands at the pillow. Is the door on their left or right?"}

@@ -1,0 +1,33 @@
+{
+  "vggt": {
+    "n_total": 577,
+    "n_two_img": 387,
+    "seconds": 52.6
+  },
+  "eval": {
+    "raw_s0": {
+      "n_items": 577,
+      "seconds": 149.9
+    },
+    "vggt_heuristic_s0": {
+      "n_items": 577,
+      "seconds": 157.5
+    },
+    "boot_lora_no_vggt_s42": {
+      "n_items": 577,
+      "seconds": 247.2
+    },
+    "boot_lora_no_vggt_s123": {
+      "n_items": 577,
+      "seconds": 356.5
+    },
+    "boot_lora_pose_text_s42": {
+      "n_items": 577,
+      "seconds": 287.8
+    },
+    "boot_lora_pose_text_s123": {
+      "n_items": 577,
+      "seconds": 291.8
+    }
+  }
+}

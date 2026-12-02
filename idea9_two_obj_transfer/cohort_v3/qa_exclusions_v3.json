@@ -1,0 +1,165 @@
+{
+ "criteria": [
+  "named object not recognizable as its category in the shown view",
+  "mask covers a different or multiple distinct objects",
+  "object seen only through glass or as a reflection",
+  "category name wrong for the object"
+ ],
+ "note": "Pre-inference audit of GT-mask crops for cohort_v3 (idea9); blind to all model outputs.",
+ "audited_objects": [
+  [
+   "ai_006_009",
+   6
+  ],
+  [
+   "ai_006_009",
+   22
+  ],
+  [
+   "ai_006_010",
+   1
+  ],
+  [
+   "ai_007_004",
+   17
+  ],
+  [
+   "ai_011_007",
+   2
+  ],
+  [
+   "ai_011_007",
+   9
+  ],
+  [
+   "ai_011_007",
+   13
+  ],
+  [
+   "ai_027_008",
+   21
+  ],
+  [
+   "ai_035_001",
+   23
+  ],
+  [
+   "ai_037_009",
+   5
+  ],
+  [
+   "ai_045_010",
+   65
+  ],
+  [
+   "ai_045_010",
+   86
+  ],
+  [
+   "ai_048_005",
+   103
+  ],
+  [
+   "ai_048_005",
+   125
+  ],
+  [
+   "ai_050_002",
+   147
+  ],
+  [
+   "ai_050_005",
+   29
+  ],
+  [
+   "ai_050_005",
+   30
+  ],
+  [
+   "ai_050_005",
+   370
+  ],
+  [
+   "ai_051_002",
+   1
+  ],
+  [
+   "ai_051_002",
+   329
+  ],
+  [
+   "ai_006_009",
+   8
+  ],
+  [
+   "ai_045_010",
+   111
+  ],
+  [
+   "ai_051_002",
+   4
+  ],
+  [
+   "ai_054_004",
+   70
+  ]
+ ],
+ "excluded_objects": [
+  {
+   "scene": "ai_006_009",
+   "instance_id": 22,
+   "name": "shelves",
+   "reason": "thin floating TV wall shelf; a bookcase in the same scene also reads as shelves (ambiguous name)",
+   "round": 1
+  },
+  {
+   "scene": "ai_027_008",
+   "instance_id": 21,
+   "name": "refrigerator",
+   "reason": "under-counter wine cooler; not recognizable as refrigerator",
+   "round": 1
+  },
+  {
+   "scene": "ai_045_010",
+   "instance_id": 65,
+   "name": "cabinet",
+   "reason": "mask covers the cabinet plus the turntable on top (multiple objects)",
+   "round": 1
+  },
+  {
+   "scene": "ai_045_010",
+   "instance_id": 86,
+   "name": "shelves",
+   "reason": "thin rack mostly hidden behind a pillar; not recognizable as shelves",
+   "round": 1
+  },
+  {
+   "scene": "ai_050_002",
+   "instance_id": 147,
+   "name": "cabinet",
+   "reason": "unclear object behind bed; mask includes items on top",
+   "round": 1
+  },
+  {
+   "scene": "ai_050_005",
+   "instance_id": 30,
+   "name": "pillow",
+   "reason": "mask covers several separate seat cushions (multiple objects)",
+   "round": 1
+  },
+  {
+   "scene": "ai_050_005",
+   "instance_id": 370,
+   "name": "door",
+   "reason": "door seen edge-on as a thin sliver; not recognizable",
+   "round": 1
+  },
+  {
+   "scene": "ai_051_002",
+   "instance_id": 329,
+   "name": "cabinet",
+   "reason": "thin edge-on sliver; not recognizable as cabinet",
+   "round": 1
+  }
+ ]
+}

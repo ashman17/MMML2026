@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1010" viewBox="0 0 1200 1010" role="img" aria-labelledby="title desc">
+  <title id="title">Object grounding and reference-frame readout</title>
+  <desc id="desc">Images and a question supply an object branch and a camera branch. Measured image positions provide image displacement. Lifted points and relative pose provide scene displacement. The question selects a frame and a fixed tolerance gives a motion label.</desc>
+  <rect width="1200" height="1010" fill="white"/>
+  <rect fill="#f5f7f6" stroke="#bbc9c9" stroke-width="2.5" x="254" y="24" width="692" height="113" rx="12"/>
+  <text x="600" y="69" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="700" fill="#182a31">Two views + a question</text>
+  <text x="600" y="108" text-anchor="middle" font-family="sans-serif" font-size="28" fill="#385158">The wording names the target and requests a frame.</text>
+
+  <path d="M 510 138 V 170 H 310 V 198" fill="none" stroke="#50666d" stroke-width="4"/>
+  <path d="M 301 186 H 319 L 310 199 Z" fill="#50666d"/>
+  <path d="M 690 138 V 170 H 890 V 198" fill="none" stroke="#50666d" stroke-width="4"/>
+  <path d="M 881 186 H 899 L 890 199 Z" fill="#50666d"/>
+  <rect fill="#eff7f3" stroke="#4a8f86" stroke-width="2.5" x="23" y="201" width="574" height="152" rx="12"/>
+  <text x="53" y="254" font-family="sans-serif" font-size="34" font-weight="700" fill="#182a31">Track the named object</text>
+  <text x="53" y="296" font-family="sans-serif" font-size="28" fill="#385158">Find it in both views and match</text>
+  <text x="53" y="330" font-family="sans-serif" font-size="28" fill="#385158">visible points across views.</text>
+  <rect fill="#eef3f6" stroke="#52728b" stroke-width="2.5" x="623" y="201" width="554" height="152" rx="12"/>
+  <text x="652" y="254" font-family="sans-serif" font-size="34" font-weight="700" fill="#182a31">Estimate camera geometry</text>
+  <text x="652" y="296" font-family="sans-serif" font-size="28" fill="#385158">VGGT estimates relative pose</text>
+  <text x="652" y="330" font-family="sans-serif" font-size="28" fill="#385158">and depth from both images.</text>
+
+  <path d="M 232 354 V 401 H 194 V 438" fill="none" stroke="#50666d" stroke-width="4"/>
+  <path d="M 185 426 H 203 L 194 439 Z" fill="#50666d"/>
+  <path d="M 410 354 V 400 H 645 V 438" fill="none" stroke="#50666d" stroke-width="4"/>
+  <path d="M 636 426 H 654 L 645 439 Z" fill="#50666d"/>
+  <path d="M 890 354 V 438" fill="none" stroke="#50666d" stroke-width="4"/>
+  <path d="M 881 426 H 899 L 890 439 Z" fill="#50666d"/>
+  <rect fill="#eff7f3" stroke="#4a8f86" stroke-width="2.5" x="23" y="441" width="419" height="184" rx="12"/>
+  <text x="50" y="494" font-family="sans-serif" font-size="34" font-weight="700" fill="#182a31">Image motion</text>
+  <text x="50" y="539" font-family="sans-serif" font-size="28" fill="#385158">Subtract normalized</text>
+  <text x="50" y="575" font-family="sans-serif" font-size="28" fill="#385158">horizontal image positions.</text>
+  <rect fill="#eef3f6" stroke="#52728b" stroke-width="2.5" x="470" y="441" width="707" height="184" rx="12"/>
+  <text x="502" y="494" font-family="sans-serif" font-size="34" font-weight="700" fill="#182a31">Scene motion</text>
+  <text x="502" y="539" font-family="sans-serif" font-size="28" fill="#385158">Lift the tracked points into 3D.</text>
+  <text x="502" y="575" font-family="sans-serif" font-size="28" fill="#385158">Measure both in the first camera’s axes.</text>
+
+  <path d="M 194 626 V 668 H 481 V 701" fill="none" stroke="#50666d" stroke-width="4"/>
+  <path d="M 472 689 H 490 L 481 702 Z" fill="#50666d"/>
+  <path d="M 820 626 V 668 H 720 V 701" fill="none" stroke="#50666d" stroke-width="4"/>
+  <path d="M 711 689 H 729 L 720 702 Z" fill="#50666d"/>
+  <rect fill="#f5f7f6" stroke="#bbc9c9" stroke-width="2.5" x="215" y="704" width="770" height="151" rx="12"/>
+  <text x="600" y="758" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="700" fill="#182a31">Use the requested frame</text>
+  <text x="600" y="803" text-anchor="middle" font-family="sans-serif" font-size="28" fill="#385158">Treat sufficiently small horizontal motion as still.</text>
+  <path d="M 600 856 V 892" fill="none" stroke="#50666d" stroke-width="4"/>
+  <path d="M 591 880 H 609 L 600 893 Z" fill="#50666d"/>
+  <rect x="350" y="895" width="500" height="85" rx="12" fill="#0d6b63"/>
+  <text x="600" y="948" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="700" fill="white">Left / still / right</text>
+</svg>

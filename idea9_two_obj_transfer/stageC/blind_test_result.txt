@@ -1,0 +1,17 @@
+{
+"ego_n": 48,
+"ego_ok": 46,
+"ego_unparsed": 1,
+"observer_n": 48,
+"observer_ok": 48,
+"observer_unparsed": 0,
+"cardinal_n": 40,
+"cardinal_ok": 40,
+"cardinal_unparsed": 0,
+"none_n": 25,
+"none_rejected": 25
+}
+FAIL ('ego', 'left and nearer', 'Toward the left and toward the camera', ['left and farther', 'left and nearer'])
+FAIL ('ego', 'nearer', 'Toward the camera', None)
+blind-test item replay cohort_v3: identical letters 25/25; abstain Counter({None: 22, 'no_B': 2, 'no_A': 1})
+blind-test item replay cohort_b: identical letters 16/16; abstain Counter({None: 15, 'no_A': 1})

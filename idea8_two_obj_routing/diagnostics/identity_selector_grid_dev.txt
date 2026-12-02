@@ -1,0 +1,13 @@
+d_rel=0.10 occ_tol=0.05  dev cross 25/57  dev all 35/79
+d_rel=0.10 occ_tol=0.10  dev cross 25/57  dev all 35/79
+d_rel=0.10 occ_tol=0.20  dev cross 24/57  dev all 33/79
+d_rel=0.15 occ_tol=0.05  dev cross 26/57  dev all 36/79
+d_rel=0.15 occ_tol=0.10  dev cross 26/57  dev all 36/79
+d_rel=0.15 occ_tol=0.20  dev cross 25/57  dev all 34/79
+d_rel=0.25 occ_tol=0.05  dev cross 26/57  dev all 36/79
+d_rel=0.25 occ_tol=0.10  dev cross 26/57  dev all 36/79
+d_rel=0.25 occ_tol=0.20  dev cross 25/57  dev all 35/79
+  t_id=-2: coverage 50/79  accepted acc 0.720
+  t_id=+0: coverage 44/79  accepted acc 0.750
+selected: {'d_rel': 0.15, 'occ_tol': 0.1, 't_id': 0.0, 'dev_accepted_acc': 0.75, 'dev_coverage': 0.557, 'dev_items': 79, 'tau_lo': -2.0, 'dev_runs': ['results/run_full_20261129_233145', 'results/run_full_cohort_v2_v2_20261130_004330'], 'vggt_dev': 'results/run_vggt_only_20261130_012227'}
+

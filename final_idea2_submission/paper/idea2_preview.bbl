@@ -1,0 +1,199 @@
+\begin{thebibliography}{28}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Bai et~al.(2025{\natexlab{a}})Bai, Cai, Chen, Chen, Chen, Cheng,
+  et~al.]{bai2025qwen3vl}
+Bai, S., Cai, Y., Chen, R., Chen, K., Chen, X., Cheng, Z., et~al.
+\newblock {Qwen3-VL} technical report.
+\newblock \emph{arXiv preprint arXiv:2511.21631}, 2025{\natexlab{a}}.
+
+\bibitem[Bai et~al.(2025{\natexlab{b}})Bai, Chen, Liu, Wang, Ge, Song,
+  et~al.]{bai2025qwen25vl}
+Bai, S., Chen, K., Liu, X., Wang, J., Ge, W., Song, S., et~al.
+\newblock {Qwen2.5-VL} technical report.
+\newblock \emph{arXiv preprint arXiv:2502.13923}, 2025{\natexlab{b}}.
+
+\bibitem[Baruch et~al.(2021)Baruch, Chen, Dehghan, Dimry, Feigin, Fu, Gebauer,
+  Joffe, Kurz, Schwartz, and Shulman]{baruch2021arkitscenes}
+Baruch, G., Chen, Z., Dehghan, A., Dimry, T., Feigin, Y., Fu, P., Gebauer, T.,
+  Joffe, B., Kurz, D., Schwartz, A., and Shulman, E.
+\newblock {ARKitScenes}: A diverse real-world dataset for {3D} indoor scene
+  understanding using mobile {RGB-D} data.
+\newblock In \emph{Advances in Neural Information Processing Systems Datasets
+  and Benchmarks Track}, 2021.
+
+\bibitem[Chen et~al.(2024)Chen, Xu, Kirmani, Ichter, Driess, Florence, Sadigh,
+  Guibas, and Xia]{chen2024spatialvlm}
+Chen, B., Xu, Z., Kirmani, S., Ichter, B., Driess, D., Florence, P., Sadigh,
+  D., Guibas, L., and Xia, F.
+\newblock {SpatialVLM}: Endowing vision-language models with spatial reasoning
+  capabilities.
+\newblock In \emph{IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition}, 2024.
+
+\bibitem[Cheng et~al.(2024)Cheng, Yin, Fu, Guo, Yang, Kautz, Wang, and
+  Liu]{cheng2024spatialrgpt}
+Cheng, A.-C., Yin, H., Fu, Y., Guo, Q., Yang, R., Kautz, J., Wang, X., and Liu,
+  S.
+\newblock {SpatialRGPT}: Grounded spatial reasoning in vision-language models.
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2024.
+
+\bibitem[Fu et~al.(2024)Fu, Hu, Li, Feng, Wang, Lin, Roth, Smith, Ma, and
+  Krishna]{fu2024blink}
+Fu, X., Hu, Y., Li, B., Feng, Y., Wang, H., Lin, X., Roth, D., Smith, N.~A.,
+  Ma, W.-C., and Krishna, R.
+\newblock {BLINK}: Multimodal large language models can see but not perceive.
+\newblock In \emph{European Conference on Computer Vision}, 2024.
+
+\bibitem[Greff et~al.(2022)Greff, Belletti, Beyer, Doersch, Du, Duckworth,
+  Fleet, Gnanapragasam, Golemo, Herrmann, et~al.]{greff2022kubric}
+Greff, K., Belletti, F., Beyer, L., Doersch, C., Du, Y., Duckworth, D., Fleet,
+  D.~J., Gnanapragasam, D., Golemo, F., Herrmann, C., et~al.
+\newblock Kubric: A scalable dataset generator.
+\newblock In \emph{IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition}, 2022.
+
+\bibitem[Gupta \& Kembhavi(2023)Gupta and Kembhavi]{gupta2023visprog}
+Gupta, T. and Kembhavi, A.
+\newblock Visual programming: Compositional visual reasoning without training.
+\newblock In \emph{IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition}, 2023.
+
+\bibitem[Hartley \& Zisserman(2004)Hartley and Zisserman]{hartley2004multiple}
+Hartley, R. and Zisserman, A.
+\newblock \emph{Multiple View Geometry in Computer Vision}.
+\newblock Cambridge University Press, 2 edition, 2004.
+
+\bibitem[Hong et~al.(2023)Hong, Zhen, Chen, Zheng, Du, Chen, and
+  Gan]{hong20233dllm}
+Hong, Y., Zhen, H., Chen, P., Zheng, S., Du, Y., Chen, Z., and Gan, C.
+\newblock {3D-LLM}: Injecting the {3D} world into large language models.
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2023.
+
+\bibitem[Hu et~al.(2022)Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, and
+  Chen]{hu2022lora}
+Hu, E.~J., Shen, Y., Wallis, P., Allen-Zhu, Z., Li, Y., Wang, S., Wang, L., and
+  Chen, W.
+\newblock {LoRA}: Low-rank adaptation of large language models.
+\newblock In \emph{International Conference on Learning Representations}, 2022.
+
+\bibitem[Khoreva et~al.(2019)Khoreva, Rohrbach, and Schiele]{khoreva2019ref}
+Khoreva, A., Rohrbach, A., and Schiele, B.
+\newblock Video object segmentation with language referring expressions.
+\newblock In \emph{Asian Conference on Computer Vision}, pp.\  123--141, 2019.
+
+\bibitem[Levinson(2003)]{levinson2003space}
+Levinson, S.~C.
+\newblock \emph{Space in Language and Cognition: Explorations in Cognitive
+  Diversity}.
+\newblock Cambridge University Press, 2003.
+
+\bibitem[Liu et~al.(2024)Liu, Zeng, Ren, Li, Zhang, Yang, Jiang, Li, Yang, Su,
+  Zhu, and Zhang]{liu2024groundingdino}
+Liu, S., Zeng, Z., Ren, T., Li, F., Zhang, H., Yang, J., Jiang, Q., Li, C.,
+  Yang, J., Su, H., Zhu, J., and Zhang, L.
+\newblock Grounding {DINO}: Marrying {DINO} with grounded pre-training for
+  open-set object detection.
+\newblock In \emph{European Conference on Computer Vision}, 2024.
+
+\bibitem[L{\"u}ddecke \& Ecker(2022)L{\"u}ddecke and
+  Ecker]{luddecke2022clipseg}
+L{\"u}ddecke, T. and Ecker, A.
+\newblock Image segmentation using text and image prompts.
+\newblock In \emph{IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition}, 2022.
+
+\bibitem[McNemar(1947)]{mcnemar1947}
+McNemar, Q.
+\newblock Note on the sampling error of the difference between correlated
+  proportions or percentages.
+\newblock \emph{Psychometrika}, 12:\penalty0 153--157, 1947.
+
+\bibitem[Minderer et~al.(2023)Minderer, Gritsenko, and
+  Houlsby]{minderer2023owlv2}
+Minderer, M., Gritsenko, A., and Houlsby, N.
+\newblock Scaling open-vocabulary object detection.
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2023.
+
+\bibitem[Ravi et~al.(2024)Ravi, Gabeur, Hu, Hu, Ryali, Ma, Khedr, R{\"a}dle,
+  Rolland, Gustafson, et~al.]{ravi2024sam2}
+Ravi, N., Gabeur, V., Hu, Y.-T., Hu, R., Ryali, C., Ma, T., Khedr, H.,
+  R{\"a}dle, R., Rolland, C., Gustafson, L., et~al.
+\newblock {SAM 2}: Segment anything in images and videos.
+\newblock \emph{arXiv preprint arXiv:2408.00714}, 2024.
+
+\bibitem[Ray et~al.(2024)Ray, Duan, Brown, Tan, Bashkirova, Hendrix, Ehsani,
+  Kembhavi, Plummer, Krishna, Zeng, and Saenko]{ray2024sat}
+Ray, A., Duan, J., Brown, E., Tan, R., Bashkirova, D., Hendrix, R., Ehsani, K.,
+  Kembhavi, A., Plummer, B.~A., Krishna, R., Zeng, K.-H., and Saenko, K.
+\newblock {SAT}: Spatial aptitude training for multimodal language models.
+\newblock \emph{arXiv preprint arXiv:2412.07755}, 2024.
+
+\bibitem[Roberts et~al.(2021)Roberts, Ramapuram, Ranjan, Kumar, Bautista,
+  Paczan, Webb, and Susskind]{roberts2021hypersim}
+Roberts, M., Ramapuram, J., Ranjan, A., Kumar, A., Bautista, M.~A., Paczan, N.,
+  Webb, R., and Susskind, J.~M.
+\newblock Hypersim: A photorealistic synthetic dataset for holistic indoor
+  scene understanding.
+\newblock In \emph{IEEE/CVF International Conference on Computer Vision}, 2021.
+
+\bibitem[Sur{\'i}s et~al.(2023)Sur{\'i}s, Menon, and
+  Vondrick]{suris2023vipergpt}
+Sur{\'i}s, D., Menon, S., and Vondrick, C.
+\newblock {ViperGPT}: Visual inference via {Python} execution for reasoning.
+\newblock In \emph{IEEE/CVF International Conference on Computer Vision}, 2023.
+
+\bibitem[Triggs et~al.(2000)Triggs, McLauchlan, Hartley, and
+  Fitzgibbon]{triggs2000bundle}
+Triggs, B., McLauchlan, P.~F., Hartley, R.~I., and Fitzgibbon, A.~W.
+\newblock Bundle adjustment -- a modern synthesis.
+\newblock In \emph{Vision Algorithms: Theory and Practice}, volume 1883 of
+  \emph{Lecture Notes in Computer Science}, pp.\  298--372. Springer, 2000.
+
+\bibitem[Wang et~al.(2025)Wang, Chen, Karaev, Vedaldi, Rupprecht, and
+  Novotny]{wang2025vggt}
+Wang, J., Chen, M., Karaev, N., Vedaldi, A., Rupprecht, C., and Novotny, D.
+\newblock {VGGT}: Visual geometry grounded transformer.
+\newblock In \emph{IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition}, 2025.
+
+\bibitem[Wang et~al.(2024)Wang, Leroy, Cabon, Chidlovskii, and
+  Revaud]{wang2024dust3r}
+Wang, S., Leroy, V., Cabon, Y., Chidlovskii, B., and Revaud, J.
+\newblock {DUSt3R}: Geometric {3D} vision made easy.
+\newblock In \emph{IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition}, 2024.
+
+\bibitem[Wilson(1927)]{wilson1927}
+Wilson, E.~B.
+\newblock Probable inference, the law of succession, and statistical inference.
+\newblock \emph{Journal of the American Statistical Association}, 22\penalty0
+  (158):\penalty0 209--212, 1927.
+
+\bibitem[Yang et~al.(2025)Yang, Xu, Xie, Yang, Li, Lin, Zhu, Chen, Duan, Yue,
+  Lin, Wang, and Pang]{yang2025mmsi}
+Yang, S., Xu, R., Xie, Y., Yang, S., Li, M., Lin, J., Zhu, C., Chen, X., Duan,
+  H., Yue, X., Lin, D., Wang, T., and Pang, J.
+\newblock {MMSI-Bench}: A benchmark for multi-image spatial intelligence.
+\newblock \emph{arXiv preprint arXiv:2505.23764}, 2025.
+
+\bibitem[Yi et~al.(2018)Yi, Wu, Gan, Torralba, Kohli, and
+  Tenenbaum]{yi2018nsvqa}
+Yi, K., Wu, J., Gan, C., Torralba, A., Kohli, P., and Tenenbaum, J.~B.
+\newblock Neural-symbolic {VQA}: Disentangling reasoning from vision and
+  language understanding.
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2018.
+
+\bibitem[Zhou et~al.(2018)Zhou, Tucker, Flynn, Fyffe, and
+  Snavely]{zhou2018stereo}
+Zhou, T., Tucker, R., Flynn, J., Fyffe, G., and Snavely, N.
+\newblock Stereo magnification: Learning view synthesis using multiplane
+  images.
+\newblock \emph{ACM Transactions on Graphics (Proc. SIGGRAPH)}, 37\penalty0
+  (4), 2018.
+
+\end{thebibliography}

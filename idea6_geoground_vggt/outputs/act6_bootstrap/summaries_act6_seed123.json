@@ -1,0 +1,34 @@
+{
+  "boot_lora_no_vggt": {
+    "condition": "boot_lora_no_vggt",
+    "seed": 123,
+    "n_train": 3600,
+    "train_seconds": 1220.9,
+    "eval_seconds": 133.1,
+    "geo_scale_final": null,
+    "sat_test_real_4opt": {
+      "cam_acc": 0.6522,
+      "obj_acc": 0.4783
+    },
+    "blink_mv_real": {
+      "acc": 0.1504,
+      "n": 133
+    }
+  },
+  "boot_lora_pose_text": {
+    "condition": "boot_lora_pose_text",
+    "seed": 123,
+    "n_train": 3600,
+    "train_seconds": 1240.1,
+    "eval_seconds": 135.1,
+    "geo_scale_final": null,
+    "sat_test_real_4opt": {
+      "cam_acc": 0.9565,
+      "obj_acc": 0.3478
+    },
+    "blink_mv_real": {
+      "acc": 0.9925,
+      "n": 133
+    }
+  }
+}

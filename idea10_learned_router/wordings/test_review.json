@@ -1,0 +1,14 @@
+{
+ "reviewed": "2026-12-01",
+ "reviewer": "P2 agent (main session), by hand, every item",
+ "n_items": 280,
+ "exclusions": [],
+ "result": "All 280 test questions read against their specs before any router inference. Every cardinal premise (straight, inverted with opposite direction, heading/vector form, pivot measured from the target) states the spec's relation; every observer item states the standing object and pivot side; every ego item names photo 1/2 unambiguously; every abstain item lacks exactly what its kind removes (or asks an unsupported quantity). No item needed exclusion or rewording.",
+ "author_choices_noted": {
+  "n_count_size": "author asked 'which is larger' in 221/233/257/269 and 'how many cabinets' in 245",
+  "u_third_photo": "215/227/239/263/275 say 'third photo', 251 'fourth'; none restates that only two photos exist",
+  "n_object_facing": "author chose directions east/south/north/west/east/south (216/228/240/252/264/276)",
+  "pronoun_style": "answerable pronoun items (164,166,172,177,186,191,195,196,199,201,202,206) resolve the pronoun to a named object; u_pronoun items (214,226,238,250,262,274) never name it"
+ },
+ "dev_set": "dev wordings (140) were written by a different blind agent on dev-scene specs; spot-checked, used for prompt and parser development only"
+}

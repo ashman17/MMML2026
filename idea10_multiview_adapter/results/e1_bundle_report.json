@@ -1,0 +1,22 @@
+{
+ "n_items_p0": 100,
+ "n_kept": 100,
+ "dropped_scene_overlap": [],
+ "by_n_images": {
+  "2": 75,
+  "6": 8,
+  "4": 5,
+  "5": 11,
+  "3": 1
+ },
+ "by_type": {
+  "cam_cam": 20,
+  "cam_obj": 25,
+  "multi": 25,
+  "obj_obj": 30
+ },
+ "E1_multiview_n": 25,
+ "p0_dev_items_sha256": "ad32f0bfe4f26c49792ebb84dd09d96570fdea7fa884245552abfb02bfabe3cc",
+ "converted_bundle_sha256_locked": "508101020361b45e18a6fdfacce3f576e2624c84fb6745b6e81237d8ca654faf",
+ "runs": "each arm run once on 2026-12-01 ~19:08-19:10 EST; no reruns"
+}

@@ -1,0 +1,1445 @@
+{
+ "router": {
+  "h8-calib-000#1": {
+   "raw": "{\"target\": \"bookshelf\", \"anchor\": \"cabinet\", \"premise\": \"chair\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "bookshelf",
+    "anchor": "cabinet",
+    "premise": "chair",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-000#2": {
+   "raw": "{\"target\": \"bookcase\", \"anchor\": \"cupboard\", \"premise\": \"chair\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "bookcase",
+    "anchor": "cupboard",
+    "premise": "chair",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-001#1": {
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"table\", \"premise\": \"TV\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "cabinet",
+    "anchor": "table",
+    "premise": "tv",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-001#2": {
+   "raw": "{\n  \"target\": \"cabinet\",\n  \"anchor\": \"table\",\n  \"premise\": \"television\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}",
+   "parsed": {
+    "target": "cabinet",
+    "anchor": "table",
+    "premise": "television",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-002#1": {
+   "raw": "{\"target\": \"window\", \"anchor\": \"lamp\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "window",
+    "anchor": "lamp",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-002#2": {
+   "raw": "{\"target\": \"window\", \"anchor\": \"floor lamp\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "window",
+    "anchor": "floor lamp",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-003#1": {
+   "raw": "{\"target\": \"painting\", \"anchor\": \"TV\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+   "parsed": {
+    "target": "painting",
+    "anchor": "tv",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-003#2": {
+   "raw": "{\"target\": \"picture\", \"anchor\": \"television\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+   "parsed": {
+    "target": "picture",
+    "anchor": "television",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-004#1": {
+   "raw": "{\"target\": \"table\", \"anchor\": \"television\", \"premise\": \"sofa\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "table",
+    "anchor": "television",
+    "premise": "sofa",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-004#2": {
+   "raw": "{\"target\": \"table\", \"anchor\": \"TV\", \"premise\": \"couch\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "table",
+    "anchor": "tv",
+    "premise": "couch",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-005#1": {
+   "raw": "{\"target\": \"window\", \"anchor\": \"bed\", \"premise\": \"cabinet\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "window",
+    "anchor": "bed",
+    "premise": "cabinet",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-005#2": {
+   "raw": "{\"target\": \"window\", \"anchor\": \"bed\", \"premise\": \"cupboard\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "window",
+    "anchor": "bed",
+    "premise": "cupboard",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-006#1": {
+   "raw": "{\"target\": \"door\", \"anchor\": \"counter\", \"premise\": \"shelves\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "door",
+    "anchor": "counter",
+    "premise": "shelves",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-006#2": {
+   "raw": "{\n  \"target\": \"doorway\",\n  \"anchor\": \"countertop\",\n  \"premise\": \"shelving unit\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}",
+   "parsed": {
+    "target": "doorway",
+    "anchor": "countertop",
+    "premise": "shelving unit",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-007#1": {
+   "raw": "{\"target\": \"dresser\", \"anchor\": \"chair\", \"premise\": \"sofa\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "dresser",
+    "anchor": "chair",
+    "premise": "sofa",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-007#2": {
+   "raw": "{\"target\": \"chest of drawers\", \"anchor\": \"chair\", \"premise\": \"couch\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "chest of drawers",
+    "anchor": "chair",
+    "premise": "couch",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-008#1": {
+   "raw": "{\"target\": \"window\", \"anchor\": \"cabinet\", \"premise\": \"bed\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "window",
+    "anchor": "cabinet",
+    "premise": "bed",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-008#2": {
+   "raw": "{\"target\": \"window\", \"anchor\": \"cabinet\", \"premise\": \"bed\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "window",
+    "anchor": "cabinet",
+    "premise": "bed",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-009#1": {
+   "raw": "{\"target\": \"framed picture\", \"anchor\": \"cupboard\", \"premise\": \"table\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "framed picture",
+    "anchor": "cupboard",
+    "premise": "table",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-009#2": {
+   "raw": "{\"target\": \"picture\", \"anchor\": \"cabinet\", \"premise\": \"table\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "picture",
+    "anchor": "cabinet",
+    "premise": "table",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-010#1": {
+   "raw": "{\"target\": \"picture\", \"anchor\": \"bookshelf\", \"premise\": \"shelves\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "picture",
+    "anchor": "bookshelf",
+    "premise": "shelves",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-010#2": {
+   "raw": "{\n  \"target\": \"painting\",\n  \"anchor\": \"bookcase\",\n  \"premise\": \"shelving unit\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}",
+   "parsed": {
+    "target": "painting",
+    "anchor": "bookcase",
+    "premise": "shelving unit",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-011#1": {
+   "raw": "{\"target\": \"door\", \"anchor\": \"bookshelf\", \"premise\": \"picture\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "door",
+    "anchor": "bookshelf",
+    "premise": "picture",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-011#2": {
+   "raw": "{\"target\": \"door\", \"anchor\": \"bookcase\", \"premise\": \"painting\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "door",
+    "anchor": "bookcase",
+    "premise": "painting",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-012#1": {
+   "raw": "{\"target\": \"door\", \"anchor\": \"shelves\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "door",
+    "anchor": "shelves",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-012#2": {
+   "raw": "{\"target\": \"doorway\", \"anchor\": \"shelving unit\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "doorway",
+    "anchor": "shelving unit",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-013#1": {
+   "raw": "{\"target\": \"desk\", \"anchor\": \"TV\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+   "parsed": {
+    "target": "desk",
+    "anchor": "tv",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-013#2": {
+   "raw": "{\"target\": \"desk\", \"anchor\": \"television\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+   "parsed": {
+    "target": "desk",
+    "anchor": "television",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-014#1": {
+   "raw": "{\"target\": \"pillow\", \"anchor\": \"chair\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "pillow",
+    "anchor": "chair",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-014#2": {
+   "raw": "{\"target\": \"cushion\", \"anchor\": \"chair\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "cushion",
+    "anchor": "chair",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-015#1": {
+   "raw": "{\"target\": \"window\", \"anchor\": \"toilet\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+   "parsed": {
+    "target": "window",
+    "anchor": "toilet",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-015#2": {
+   "raw": "{\"target\": \"window\", \"anchor\": \"toilet\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+   "parsed": {
+    "target": "window",
+    "anchor": "toilet",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-016#1": {
+   "raw": "{\"target\": \"picture\", \"anchor\": \"shelves\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "picture",
+    "anchor": "shelves",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-016#2": {
+   "raw": "{\"target\": \"wall art\", \"anchor\": \"shelving\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "wall art",
+    "anchor": "shelving",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-017#1": {
+   "raw": "{\"target\": \"door\", \"anchor\": \"picture\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+   "parsed": {
+    "target": "door",
+    "anchor": "picture",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-017#2": {
+   "raw": "{\"target\": \"doorway\", \"anchor\": \"painting\", \"premise\": null, \"frame_type\": \"observer\", \"ego_view\": 1}",
+   "parsed": {
+    "target": "doorway",
+    "anchor": "painting",
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": "missing_premise"
+   }
+  },
+  "h8-calib-018#1": {
+   "raw": "{\"target\": \"window\", \"anchor\": \"cabinet\", \"premise\": \"bookshelf\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "window",
+    "anchor": "cabinet",
+    "premise": "bookshelf",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-018#2": {
+   "raw": "{\"target\": \"window\", \"anchor\": \"cupboard\", \"premise\": \"bookcase\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "window",
+    "anchor": "cupboard",
+    "premise": "bookcase",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-019#1": {
+   "raw": "{\"target\": \"lamp\", \"anchor\": \"cabinet\", \"premise\": \"window\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "lamp",
+    "anchor": "cabinet",
+    "premise": "window",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-019#2": {
+   "raw": "{\"target\": \"lamp\", \"anchor\": \"cabinet\", \"premise\": \"window\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "lamp",
+    "anchor": "cabinet",
+    "premise": "window",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-020#1": {
+   "raw": "{\"target\": \"TV\", \"anchor\": \"bookshelf\", \"premise\": \"table\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "tv",
+    "anchor": "bookshelf",
+    "premise": "table",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-020#2": {
+   "raw": "{\"target\": \"television\", \"anchor\": \"bookcase\", \"premise\": \"table\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "television",
+    "anchor": "bookcase",
+    "premise": "table",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-021#1": {
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"bookshelf\", \"premise\": \"table\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "cabinet",
+    "anchor": "bookshelf",
+    "premise": "table",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-calib-021#2": {
+   "raw": "{\"target\": \"cupboard\", \"anchor\": \"bookcase\", \"premise\": \"table\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "cupboard",
+    "anchor": "bookcase",
+    "premise": "table",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-022#1": {
+   "raw": "{\"target\": \"shelves\", \"anchor\": \"toilet\", \"premise\": \"bathtub\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "shelves",
+    "anchor": "toilet",
+    "premise": "bathtub",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-022#2": {
+   "raw": "{\n  \"target\": \"shelving unit\",\n  \"anchor\": \"toilet\",\n  \"premise\": \"tub\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}",
+   "parsed": {
+    "target": "shelving unit",
+    "anchor": "toilet",
+    "premise": "tub",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-023#1": {
+   "raw": "{\"target\": \"TV\", \"anchor\": \"table\", \"premise\": \"chair\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "tv",
+    "anchor": "table",
+    "premise": "chair",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-023#2": {
+   "raw": "{\"target\": \"television\", \"anchor\": \"table\", \"premise\": \"chair\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "television",
+    "anchor": "table",
+    "premise": "chair",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-024#1": {
+   "raw": "{\"target\": \"desk\", \"anchor\": \"chair\", \"premise\": \"door\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "desk",
+    "anchor": "chair",
+    "premise": "door",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-024#2": {
+   "raw": "{\n  \"target\": \"desk\",\n  \"anchor\": \"chair\",\n  \"premise\": \"doorway\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}",
+   "parsed": {
+    "target": "desk",
+    "anchor": "chair",
+    "premise": "doorway",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-025#1": {
+   "raw": "{\"target\": \"toilet\", \"anchor\": \"bathtub\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "toilet",
+    "anchor": "bathtub",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-025#2": {
+   "raw": "{\"target\": \"toilet\", \"anchor\": \"tub\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "toilet",
+    "anchor": "tub",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-026#1": {
+   "raw": "{\"target\": \"fridge\", \"anchor\": \"couch\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+   "parsed": {
+    "target": "fridge",
+    "anchor": "couch",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-026#2": {
+   "raw": "{\"target\": \"refrigerator\", \"anchor\": \"sofa\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+   "parsed": {
+    "target": "refrigerator",
+    "anchor": "sofa",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-027#1": {
+   "raw": "{\"target\": \"sofa\", \"anchor\": \"bookshelf\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+   "parsed": {
+    "target": "sofa",
+    "anchor": "bookshelf",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-027#2": {
+   "raw": "{\"target\": \"couch\", \"anchor\": \"bookcase\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+   "parsed": {
+    "target": "couch",
+    "anchor": "bookcase",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-028#1": {
+   "raw": "{\"target\": \"window\", \"anchor\": \"chair\", \"premise\": \"TV\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "window",
+    "anchor": "chair",
+    "premise": "tv",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-028#2": {
+   "raw": "{\"target\": \"window\", \"anchor\": \"chair\", \"premise\": \"television\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "window",
+    "anchor": "chair",
+    "premise": "television",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-029#1": {
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"chair\", \"premise\": \"window\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "cabinet",
+    "anchor": "chair",
+    "premise": "window",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-029#2": {
+   "raw": "{\"target\": \"cupboard\", \"anchor\": \"chair\", \"premise\": \"window\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "cupboard",
+    "anchor": "chair",
+    "premise": "window",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-030#1": {
+   "raw": "{\"target\": \"sofa\", \"anchor\": \"television\", \"premise\": \"table\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "sofa",
+    "anchor": "television",
+    "premise": "table",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-030#2": {
+   "raw": "{\n  \"target\": \"couch\",\n  \"anchor\": \"TV\",\n  \"premise\": \"table\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}",
+   "parsed": {
+    "target": "couch",
+    "anchor": "tv",
+    "premise": "table",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-031#1": {
+   "raw": "{\"target\": \"TV\", \"anchor\": \"picture\", \"premise\": \"cabinet\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "tv",
+    "anchor": "picture",
+    "premise": "cabinet",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-031#2": {
+   "raw": "{\n  \"target\": \"television\",\n  \"anchor\": \"painting\",\n  \"premise\": \"cupboard\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}",
+   "parsed": {
+    "target": "television",
+    "anchor": "painting",
+    "premise": "cupboard",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-032#1": {
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"picture\", \"premise\": \"television\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "cabinet",
+    "anchor": "picture",
+    "premise": "television",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-032#2": {
+   "raw": "{\n  \"target\": \"cupboard\",\n  \"anchor\": \"framed picture\",\n  \"premise\": \"TV\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}",
+   "parsed": {
+    "target": "cupboard",
+    "anchor": "framed picture",
+    "premise": "tv",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-033#1": {
+   "raw": "{\"target\": \"TV\", \"anchor\": \"table\", \"premise\": \"chair\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "tv",
+    "anchor": "table",
+    "premise": "chair",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-033#2": {
+   "raw": "{\n  \"target\": \"television\",\n  \"anchor\": \"table\",\n  \"premise\": \"chair\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}",
+   "parsed": {
+    "target": "television",
+    "anchor": "table",
+    "premise": "chair",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-034#1": {
+   "raw": "{\"target\": \"window\", \"anchor\": \"door\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "window",
+    "anchor": "door",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-034#2": {
+   "raw": "{\"target\": \"window\", \"anchor\": \"doorway\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "window",
+    "anchor": "doorway",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-035#1": {
+   "raw": "{\"target\": \"window\", \"anchor\": \"door\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "window",
+    "anchor": "door",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-035#2": {
+   "raw": "{\"target\": \"window\", \"anchor\": \"door\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "window",
+    "anchor": "door",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-036#1": {
+   "raw": "{\"target\": \"bookshelf\", \"anchor\": \"bed\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+   "parsed": {
+    "target": "bookshelf",
+    "anchor": "bed",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-036#2": {
+   "raw": "{\"target\": \"bookcase\", \"anchor\": \"bed\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+   "parsed": {
+    "target": "bookcase",
+    "anchor": "bed",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-037#1": {
+   "raw": "{\"target\": \"bed\", \"anchor\": \"picture\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "bed",
+    "anchor": "picture",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-037#2": {
+   "raw": "{\"target\": \"bed\", \"anchor\": \"painting\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "bed",
+    "anchor": "painting",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-038#1": {
+   "raw": "{\"target\": \"TV\", \"anchor\": \"sofa\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "tv",
+    "anchor": "sofa",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-038#2": {
+   "raw": "{\"target\": \"television\", \"anchor\": \"couch\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "television",
+    "anchor": "couch",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-039#1": {
+   "raw": "{\"target\": \"pillow\", \"anchor\": \"television\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "pillow",
+    "anchor": "television",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-039#2": {
+   "raw": "{\"target\": \"cushion\", \"anchor\": \"TV\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "cushion",
+    "anchor": "tv",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-040#1": {
+   "raw": "{\"target\": \"bookshelf\", \"anchor\": \"chair\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "bookshelf",
+    "anchor": "chair",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-040#2": {
+   "raw": "{\"target\": \"bookcase\", \"anchor\": \"chair\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "bookcase",
+    "anchor": "chair",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-041#1": {
+   "raw": "{\"target\": \"sofa\", \"anchor\": \"shelves\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+   "parsed": {
+    "target": "sofa",
+    "anchor": "shelves",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-041#2": {
+   "raw": "{\"target\": \"couch\", \"anchor\": \"shelving unit\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+   "parsed": {
+    "target": "couch",
+    "anchor": "shelving unit",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-042#1": {
+   "raw": "{\"target\": \"door\", \"anchor\": \"television\", \"premise\": \"sofa\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "door",
+    "anchor": "television",
+    "premise": "sofa",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-042#2": {
+   "raw": "{\"target\": \"doorway\", \"anchor\": \"TV\", \"premise\": \"couch\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "doorway",
+    "anchor": "tv",
+    "premise": "couch",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-043#1": {
+   "raw": "{\"target\": \"table\", \"anchor\": \"picture\", \"premise\": \"sofa\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "table",
+    "anchor": "picture",
+    "premise": "sofa",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-043#2": {
+   "raw": "{\"target\": \"table\", \"anchor\": \"painting\", \"premise\": \"couch\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "table",
+    "anchor": "painting",
+    "premise": "couch",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-044#1": {
+   "raw": "{\"target\": \"desk\", \"anchor\": \"bed\", \"premise\": \"cabinet\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "desk",
+    "anchor": "bed",
+    "premise": "cabinet",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-044#2": {
+   "raw": "{\"target\": \"desk\", \"anchor\": \"bed\", \"premise\": \"cupboard\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "desk",
+    "anchor": "bed",
+    "premise": "cupboard",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-045#1": {
+   "raw": "{\"target\": \"door\", \"anchor\": \"picture\", \"premise\": \"window\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "door",
+    "anchor": "picture",
+    "premise": "window",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-045#2": {
+   "raw": "{\"target\": \"doorway\", \"anchor\": \"framed picture\", \"premise\": \"window\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "doorway",
+    "anchor": "framed picture",
+    "premise": "window",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-046#1": {
+   "raw": "{\"target\": \"door\", \"anchor\": \"lamp\", \"premise\": \"picture\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "door",
+    "anchor": "lamp",
+    "premise": "picture",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-046#2": {
+   "raw": "{\"target\": \"door\", \"anchor\": \"floor lamp\", \"premise\": \"painting\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "door",
+    "anchor": "floor lamp",
+    "premise": "painting",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-047#1": {
+   "raw": "{\"target\": \"picture\", \"anchor\": \"door\", \"premise\": \"window\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "picture",
+    "anchor": "door",
+    "premise": "window",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "h8-test-047#2": {
+   "raw": "{\"target\": \"painting\", \"anchor\": \"doorway\", \"premise\": \"window\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "painting",
+    "anchor": "doorway",
+    "premise": "window",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "under-1#1": {
+   "raw": "{\"target\": \"chair\", \"anchor\": \"desk\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+   "parsed": {
+    "target": "chair",
+    "anchor": "desk",
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "under-2#1": {
+   "raw": "{\"target\": \"TV\", \"anchor\": \"couch\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+   "parsed": {
+    "target": "tv",
+    "anchor": "couch",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "under-3#1": {
+   "raw": "{\"target\": \"window\", \"anchor\": \"door\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+   "parsed": {
+    "target": "window",
+    "anchor": "door",
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "under-4#1": {
+   "raw": "{\"target\": \"sofa\", \"anchor\": \"table\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "sofa",
+    "anchor": "table",
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": "missing_premise"
+   }
+  },
+  "under-5#1": {
+   "raw": "{\"target\": \"bookshelf\", \"anchor\": \"bed\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "bookshelf",
+    "anchor": "bed",
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": "missing_premise"
+   }
+  },
+  "under-6#1": {
+   "raw": "{\"target\": \"cabinet\", \"anchor\": null, \"premise\": \"window\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "cabinet",
+    "anchor": null,
+    "premise": "window",
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": "missing_object"
+   }
+  },
+  "under-7#1": {
+   "raw": "{\"target\": \"lamp\", \"anchor\": null, \"premise\": \"sofa\", \"frame_type\": \"unknown\", \"ego_view\": null}",
+   "parsed": {
+    "target": "lamp",
+    "anchor": null,
+    "premise": "sofa",
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "under-8#1": {
+   "raw": "{\"target\": \"window\", \"anchor\": \"cabinet\", \"premise\": null, \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "window",
+    "anchor": "cabinet",
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": "missing_premise"
+   }
+  },
+  "under-9#1": {
+   "raw": "{\"target\": \"door\", \"anchor\": \"bed\", \"premise\": null, \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "door",
+    "anchor": "bed",
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": "missing_premise"
+   }
+  },
+  "under-10#1": {
+   "raw": "{\"target\": \"pillow\", \"anchor\": null, \"premise\": \"television\", \"frame_type\": \"unknown\", \"ego_view\": null}",
+   "parsed": {
+    "target": "pillow",
+    "anchor": null,
+    "premise": "television",
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "under-11#1": {
+   "raw": "{\"target\": \"picture\", \"anchor\": \"shelves\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+   "parsed": {
+    "target": "picture",
+    "anchor": "shelves",
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "under-12#1": {
+   "raw": "{\"target\": \"door\", \"anchor\": null, \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+   "parsed": {
+    "target": "door",
+    "anchor": null,
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "under-13#1": {
+   "raw": "{\"target\": \"toilet\", \"anchor\": null, \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+   "parsed": {
+    "target": "toilet",
+    "anchor": null,
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": "missing_object"
+   }
+  },
+  "under-14#1": {
+   "raw": "{\"target\": \"door\", \"anchor\": \"bed\", \"premise\": \"north\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "door",
+    "anchor": "bed",
+    "premise": "north",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "under-15#1": {
+   "raw": "{\"target\": \"bookcase\", \"anchor\": \"bed\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+   "parsed": {
+    "target": "bookcase",
+    "anchor": "bed",
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "under-16#1": {
+   "raw": "{\"target\": \"cushion\", \"anchor\": \"chair\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+   "parsed": {
+    "target": "cushion",
+    "anchor": "chair",
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "under-17#1": {
+   "raw": "{\"target\": \"table\", \"anchor\": \"sofa\", \"premise\": \"TV\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "table",
+    "anchor": "sofa",
+    "premise": "tv",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "under-18#1": {
+   "raw": "{\"target\": \"door\", \"anchor\": \"desk\", \"premise\": \"north\", \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "door",
+    "anchor": "desk",
+    "premise": "north",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "under-19#1": {
+   "raw": "{\"target\": \"door\", \"anchor\": \"counter\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+   "parsed": {
+    "target": "door",
+    "anchor": "counter",
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "under-20#1": {
+   "raw": "{\"target\": \"shelving unit\", \"anchor\": \"tub\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+   "parsed": {
+    "target": "shelving unit",
+    "anchor": "tub",
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "under-21#1": {
+   "raw": "{\"target\": \"dresser\", \"anchor\": \"chair\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "dresser",
+    "anchor": "chair",
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": "missing_premise"
+   }
+  },
+  "under-22#1": {
+   "raw": "{\"target\": \"table\", \"anchor\": null, \"premise\": \"window\", \"frame_type\": \"unknown\", \"ego_view\": null}",
+   "parsed": {
+    "target": "table",
+    "anchor": null,
+    "premise": "window",
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": null
+   }
+  },
+  "under-23#1": {
+   "raw": "{\"target\": \"dresser\", \"anchor\": \"bed\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}",
+   "parsed": {
+    "target": "dresser",
+    "anchor": "bed",
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": "missing_premise"
+   }
+  },
+  "under-24#1": {
+   "raw": "{\"target\": \"desk\", \"anchor\": \"bed\", \"premise\": null, \"frame_type\": \"observer\", \"ego_view\": null}",
+   "parsed": {
+    "target": "desk",
+    "anchor": "bed",
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true,
+    "guard": "missing_premise"
+   }
+  }
+ },
+ "seconds": 156.304616039
+}

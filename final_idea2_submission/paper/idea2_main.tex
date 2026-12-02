@@ -1,0 +1,80 @@
+% =====================================================================
+% Idea 2 -- main-body section (target: 2.25-2.75 ICML two-column pages)
+% \input{idea2_main} from the team paper. Needs: amsmath, amssymb, booktabs,
+% graphicx, natbib (ICML style provides it). Figures: \graphicspath must
+% include the figures/ folder; tables are \input from generated/.
+% Every number below is traceable to evidence/metrics_final.json
+% (see evidence/claims_final.md and scripts/audit_numbers.py).
+% Keep the two figure* blocks near the top of the section: LaTeX places a
+% figure* no earlier than the page after its source position.
+% =====================================================================
+\section{Idea 2: Language-Conditioned Geometric Evidence for Multi-View Spatial QA}
+\label{sec:idea2}
+
+To answer ``where is the shelf relative to the TV from camera 1?'', a vision-language model (VLM) needs the question's \emph{reference frame}, the right \emph{object instances} in each view, and their \emph{3D positions}. Our midterm (Midterm v1) gave a frozen VLM VGGT camera-pose text~\citep{wang2025vggt}, which helped camera-motion questions only. We ask which ingredients should be learned and which should stay explicit. \textbf{New beyond Midterm v1:} geometry-supervised adaptation from VLM$\times$VGGT pseudo-labels; language-routed, 3D-consistent object grounding; a diagnosis of VGGT's resolution and gauge; and a controlled learned-vs.-symbolic reader test.
+
+\subsection{Proposed Approach}
+\label{sec:idea2-approach}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{fig1_method.pdf}
+  \caption{Three ways to bring VGGT geometry into multi-view QA. The first two inject camera pose only; the explicit route grounds the question in lifted object geometry. Orange: what each stage taught us (RQ2--RQ4).}
+  \label{fig:idea2-method}
+\end{figure*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{fig3_findings.pdf}
+  \caption{\textbf{A}: native resolution helps VGGT; swapping its intrinsics after inference creates false motion. \textbf{B}: grounding wins on renders and real scans but not on MMSI, where most items are unrouted or premise-convention errors. \textbf{C}: the learned reader gains no more than a refit or text-only twin. 95\% intervals.}
+  \label{fig:idea2-findings}
+\end{figure*}
+
+\paragraph{Model.} An item has views $\mathcal I=(I_1,\dots,I_N)$, question $q$, options $\mathcal O$ and gold $y\in\mathcal O$. One VGGT pass predicts, for every view $v$, intrinsics $K_v$, pose $(R_v,t_v)$ relative to view~1 and depth $D_v$. Midterm v1 predicts $\hat y=\arg\max_{y\in\mathcal O}p_{\theta_0}(y\mid\mathcal I,q,\pi)$ from pose text $\pi(\mathcal I)$ with frozen weights $\theta_0$; the \emph{pose-adapted VLM} learns a low-rank update, $p_{\theta_0+\Delta}$. The \emph{explicit route} (Figure~\ref{fig:idea2-method}, bottom) factorizes the answer:
+\begin{align}
+(\phi,o_t,o_a,o_p) &= r(q), \label{eq:idea2-route}\\
+m_o^\star &= \textstyle\arg\max_{m\in\mathcal C_o:\,\kappa(m)=1}\sum_v s(m_v), \label{eq:idea2-select}\\
+\mathbf X_o^{(1)} &= \operatorname{med}_{\mathbf u\in m_o^\star}R_v^{\top}\big(D_v(\mathbf u)K_v^{-1}\tilde{\mathbf u}-t_v\big), \label{eq:idea2-lift}\\
+\hat y &= g_\phi\big(\mathbf X^{(1)}_{o_t},\mathbf X^{(1)}_{o_a},\mathbf X^{(1)}_{o_p};\tau\big). \label{eq:idea2-read}
+\end{align}
+The router $r$ is a prompted frozen Qwen3-VL-8B~\citep{bai2025qwen3vl}; a guard returns \texttt{unknown} for a missing or pronoun slot. Single-object frames are $\phi\in\{\text{image},\text{scene}\}$; two-object frames are ego (camera $k$), cardinal (``$o_p$ is north of $o_a$'') and observer (``at $o_a$ facing $o_p$''). Proposals $\mathcal C_o=\prod_v\mathcal C_{o,v}$ come from Qwen3-VL boxes on the full image and four tiles plus GroundingDINO~\citep{liu2024groundingdino}; each box yields three SAM~2 masks~\citep{ravi2024sam2}, scored by zoom-crop log-odds $s$. $\kappa$ keeps a candidate only if its lifted point matches a same-role candidate in another view (within $0.15\lVert\mathbf X\rVert$) or falls outside or behind an occluder there. For one object, $g_\phi$ reads $\Delta u=u_2-u_1$ (image frame) or $\Delta x=[\mathbf X^{(1)}_{2}-\mathbf X^{(1)}_{1}]_x$ (scene frame) and outputs \emph{still} if $|\Delta|\le\tau_\phi$ (0.02 image widths; 0.05 scene units), else the sign. For two objects it bins the floor-plane angle of $\mathbf X_{o_t}-\mathbf X_{o_a}$ in the frame's axes. If perturbation stability $s_4<0.8$, the system falls back to a VLM.
+
+\paragraph{Gauge consistency.} VGGT's outputs are consistent only as a set: $X=Z(u-c_x)/f_x$ matches the pose and depth inferred with \emph{the same} $f_x$. Swapping in $f_x'$ afterwards rescales lateral offsets by $f_x/f_x'$ while $(R_v,t_v,D_v)$ stay in the old gauge~\citep{triggs2000bundle}, so static points appear to move. Eq.~\ref{eq:idea2-lift} therefore keeps VGGT's own $(K_v,R_v,t_v,D_v)$, and we fix scale at the \emph{input} (native resolution; crop, not pad).
+
+\paragraph{Learning.} Both learned parts use rank-16 LoRA~\citep{hu2022lora} ($\alpha=32$; attention and MLP projections) on frozen Qwen3-VL-8B and minimize answer-token cross-entropy, $\mathcal L(\Delta)=-\sum\sum_j\log p_{\theta_0+\Delta}(y_j\mid y_{<j},\mathcal I,q,e)$, where $e$ is the evidence text. For $W'=W+BA$, $\partial\mathcal L/\partial B=(\partial\mathcal L/\partial h)(Ax)^{\top}$ and $\partial\mathcal L/\partial A=B^{\top}(\partial\mathcal L/\partial h)x^{\top}$, with $W$ frozen. (i) The \emph{benchmark adapter} uses $e=\pi(\mathcal I)$ and 3,600 examples: 1,000 SAT camera-motion and 800 object-motion questions~\citep{ray2024sat}, plus 900 camera--object and 900 object--object questions that need no human labels. (Qwen3-VL localizes objects in 3,503 SAT images, VGGT lifts them, and geometry gives the answer.) (ii) The \emph{learned reader} replaces $g_\phi$, reading \emph{unclamped} predicted geometry; it trains for 2 epochs on 2,965 external items (1,800 MOVi~\citep{greff2022kubric}, 665 Hypersim~\citep{roberts2021hypersim}, 500 SAT). A text-only twin sees the same data without images.
+
+\subsection{Experimental Setup}
+\label{sec:idea2-setup}
+Thresholds, gates and cohorts were hash-locked before held-out inference; MMSI-Bench~\citep{yang2025mmsi} served only for evaluation (RQ1, and one RQ3 run after external gates passed). Statistics: Wilson intervals~\citep{wilson1927}, exact McNemar tests~\citep{mcnemar1947}, bootstrap CIs for paired differences.
+\textbf{RQ1, adaptation vs.\ Midterm v1:} all 1,000 MMSI items with Qwen3-VL-8B (direct answers): raw, pose text (the Midterm v1 interface), and the adapter with or without pose text (seeds 42, 123); plus Midterm v1 as submitted (Qwen2.5-VL-7B~\citep{bai2025qwen25vl}).
+\textbf{RQ2, single-object frames and VGGT:} MOVi pairs with simulator image and scene labels (\emph{divergent} pairs have different image and scene answers), and 1,036 patches from 150 static RealEstate10K (RE10K) pairs~\citep{zhou2018stereo} for false motion.
+\textbf{RQ3, two-object grounding:} cross-view items, with target and anchor in different views, from fresh Hypersim (17) and real ARKitScenes~\citep{baruch2021arkitscenes} (12). Baselines: raw Qwen3-VL, our strongest adapted VLM (RQ1 recipe plus RE10K pairs), oracle masks. One locked MMSI Pos.\ Obj.--Obj.\ run ($n=94$) answers with grounding when the gate accepts, else raw Qwen; success required $\ge$+10 points, $p<.05$.
+\textbf{RQ4, learned vs.\ symbolic reading:} 432 held-out MOVi answers worded blind to our templates and 41 two-object items; arms (a)--(e) are listed in Figure~\ref{fig:idea2-findings}C, with (c$'$) a 2-parameter refit threshold.
+
+\subsection{Results and Discussion}
+\label{sec:idea2-results}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{fig2_mmsi.pdf}
+  \caption{MMSI-Bench accuracy (RQ1), Wilson 95\% intervals; blue segments span two adapter seeds.}
+  \label{fig:idea2-mmsi}
+\end{figure}
+
+\paragraph{RQ1: adaptation beats Midterm v1, unevenly.} Midterm v1 moved Qwen2.5-VL from 26.5\% to 30.0\% ($p=.065$; only camera motion significant). On Qwen3-VL, pose text gives 32.7\% vs.\ 30.2\% raw. The adapter with pose text reaches 35.3\% and 34.6\% (+5.1 and +4.4\,pp, $p=.003$ and $.016$; Table~\ref{tab:idea2-tests}), though its margin over pose text alone is not significant. Camera--object questions drive the gain (Figure~\ref{fig:idea2-mmsi}): 23/86 raw and 18/86 with pose text become 41 and 44/86, as geometry-derived labels teach the model to turn pose into object-relative answers. Object--object falls (29$\to$23--24/94): a camera pose says nothing about where two objects are. Multi-step reasoning falls (72$\to$56 and 52/198); it mostly has 3--10 views, and the adapter trained on two.
+
+\paragraph{RQ2: the reader needs a deadband; VGGT needs native resolution and its own gauge.} With \emph{verified} evidence, frozen Qwen3-VL answers both frames on 2/24 pairs from images and at most 12/24 from coordinates (11/24 from a signed displacement, with or without images); routing plus clamping in-band values to zero gives 24/24 ($p<.001$). The VLM reads tiny nonzero displacements as motion, a decision-boundary failure. On 48 fresh scenes the grounder gets 46/48 image but 29/48 scene answers, calling 14 of 36 movers still: lifted motion is about half its true size (median ratio 0.53). The cause is VGGT's input: it overestimates $f_x$ by 1.99$\times$ on 128-px MOVi frames but 1.02$\times$ at 256\,px, and by 1.14$\times$ on black-padded vs.\ 1.00$\times$ on cropped Hypersim. Feeding 256-px frames raises scene answers from 55 to 68/96 ($p=.004$) and divergent pairs from 18 to 27/48 ($p=.022$); stills stay at 20/24 (Figure~\ref{fig:idea2-findings}A). Correcting $f_x$ \emph{after} inference fails on real data. On static RE10K scenes VGGT's own outputs call 10\% of patches moving; swapping in the true $K$ raises this to 61\%, and a MOVi-fitted factor to 98\%.
+
+\paragraph{RQ3: geometry is solved once instances are right; MMSI fails at the language convention.} On fresh Hypersim, explicit grounding answers 14/17 cross-view items vs.\ 5/17 for both raw and adapted VLMs (+52.9\,pp, scene-cluster CI $[26.7, 75.0]$, $p=.004$), including 9/11 divergent ones. Oracle masks score 17/17, so geometry and readout add no errors. On real ARKitScenes it scores 12/12 vs.\ 6/12 ($p=.031$). On development data, more proposals \emph{hurt} a per-view arg-max but lift the 3D-identity selector from 37 to 51/57 (Appendix Fig.~\ref{fig:idea2-recall}). On MMSI Pos.\ Obj.--Obj., however, the hybrid scores 26/94 vs.\ 27/94 for raw Qwen ($p=1.0$). The router returns \texttt{unknown} for 55/94 items. Of the 16 accepted-but-wrong items, 13 are premise-convention mismatches, 2 wrong instances and only 1 a geometry error (Figure~\ref{fig:idea2-findings}B). Our cardinal frame assumes ``$o_p$ is due north of $o_a$'', but MMSI states other directions (``south of'') or facings (``the door faces south''); items in our convention are right 3/5 (post hoc). The gate checks evidence, not whether the question fits the frame: parsing spatial-language conventions~\citep{levinson2003space} is now the bottleneck.
+
+\paragraph{RQ4: a learned reader learns routing and calibration, not visual verification.} The multimodal LoRA (d) reaches 77\% vs.\ 70\% for the symbolic pipeline (c) (+6.9\,pp, $p=.002$), but the controls (Figure~\ref{fig:idea2-findings}C) explain the gain. A 2-parameter refit (c$'$) reaches 76\% ($p=.58$ vs.\ d), the text-only twin 80\%, and (d) with images withheld 79\%. A swapped same-label scene costs 7.9\,pp ($p<.001$): the adapter \emph{attends} to images, yet correct ones add nothing. The gains are routing (on 61 questions the frozen router misroutes, (c) gets 33, (d) 48, (e) 50) and calibration. The learned deadband trades scene stills (45$\to$30/56) for movers (79$\to$114/160), absorbing the grounder's shrinkage just as the refit does. On two-object frames explicit geometry wins: 34/41 vs.\ 27/41 (d) and 28/41 (e). The residual errors are invisible in two low-resolution frames, so visual tokens distract rather than verify.
+
+\begin{table}[t]
+\centering\scriptsize
+\caption{Key paired tests. $\Delta$: first arm minus second, in percentage points. $^a$Verified evidence; the routed arm is 24/24, so McNemar is exact without item rows. $^b$Same 96 scenes. $^c$Scene-cluster bootstrap.}
+\label{tab:idea2-tests}
+\setlength{\tabcolsep}{2pt}
+\input{generated/tab_tests}
+\end{table}
+
+\paragraph{Why Idea 2 succeeds and where it fails.} Explicit grounding works when the router parses the frame convention, the right instances are proposed and agree in 3D, and VGGT sees native-resolution, unpadded images whose outputs are used together; each failure we found breaks one of these. Learned adapters handle language and calibration, not geometric verification. Our multimodal lesson: \emph{learn the flexible language routing, keep 3D geometry and the deadband transform explicit and gauge-consistent, and do not expect naive multimodal LoRA over noisy geometric evidence to fuse vision with geometry.} Limitations: small external cohorts (12--25 items), 128-px MOVi frames, two-view inputs.

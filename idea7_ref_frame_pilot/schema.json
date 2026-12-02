@@ -1,0 +1,261 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Single named target in two ordered views, verified reference record",
+  "type": "object",
+  "required": [
+    "version",
+    "id",
+    "target",
+    "scene_frame",
+    "views",
+    "object",
+    "camera",
+    "gold",
+    "source",
+    "verification"
+  ],
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scene_frame": {
+      "const": "fixed_view1_opencv"
+    },
+    "views": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "image",
+          "size",
+          "sha256"
+        ],
+        "properties": {
+          "image": {
+            "type": "string",
+            "minLength": 1
+          },
+          "size": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "object": {
+      "type": "object",
+      "required": [
+        "uv",
+        "xyz_camera"
+      ],
+      "properties": {
+        "uv": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "xyz_camera": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      },
+      "additionalProperties": false
+    },
+    "camera": {
+      "type": "object",
+      "required": [
+        "R_21",
+        "t_21"
+      ],
+      "properties": {
+        "R_21": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "t_21": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        }
+      },
+      "additionalProperties": false
+    },
+    "gold": {
+      "type": "object",
+      "required": [
+        "image",
+        "scene",
+        "regime"
+      ],
+      "properties": {
+        "image": {
+          "enum": [
+            "left",
+            "right",
+            "still"
+          ]
+        },
+        "scene": {
+          "enum": [
+            "left",
+            "right",
+            "still"
+          ]
+        },
+        "regime": {
+          "enum": [
+            "camera_only",
+            "object_only",
+            "both"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "dataset",
+        "split",
+        "scene",
+        "asset",
+        "instance",
+        "frames",
+        "shard",
+        "record_offset",
+        "record_sha256"
+      ],
+      "properties": {
+        "dataset": {
+          "type": "string",
+          "minLength": 1
+        },
+        "split": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scene": {
+          "type": "string",
+          "minLength": 1
+        },
+        "asset": {
+          "type": "string",
+          "minLength": 1
+        },
+        "instance": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "frames": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "shard": {
+          "type": "string",
+          "minLength": 1
+        },
+        "record_offset": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "record_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "verification": {
+      "type": "object",
+      "required": [
+        "source_du",
+        "world_dx",
+        "mask_du",
+        "mask_pixels",
+        "max_world_excursion"
+      ],
+      "properties": {
+        "source_du": {
+          "type": "number"
+        },
+        "world_dx": {
+          "type": "number"
+        },
+        "mask_du": {
+          "type": "number"
+        },
+        "mask_pixels": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "max_world_excursion": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

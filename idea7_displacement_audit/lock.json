@@ -1,0 +1,12 @@
+{
+  "image_eps": 0.02,
+  "baseline_scene_eps": 0.05,
+  "candidate": {"arm": "v2", "scene_eps": 0.02, "selection": "Simple fixed smaller deadband motivated by eval24 only. At 0.02, three correct-sign subthreshold movers recover, one switches from still to the wrong direction, two of eight true-stills are lost. Test prospectively because of this tradeoff."},
+  "deployment_criterion": "Recover correctly directed moving cases without losing any baseline-correct true-still on fresh data.",
+  "recorded_zero_abs_tolerance": 0.000005,
+  "oracle": "view-1 simulator median axial depth divided by the canonical median 5. Apply the same positive factor to both predicted endpoints and translation.",
+  "arms": ["v2", "v2b", "no_flow", "raw_pose"],
+  "rotation_cut_degrees": 15,
+  "magnitude_upper_bounds_inclusive": [0.05, 0.2, 0.5],
+  "cohort": "See prepare.py. Use only simulator and mask information for assignment."
+}

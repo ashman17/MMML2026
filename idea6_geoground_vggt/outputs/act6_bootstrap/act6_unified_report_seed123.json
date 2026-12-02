@@ -1,0 +1,512 @@
+{
+  "seed": 123,
+  "conditions": {
+    "raw": {
+      "all_423": 0.2742,
+      "core_329": 0.2644,
+      "cam_only_167": 0.2455,
+      "obj_anch_162": 0.284,
+      "all_obj_256": 0.293,
+      "cam_obj_86": 0.2674,
+      "obj_obj_94": 0.3085,
+      "by_category": {
+        "Motion (Cam.)": {
+          "correct": 17,
+          "n": 74,
+          "acc": 0.2297
+        },
+        "Motion (Obj.)": {
+          "correct": 23,
+          "n": 76,
+          "acc": 0.3026
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "correct": 24,
+          "n": 93,
+          "acc": 0.2581
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "correct": 23,
+          "n": 86,
+          "acc": 0.2674
+        },
+        "Positional Relationship (Obj.\u2013Obj.)": {
+          "correct": 29,
+          "n": 94,
+          "acc": 0.3085
+        }
+      }
+    },
+    "vggt_heuristic": {
+      "all_423": 0.3215,
+      "core_329": 0.3343,
+      "cam_only_167": 0.4311,
+      "obj_anch_162": 0.2346,
+      "all_obj_256": 0.25,
+      "cam_obj_86": 0.2093,
+      "obj_obj_94": 0.2766,
+      "by_category": {
+        "Motion (Cam.)": {
+          "correct": 40,
+          "n": 74,
+          "acc": 0.5405
+        },
+        "Motion (Obj.)": {
+          "correct": 20,
+          "n": 76,
+          "acc": 0.2632
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "correct": 32,
+          "n": 93,
+          "acc": 0.3441
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "correct": 18,
+          "n": 86,
+          "acc": 0.2093
+        },
+        "Positional Relationship (Obj.\u2013Obj.)": {
+          "correct": 26,
+          "n": 94,
+          "acc": 0.2766
+        }
+      }
+    },
+    "lora_plus_pose_text": {
+      "all_423": 0.3522,
+      "core_329": 0.3739,
+      "cam_only_167": 0.4671,
+      "obj_anch_162": 0.2778,
+      "all_obj_256": 0.2773,
+      "cam_obj_86": 0.2791,
+      "obj_obj_94": 0.2766,
+      "by_category": {
+        "Motion (Cam.)": {
+          "correct": 39,
+          "n": 74,
+          "acc": 0.527
+        },
+        "Motion (Obj.)": {
+          "correct": 21,
+          "n": 76,
+          "acc": 0.2763
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "correct": 39,
+          "n": 93,
+          "acc": 0.4194
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "correct": 24,
+          "n": 86,
+          "acc": 0.2791
+        },
+        "Positional Relationship (Obj.\u2013Obj.)": {
+          "correct": 26,
+          "n": 94,
+          "acc": 0.2766
+        }
+      }
+    },
+    "boot_lora_no_vggt": {
+      "all_423": 0.3381,
+      "core_329": 0.3678,
+      "cam_only_167": 0.3473,
+      "obj_anch_162": 0.3889,
+      "all_obj_256": 0.332,
+      "cam_obj_86": 0.5,
+      "obj_obj_94": 0.234,
+      "by_category": {
+        "Motion (Cam.)": {
+          "correct": 24,
+          "n": 74,
+          "acc": 0.3243
+        },
+        "Motion (Obj.)": {
+          "correct": 20,
+          "n": 76,
+          "acc": 0.2632
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "correct": 34,
+          "n": 93,
+          "acc": 0.3656
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "correct": 43,
+          "n": 86,
+          "acc": 0.5
+        },
+        "Positional Relationship (Obj.\u2013Obj.)": {
+          "correct": 22,
+          "n": 94,
+          "acc": 0.234
+        }
+      }
+    },
+    "boot_lora_pose_text": {
+      "all_423": 0.4232,
+      "core_329": 0.4711,
+      "cam_only_167": 0.5329,
+      "obj_anch_162": 0.4074,
+      "all_obj_256": 0.3516,
+      "cam_obj_86": 0.5116,
+      "obj_obj_94": 0.2553,
+      "by_category": {
+        "Motion (Cam.)": {
+          "correct": 49,
+          "n": 74,
+          "acc": 0.6622
+        },
+        "Motion (Obj.)": {
+          "correct": 22,
+          "n": 76,
+          "acc": 0.2895
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "correct": 40,
+          "n": 93,
+          "acc": 0.4301
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "correct": 44,
+          "n": 86,
+          "acc": 0.5116
+        },
+        "Positional Relationship (Obj.\u2013Obj.)": {
+          "correct": 24,
+          "n": 94,
+          "acc": 0.2553
+        }
+      }
+    }
+  },
+  "paired": {
+    "boot_lora_pose_text_minus_raw": {
+      "all_423": {
+        "n": 423,
+        "mean_diff": 0.1489,
+        "ci95_low": 0.0946,
+        "ci95_high": 0.2057,
+        "corrected": 110,
+        "introduced": 47,
+        "mcnemar_p": 0.0
+      },
+      "core_329": {
+        "n": 329,
+        "mean_diff": 0.2067,
+        "ci95_low": 0.1458,
+        "ci95_high": 0.2675,
+        "corrected": 101,
+        "introduced": 33,
+        "mcnemar_p": 0.0
+      },
+      "cam_only_167": {
+        "n": 167,
+        "mean_diff": 0.2874,
+        "ci95_low": 0.2036,
+        "ci95_high": 0.3713,
+        "corrected": 58,
+        "introduced": 10,
+        "mcnemar_p": 0.0
+      },
+      "obj_anch_162": {
+        "n": 162,
+        "mean_diff": 0.1235,
+        "ci95_low": 0.0247,
+        "ci95_high": 0.216,
+        "corrected": 43,
+        "introduced": 23,
+        "mcnemar_p": 0.01866
+      },
+      "all_obj_256": {
+        "n": 256,
+        "mean_diff": 0.0586,
+        "ci95_low": -0.0117,
+        "ci95_high": 0.1289,
+        "corrected": 52,
+        "introduced": 37,
+        "mcnemar_p": 0.13737
+      },
+      "cam_obj_86": {
+        "n": 86,
+        "mean_diff": 0.2442,
+        "ci95_low": 0.093,
+        "ci95_high": 0.3837,
+        "corrected": 32,
+        "introduced": 11,
+        "mcnemar_p": 0.00191
+      },
+      "obj_obj_94": {
+        "n": 94,
+        "mean_diff": -0.0532,
+        "ci95_low": -0.1489,
+        "ci95_high": 0.0532,
+        "corrected": 9,
+        "introduced": 14,
+        "mcnemar_p": 0.40487
+      }
+    },
+    "boot_lora_pose_text_minus_vggt_heuristic": {
+      "all_423": {
+        "n": 423,
+        "mean_diff": 0.1017,
+        "ci95_low": 0.0567,
+        "ci95_high": 0.1489,
+        "corrected": 80,
+        "introduced": 37,
+        "mcnemar_p": 9e-05
+      },
+      "core_329": {
+        "n": 329,
+        "mean_diff": 0.1368,
+        "ci95_low": 0.0821,
+        "ci95_high": 0.1915,
+        "corrected": 69,
+        "introduced": 24,
+        "mcnemar_p": 0.0
+      },
+      "cam_only_167": {
+        "n": 167,
+        "mean_diff": 0.1018,
+        "ci95_low": 0.0359,
+        "ci95_high": 0.1678,
+        "corrected": 27,
+        "introduced": 10,
+        "mcnemar_p": 0.00763
+      },
+      "obj_anch_162": {
+        "n": 162,
+        "mean_diff": 0.1728,
+        "ci95_low": 0.0864,
+        "ci95_high": 0.2532,
+        "corrected": 42,
+        "introduced": 14,
+        "mcnemar_p": 0.00023
+      },
+      "all_obj_256": {
+        "n": 256,
+        "mean_diff": 0.1016,
+        "ci95_low": 0.039,
+        "ci95_high": 0.1641,
+        "corrected": 53,
+        "introduced": 27,
+        "mcnemar_p": 0.00487
+      },
+      "cam_obj_86": {
+        "n": 86,
+        "mean_diff": 0.3023,
+        "ci95_low": 0.1744,
+        "ci95_high": 0.4302,
+        "corrected": 32,
+        "introduced": 6,
+        "mcnemar_p": 2e-05
+      },
+      "obj_obj_94": {
+        "n": 94,
+        "mean_diff": -0.0213,
+        "ci95_low": -0.1277,
+        "ci95_high": 0.0851,
+        "corrected": 11,
+        "introduced": 13,
+        "mcnemar_p": 0.83882
+      }
+    },
+    "boot_lora_pose_text_minus_boot_lora_no_vggt": {
+      "all_423": {
+        "n": 423,
+        "mean_diff": 0.0851,
+        "ci95_low": 0.0402,
+        "ci95_high": 0.1277,
+        "corrected": 66,
+        "introduced": 30,
+        "mcnemar_p": 0.00031
+      },
+      "core_329": {
+        "n": 329,
+        "mean_diff": 0.1033,
+        "ci95_low": 0.0517,
+        "ci95_high": 0.1521,
+        "corrected": 61,
+        "introduced": 27,
+        "mcnemar_p": 0.00037
+      },
+      "cam_only_167": {
+        "n": 167,
+        "mean_diff": 0.1856,
+        "ci95_low": 0.1078,
+        "ci95_high": 0.2635,
+        "corrected": 43,
+        "introduced": 12,
+        "mcnemar_p": 3e-05
+      },
+      "obj_anch_162": {
+        "n": 162,
+        "mean_diff": 0.0185,
+        "ci95_low": -0.0494,
+        "ci95_high": 0.0864,
+        "corrected": 18,
+        "introduced": 15,
+        "mcnemar_p": 0.72833
+      },
+      "all_obj_256": {
+        "n": 256,
+        "mean_diff": 0.0195,
+        "ci95_low": -0.0312,
+        "ci95_high": 0.0703,
+        "corrected": 23,
+        "introduced": 18,
+        "mcnemar_p": 0.53271
+      },
+      "cam_obj_86": {
+        "n": 86,
+        "mean_diff": 0.0116,
+        "ci95_low": -0.093,
+        "ci95_high": 0.1163,
+        "corrected": 11,
+        "introduced": 10,
+        "mcnemar_p": 1.0
+      },
+      "obj_obj_94": {
+        "n": 94,
+        "mean_diff": 0.0213,
+        "ci95_low": -0.0426,
+        "ci95_high": 0.0851,
+        "corrected": 5,
+        "introduced": 3,
+        "mcnemar_p": 0.72656
+      }
+    },
+    "boot_lora_pose_text_minus_lora_plus_pose_text": {
+      "all_423": {
+        "n": 423,
+        "mean_diff": 0.0709,
+        "ci95_low": 0.0284,
+        "ci95_high": 0.1158,
+        "corrected": 63,
+        "introduced": 33,
+        "mcnemar_p": 0.00288
+      },
+      "core_329": {
+        "n": 329,
+        "mean_diff": 0.0973,
+        "ci95_low": 0.0486,
+        "ci95_high": 0.146,
+        "corrected": 54,
+        "introduced": 22,
+        "mcnemar_p": 0.00031
+      },
+      "cam_only_167": {
+        "n": 167,
+        "mean_diff": 0.0659,
+        "ci95_low": 0.0,
+        "ci95_high": 0.1317,
+        "corrected": 22,
+        "introduced": 11,
+        "mcnemar_p": 0.08014
+      },
+      "obj_anch_162": {
+        "n": 162,
+        "mean_diff": 0.1296,
+        "ci95_low": 0.0494,
+        "ci95_high": 0.2037,
+        "corrected": 32,
+        "introduced": 11,
+        "mcnemar_p": 0.00191
+      },
+      "all_obj_256": {
+        "n": 256,
+        "mean_diff": 0.0742,
+        "ci95_low": 0.0195,
+        "ci95_high": 0.1328,
+        "corrected": 41,
+        "introduced": 22,
+        "mcnemar_p": 0.02257
+      },
+      "cam_obj_86": {
+        "n": 86,
+        "mean_diff": 0.2326,
+        "ci95_low": 0.1163,
+        "ci95_high": 0.3491,
+        "corrected": 26,
+        "introduced": 6,
+        "mcnemar_p": 0.00054
+      },
+      "obj_obj_94": {
+        "n": 94,
+        "mean_diff": -0.0213,
+        "ci95_low": -0.117,
+        "ci95_high": 0.0745,
+        "corrected": 9,
+        "introduced": 11,
+        "mcnemar_p": 0.8238
+      }
+    },
+    "boot_lora_no_vggt_minus_raw": {
+      "all_423": {
+        "n": 423,
+        "mean_diff": 0.0638,
+        "ci95_low": 0.0118,
+        "ci95_high": 0.1182,
+        "corrected": 84,
+        "introduced": 57,
+        "mcnemar_p": 0.0282
+      },
+      "core_329": {
+        "n": 329,
+        "mean_diff": 0.1033,
+        "ci95_low": 0.0426,
+        "ci95_high": 0.1611,
+        "corrected": 73,
+        "introduced": 39,
+        "mcnemar_p": 0.00169
+      },
+      "cam_only_167": {
+        "n": 167,
+        "mean_diff": 0.1018,
+        "ci95_low": 0.018,
+        "ci95_high": 0.1856,
+        "corrected": 34,
+        "introduced": 17,
+        "mcnemar_p": 0.02409
+      },
+      "obj_anch_162": {
+        "n": 162,
+        "mean_diff": 0.1049,
+        "ci95_low": 0.0123,
+        "ci95_high": 0.1975,
+        "corrected": 39,
+        "introduced": 22,
+        "mcnemar_p": 0.03962
+      },
+      "all_obj_256": {
+        "n": 256,
+        "mean_diff": 0.0391,
+        "ci95_low": -0.0352,
+        "ci95_high": 0.1094,
+        "corrected": 50,
+        "introduced": 40,
+        "mcnemar_p": 0.34283
+      },
+      "cam_obj_86": {
+        "n": 86,
+        "mean_diff": 0.2326,
+        "ci95_low": 0.093,
+        "ci95_high": 0.3721,
+        "corrected": 30,
+        "introduced": 10,
+        "mcnemar_p": 0.00222
+      },
+      "obj_obj_94": {
+        "n": 94,
+        "mean_diff": -0.0745,
+        "ci95_low": -0.1915,
+        "ci95_high": 0.0426,
+        "corrected": 11,
+        "introduced": 18,
+        "mcnemar_p": 0.26493
+      }
+    }
+  }
+}

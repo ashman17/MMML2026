@@ -1,0 +1,87 @@
+{
+ "G1'": {
+  "a": "16/30",
+  "b": "10/30",
+  "diff_pp": 20.0,
+  "discordant": [
+   10,
+   4
+  ],
+  "mcnemar_p": 0.1796,
+  "scene_cluster_ci95_pp": [
+   0.0,
+   42.9
+  ],
+  "rule": "diff>=+8 and p<.05",
+  "pass": false
+ },
+ "G2'": {
+  "a": "16/30",
+  "b": "11/30",
+  "diff_pp": 16.7,
+  "discordant": [
+   10,
+   5
+  ],
+  "mcnemar_p": 0.3018,
+  "scene_cluster_ci95_pp": [
+   -12.0,
+   37.5
+  ],
+  "rule": "D>=R",
+  "pass": true
+ },
+ "G3'": {
+  "a": "15/25",
+  "b": "15/25",
+  "diff_pp": 0.0,
+  "discordant": [
+   0,
+   0
+  ],
+  "mcnemar_p": 1.0,
+  "scene_cluster_ci95_pp": [
+   0.0,
+   0.0
+  ],
+  "rule": "diff>=-3",
+  "pass": true
+ },
+ "G4'": {
+  "a": "11/30",
+  "b": "10/30",
+  "diff_pp": 3.3,
+  "discordant": [
+   6,
+   5
+  ],
+  "mcnemar_p": 1.0,
+  "scene_cluster_ci95_pp": [
+   -21.2,
+   28.9
+  ],
+  "rule": "diff>0 (secondary)",
+  "pass": true
+ },
+ "G5'": {
+  "a": "16/30",
+  "b": "9/30",
+  "diff_pp": 23.3,
+  "discordant": [
+   9,
+   2
+  ],
+  "mcnemar_p": 0.0654,
+  "scene_cluster_ci95_pp": [
+   0.0,
+   46.2
+  ],
+  "rule": "diff>0 (secondary)",
+  "pass": true
+ },
+ "H2_prime_supported": false,
+ "protocol_check": {
+  "A_s42_vs_P0_dev_full": "96/100 identical responses; P0 run 45/100 (obj-obj 13/30), this run 41/100 (obj-obj 10/30); 3 of 4 flips are obj-obj",
+  "R_vs_P0_dev_full": "97/100 identical responses; P0 28/100, this run 30/100"
+ }
+}

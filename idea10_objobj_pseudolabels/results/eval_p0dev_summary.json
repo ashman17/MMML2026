@@ -1,0 +1,521 @@
+{
+ "tag": "p0dev",
+ "n_items": 100,
+ "arms": {
+  "R_s0": {
+   "all": "30/100 = 30.0% [21.9, 39.6]",
+   "cam_cam": "3/20 = 15.0% [5.2, 36.0]",
+   "cam_cam|arkit": "1/11 = 9.1% [1.6, 37.7]",
+   "cam_cam|cam_pos_card": "2/7 = 28.6% [8.2, 64.1]",
+   "cam_cam|cam_pos_quad": "0/7 = 0.0% [-0.0, 35.4]",
+   "cam_cam|cam_turn": "1/6 = 16.7% [3.0, 56.4]",
+   "cam_cam|hypersim": "2/9 = 22.2% [6.3, 54.7]",
+   "cam_cam|none": "3/20 = 15.0% [5.2, 36.0]",
+   "cam_obj": "7/25 = 28.0% [14.3, 47.6]",
+   "cam_obj|arkit": "2/11 = 18.2% [5.1, 47.7]",
+   "cam_obj|closest_obj": "2/2 = 100.0% [34.2, 100.0]",
+   "cam_obj|covis": "2/6 = 33.3% [9.7, 70.0]",
+   "cam_obj|cross": "5/19 = 26.3% [11.8, 48.8]",
+   "cam_obj|hypersim": "5/14 = 35.7% [16.3, 61.2]",
+   "cam_obj|obj_in_cam_quad": "5/23 = 21.7% [9.7, 41.9]",
+   "multi": "9/25 = 36.0% [20.2, 55.5]",
+   "multi|arkit": "8/18 = 44.4% [24.6, 66.3]",
+   "multi|cross": "8/19 = 42.1% [23.1, 63.7]",
+   "multi|hypersim": "1/7 = 14.3% [2.6, 51.3]",
+   "multi|mv_closest_cam": "2/4 = 50.0% [15.0, 85.0]",
+   "multi|mv_ego": "2/2 = 100.0% [34.2, 100.0]",
+   "multi|mv_facing": "1/1 = 100.0% [20.6, 100.0]",
+   "multi|mv_objcam": "1/6 = 16.7% [3.0, 56.4]",
+   "multi|mv_observer": "0/2 = 0.0% [0.0, 65.8]",
+   "multi|mv_premise_dir": "2/4 = 50.0% [15.0, 85.0]",
+   "multi|mv_traj": "1/6 = 16.7% [3.0, 56.4]",
+   "multi|none": "1/6 = 16.7% [3.0, 56.4]",
+   "obj_obj": "11/30 = 36.7% [21.9, 54.5]",
+   "obj_obj|arkit": "7/10 = 70.0% [39.7, 89.2]",
+   "obj_obj|covis": "5/12 = 41.7% [19.3, 68.0]",
+   "obj_obj|cross": "6/18 = 33.3% [16.3, 56.2]",
+   "obj_obj|ego": "4/9 = 44.4% [18.9, 73.3]",
+   "obj_obj|facing": "4/8 = 50.0% [21.5, 78.5]",
+   "obj_obj|hypersim": "4/20 = 20.0% [8.1, 41.6]",
+   "obj_obj|observer": "2/5 = 40.0% [11.8, 76.9]",
+   "obj_obj|premise_dir": "1/8 = 12.5% [2.2, 47.1]"
+  },
+  "A_s42": {
+   "all": "41/100 = 41.0% [31.9, 50.8]",
+   "cam_cam": "8/20 = 40.0% [21.9, 61.3]",
+   "cam_cam|arkit": "6/11 = 54.5% [28.0, 78.7]",
+   "cam_cam|cam_pos_card": "4/7 = 57.1% [25.1, 84.2]",
+   "cam_cam|cam_pos_quad": "2/7 = 28.6% [8.2, 64.1]",
+   "cam_cam|cam_turn": "2/6 = 33.3% [9.7, 70.0]",
+   "cam_cam|hypersim": "2/9 = 22.2% [6.3, 54.7]",
+   "cam_cam|none": "8/20 = 40.0% [21.9, 61.3]",
+   "cam_obj": "15/25 = 60.0% [40.7, 76.6]",
+   "cam_obj|arkit": "6/11 = 54.5% [28.0, 78.7]",
+   "cam_obj|closest_obj": "2/2 = 100.0% [34.2, 100.0]",
+   "cam_obj|covis": "6/6 = 100.0% [61.0, 100.0]",
+   "cam_obj|cross": "9/19 = 47.4% [27.3, 68.3]",
+   "cam_obj|hypersim": "9/14 = 64.3% [38.8, 83.7]",
+   "cam_obj|obj_in_cam_quad": "13/23 = 56.5% [36.8, 74.4]",
+   "multi": "8/25 = 32.0% [17.2, 51.6]",
+   "multi|arkit": "7/18 = 38.9% [20.3, 61.4]",
+   "multi|cross": "7/19 = 36.8% [19.1, 59.0]",
+   "multi|hypersim": "1/7 = 14.3% [2.6, 51.3]",
+   "multi|mv_closest_cam": "2/4 = 50.0% [15.0, 85.0]",
+   "multi|mv_ego": "1/2 = 50.0% [9.4, 90.5]",
+   "multi|mv_facing": "1/1 = 100.0% [20.6, 100.0]",
+   "multi|mv_objcam": "1/6 = 16.7% [3.0, 56.4]",
+   "multi|mv_observer": "1/2 = 50.0% [9.4, 90.5]",
+   "multi|mv_premise_dir": "1/4 = 25.0% [4.6, 69.9]",
+   "multi|mv_traj": "1/6 = 16.7% [3.0, 56.4]",
+   "multi|none": "1/6 = 16.7% [3.0, 56.4]",
+   "obj_obj": "10/30 = 33.3% [19.2, 51.2]",
+   "obj_obj|arkit": "4/10 = 40.0% [16.8, 68.7]",
+   "obj_obj|covis": "2/12 = 16.7% [4.7, 44.8]",
+   "obj_obj|cross": "8/18 = 44.4% [24.6, 66.3]",
+   "obj_obj|ego": "3/9 = 33.3% [12.1, 64.6]",
+   "obj_obj|facing": "2/8 = 25.0% [7.1, 59.1]",
+   "obj_obj|hypersim": "6/20 = 30.0% [14.5, 51.9]",
+   "obj_obj|observer": "2/5 = 40.0% [11.8, 76.9]",
+   "obj_obj|premise_dir": "3/8 = 37.5% [13.7, 69.4]"
+  },
+  "A_s123": {
+   "all": "41/100 = 41.0% [31.9, 50.8]",
+   "cam_cam": "9/20 = 45.0% [25.8, 65.8]",
+   "cam_cam|arkit": "6/11 = 54.5% [28.0, 78.7]",
+   "cam_cam|cam_pos_card": "4/7 = 57.1% [25.1, 84.2]",
+   "cam_cam|cam_pos_quad": "2/7 = 28.6% [8.2, 64.1]",
+   "cam_cam|cam_turn": "3/6 = 50.0% [18.8, 81.2]",
+   "cam_cam|hypersim": "3/9 = 33.3% [12.1, 64.6]",
+   "cam_cam|none": "9/20 = 45.0% [25.8, 65.8]",
+   "cam_obj": "15/25 = 60.0% [40.7, 76.6]",
+   "cam_obj|arkit": "6/11 = 54.5% [28.0, 78.7]",
+   "cam_obj|closest_obj": "2/2 = 100.0% [34.2, 100.0]",
+   "cam_obj|covis": "6/6 = 100.0% [61.0, 100.0]",
+   "cam_obj|cross": "9/19 = 47.4% [27.3, 68.3]",
+   "cam_obj|hypersim": "9/14 = 64.3% [38.8, 83.7]",
+   "cam_obj|obj_in_cam_quad": "13/23 = 56.5% [36.8, 74.4]",
+   "multi": "7/25 = 28.0% [14.3, 47.6]",
+   "multi|arkit": "5/18 = 27.8% [12.5, 50.9]",
+   "multi|cross": "6/19 = 31.6% [15.4, 54.0]",
+   "multi|hypersim": "2/7 = 28.6% [8.2, 64.1]",
+   "multi|mv_closest_cam": "1/4 = 25.0% [4.6, 69.9]",
+   "multi|mv_ego": "1/2 = 50.0% [9.4, 90.5]",
+   "multi|mv_facing": "1/1 = 100.0% [20.6, 100.0]",
+   "multi|mv_objcam": "2/6 = 33.3% [9.7, 70.0]",
+   "multi|mv_observer": "1/2 = 50.0% [9.4, 90.5]",
+   "multi|mv_premise_dir": "0/4 = 0.0% [0.0, 49.0]",
+   "multi|mv_traj": "1/6 = 16.7% [3.0, 56.4]",
+   "multi|none": "1/6 = 16.7% [3.0, 56.4]",
+   "obj_obj": "10/30 = 33.3% [19.2, 51.2]",
+   "obj_obj|arkit": "4/10 = 40.0% [16.8, 68.7]",
+   "obj_obj|covis": "3/12 = 25.0% [8.9, 53.2]",
+   "obj_obj|cross": "7/18 = 38.9% [20.3, 61.4]",
+   "obj_obj|ego": "3/9 = 33.3% [12.1, 64.6]",
+   "obj_obj|facing": "3/8 = 37.5% [13.7, 69.4]",
+   "obj_obj|hypersim": "6/20 = 30.0% [14.5, 51.9]",
+   "obj_obj|observer": "1/5 = 20.0% [3.6, 62.5]",
+   "obj_obj|premise_dir": "3/8 = 37.5% [13.7, 69.4]"
+  },
+  "D_s42": {
+   "all": "43/100 = 43.0% [33.7, 52.8]",
+   "cam_cam": "7/20 = 35.0% [18.1, 56.7]",
+   "cam_cam|arkit": "6/11 = 54.5% [28.0, 78.7]",
+   "cam_cam|cam_pos_card": "2/7 = 28.6% [8.2, 64.1]",
+   "cam_cam|cam_pos_quad": "2/7 = 28.6% [8.2, 64.1]",
+   "cam_cam|cam_turn": "3/6 = 50.0% [18.8, 81.2]",
+   "cam_cam|hypersim": "1/9 = 11.1% [2.0, 43.5]",
+   "cam_cam|none": "7/20 = 35.0% [18.1, 56.7]",
+   "cam_obj": "15/25 = 60.0% [40.7, 76.6]",
+   "cam_obj|arkit": "6/11 = 54.5% [28.0, 78.7]",
+   "cam_obj|closest_obj": "2/2 = 100.0% [34.2, 100.0]",
+   "cam_obj|covis": "6/6 = 100.0% [61.0, 100.0]",
+   "cam_obj|cross": "9/19 = 47.4% [27.3, 68.3]",
+   "cam_obj|hypersim": "9/14 = 64.3% [38.8, 83.7]",
+   "cam_obj|obj_in_cam_quad": "13/23 = 56.5% [36.8, 74.4]",
+   "multi": "5/25 = 20.0% [8.9, 39.1]",
+   "multi|arkit": "4/18 = 22.2% [9.0, 45.2]",
+   "multi|cross": "4/19 = 21.1% [8.5, 43.3]",
+   "multi|hypersim": "1/7 = 14.3% [2.6, 51.3]",
+   "multi|mv_closest_cam": "1/4 = 25.0% [4.6, 69.9]",
+   "multi|mv_ego": "1/2 = 50.0% [9.4, 90.5]",
+   "multi|mv_facing": "0/1 = 0.0% [0.0, 79.3]",
+   "multi|mv_objcam": "1/6 = 16.7% [3.0, 56.4]",
+   "multi|mv_observer": "1/2 = 50.0% [9.4, 90.5]",
+   "multi|mv_premise_dir": "0/4 = 0.0% [0.0, 49.0]",
+   "multi|mv_traj": "1/6 = 16.7% [3.0, 56.4]",
+   "multi|none": "1/6 = 16.7% [3.0, 56.4]",
+   "obj_obj": "16/30 = 53.3% [36.1, 69.8]",
+   "obj_obj|arkit": "4/10 = 40.0% [16.8, 68.7]",
+   "obj_obj|covis": "3/12 = 25.0% [8.9, 53.2]",
+   "obj_obj|cross": "13/18 = 72.2% [49.1, 87.5]",
+   "obj_obj|ego": "8/9 = 88.9% [56.5, 98.0]",
+   "obj_obj|facing": "1/8 = 12.5% [2.2, 47.1]",
+   "obj_obj|hypersim": "12/20 = 60.0% [38.7, 78.1]",
+   "obj_obj|observer": "5/5 = 100.0% [56.5, 100.0]",
+   "obj_obj|premise_dir": "2/8 = 25.0% [7.1, 59.1]"
+  },
+  "D_s123": {
+   "all": "40/100 = 40.0% [30.9, 49.8]",
+   "cam_cam": "8/20 = 40.0% [21.9, 61.3]",
+   "cam_cam|arkit": "7/11 = 63.6% [35.4, 84.8]",
+   "cam_cam|cam_pos_card": "3/7 = 42.9% [15.8, 75.0]",
+   "cam_cam|cam_pos_quad": "2/7 = 28.6% [8.2, 64.1]",
+   "cam_cam|cam_turn": "3/6 = 50.0% [18.8, 81.2]",
+   "cam_cam|hypersim": "1/9 = 11.1% [2.0, 43.5]",
+   "cam_cam|none": "8/20 = 40.0% [21.9, 61.3]",
+   "cam_obj": "14/25 = 56.0% [37.1, 73.3]",
+   "cam_obj|arkit": "6/11 = 54.5% [28.0, 78.7]",
+   "cam_obj|closest_obj": "2/2 = 100.0% [34.2, 100.0]",
+   "cam_obj|covis": "6/6 = 100.0% [61.0, 100.0]",
+   "cam_obj|cross": "8/19 = 42.1% [23.1, 63.7]",
+   "cam_obj|hypersim": "8/14 = 57.1% [32.6, 78.6]",
+   "cam_obj|obj_in_cam_quad": "12/23 = 52.2% [33.0, 70.8]",
+   "multi": "7/25 = 28.0% [14.3, 47.6]",
+   "multi|arkit": "5/18 = 27.8% [12.5, 50.9]",
+   "multi|cross": "7/19 = 36.8% [19.1, 59.0]",
+   "multi|hypersim": "2/7 = 28.6% [8.2, 64.1]",
+   "multi|mv_closest_cam": "2/4 = 50.0% [15.0, 85.0]",
+   "multi|mv_ego": "1/2 = 50.0% [9.4, 90.5]",
+   "multi|mv_facing": "0/1 = 0.0% [0.0, 79.3]",
+   "multi|mv_objcam": "2/6 = 33.3% [9.7, 70.0]",
+   "multi|mv_observer": "2/2 = 100.0% [34.2, 100.0]",
+   "multi|mv_premise_dir": "0/4 = 0.0% [0.0, 49.0]",
+   "multi|mv_traj": "0/6 = 0.0% [0.0, 39.0]",
+   "multi|none": "0/6 = 0.0% [0.0, 39.0]",
+   "obj_obj": "11/30 = 36.7% [21.9, 54.5]",
+   "obj_obj|arkit": "4/10 = 40.0% [16.8, 68.7]",
+   "obj_obj|covis": "1/12 = 8.3% [1.5, 35.4]",
+   "obj_obj|cross": "10/18 = 55.6% [33.7, 75.4]",
+   "obj_obj|ego": "4/9 = 44.4% [18.9, 73.3]",
+   "obj_obj|facing": "0/8 = 0.0% [0.0, 32.4]",
+   "obj_obj|hypersim": "7/20 = 35.0% [18.1, 56.7]",
+   "obj_obj|observer": "4/5 = 80.0% [37.5, 96.4]",
+   "obj_obj|premise_dir": "3/8 = 37.5% [13.7, 69.4]"
+  },
+  "S_s42": {
+   "all": "43/100 = 43.0% [33.7, 52.8]",
+   "cam_cam": "10/20 = 50.0% [29.9, 70.1]",
+   "cam_cam|arkit": "8/11 = 72.7% [43.4, 90.2]",
+   "cam_cam|cam_pos_card": "3/7 = 42.9% [15.8, 75.0]",
+   "cam_cam|cam_pos_quad": "3/7 = 42.9% [15.8, 75.0]",
+   "cam_cam|cam_turn": "4/6 = 66.7% [30.0, 90.3]",
+   "cam_cam|hypersim": "2/9 = 22.2% [6.3, 54.7]",
+   "cam_cam|none": "10/20 = 50.0% [29.9, 70.1]",
+   "cam_obj": "16/25 = 64.0% [44.5, 79.8]",
+   "cam_obj|arkit": "7/11 = 63.6% [35.4, 84.8]",
+   "cam_obj|closest_obj": "2/2 = 100.0% [34.2, 100.0]",
+   "cam_obj|covis": "6/6 = 100.0% [61.0, 100.0]",
+   "cam_obj|cross": "10/19 = 52.6% [31.7, 72.7]",
+   "cam_obj|hypersim": "9/14 = 64.3% [38.8, 83.7]",
+   "cam_obj|obj_in_cam_quad": "14/23 = 60.9% [40.8, 77.8]",
+   "multi": "8/25 = 32.0% [17.2, 51.6]",
+   "multi|arkit": "7/18 = 38.9% [20.3, 61.4]",
+   "multi|cross": "6/19 = 31.6% [15.4, 54.0]",
+   "multi|hypersim": "1/7 = 14.3% [2.6, 51.3]",
+   "multi|mv_closest_cam": "1/4 = 25.0% [4.6, 69.9]",
+   "multi|mv_ego": "1/2 = 50.0% [9.4, 90.5]",
+   "multi|mv_facing": "1/1 = 100.0% [20.6, 100.0]",
+   "multi|mv_objcam": "1/6 = 16.7% [3.0, 56.4]",
+   "multi|mv_observer": "1/2 = 50.0% [9.4, 90.5]",
+   "multi|mv_premise_dir": "1/4 = 25.0% [4.6, 69.9]",
+   "multi|mv_traj": "2/6 = 33.3% [9.7, 70.0]",
+   "multi|none": "2/6 = 33.3% [9.7, 70.0]",
+   "obj_obj": "9/30 = 30.0% [16.7, 47.9]",
+   "obj_obj|arkit": "5/10 = 50.0% [23.7, 76.3]",
+   "obj_obj|covis": "2/12 = 16.7% [4.7, 44.8]",
+   "obj_obj|cross": "7/18 = 38.9% [20.3, 61.4]",
+   "obj_obj|ego": "4/9 = 44.4% [18.9, 73.3]",
+   "obj_obj|facing": "2/8 = 25.0% [7.1, 59.1]",
+   "obj_obj|hypersim": "4/20 = 20.0% [8.1, 41.6]",
+   "obj_obj|observer": "2/5 = 40.0% [11.8, 76.9]",
+   "obj_obj|premise_dir": "1/8 = 12.5% [2.2, 47.1]"
+  }
+ },
+ "paired_vs_A_s42": {
+  "R_s0": {
+   "all": {
+    "diff_pp": -11.0,
+    "scene_cluster_ci95_pp": [
+     -22.5,
+     0.0
+    ],
+    "R_s0_only": 12,
+    "A_s42_only": 23,
+    "mcnemar_p": 0.08953,
+    "n": 100
+   },
+   "obj_obj": {
+    "diff_pp": 3.3,
+    "scene_cluster_ci95_pp": [
+     -11.1,
+     27.3
+    ],
+    "R_s0_only": 5,
+    "A_s42_only": 4,
+    "mcnemar_p": 1.0,
+    "n": 30
+   },
+   "cam_obj": {
+    "diff_pp": -32.0,
+    "scene_cluster_ci95_pp": [
+     -54.5,
+     -11.5
+    ],
+    "R_s0_only": 2,
+    "A_s42_only": 10,
+    "mcnemar_p": 0.03857,
+    "n": 25
+   },
+   "obj_obj|cross": {
+    "diff_pp": -11.1,
+    "scene_cluster_ci95_pp": [
+     -33.3,
+     15.4
+    ],
+    "R_s0_only": 1,
+    "A_s42_only": 3,
+    "mcnemar_p": 0.625,
+    "n": 18
+   },
+   "obj_obj|covis": {
+    "diff_pp": 25.0,
+    "scene_cluster_ci95_pp": [
+     -5.9,
+     77.8
+    ],
+    "R_s0_only": 4,
+    "A_s42_only": 1,
+    "mcnemar_p": 0.375,
+    "n": 12
+   }
+  },
+  "A_s123": {
+   "all": {
+    "diff_pp": 0.0,
+    "scene_cluster_ci95_pp": [
+     -8.9,
+     9.3
+    ],
+    "A_s123_only": 9,
+    "A_s42_only": 9,
+    "mcnemar_p": 1.0,
+    "n": 100
+   },
+   "obj_obj": {
+    "diff_pp": 0.0,
+    "scene_cluster_ci95_pp": [
+     -20.5,
+     26.1
+    ],
+    "A_s123_only": 4,
+    "A_s42_only": 4,
+    "mcnemar_p": 1.0,
+    "n": 30
+   },
+   "cam_obj": {
+    "diff_pp": 0.0,
+    "scene_cluster_ci95_pp": [
+     -11.5,
+     11.1
+    ],
+    "A_s123_only": 1,
+    "A_s42_only": 1,
+    "mcnemar_p": 1.0,
+    "n": 25
+   },
+   "obj_obj|cross": {
+    "diff_pp": -5.6,
+    "scene_cluster_ci95_pp": [
+     -30.0,
+     33.3
+    ],
+    "A_s123_only": 2,
+    "A_s42_only": 3,
+    "mcnemar_p": 1.0,
+    "n": 18
+   },
+   "obj_obj|covis": {
+    "diff_pp": 8.3,
+    "scene_cluster_ci95_pp": [
+     -18.2,
+     45.6
+    ],
+    "A_s123_only": 2,
+    "A_s42_only": 1,
+    "mcnemar_p": 1.0,
+    "n": 12
+   }
+  },
+  "D_s42": {
+   "all": {
+    "diff_pp": 2.0,
+    "scene_cluster_ci95_pp": [
+     -5.8,
+     10.4
+    ],
+    "D_s42_only": 11,
+    "A_s42_only": 9,
+    "mcnemar_p": 0.8238,
+    "n": 100
+   },
+   "obj_obj": {
+    "diff_pp": 20.0,
+    "scene_cluster_ci95_pp": [
+     0.0,
+     42.9
+    ],
+    "D_s42_only": 10,
+    "A_s42_only": 4,
+    "mcnemar_p": 0.17957,
+    "n": 30
+   },
+   "cam_obj": {
+    "diff_pp": 0.0,
+    "scene_cluster_ci95_pp": [
+     0.0,
+     0.0
+    ],
+    "D_s42_only": 0,
+    "A_s42_only": 0,
+    "mcnemar_p": 1.0,
+    "n": 25
+   },
+   "obj_obj|cross": {
+    "diff_pp": 27.8,
+    "scene_cluster_ci95_pp": [
+     -4.0,
+     73.3
+    ],
+    "D_s42_only": 7,
+    "A_s42_only": 2,
+    "mcnemar_p": 0.17969,
+    "n": 18
+   },
+   "obj_obj|covis": {
+    "diff_pp": 8.3,
+    "scene_cluster_ci95_pp": [
+     0.0,
+     33.3
+    ],
+    "D_s42_only": 3,
+    "A_s42_only": 2,
+    "mcnemar_p": 1.0,
+    "n": 12
+   }
+  },
+  "D_s123": {
+   "all": {
+    "diff_pp": -1.0,
+    "scene_cluster_ci95_pp": [
+     -9.0,
+     6.4
+    ],
+    "D_s123_only": 9,
+    "A_s42_only": 10,
+    "mcnemar_p": 1.0,
+    "n": 100
+   },
+   "obj_obj": {
+    "diff_pp": 3.3,
+    "scene_cluster_ci95_pp": [
+     -11.1,
+     18.9
+    ],
+    "D_s123_only": 5,
+    "A_s42_only": 4,
+    "mcnemar_p": 1.0,
+    "n": 30
+   },
+   "cam_obj": {
+    "diff_pp": -4.0,
+    "scene_cluster_ci95_pp": [
+     -18.2,
+     8.7
+    ],
+    "D_s123_only": 1,
+    "A_s42_only": 2,
+    "mcnemar_p": 1.0,
+    "n": 25
+   },
+   "obj_obj|cross": {
+    "diff_pp": 11.1,
+    "scene_cluster_ci95_pp": [
+     -9.1,
+     35.7
+    ],
+    "D_s123_only": 4,
+    "A_s42_only": 2,
+    "mcnemar_p": 0.6875,
+    "n": 18
+   },
+   "obj_obj|covis": {
+    "diff_pp": -8.3,
+    "scene_cluster_ci95_pp": [
+     -17.6,
+     0.0
+    ],
+    "D_s123_only": 1,
+    "A_s42_only": 2,
+    "mcnemar_p": 1.0,
+    "n": 12
+   }
+  },
+  "S_s42": {
+   "all": {
+    "diff_pp": 2.0,
+    "scene_cluster_ci95_pp": [
+     -4.6,
+     9.1
+    ],
+    "S_s42_only": 9,
+    "A_s42_only": 7,
+    "mcnemar_p": 0.80362,
+    "n": 100
+   },
+   "obj_obj": {
+    "diff_pp": -3.3,
+    "scene_cluster_ci95_pp": [
+     -17.1,
+     11.5
+    ],
+    "S_s42_only": 3,
+    "A_s42_only": 4,
+    "mcnemar_p": 1.0,
+    "n": 30
+   },
+   "cam_obj": {
+    "diff_pp": 4.0,
+    "scene_cluster_ci95_pp": [
+     0.0,
+     13.6
+    ],
+    "S_s42_only": 1,
+    "A_s42_only": 0,
+    "mcnemar_p": 1.0,
+    "n": 25
+   },
+   "obj_obj|cross": {
+    "diff_pp": -5.6,
+    "scene_cluster_ci95_pp": [
+     -25.0,
+     23.1
+    ],
+    "S_s42_only": 2,
+    "A_s42_only": 3,
+    "mcnemar_p": 1.0,
+    "n": 18
+   },
+   "obj_obj|covis": {
+    "diff_pp": 0.0,
+    "scene_cluster_ci95_pp": [
+     0.0,
+     0.0
+    ],
+    "S_s42_only": 1,
+    "A_s42_only": 1,
+    "mcnemar_p": 1.0,
+    "n": 12
+   }
+  }
+ }
+}

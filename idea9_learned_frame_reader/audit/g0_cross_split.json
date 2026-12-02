@@ -1,0 +1,20 @@
+{
+ "held_out_view_hashes": 672,
+ "held_out_test_metas": 203,
+ "test_metas_without_instances": 24,
+ "splits": {
+  "train": {
+   "scenes": 1218,
+   "wrong_split": 0,
+   "frame_hash_collisions": 0,
+   "content_hash_collisions": 0
+  },
+  "validation": {
+   "scenes": 188,
+   "wrong_split": 0,
+   "frame_hash_collisions": 0,
+   "content_hash_collisions": 0
+  }
+ },
+ "pass": true
+}

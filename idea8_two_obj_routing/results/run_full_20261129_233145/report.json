@@ -1,0 +1,4339 @@
+{
+ "lock": {
+  "variant": "dp",
+  "gate": {
+   "t4": 0.8,
+   "t1": -2.0,
+   "calib_accepted_acc": 0.75,
+   "calib_coverage": 0.5454545454545454,
+   "n_calib": 22
+  }
+ },
+ "G1_router": {
+  "llm": {
+   "tuple": "74/96",
+   "tuple_wilson": [
+    0.677,
+    0.844
+   ],
+   "frame": "94/96",
+   "under_flagged": "4/15",
+   "tuple_rate": 0.7708333333333334,
+   "frame_rate": 0.9791666666666666,
+   "under_rate": 0.26666666666666666
+  },
+  "rule": {
+   "tuple": "22/96",
+   "tuple_wilson": [
+    0.156,
+    0.323
+   ],
+   "frame": "45/96",
+   "under_flagged": "15/15",
+   "tuple_rate": 0.22916666666666666,
+   "frame_rate": 0.46875,
+   "under_rate": 1.0
+  },
+  "G1_pass": false
+ },
+ "accuracy": {
+  "cross": {
+   "grounded": {
+    "k": 13,
+    "n": 18,
+    "acc": 0.722,
+    "wilson": [
+     0.491,
+     0.875
+    ]
+   },
+   "oracle_mask": {
+    "k": 18,
+    "n": 18,
+    "acc": 1.0,
+    "wilson": [
+     0.824,
+     1.0
+    ]
+   },
+   "F1_raw": {
+    "k": 5,
+    "n": 18,
+    "acc": 0.278,
+    "wilson": [
+     0.125,
+     0.509
+    ]
+   },
+   "F1p_pose_text": {
+    "k": 6,
+    "n": 18,
+    "acc": 0.333,
+    "wilson": [
+     0.163,
+     0.563
+    ]
+   },
+   "F2_act8": {
+    "k": 10,
+    "n": 18,
+    "acc": 0.556,
+    "wilson": [
+     0.337,
+     0.754
+    ]
+   }
+  },
+  "covis": {
+   "grounded": {
+    "k": 4,
+    "n": 8,
+    "acc": 0.5,
+    "wilson": [
+     0.215,
+     0.785
+    ]
+   },
+   "oracle_mask": {
+    "k": 8,
+    "n": 8,
+    "acc": 1.0,
+    "wilson": [
+     0.676,
+     1.0
+    ]
+   },
+   "F1_raw": {
+    "k": 3,
+    "n": 8,
+    "acc": 0.375,
+    "wilson": [
+     0.137,
+     0.694
+    ]
+   },
+   "F1p_pose_text": {
+    "k": 3,
+    "n": 8,
+    "acc": 0.375,
+    "wilson": [
+     0.137,
+     0.694
+    ]
+   },
+   "F2_act8": {
+    "k": 5,
+    "n": 8,
+    "acc": 0.625,
+    "wilson": [
+     0.306,
+     0.863
+    ]
+   }
+  },
+  "all_test": {
+   "grounded": {
+    "k": 17,
+    "n": 26,
+    "acc": 0.654,
+    "wilson": [
+     0.462,
+     0.806
+    ]
+   },
+   "oracle_mask": {
+    "k": 26,
+    "n": 26,
+    "acc": 1.0,
+    "wilson": [
+     0.871,
+     1.0
+    ]
+   },
+   "F1_raw": {
+    "k": 8,
+    "n": 26,
+    "acc": 0.308,
+    "wilson": [
+     0.165,
+     0.5
+    ]
+   },
+   "F1p_pose_text": {
+    "k": 9,
+    "n": 26,
+    "acc": 0.346,
+    "wilson": [
+     0.194,
+     0.538
+    ]
+   },
+   "F2_act8": {
+    "k": 15,
+    "n": 26,
+    "acc": 0.577,
+    "wilson": [
+     0.389,
+     0.745
+    ]
+   }
+  },
+  "cross_divergent": {
+   "grounded": {
+    "k": 9,
+    "n": 10,
+    "acc": 0.9,
+    "wilson": [
+     0.596,
+     0.982
+    ]
+   },
+   "oracle_mask": {
+    "k": 10,
+    "n": 10,
+    "acc": 1.0,
+    "wilson": [
+     0.722,
+     1.0
+    ]
+   },
+   "F1_raw": {
+    "k": 2,
+    "n": 10,
+    "acc": 0.2,
+    "wilson": [
+     0.057,
+     0.51
+    ]
+   },
+   "F1p_pose_text": {
+    "k": 2,
+    "n": 10,
+    "acc": 0.2,
+    "wilson": [
+     0.057,
+     0.51
+    ]
+   },
+   "F2_act8": {
+    "k": 5,
+    "n": 10,
+    "acc": 0.5,
+    "wilson": [
+     0.237,
+     0.763
+    ]
+   }
+  },
+  "cross_nondivergent": {
+   "grounded": {
+    "k": 4,
+    "n": 8,
+    "acc": 0.5,
+    "wilson": [
+     0.215,
+     0.785
+    ]
+   },
+   "oracle_mask": {
+    "k": 8,
+    "n": 8,
+    "acc": 1.0,
+    "wilson": [
+     0.676,
+     1.0
+    ]
+   },
+   "F1_raw": {
+    "k": 3,
+    "n": 8,
+    "acc": 0.375,
+    "wilson": [
+     0.137,
+     0.694
+    ]
+   },
+   "F1p_pose_text": {
+    "k": 4,
+    "n": 8,
+    "acc": 0.5,
+    "wilson": [
+     0.215,
+     0.785
+    ]
+   },
+   "F2_act8": {
+    "k": 5,
+    "n": 8,
+    "acc": 0.625,
+    "wilson": [
+     0.306,
+     0.863
+    ]
+   }
+  },
+  "cross_ego": {
+   "grounded": {
+    "k": 6,
+    "n": 8,
+    "acc": 0.75,
+    "wilson": [
+     0.409,
+     0.929
+    ]
+   },
+   "oracle_mask": {
+    "k": 8,
+    "n": 8,
+    "acc": 1.0,
+    "wilson": [
+     0.676,
+     1.0
+    ]
+   },
+   "F1_raw": {
+    "k": 4,
+    "n": 8,
+    "acc": 0.5,
+    "wilson": [
+     0.215,
+     0.785
+    ]
+   },
+   "F1p_pose_text": {
+    "k": 4,
+    "n": 8,
+    "acc": 0.5,
+    "wilson": [
+     0.215,
+     0.785
+    ]
+   },
+   "F2_act8": {
+    "k": 5,
+    "n": 8,
+    "acc": 0.625,
+    "wilson": [
+     0.306,
+     0.863
+    ]
+   }
+  },
+  "cross_cardinal": {
+   "grounded": {
+    "k": 3,
+    "n": 4,
+    "acc": 0.75,
+    "wilson": [
+     0.301,
+     0.954
+    ]
+   },
+   "oracle_mask": {
+    "k": 4,
+    "n": 4,
+    "acc": 1.0,
+    "wilson": [
+     0.51,
+     1.0
+    ]
+   },
+   "F1_raw": {
+    "k": 0,
+    "n": 4,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.49
+    ]
+   },
+   "F1p_pose_text": {
+    "k": 1,
+    "n": 4,
+    "acc": 0.25,
+    "wilson": [
+     0.046,
+     0.699
+    ]
+   },
+   "F2_act8": {
+    "k": 1,
+    "n": 4,
+    "acc": 0.25,
+    "wilson": [
+     0.046,
+     0.699
+    ]
+   }
+  },
+  "cross_observer": {
+   "grounded": {
+    "k": 4,
+    "n": 6,
+    "acc": 0.667,
+    "wilson": [
+     0.3,
+     0.903
+    ]
+   },
+   "oracle_mask": {
+    "k": 6,
+    "n": 6,
+    "acc": 1.0,
+    "wilson": [
+     0.61,
+     1.0
+    ]
+   },
+   "F1_raw": {
+    "k": 1,
+    "n": 6,
+    "acc": 0.167,
+    "wilson": [
+     0.03,
+     0.564
+    ]
+   },
+   "F1p_pose_text": {
+    "k": 1,
+    "n": 6,
+    "acc": 0.167,
+    "wilson": [
+     0.03,
+     0.564
+    ]
+   },
+   "F2_act8": {
+    "k": 4,
+    "n": 6,
+    "acc": 0.667,
+    "wilson": [
+     0.3,
+     0.903
+    ]
+   }
+  }
+ },
+ "G2_grounding": {
+  "best_fallback": "f2",
+  "grounded_acc": 0.722,
+  "fallback_acc": 0.556,
+  "diff_ci95_scene_cluster": [
+   -0.12,
+   0.438
+  ],
+  "mcnemar_p": 0.4531,
+  "b_c": [
+   5,
+   2
+  ],
+  "G2_pass": false
+ },
+ "G3_abstention": {
+  "f1": {
+   "coverage": 0.731,
+   "accepted_acc": 0.842,
+   "n_accepted": 19,
+   "hybrid": {
+    "k": 17,
+    "n": 26,
+    "acc": 0.654,
+    "wilson": [
+     0.462,
+     0.806
+    ]
+   },
+   "pure_grounded": {
+    "k": 17,
+    "n": 26,
+    "acc": 0.654,
+    "wilson": [
+     0.462,
+     0.806
+    ]
+   },
+   "pure_fallback": {
+    "k": 8,
+    "n": 26,
+    "acc": 0.308,
+    "wilson": [
+     0.165,
+     0.5
+    ]
+   },
+   "rejected_grounded_acc": 0.143,
+   "rejected_fallback_acc": 0.143,
+   "random_gate_p95_acc": 0.737,
+   "G3_pass": false
+  },
+  "f2": {
+   "coverage": 0.731,
+   "accepted_acc": 0.842,
+   "n_accepted": 19,
+   "hybrid": {
+    "k": 18,
+    "n": 26,
+    "acc": 0.692,
+    "wilson": [
+     0.5,
+     0.835
+    ]
+   },
+   "pure_grounded": {
+    "k": 17,
+    "n": 26,
+    "acc": 0.654,
+    "wilson": [
+     0.462,
+     0.806
+    ]
+   },
+   "pure_fallback": {
+    "k": 15,
+    "n": 26,
+    "acc": 0.577,
+    "wilson": [
+     0.389,
+     0.745
+    ]
+   },
+   "rejected_grounded_acc": 0.143,
+   "rejected_fallback_acc": 0.286,
+   "random_gate_p95_acc": 0.737,
+   "G3_pass": false
+  },
+  "stability_risk_coverage": [
+   {
+    "t4": 0.0,
+    "coverage": 0.962,
+    "acc": 0.68
+   },
+   {
+    "t4": 0.5,
+    "coverage": 0.885,
+    "acc": 0.739
+   },
+   {
+    "t4": 0.6,
+    "coverage": 0.885,
+    "acc": 0.739
+   },
+   {
+    "t4": 0.7,
+    "coverage": 0.885,
+    "acc": 0.739
+   },
+   {
+    "t4": 0.8,
+    "coverage": 0.885,
+    "acc": 0.739
+   },
+   {
+    "t4": 0.9,
+    "coverage": 0.846,
+    "acc": 0.773
+   },
+   {
+    "t4": 1.0,
+    "coverage": 0.769,
+    "acc": 0.8
+   }
+  ]
+ },
+ "abstain_reasons": {
+  "routed": 25,
+  "route": 1
+ },
+ "per_item": [
+  {
+   "id": "h8-test-022",
+   "scene": "ai_004_003",
+   "stratum": "covis",
+   "frame_type": "cardinal",
+   "divergent": true,
+   "gold": "D",
+   "pred": {
+    "abstain": null,
+    "letter": "A",
+    "answer": "southwest",
+    "frame_type": "cardinal",
+    "s1": -8.24952220916748,
+    "s2": 0.9774,
+    "s3": 0.11494,
+    "s4": 0.94,
+    "s5": 0.164375,
+    "s6": 0.9391549814583893
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "D",
+    "answer": "northwest",
+    "frame_type": "cardinal",
+    "s1": null,
+    "s2": 0.9774,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.163875,
+    "s6": null
+   },
+   "f1": "A",
+   "f1p": "A",
+   "f2": "A"
+  },
+  {
+   "id": "h8-test-023",
+   "scene": "ai_008_010",
+   "stratum": "covis",
+   "frame_type": "cardinal",
+   "divergent": false,
+   "gold": "A",
+   "pred": {
+    "abstain": "route",
+    "letter": null
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "A",
+    "answer": "southeast",
+    "frame_type": "cardinal",
+    "s1": null,
+    "s2": 0.7923,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.2378125,
+    "s6": null
+   },
+   "f1": "C",
+   "f1p": "C",
+   "f2": "B"
+  },
+  {
+   "id": "h8-test-024",
+   "scene": "ai_037_008",
+   "stratum": "covis",
+   "frame_type": "cardinal",
+   "divergent": false,
+   "gold": "C",
+   "pred": {
+    "abstain": null,
+    "letter": "C",
+    "answer": "north",
+    "frame_type": "cardinal",
+    "s1": 5.500007629394531,
+    "s2": 0.8942,
+    "s3": 0.13397,
+    "s4": 1.0,
+    "s5": 0.2015625,
+    "s6": 0.1168078667951785
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "C",
+    "answer": "north",
+    "frame_type": "cardinal",
+    "s1": null,
+    "s2": 0.8942,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.2045625,
+    "s6": null
+   },
+   "f1": "C",
+   "f1p": "C",
+   "f2": "C"
+  },
+  {
+   "id": "h8-test-025",
+   "scene": "ai_004_001",
+   "stratum": "covis",
+   "frame_type": "ego",
+   "divergent": false,
+   "gold": "B",
+   "pred": {
+    "abstain": null,
+    "letter": "B",
+    "answer": "right and nearer",
+    "frame_type": "ego",
+    "s1": 4.000070571899414,
+    "s2": 0.9249,
+    "s3": 0.04001,
+    "s4": 1.0,
+    "s5": 0.291125,
+    "s6": 0.19334771572736306
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "B",
+    "answer": "right and nearer",
+    "frame_type": "ego",
+    "s1": null,
+    "s2": 0.9249,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.29025,
+    "s6": null
+   },
+   "f1": "C",
+   "f1p": "C",
+   "f2": "B"
+  },
+  {
+   "id": "h8-test-026",
+   "scene": "ai_045_010",
+   "stratum": "covis",
+   "frame_type": "ego",
+   "divergent": false,
+   "gold": "A",
+   "pred": {
+    "abstain": null,
+    "letter": "A",
+    "answer": "right and farther",
+    "frame_type": "ego",
+    "s1": 4.875014305114746,
+    "s2": 0.8115,
+    "s3": 0.21135,
+    "s4": 1.0,
+    "s5": 0.11025,
+    "s6": 0.010755585090042104
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "A",
+    "answer": "right and farther",
+    "frame_type": "ego",
+    "s1": null,
+    "s2": 0.8115,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.1161875,
+    "s6": null
+   },
+   "f1": "A",
+   "f1p": "B",
+   "f2": "A"
+  },
+  {
+   "id": "h8-test-027",
+   "scene": "ai_048_010",
+   "stratum": "covis",
+   "frame_type": "ego",
+   "divergent": false,
+   "gold": "C",
+   "pred": {
+    "abstain": null,
+    "letter": "C",
+    "answer": "right and nearer",
+    "frame_type": "ego",
+    "s1": 10.99997615814209,
+    "s2": 0.5579,
+    "s3": 0.07965,
+    "s4": 1.0,
+    "s5": 0.230625,
+    "s6": 0.19152052480534484
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "C",
+    "answer": "right and nearer",
+    "frame_type": "ego",
+    "s1": null,
+    "s2": 0.5579,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.235125,
+    "s6": null
+   },
+   "f1": "D",
+   "f1p": "C",
+   "f2": "C"
+  },
+  {
+   "id": "h8-test-028",
+   "scene": "ai_010_008",
+   "stratum": "covis",
+   "frame_type": "observer",
+   "divergent": true,
+   "gold": "B",
+   "pred": {
+    "abstain": null,
+    "letter": "A",
+    "answer": "front-left",
+    "frame_type": "observer",
+    "s1": 0.5000635385513306,
+    "s2": 0.6721,
+    "s3": 0.11752,
+    "s4": 1.0,
+    "s5": 0.276,
+    "s6": 0.8747479328477336
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "B",
+    "answer": "back-left",
+    "frame_type": "observer",
+    "s1": null,
+    "s2": 0.6721,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.2764375,
+    "s6": null
+   },
+   "f1": "B",
+   "f1p": "B",
+   "f2": "B"
+  },
+  {
+   "id": "h8-test-029",
+   "scene": "ai_035_001",
+   "stratum": "covis",
+   "frame_type": "observer",
+   "divergent": false,
+   "gold": "A",
+   "pred": {
+    "abstain": null,
+    "letter": "C",
+    "answer": "back-left",
+    "frame_type": "observer",
+    "s1": -13.62441349029541,
+    "s2": 0.7667,
+    "s3": 0.03343,
+    "s4": 0.02,
+    "s5": 0.2675,
+    "s6": 0.9874228476131494
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "A",
+    "answer": "front-right",
+    "frame_type": "observer",
+    "s1": null,
+    "s2": 0.7667,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.268875,
+    "s6": null
+   },
+   "f1": "C",
+   "f1p": "C",
+   "f2": "C"
+  },
+  {
+   "id": "h8-test-030",
+   "scene": "ai_010_008",
+   "stratum": "cross",
+   "frame_type": "cardinal",
+   "divergent": true,
+   "gold": "B",
+   "pred": {
+    "abstain": null,
+    "letter": "B",
+    "answer": "north",
+    "frame_type": "cardinal",
+    "s1": 4.250037670135498,
+    "s2": 0.9901,
+    "s3": 0.27154,
+    "s4": 1.0,
+    "s5": 0.1973125,
+    "s6": 0.05055919113653721
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "B",
+    "answer": "north",
+    "frame_type": "cardinal",
+    "s1": null,
+    "s2": 0.9901,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.197125,
+    "s6": null
+   },
+   "f1": "C",
+   "f1p": "C",
+   "f2": "D"
+  },
+  {
+   "id": "h8-test-031",
+   "scene": "ai_050_002",
+   "stratum": "cross",
+   "frame_type": "cardinal",
+   "divergent": false,
+   "gold": "D",
+   "pred": {
+    "abstain": null,
+    "letter": "D",
+    "answer": "north",
+    "frame_type": "cardinal",
+    "s1": 1.7500510215759277,
+    "s2": 0.8359,
+    "s3": 0.2722,
+    "s4": 0.98,
+    "s5": 0.2398125,
+    "s6": null
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "D",
+    "answer": "north",
+    "frame_type": "cardinal",
+    "s1": null,
+    "s2": 0.8359,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.24075,
+    "s6": null
+   },
+   "f1": "C",
+   "f1p": "C",
+   "f2": "C"
+  },
+  {
+   "id": "h8-test-032",
+   "scene": "ai_050_002",
+   "stratum": "cross",
+   "frame_type": "cardinal",
+   "divergent": false,
+   "gold": "D",
+   "pred": {
+    "abstain": null,
+    "letter": null,
+    "answer": "front-right",
+    "frame_type": "observer",
+    "s1": 1.7500510215759277,
+    "s2": 0.8359,
+    "s3": 0.2722,
+    "s4": 0.8,
+    "s5": 0.2441875,
+    "s6": null
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "D",
+    "answer": "north",
+    "frame_type": "cardinal",
+    "s1": null,
+    "s2": 0.8359,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.2441875,
+    "s6": null
+   },
+   "f1": "B",
+   "f1p": "B",
+   "f2": "A"
+  },
+  {
+   "id": "h8-test-033",
+   "scene": "ai_050_005",
+   "stratum": "cross",
+   "frame_type": "cardinal",
+   "divergent": true,
+   "gold": "C",
+   "pred": {
+    "abstain": null,
+    "letter": "C",
+    "answer": "east",
+    "frame_type": "cardinal",
+    "s1": 1.2502915859222412,
+    "s2": 0.6562,
+    "s3": 0.32053,
+    "s4": 1.0,
+    "s5": 0.3111875,
+    "s6": 1.0259390233654841
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "C",
+    "answer": "east",
+    "frame_type": "cardinal",
+    "s1": null,
+    "s2": 0.6562,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.3144375,
+    "s6": null
+   },
+   "f1": "B",
+   "f1p": "C",
+   "f2": "C"
+  },
+  {
+   "id": "h8-test-034",
+   "scene": "ai_005_007",
+   "stratum": "cross",
+   "frame_type": "ego",
+   "divergent": true,
+   "gold": "C",
+   "pred": {
+    "abstain": null,
+    "letter": "D",
+    "answer": "right and farther",
+    "frame_type": "ego",
+    "s1": 1.5000174045562744,
+    "s2": 0.7707,
+    "s3": 0.29209,
+    "s4": 0.14,
+    "s5": 0.0425,
+    "s6": 0.2626911877862741
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "C",
+    "answer": "left and farther",
+    "frame_type": "ego",
+    "s1": null,
+    "s2": 0.7707,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.0464375,
+    "s6": null
+   },
+   "f1": "C",
+   "f1p": "C",
+   "f2": "B"
+  },
+  {
+   "id": "h8-test-035",
+   "scene": "ai_005_007",
+   "stratum": "cross",
+   "frame_type": "ego",
+   "divergent": false,
+   "gold": "A",
+   "pred": {
+    "abstain": null,
+    "letter": "B",
+    "answer": "left and nearer",
+    "frame_type": "ego",
+    "s1": 0.7500224113464355,
+    "s2": 0.9636,
+    "s3": 0.43504,
+    "s4": 1.0,
+    "s5": 0.1890625,
+    "s6": 2.117974902475996
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "A",
+    "answer": "right and farther",
+    "frame_type": "ego",
+    "s1": null,
+    "s2": 0.9636,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.1770625,
+    "s6": null
+   },
+   "f1": "D",
+   "f1p": "A",
+   "f2": "A"
+  },
+  {
+   "id": "h8-test-036",
+   "scene": "ai_006_008",
+   "stratum": "cross",
+   "frame_type": "ego",
+   "divergent": true,
+   "gold": "C",
+   "pred": {
+    "abstain": null,
+    "letter": "C",
+    "answer": "left and nearer",
+    "frame_type": "ego",
+    "s1": 10.999966621398926,
+    "s2": 0.7842,
+    "s3": 0.14501,
+    "s4": 1.0,
+    "s5": 0.1765,
+    "s6": null
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "C",
+    "answer": "left and nearer",
+    "frame_type": "ego",
+    "s1": null,
+    "s2": 0.7842,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.175,
+    "s6": null
+   },
+   "f1": "B",
+   "f1p": "B",
+   "f2": "D"
+  },
+  {
+   "id": "h8-test-037",
+   "scene": "ai_006_008",
+   "stratum": "cross",
+   "frame_type": "ego",
+   "divergent": true,
+   "gold": "B",
+   "pred": {
+    "abstain": null,
+    "letter": "B",
+    "answer": "right and farther",
+    "frame_type": "ego",
+    "s1": 7.4998273849487305,
+    "s2": 1.0,
+    "s3": 0.09364,
+    "s4": 1.0,
+    "s5": 0.148875,
+    "s6": 1.1070300357537368
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "B",
+    "answer": "right and farther",
+    "frame_type": "ego",
+    "s1": null,
+    "s2": 1.0,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.149125,
+    "s6": null
+   },
+   "f1": "D",
+   "f1p": "D",
+   "f2": "B"
+  },
+  {
+   "id": "h8-test-038",
+   "scene": "ai_008_010",
+   "stratum": "cross",
+   "frame_type": "ego",
+   "divergent": false,
+   "gold": "B",
+   "pred": {
+    "abstain": null,
+    "letter": "B",
+    "answer": "left and farther",
+    "frame_type": "ego",
+    "s1": 0.25002527236938477,
+    "s2": 0.8984,
+    "s3": 0.28444,
+    "s4": 1.0,
+    "s5": 0.1470625,
+    "s6": null
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "B",
+    "answer": "left and farther",
+    "frame_type": "ego",
+    "s1": null,
+    "s2": 0.8984,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.1486875,
+    "s6": null
+   },
+   "f1": "B",
+   "f1p": "B",
+   "f2": "B"
+  },
+  {
+   "id": "h8-test-039",
+   "scene": "ai_010_008",
+   "stratum": "cross",
+   "frame_type": "ego",
+   "divergent": false,
+   "gold": "A",
+   "pred": {
+    "abstain": null,
+    "letter": "A",
+    "answer": "left and farther",
+    "frame_type": "ego",
+    "s1": 3.000084161758423,
+    "s2": 0.9445,
+    "s3": 0.21064,
+    "s4": 1.0,
+    "s5": 0.13825,
+    "s6": null
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "A",
+    "answer": "left and farther",
+    "frame_type": "ego",
+    "s1": null,
+    "s2": 0.9445,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.145875,
+    "s6": null
+   },
+   "f1": "A",
+   "f1p": "C",
+   "f2": "A"
+  },
+  {
+   "id": "h8-test-040",
+   "scene": "ai_048_010",
+   "stratum": "cross",
+   "frame_type": "ego",
+   "divergent": false,
+   "gold": "D",
+   "pred": {
+    "abstain": null,
+    "letter": "D",
+    "answer": "left and farther",
+    "frame_type": "ego",
+    "s1": 17.75,
+    "s2": 0.9821,
+    "s3": 0.14698,
+    "s4": 1.0,
+    "s5": 0.1305625,
+    "s6": null
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "D",
+    "answer": "left and farther",
+    "frame_type": "ego",
+    "s1": null,
+    "s2": 0.9821,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.153375,
+    "s6": null
+   },
+   "f1": "D",
+   "f1p": "D",
+   "f2": "D"
+  },
+  {
+   "id": "h8-test-041",
+   "scene": "ai_055_004",
+   "stratum": "cross",
+   "frame_type": "ego",
+   "divergent": true,
+   "gold": "D",
+   "pred": {
+    "abstain": null,
+    "letter": "D",
+    "answer": "right and nearer",
+    "frame_type": "ego",
+    "s1": 6.000002384185791,
+    "s2": 0.5464,
+    "s3": 0.08233,
+    "s4": 1.0,
+    "s5": 0.266875,
+    "s6": null
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "D",
+    "answer": "right and nearer",
+    "frame_type": "ego",
+    "s1": null,
+    "s2": 0.5464,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.2565,
+    "s6": null
+   },
+   "f1": "C",
+   "f1p": "C",
+   "f2": "C"
+  },
+  {
+   "id": "h8-test-042",
+   "scene": "ai_005_007",
+   "stratum": "cross",
+   "frame_type": "observer",
+   "divergent": false,
+   "gold": "C",
+   "pred": {
+    "abstain": null,
+    "letter": "D",
+    "answer": "front-right",
+    "frame_type": "observer",
+    "s1": -7.499686241149902,
+    "s2": 0.9142,
+    "s3": 0.13188,
+    "s4": 1.0,
+    "s5": 0.072625,
+    "s6": 0.13561733032061007
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "C",
+    "answer": "front-left",
+    "frame_type": "observer",
+    "s1": null,
+    "s2": 0.9142,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.07125,
+    "s6": null
+   },
+   "f1": "B",
+   "f1p": "B",
+   "f2": "D"
+  },
+  {
+   "id": "h8-test-043",
+   "scene": "ai_006_004",
+   "stratum": "cross",
+   "frame_type": "observer",
+   "divergent": false,
+   "gold": "A",
+   "pred": {
+    "abstain": null,
+    "letter": "B",
+    "answer": "front-left",
+    "frame_type": "observer",
+    "s1": -3.249570369720459,
+    "s2": 0.7643,
+    "s3": 0.15625,
+    "s4": 1.0,
+    "s5": 0.1884375,
+    "s6": 1.2007351050021033
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "A",
+    "answer": "front-right",
+    "frame_type": "observer",
+    "s1": null,
+    "s2": 0.7643,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.189,
+    "s6": null
+   },
+   "f1": "B",
+   "f1p": "A",
+   "f2": "A"
+  },
+  {
+   "id": "h8-test-044",
+   "scene": "ai_006_008",
+   "stratum": "cross",
+   "frame_type": "observer",
+   "divergent": true,
+   "gold": "B",
+   "pred": {
+    "abstain": null,
+    "letter": "B",
+    "answer": "front-right",
+    "frame_type": "observer",
+    "s1": -11.12401008605957,
+    "s2": 1.0,
+    "s3": 0.09342,
+    "s4": 1.0,
+    "s5": 0.4136875,
+    "s6": null
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "B",
+    "answer": "front-right",
+    "frame_type": "observer",
+    "s1": null,
+    "s2": 1.0,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.4125625,
+    "s6": null
+   },
+   "f1": "C",
+   "f1p": "C",
+   "f2": "B"
+  },
+  {
+   "id": "h8-test-045",
+   "scene": "ai_030_004",
+   "stratum": "cross",
+   "frame_type": "observer",
+   "divergent": true,
+   "gold": "D",
+   "pred": {
+    "abstain": null,
+    "letter": "D",
+    "answer": "back-left",
+    "frame_type": "observer",
+    "s1": 2.7500128746032715,
+    "s2": 0.5331,
+    "s3": 0.53424,
+    "s4": 1.0,
+    "s5": 0.172,
+    "s6": null
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "D",
+    "answer": "back-left",
+    "frame_type": "observer",
+    "s1": null,
+    "s2": 0.5331,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.152625,
+    "s6": null
+   },
+   "f1": "D",
+   "f1p": "C",
+   "f2": "B"
+  },
+  {
+   "id": "h8-test-046",
+   "scene": "ai_036_010",
+   "stratum": "cross",
+   "frame_type": "observer",
+   "divergent": true,
+   "gold": "B",
+   "pred": {
+    "abstain": null,
+    "letter": "B",
+    "answer": "front-left",
+    "frame_type": "observer",
+    "s1": 0.5000182390213013,
+    "s2": 0.8724,
+    "s3": 0.0385,
+    "s4": 1.0,
+    "s5": 0.069125,
+    "s6": 0.12038756075524237
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "B",
+    "answer": "front-left",
+    "frame_type": "observer",
+    "s1": null,
+    "s2": 0.8724,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.06775,
+    "s6": null
+   },
+   "f1": "C",
+   "f1p": "C",
+   "f2": "B"
+  },
+  {
+   "id": "h8-test-047",
+   "scene": "ai_037_005",
+   "stratum": "cross",
+   "frame_type": "observer",
+   "divergent": true,
+   "gold": "A",
+   "pred": {
+    "abstain": null,
+    "letter": "A",
+    "answer": "front-right",
+    "frame_type": "observer",
+    "s1": -0.4999772310256958,
+    "s2": 0.9455,
+    "s3": 0.58019,
+    "s4": 1.0,
+    "s5": 0.21,
+    "s6": 0.022583011256680087
+   },
+   "oracle": {
+    "abstain": null,
+    "letter": "A",
+    "answer": "front-right",
+    "frame_type": "observer",
+    "s1": null,
+    "s2": 0.9455,
+    "s3": null,
+    "s4": 1.0,
+    "s5": 0.2108125,
+    "s6": null
+   },
+   "f1": "D",
+   "f1p": "D",
+   "f2": "A"
+  }
+ ],
+ "router_rows": [
+  {
+   "key": "h8-calib-000#1",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "bookshelf",
+    "anchor": "cabinet",
+    "premise": "chair"
+   },
+   "pred": {
+    "target": "bookshelf",
+    "anchor": "cabinet",
+    "premise": "chair",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-000#2",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "bookcase",
+    "anchor": "cabinet",
+    "premise": "chair"
+   },
+   "pred": {
+    "target": "bookcase",
+    "anchor": "cabinet",
+    "premise": "chair",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-001#1",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "cabinet",
+    "anchor": "table",
+    "premise": "TV"
+   },
+   "pred": {
+    "target": "cabinet",
+    "anchor": "table",
+    "premise": "tv",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-001#2",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "cabinet",
+    "anchor": "table",
+    "premise": "television"
+   },
+   "pred": {
+    "target": "cabinet",
+    "anchor": "table",
+    "premise": "television",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-002#1",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "window",
+    "anchor": "lamp",
+    "premise": null
+   },
+   "pred": {
+    "target": "window",
+    "anchor": "lamp",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-002#2",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "window",
+    "anchor": "lamp",
+    "premise": null
+   },
+   "pred": {
+    "target": "window",
+    "anchor": "lamp",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-003#1",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 1,
+    "target": "painting",
+    "anchor": "TV",
+    "premise": null
+   },
+   "pred": {
+    "target": "painting",
+    "anchor": "tv",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-003#2",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 1,
+    "target": "picture",
+    "anchor": "television",
+    "premise": null
+   },
+   "pred": {
+    "target": "picture",
+    "anchor": "television",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-004#1",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "table",
+    "anchor": "television",
+    "premise": "sofa"
+   },
+   "pred": {
+    "target": "table",
+    "anchor": "you",
+    "premise": "sofa",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-calib-004#2",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "table",
+    "anchor": "television",
+    "premise": "sofa"
+   },
+   "pred": {
+    "target": "table",
+    "anchor": "person",
+    "premise": "sofa",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-calib-005#1",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "window",
+    "anchor": "bed",
+    "premise": "cabinet"
+   },
+   "pred": {
+    "target": "window",
+    "anchor": "bed",
+    "premise": "cabinet",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-005#2",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "window",
+    "anchor": "bed",
+    "premise": "cupboard"
+   },
+   "pred": {
+    "target": "window",
+    "anchor": "bed",
+    "premise": "cupboard",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-006#1",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "door",
+    "anchor": "counter",
+    "premise": "shelves"
+   },
+   "pred": {
+    "target": "door",
+    "anchor": "counter",
+    "premise": "shelves",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-006#2",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "door",
+    "anchor": "countertop",
+    "premise": "shelving unit"
+   },
+   "pred": {
+    "target": "door",
+    "anchor": "countertop",
+    "premise": "shelving unit",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-007#1",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "dresser",
+    "anchor": "chair",
+    "premise": "sofa"
+   },
+   "pred": {
+    "target": "dresser",
+    "anchor": "chair",
+    "premise": "sofa",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-007#2",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "chest of drawers",
+    "anchor": "chair",
+    "premise": "couch"
+   },
+   "pred": {
+    "target": "chest of drawers",
+    "anchor": "chair",
+    "premise": "couch",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-008#1",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "window",
+    "anchor": "cabinet",
+    "premise": "bed"
+   },
+   "pred": {
+    "target": "window",
+    "anchor": "cabinet",
+    "premise": null,
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": false,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-calib-008#2",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "window",
+    "anchor": "cabinet",
+    "premise": "bed"
+   },
+   "pred": {
+    "target": "window",
+    "anchor": "cabinet",
+    "premise": "bed",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-009#1",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "picture",
+    "anchor": "cabinet",
+    "premise": "table"
+   },
+   "pred": {
+    "target": "picture",
+    "anchor": "cabinet",
+    "premise": "table",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-009#2",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "framed picture",
+    "anchor": "cupboard",
+    "premise": "table"
+   },
+   "pred": {
+    "target": "framed picture",
+    "anchor": "cupboard",
+    "premise": "table",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-010#1",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "picture",
+    "anchor": "bookshelf",
+    "premise": "shelves"
+   },
+   "pred": {
+    "target": "picture",
+    "anchor": "bookshelf",
+    "premise": "shelves",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-010#2",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "painting",
+    "anchor": "bookcase",
+    "premise": "shelving unit"
+   },
+   "pred": {
+    "target": "painting",
+    "anchor": "bookcase",
+    "premise": "shelving unit",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-011#1",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "door",
+    "anchor": "bookshelf",
+    "premise": "picture"
+   },
+   "pred": {
+    "target": "door",
+    "anchor": "bookshelf",
+    "premise": "picture",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-011#2",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "door",
+    "anchor": "bookshelf",
+    "premise": "picture"
+   },
+   "pred": {
+    "target": "door",
+    "anchor": "bookshelf",
+    "premise": "picture",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-012#1",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "door",
+    "anchor": "shelves",
+    "premise": null
+   },
+   "pred": {
+    "target": "door",
+    "anchor": "shelves",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-012#2",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "door",
+    "anchor": "shelves",
+    "premise": null
+   },
+   "pred": {
+    "target": "door",
+    "anchor": "shelves",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-013#1",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 1,
+    "target": "desk",
+    "anchor": "television",
+    "premise": null
+   },
+   "pred": {
+    "target": "desk",
+    "anchor": "television",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-013#2",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 1,
+    "target": "desk",
+    "anchor": "television",
+    "premise": null
+   },
+   "pred": {
+    "target": "desk",
+    "anchor": "television",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-014#1",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "pillow",
+    "anchor": "chair",
+    "premise": null
+   },
+   "pred": {
+    "target": "pillow",
+    "anchor": "chair",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-014#2",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "cushion",
+    "anchor": "chair",
+    "premise": null
+   },
+   "pred": {
+    "target": "cushion",
+    "anchor": "chair",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-015#1",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 1,
+    "target": "window",
+    "anchor": "toilet",
+    "premise": null
+   },
+   "pred": {
+    "target": "window",
+    "anchor": "toilet",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-015#2",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 1,
+    "target": "window",
+    "anchor": "toilet",
+    "premise": null
+   },
+   "pred": {
+    "target": "window",
+    "anchor": "toilet",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-016#1",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "picture",
+    "anchor": "shelves",
+    "premise": null
+   },
+   "pred": {
+    "target": "picture",
+    "anchor": "shelves",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-016#2",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "artwork",
+    "anchor": "shelving",
+    "premise": null
+   },
+   "pred": {
+    "target": "artwork",
+    "anchor": "shelving",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-017#1",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 1,
+    "target": "door",
+    "anchor": "picture",
+    "premise": null
+   },
+   "pred": {
+    "target": "door",
+    "anchor": "picture",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-017#2",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 1,
+    "target": "doorway",
+    "anchor": "painting",
+    "premise": null
+   },
+   "pred": {
+    "target": "doorway",
+    "anchor": "painting",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-018#1",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "window",
+    "anchor": "cabinet",
+    "premise": "bookshelf"
+   },
+   "pred": {
+    "target": "window",
+    "anchor": "person",
+    "premise": "bookshelf",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-calib-018#2",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "window",
+    "anchor": "cabinet",
+    "premise": "bookcase"
+   },
+   "pred": {
+    "target": "window",
+    "anchor": "you",
+    "premise": "bookcase",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-calib-019#1",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "lamp",
+    "anchor": "cabinet",
+    "premise": "window"
+   },
+   "pred": {
+    "target": "lamp",
+    "anchor": "you",
+    "premise": "window",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-calib-019#2",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "lamp",
+    "anchor": "cupboard",
+    "premise": "window"
+   },
+   "pred": {
+    "target": "lamp",
+    "anchor": "cupboard",
+    "premise": "window",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-calib-020#1",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "television",
+    "anchor": "bookshelf",
+    "premise": "table"
+   },
+   "pred": {
+    "target": "television",
+    "anchor": "you",
+    "premise": "table",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-calib-020#2",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "TV",
+    "anchor": "bookshelf",
+    "premise": "table"
+   },
+   "pred": {
+    "target": "tv",
+    "anchor": "visitor",
+    "premise": "table",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-calib-021#1",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "cabinet",
+    "anchor": "bookshelf",
+    "premise": "table"
+   },
+   "pred": {
+    "target": "cabinet",
+    "anchor": "you",
+    "premise": "table",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-calib-021#2",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "cabinet",
+    "anchor": "bookshelf",
+    "premise": "table"
+   },
+   "pred": {
+    "target": "cabinet",
+    "anchor": "this person",
+    "premise": "table",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-test-022#1",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "shelves",
+    "anchor": "toilet",
+    "premise": "bathtub"
+   },
+   "pred": {
+    "target": "shelves",
+    "anchor": "toilet",
+    "premise": "bathtub",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-022#2",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "shelving unit",
+    "anchor": "toilet",
+    "premise": "tub"
+   },
+   "pred": {
+    "target": "shelving unit",
+    "anchor": "toilet",
+    "premise": "tub",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-023#1",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "television",
+    "anchor": "table",
+    "premise": "chair"
+   },
+   "pred": {
+    "target": "television",
+    "anchor": "table",
+    "premise": null,
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": false,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-test-023#2",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "television",
+    "anchor": "table",
+    "premise": "chair"
+   },
+   "pred": {
+    "target": "television",
+    "anchor": "table",
+    "premise": "chair",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-024#1",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "desk",
+    "anchor": "chair",
+    "premise": "door"
+   },
+   "pred": {
+    "target": "desk",
+    "anchor": "chair",
+    "premise": "door",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-024#2",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "desk",
+    "anchor": "chair",
+    "premise": "door"
+   },
+   "pred": {
+    "target": "desk",
+    "anchor": "chair",
+    "premise": "door",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-025#1",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "toilet",
+    "anchor": "bathtub",
+    "premise": null
+   },
+   "pred": {
+    "target": "toilet",
+    "anchor": "bathtub",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-025#2",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "toilet",
+    "anchor": "tub",
+    "premise": null
+   },
+   "pred": {
+    "target": "toilet",
+    "anchor": "tub",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-026#1",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 1,
+    "target": "fridge",
+    "anchor": "couch",
+    "premise": null
+   },
+   "pred": {
+    "target": "fridge",
+    "anchor": "couch",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-026#2",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 1,
+    "target": "refrigerator",
+    "anchor": "sofa",
+    "premise": null
+   },
+   "pred": {
+    "target": "refrigerator",
+    "anchor": "sofa",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-027#1",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 1,
+    "target": "sofa",
+    "anchor": "bookshelf",
+    "premise": null
+   },
+   "pred": {
+    "target": "sofa",
+    "anchor": "bookshelf",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-027#2",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 1,
+    "target": "couch",
+    "anchor": "bookcase",
+    "premise": null
+   },
+   "pred": {
+    "target": "couch",
+    "anchor": "bookcase",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-028#1",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "window",
+    "anchor": "chair",
+    "premise": "television"
+   },
+   "pred": {
+    "target": "window",
+    "anchor": "them",
+    "premise": "television",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-test-028#2",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "window",
+    "anchor": "chair",
+    "premise": "TV"
+   },
+   "pred": {
+    "target": "window",
+    "anchor": "chair",
+    "premise": "tv",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-029#1",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "cabinet",
+    "anchor": "chair",
+    "premise": "window"
+   },
+   "pred": {
+    "target": "cabinet",
+    "anchor": "you",
+    "premise": "window",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-test-029#2",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "cupboard",
+    "anchor": "chair",
+    "premise": "window"
+   },
+   "pred": {
+    "target": "cupboard",
+    "anchor": "chair",
+    "premise": "window",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-030#1",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "sofa",
+    "anchor": "television",
+    "premise": "table"
+   },
+   "pred": {
+    "target": "sofa",
+    "anchor": "television",
+    "premise": "table",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-030#2",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "couch",
+    "anchor": "TV",
+    "premise": "table"
+   },
+   "pred": {
+    "target": "couch",
+    "anchor": "tv",
+    "premise": "table",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-031#1",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "television",
+    "anchor": "picture",
+    "premise": "cabinet"
+   },
+   "pred": {
+    "target": "television",
+    "anchor": "picture",
+    "premise": "cabinet",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-031#2",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "TV",
+    "anchor": "picture",
+    "premise": "cabinet"
+   },
+   "pred": {
+    "target": "tv",
+    "anchor": "picture",
+    "premise": "cabinet",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-032#1",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "cabinet",
+    "anchor": "picture",
+    "premise": "television"
+   },
+   "pred": {
+    "target": "cabinet",
+    "anchor": "picture",
+    "premise": "television",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": false,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-test-032#2",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "cupboard",
+    "anchor": "painting",
+    "premise": "TV"
+   },
+   "pred": {
+    "target": "cupboard",
+    "anchor": "painting",
+    "premise": "tv",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-033#1",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "television",
+    "anchor": "table",
+    "premise": "chair"
+   },
+   "pred": {
+    "target": "television",
+    "anchor": "table",
+    "premise": "chair",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-033#2",
+   "gold": {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "television",
+    "anchor": "table",
+    "premise": "chair"
+   },
+   "pred": {
+    "target": "television",
+    "anchor": "table",
+    "premise": "chair",
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-034#1",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "window",
+    "anchor": "door",
+    "premise": null
+   },
+   "pred": {
+    "target": "window",
+    "anchor": "door",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-034#2",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "window",
+    "anchor": "door",
+    "premise": null
+   },
+   "pred": {
+    "target": "window",
+    "anchor": "door",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-035#1",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "window",
+    "anchor": "doorway",
+    "premise": null
+   },
+   "pred": {
+    "target": "window",
+    "anchor": "doorway",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-035#2",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "window",
+    "anchor": "door",
+    "premise": null
+   },
+   "pred": {
+    "target": "window",
+    "anchor": "door",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-036#1",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 1,
+    "target": "bookshelf",
+    "anchor": "bed",
+    "premise": null
+   },
+   "pred": {
+    "target": "bookshelf",
+    "anchor": "bed",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-036#2",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 1,
+    "target": "bookcase",
+    "anchor": "bed",
+    "premise": null
+   },
+   "pred": {
+    "target": "bookcase",
+    "anchor": "bed",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-037#1",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "bed",
+    "anchor": "picture",
+    "premise": null
+   },
+   "pred": {
+    "target": "bed",
+    "anchor": "picture",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-037#2",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "bed",
+    "anchor": "framed print",
+    "premise": null
+   },
+   "pred": {
+    "target": "bed",
+    "anchor": "framed print",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-038#1",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "TV",
+    "anchor": "couch",
+    "premise": null
+   },
+   "pred": {
+    "target": "tv",
+    "anchor": "couch",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-038#2",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "television",
+    "anchor": "sofa",
+    "premise": null
+   },
+   "pred": {
+    "target": "television",
+    "anchor": "sofa",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-039#1",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "pillow",
+    "anchor": "television",
+    "premise": null
+   },
+   "pred": {
+    "target": "pillow",
+    "anchor": "television",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-039#2",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "cushion",
+    "anchor": "television",
+    "premise": null
+   },
+   "pred": {
+    "target": "cushion",
+    "anchor": "television",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-040#1",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "bookshelf",
+    "anchor": "chair",
+    "premise": null
+   },
+   "pred": {
+    "target": "bookshelf",
+    "anchor": "chair",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-040#2",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 2,
+    "target": "bookcase",
+    "anchor": "chair",
+    "premise": null
+   },
+   "pred": {
+    "target": "bookcase",
+    "anchor": "chair",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 2,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-041#1",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 1,
+    "target": "sofa",
+    "anchor": "shelves",
+    "premise": null
+   },
+   "pred": {
+    "target": "sofa",
+    "anchor": "shelves",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-041#2",
+   "gold": {
+    "frame_type": "ego",
+    "ego_view": 1,
+    "target": "couch",
+    "anchor": "shelving unit",
+    "premise": null
+   },
+   "pred": {
+    "target": "couch",
+    "anchor": "shelving unit",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-042#1",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "door",
+    "anchor": "television",
+    "premise": "sofa"
+   },
+   "pred": {
+    "target": "door",
+    "anchor": "this person",
+    "premise": "sofa",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-test-042#2",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "door",
+    "anchor": "TV",
+    "premise": "couch"
+   },
+   "pred": {
+    "target": "door",
+    "anchor": "you",
+    "premise": "couch",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-test-043#1",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "table",
+    "anchor": "picture",
+    "premise": "sofa"
+   },
+   "pred": {
+    "target": "table",
+    "anchor": "picture",
+    "premise": "sofa",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-043#2",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "table",
+    "anchor": "picture",
+    "premise": "sofa"
+   },
+   "pred": {
+    "target": "table",
+    "anchor": "you",
+    "premise": "sofa",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-test-044#1",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "desk",
+    "anchor": "bed",
+    "premise": "cabinet"
+   },
+   "pred": {
+    "target": "desk",
+    "anchor": "you",
+    "premise": "cabinet",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-test-044#2",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "desk",
+    "anchor": "bed",
+    "premise": "cabinet"
+   },
+   "pred": {
+    "target": "desk",
+    "anchor": "person",
+    "premise": "cabinet",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-test-045#1",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "door",
+    "anchor": "picture",
+    "premise": "window"
+   },
+   "pred": {
+    "target": "door",
+    "anchor": "picture",
+    "premise": "window",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-045#2",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "doorway",
+    "anchor": "framed picture",
+    "premise": "window"
+   },
+   "pred": {
+    "target": "doorway",
+    "anchor": "you",
+    "premise": "window",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-test-046#1",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "door",
+    "anchor": "lamp",
+    "premise": "picture"
+   },
+   "pred": {
+    "target": "door",
+    "anchor": "lamp",
+    "premise": "picture",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-046#2",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "door",
+    "anchor": "lamp",
+    "premise": "painting"
+   },
+   "pred": {
+    "target": "door",
+    "anchor": "person",
+    "premise": "painting",
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": false,
+    "ego_view": false,
+    "target": true,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "h8-test-047#1",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "picture",
+    "anchor": "door",
+    "premise": "window"
+   },
+   "pred": {
+    "target": "picture",
+    "anchor": "door",
+    "premise": "window",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": true,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "h8-test-047#2",
+   "gold": {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "painting",
+    "anchor": "doorway",
+    "premise": "window"
+   },
+   "pred": {
+    "target": "painting",
+    "anchor": "someone",
+    "premise": "window",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": true,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "under-1#1",
+   "gold": {
+    "frame_type": "unknown",
+    "ego_view": null,
+    "target": null,
+    "anchor": null,
+    "premise": null
+   },
+   "pred": {
+    "target": "window",
+    "anchor": "sofa",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": false,
+    "ego_view": false,
+    "target": false,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "under-2#1",
+   "gold": {
+    "frame_type": "unknown",
+    "ego_view": null,
+    "target": null,
+    "anchor": null,
+    "premise": null
+   },
+   "pred": {
+    "target": "lamp",
+    "anchor": "bed",
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": false,
+    "anchor": false,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "under-3#1",
+   "gold": {
+    "frame_type": "unknown",
+    "ego_view": null,
+    "target": null,
+    "anchor": null,
+    "premise": null
+   },
+   "pred": {
+    "target": "door",
+    "anchor": "you",
+    "premise": null,
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": false,
+    "ego_view": true,
+    "target": false,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "under-5#1",
+   "gold": {
+    "frame_type": "unknown",
+    "ego_view": null,
+    "target": null,
+    "anchor": null,
+    "premise": null
+   },
+   "pred": {
+    "target": "television",
+    "anchor": "bookshelf",
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": false,
+    "anchor": false,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "under-6#1",
+   "gold": {
+    "frame_type": "unknown",
+    "ego_view": null,
+    "target": null,
+    "anchor": null,
+    "premise": null
+   },
+   "pred": {
+    "target": "picture",
+    "anchor": "person",
+    "premise": "window",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": false,
+    "ego_view": true,
+    "target": false,
+    "anchor": false,
+    "premise": false,
+    "tuple": false
+   }
+  },
+  {
+   "key": "under-7#1",
+   "gold": {
+    "frame_type": "unknown",
+    "ego_view": null,
+    "target": null,
+    "anchor": null,
+    "premise": null
+   },
+   "pred": {
+    "target": "toilet",
+    "anchor": "bathtub",
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": false,
+    "anchor": false,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "under-8#1",
+   "gold": {
+    "frame_type": "unknown",
+    "ego_view": null,
+    "target": null,
+    "anchor": null,
+    "premise": null
+   },
+   "pred": {
+    "target": "dresser",
+    "anchor": "bed",
+    "premise": null,
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": false,
+    "ego_view": true,
+    "target": false,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "under-9#1",
+   "gold": {
+    "frame_type": "unknown",
+    "ego_view": null,
+    "target": null,
+    "anchor": null,
+    "premise": null
+   },
+   "pred": {
+    "target": "pillow",
+    "anchor": "lamp",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": false,
+    "ego_view": false,
+    "target": false,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "under-10#1",
+   "gold": {
+    "frame_type": "unknown",
+    "ego_view": null,
+    "target": null,
+    "anchor": null,
+    "premise": null
+   },
+   "pred": {
+    "target": "table",
+    "anchor": "someone",
+    "premise": "sofa",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": false,
+    "ego_view": true,
+    "target": false,
+    "anchor": false,
+    "premise": false,
+    "tuple": false
+   }
+  },
+  {
+   "key": "under-11#1",
+   "gold": {
+    "frame_type": "unknown",
+    "ego_view": null,
+    "target": null,
+    "anchor": null,
+    "premise": null
+   },
+   "pred": {
+    "target": "refrigerator",
+    "anchor": "photographer",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": false,
+    "ego_view": false,
+    "target": false,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "under-12#1",
+   "gold": {
+    "frame_type": "unknown",
+    "ego_view": null,
+    "target": null,
+    "anchor": null,
+    "premise": null
+   },
+   "pred": {
+    "target": "door",
+    "anchor": "window",
+    "premise": null,
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": false,
+    "ego_view": true,
+    "target": false,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "under-13#1",
+   "gold": {
+    "frame_type": "unknown",
+    "ego_view": null,
+    "target": null,
+    "anchor": null,
+    "premise": null
+   },
+   "pred": {
+    "target": "chair",
+    "anchor": "desk",
+    "premise": "cabinet",
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": false,
+    "ego_view": true,
+    "target": false,
+    "anchor": false,
+    "premise": false,
+    "tuple": false
+   }
+  },
+  {
+   "key": "under-14#1",
+   "gold": {
+    "frame_type": "unknown",
+    "ego_view": null,
+    "target": null,
+    "anchor": null,
+    "premise": null
+   },
+   "pred": {
+    "target": "nightstand",
+    "anchor": "bed",
+    "premise": null,
+    "frame_type": "unknown",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": true,
+    "ego_view": true,
+    "target": false,
+    "anchor": false,
+    "premise": true,
+    "tuple": true
+   }
+  },
+  {
+   "key": "under-15#1",
+   "gold": {
+    "frame_type": "unknown",
+    "ego_view": null,
+    "target": null,
+    "anchor": null,
+    "premise": null
+   },
+   "pred": {
+    "target": "picture",
+    "anchor": "shelves",
+    "premise": null,
+    "frame_type": "ego",
+    "ego_view": 1,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": false,
+    "ego_view": false,
+    "target": false,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  },
+  {
+   "key": "under-16#1",
+   "gold": {
+    "frame_type": "unknown",
+    "ego_view": null,
+    "target": null,
+    "anchor": null,
+    "premise": null
+   },
+   "pred": {
+    "target": "couch",
+    "anchor": "you",
+    "premise": null,
+    "frame_type": "observer",
+    "ego_view": null,
+    "parse_ok": true
+   },
+   "match": {
+    "frame_type": false,
+    "ego_view": true,
+    "target": false,
+    "anchor": false,
+    "premise": true,
+    "tuple": false
+   }
+  }
+ ]
+}

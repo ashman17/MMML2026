@@ -1,0 +1,25 @@
+{
+ "note": "POST-HOC, descriptive. Labelled after scoring by reading question text, router parse, and (for in-scope items) the two images. Not used for any decision.",
+ "locked_cardinal_convention": "idea8 frames.py: premise is read as 'C is (directly) north of A'; north = ground-proj(C - A). Observer: person at A facing C.",
+ "labels": {
+  "mmsi-129": ["frame mismatch", "facing premise ('enters ... facing north'), not an object placement"],
+  "mmsi-130": ["frame mismatch", "facing premise ('sits at piano and faces north'); router took 'north' as premise object"],
+  "mmsi-149": ["wrong instance", "no distinct door visible in either image (only a door frame/opening); target pick is unreliable"],
+  "mmsi-230": ["frame mismatch", "observer faces AWAY from the premise (head near window, feet forward); locked observer frame faces TOWARD C"],
+  "mmsi-380": ["frame mismatch", "orientation premise ('front of the car faces west')"],
+  "mmsi-386": ["geometry", "in-scope north premise (nightstand north of bed); bed is a large anchor so centroid->nightstand axis is diagonal; N/S flip; not verified beyond images"],
+  "mmsi-421": ["frame mismatch", "room-side question (anchor 'bedroom'), premise 'east side'"],
+  "mmsi-561": ["frame mismatch", "target is sunlight direction; premise is 'south of'"],
+  "mmsi-563": ["frame mismatch", "premise 'east of' and relative to the target (oil painting), not the anchor"],
+  "mmsi-565": ["frame mismatch", "premise 'east of' the anchor read as north (90 deg rotation)"],
+  "mmsi-568": ["frame mismatch", "orientation premise ('main door faces south')"],
+  "mmsi-573": ["wrong instance", "likely: 'brown ceramic pot' vs the potted plant's own pot / flower vase; vase lies on the box-plant line so gold North is geometrically clear"],
+  "mmsi-651": ["frame mismatch", "orientation premise ('window faces south')"],
+  "mmsi-710": ["frame mismatch", "premise 'west of' the anchor read as north"],
+  "mmsi-712": ["frame mismatch", "facing premise ('entering ... facing south')"],
+  "mmsi-982": ["frame mismatch", "premise 'south of' the anchor read as north (180 deg rotation)"]
+ },
+ "counts": {"frame mismatch": 13, "wrong instance": 2, "geometry": 1, "option-mapping error": 0, "gold ambiguous": 0},
+ "descriptive_observation_not_a_result": "For the 3 wrong items whose premise is a single object at a non-north compass direction from the anchor (565 east, 710 west, 982 south), rotating the locked answer by the premise angle gives the gold letter 3/3. Accepted item mmsi-28 (premise NE) is currently correct and would become a tie between options. Items with the locked convention (object premise due north of the anchor): 377, 386, 566, 573, 650 -> grounded correct 3/5.",
+ "accepted_correct": ["mmsi-28", "mmsi-147", "mmsi-377", "mmsi-566", "mmsi-570", "mmsi-650", "mmsi-983"]
+}

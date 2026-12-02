@@ -1,0 +1,912 @@
+[
+ {
+  "scene": "ak_42898345",
+  "oid": 1,
+  "name": "toilet",
+  "label": "toilet",
+  "frame": "509315.731",
+  "items": [
+   "p0-test-0441"
+  ],
+  "tile": 0
+ },
+ {
+  "scene": "ak_42898345",
+  "oid": 2,
+  "name": "sink",
+  "label": "sink",
+  "frame": "509315.731",
+  "items": [
+   "p0-test-0441"
+  ],
+  "tile": 1
+ },
+ {
+  "scene": "ak_42898345",
+  "oid": 3,
+  "name": "cabinet",
+  "label": "cabinet",
+  "frame": "509315.731",
+  "items": [
+   "p0-test-0441"
+  ],
+  "tile": 2
+ },
+ {
+  "scene": "ak_43649685",
+  "oid": 0,
+  "name": "toilet",
+  "label": "toilet",
+  "frame": "35464.028",
+  "items": [
+   "p0-test-0427"
+  ],
+  "tile": 3
+ },
+ {
+  "scene": "ak_43649685",
+  "oid": 3,
+  "name": "bed",
+  "label": "bed",
+  "frame": "35499.031",
+  "items": [
+   "p0-test-0427"
+  ],
+  "tile": 4
+ },
+ {
+  "scene": "ak_47334205",
+  "oid": 2,
+  "name": "oven",
+  "label": "oven",
+  "frame": "103795.087",
+  "items": [
+   "p0-test-0472"
+  ],
+  "tile": 5
+ },
+ {
+  "scene": "ak_48018102",
+  "oid": 2,
+  "name": "toilet",
+  "label": "toilet",
+  "frame": "367544.427",
+  "items": [
+   "p0-test-0425"
+  ],
+  "tile": 6
+ },
+ {
+  "scene": "ak_48018102",
+  "oid": 7,
+  "name": "stool",
+  "label": "stool",
+  "frame": "367502.428",
+  "items": [
+   "p0-test-0425"
+  ],
+  "tile": 7
+ },
+ {
+  "scene": "hs_ai_006_006",
+  "oid": 2,
+  "name": "door",
+  "label": "door",
+  "frame": "cam_00:80",
+  "items": [
+   "p0-test-0450"
+  ],
+  "tile": 8
+ },
+ {
+  "scene": "hs_ai_006_006",
+  "oid": 12,
+  "name": "picture",
+  "label": "picture",
+  "frame": "cam_01:84",
+  "items": [
+   "p0-test-0450",
+   "p0-test-0450"
+  ],
+  "tile": 9
+ },
+ {
+  "scene": "hs_ai_007_009",
+  "oid": 5,
+  "name": "table",
+  "label": "table",
+  "frame": "cam_01:86",
+  "items": [
+   "p0-test-0429",
+   "p0-test-0462"
+  ],
+  "tile": 10
+ },
+ {
+  "scene": "hs_ai_007_009",
+  "oid": 20,
+  "name": "chair",
+  "label": "chair",
+  "frame": "cam_01:91",
+  "items": [
+   "p0-test-0429",
+   "p0-test-0462"
+  ],
+  "tile": 11
+ },
+ {
+  "scene": "hs_ai_007_009",
+  "oid": 21,
+  "name": "lamp",
+  "label": "lamp",
+  "frame": "cam_00:35",
+  "items": [
+   "p0-test-0462"
+  ],
+  "tile": 12
+ },
+ {
+  "scene": "hs_ai_015_006",
+  "oid": 2,
+  "name": "chair",
+  "label": "chair",
+  "frame": "cam_00:90",
+  "items": [
+   "p0-test-0440",
+   "p0-test-0459"
+  ],
+  "tile": 13
+ },
+ {
+  "scene": "hs_ai_015_006",
+  "oid": 11,
+  "name": "bookshelf",
+  "label": "bookshelf",
+  "frame": "cam_00:90",
+  "items": [
+   "p0-test-0440",
+   "p0-test-0459",
+   "p0-test-0464"
+  ],
+  "tile": 14
+ },
+ {
+  "scene": "hs_ai_015_006",
+  "oid": 65,
+  "name": "table",
+  "label": "table",
+  "frame": "cam_00:90",
+  "items": [
+   "p0-test-0440",
+   "p0-test-0459"
+  ],
+  "tile": 15
+ },
+ {
+  "scene": "hs_ai_016_006",
+  "oid": 148,
+  "name": "sink",
+  "label": "sink",
+  "frame": "cam_00:70",
+  "items": [
+   "p0-test-0467"
+  ],
+  "tile": 16
+ },
+ {
+  "scene": "hs_ai_017_007",
+  "oid": 15,
+  "name": "sofa",
+  "label": "sofa",
+  "frame": "cam_00:95",
+  "items": [
+   "p0-test-0448"
+  ],
+  "tile": 17
+ },
+ {
+  "scene": "hs_ai_017_007",
+  "oid": 25,
+  "name": "picture",
+  "label": "picture",
+  "frame": "cam_00:95",
+  "items": [
+   "p0-test-0448",
+   "p0-test-0448"
+  ],
+  "tile": 18
+ },
+ {
+  "scene": "hs_ai_018_002",
+  "oid": 1,
+  "name": "picture",
+  "label": "picture",
+  "frame": "cam_00:60",
+  "items": [
+   "p0-test-0436"
+  ],
+  "tile": 19
+ },
+ {
+  "scene": "hs_ai_018_002",
+  "oid": 27,
+  "name": "sofa",
+  "label": "sofa",
+  "frame": "cam_00:60",
+  "items": [
+   "p0-test-0436"
+  ],
+  "tile": 20
+ },
+ {
+  "scene": "hs_ai_018_002",
+  "oid": 31,
+  "name": "bookshelf",
+  "label": "bookshelf",
+  "frame": "cam_00:60",
+  "items": [
+   "p0-test-0436"
+  ],
+  "tile": 21
+ },
+ {
+  "scene": "hs_ai_018_003",
+  "oid": 2,
+  "name": "bookshelf",
+  "label": "bookshelf",
+  "frame": "cam_00:45",
+  "items": [
+   "p0-test-0435",
+   "p0-test-0444"
+  ],
+  "tile": 22
+ },
+ {
+  "scene": "hs_ai_018_003",
+  "oid": 6,
+  "name": "TV",
+  "label": "television",
+  "frame": "cam_00:85",
+  "items": [
+   "p0-test-0428",
+   "p0-test-0435",
+   "p0-test-0444"
+  ],
+  "tile": 23
+ },
+ {
+  "scene": "hs_ai_018_003",
+  "oid": 25,
+  "name": "sofa",
+  "label": "sofa",
+  "frame": "cam_01:85",
+  "items": [
+   "p0-test-0428",
+   "p0-test-0435",
+   "p0-test-0444"
+  ],
+  "tile": 24
+ },
+ {
+  "scene": "hs_ai_022_002",
+  "oid": 8,
+  "name": "picture",
+  "label": "picture",
+  "frame": "cam_00:50",
+  "items": [
+   "p0-test-0449",
+   "p0-test-0449",
+   "p0-test-0469"
+  ],
+  "tile": 25
+ },
+ {
+  "scene": "hs_ai_022_002",
+  "oid": 10,
+  "name": "table",
+  "label": "table",
+  "frame": "cam_00:50",
+  "items": [
+   "p0-test-0449"
+  ],
+  "tile": 26
+ },
+ {
+  "scene": "hs_ai_022_010",
+  "oid": 2,
+  "name": "picture",
+  "label": "picture",
+  "frame": "cam_00:75",
+  "items": [
+   "p0-test-0446",
+   "p0-test-0446"
+  ],
+  "tile": 27
+ },
+ {
+  "scene": "hs_ai_022_010",
+  "oid": 53,
+  "name": "table",
+  "label": "table",
+  "frame": "cam_00:75",
+  "items": [
+   "p0-test-0446"
+  ],
+  "tile": 28
+ },
+ {
+  "scene": "hs_ai_028_005",
+  "oid": 11,
+  "name": "table",
+  "label": "table",
+  "frame": "cam_00:10",
+  "items": [
+   "p0-test-0466"
+  ],
+  "tile": 29
+ },
+ {
+  "scene": "hs_ai_029_003",
+  "oid": 66,
+  "name": "sink",
+  "label": "sink",
+  "frame": "cam_01:50",
+  "items": [
+   "p0-test-0431"
+  ],
+  "tile": 30
+ },
+ {
+  "scene": "hs_ai_029_003",
+  "oid": 81,
+  "name": "TV",
+  "label": "television",
+  "frame": "cam_01:70",
+  "items": [
+   "p0-test-0431"
+  ],
+  "tile": 31
+ },
+ {
+  "scene": "hs_ai_032_008",
+  "oid": 18,
+  "name": "bed",
+  "label": "bed",
+  "frame": "cam_00:20",
+  "items": [
+   "p0-test-0442",
+   "p0-test-0454"
+  ],
+  "tile": 32
+ },
+ {
+  "scene": "hs_ai_032_008",
+  "oid": 21,
+  "name": "sofa",
+  "label": "sofa",
+  "frame": "cam_00:20",
+  "items": [
+   "p0-test-0442",
+   "p0-test-0454"
+  ],
+  "tile": 33
+ },
+ {
+  "scene": "hs_ai_032_008",
+  "oid": 29,
+  "name": "chair",
+  "label": "chair",
+  "frame": "cam_00:20",
+  "items": [
+   "p0-test-0442",
+   "p0-test-0454",
+   "p0-test-0465"
+  ],
+  "tile": 34
+ },
+ {
+  "scene": "hs_ai_033_007",
+  "oid": 13,
+  "name": "lamp",
+  "label": "lamp",
+  "frame": "cam_01:45",
+  "items": [
+   "p0-test-0470"
+  ],
+  "tile": 35
+ },
+ {
+  "scene": "hs_ai_035_009",
+  "oid": 1,
+  "name": "cabinet",
+  "label": "cabinet",
+  "frame": "cam_00:18",
+  "items": [
+   "p0-test-0471"
+  ],
+  "tile": 36
+ },
+ {
+  "scene": "hs_ai_043_008",
+  "oid": 2,
+  "name": "chair",
+  "label": "chair",
+  "frame": "cam_01:60",
+  "items": [
+   "p0-test-0423"
+  ],
+  "tile": 37
+ },
+ {
+  "scene": "hs_ai_043_008",
+  "oid": 10,
+  "name": "picture",
+  "label": "picture",
+  "frame": "cam_01:55",
+  "items": [
+   "p0-test-0423"
+  ],
+  "tile": 38
+ },
+ {
+  "scene": "hs_ai_044_008",
+  "oid": 41,
+  "name": "picture",
+  "label": "picture",
+  "frame": "cam_00:50",
+  "items": [
+   "p0-test-0468"
+  ],
+  "tile": 39
+ },
+ {
+  "scene": "hs_ai_044_010",
+  "oid": 46,
+  "name": "lamp",
+  "label": "lamp",
+  "frame": "cam_01:70",
+  "items": [
+   "p0-test-0430",
+   "p0-test-0437",
+   "p0-test-0447",
+   "p0-test-0456"
+  ],
+  "tile": 40
+ },
+ {
+  "scene": "hs_ai_044_010",
+  "oid": 47,
+  "name": "table",
+  "label": "table",
+  "frame": "cam_01:85",
+  "items": [
+   "p0-test-0437",
+   "p0-test-0456"
+  ],
+  "tile": 41
+ },
+ {
+  "scene": "hs_ai_044_010",
+  "oid": 50,
+  "name": "picture",
+  "label": "picture",
+  "frame": "cam_01:65",
+  "items": [
+   "p0-test-0430",
+   "p0-test-0437",
+   "p0-test-0447",
+   "p0-test-0447",
+   "p0-test-0456"
+  ],
+  "tile": 42
+ },
+ {
+  "scene": "hs_ai_045_004",
+  "oid": 8,
+  "name": "door",
+  "label": "door",
+  "frame": "cam_01:40",
+  "items": [
+   "p0-test-0438"
+  ],
+  "tile": 43
+ },
+ {
+  "scene": "hs_ai_045_004",
+  "oid": 9,
+  "name": "chair",
+  "label": "chair",
+  "frame": "cam_01:5",
+  "items": [
+   "p0-test-0438"
+  ],
+  "tile": 44
+ },
+ {
+  "scene": "hs_ai_045_004",
+  "oid": 11,
+  "name": "shelf",
+  "label": "shelves",
+  "frame": "cam_01:40",
+  "items": [
+   "p0-test-0438"
+  ],
+  "tile": 45
+ },
+ {
+  "scene": "hs_ai_045_005",
+  "oid": 5,
+  "name": "refrigerator",
+  "label": "refrigerator",
+  "frame": "cam_01:60",
+  "items": [
+   "p0-test-0421",
+   "p0-test-0422",
+   "p0-test-0432"
+  ],
+  "tile": 46
+ },
+ {
+  "scene": "hs_ai_045_005",
+  "oid": 12,
+  "name": "picture",
+  "label": "picture",
+  "frame": "cam_00:40",
+  "items": [
+   "p0-test-0421"
+  ],
+  "tile": 47
+ },
+ {
+  "scene": "hs_ai_045_005",
+  "oid": 29,
+  "name": "table",
+  "label": "table",
+  "frame": "cam_00:80",
+  "items": [
+   "p0-test-0432"
+  ],
+  "tile": 48
+ },
+ {
+  "scene": "hs_ai_045_005",
+  "oid": 33,
+  "name": "sofa",
+  "label": "sofa",
+  "frame": "cam_01:10",
+  "items": [
+   "p0-test-0422",
+   "p0-test-0432"
+  ],
+  "tile": 49
+ },
+ {
+  "scene": "hs_ai_046_002",
+  "oid": 30,
+  "name": "chair",
+  "label": "chair",
+  "frame": "cam_00:60",
+  "items": [
+   "p0-test-0453"
+  ],
+  "tile": 50
+ },
+ {
+  "scene": "hs_ai_046_002",
+  "oid": 63,
+  "name": "picture",
+  "label": "picture",
+  "frame": "cam_00:60",
+  "items": [
+   "p0-test-0453",
+   "p0-test-0453"
+  ],
+  "tile": 51
+ },
+ {
+  "scene": "hs_ai_046_003",
+  "oid": 4,
+  "name": "table",
+  "label": "table",
+  "frame": "cam_00:60",
+  "items": [
+   "p0-test-0424",
+   "p0-test-0433"
+  ],
+  "tile": 52
+ },
+ {
+  "scene": "hs_ai_046_003",
+  "oid": 5,
+  "name": "sofa",
+  "label": "sofa",
+  "frame": "cam_01:38",
+  "items": [
+   "p0-test-0434"
+  ],
+  "tile": 53
+ },
+ {
+  "scene": "hs_ai_046_003",
+  "oid": 25,
+  "name": "chair",
+  "label": "chair",
+  "frame": "cam_00:90",
+  "items": [
+   "p0-test-0420",
+   "p0-test-0424",
+   "p0-test-0433",
+   "p0-test-0434"
+  ],
+  "tile": 54
+ },
+ {
+  "scene": "hs_ai_046_003",
+  "oid": 270,
+  "name": "picture",
+  "label": "picture",
+  "frame": "cam_01:89",
+  "items": [
+   "p0-test-0420",
+   "p0-test-0433",
+   "p0-test-0434"
+  ],
+  "tile": 55
+ },
+ {
+  "scene": "hs_ai_048_009",
+  "oid": 7,
+  "name": "chair",
+  "label": "chair",
+  "frame": "cam_01:20",
+  "items": [
+   "p0-test-0426"
+  ],
+  "tile": 56
+ },
+ {
+  "scene": "hs_ai_048_009",
+  "oid": 41,
+  "name": "cabinet",
+  "label": "cabinet",
+  "frame": "cam_01:25",
+  "items": [
+   "p0-test-0426"
+  ],
+  "tile": 57
+ },
+ {
+  "scene": "hs_ai_050_001",
+  "oid": 13,
+  "name": "picture",
+  "label": "picture",
+  "frame": "cam_01:5",
+  "items": [
+   "p0-test-0451",
+   "p0-test-0452",
+   "p0-test-0452",
+   "p0-test-0457"
+  ],
+  "tile": 58
+ },
+ {
+  "scene": "hs_ai_050_001",
+  "oid": 16,
+  "name": "sofa",
+  "label": "sofa",
+  "frame": "cam_01:45",
+  "items": [
+   "p0-test-0451",
+   "p0-test-0457"
+  ],
+  "tile": 59
+ },
+ {
+  "scene": "hs_ai_050_001",
+  "oid": 25,
+  "name": "bookshelf",
+  "label": "bookshelf",
+  "frame": "cam_01:45",
+  "items": [
+   "p0-test-0451",
+   "p0-test-0452",
+   "p0-test-0457"
+  ],
+  "tile": 60
+ },
+ {
+  "scene": "hs_ai_050_003",
+  "oid": 11,
+  "name": "picture",
+  "label": "picture",
+  "frame": "cam_00:0",
+  "items": [
+   "p0-test-0443",
+   "p0-test-0458",
+   "p0-test-0461"
+  ],
+  "tile": 61
+ },
+ {
+  "scene": "hs_ai_050_003",
+  "oid": 66,
+  "name": "door",
+  "label": "door",
+  "frame": "cam_01:11",
+  "items": [
+   "p0-test-0443",
+   "p0-test-0458"
+  ],
+  "tile": 62
+ },
+ {
+  "scene": "hs_ai_050_003",
+  "oid": 78,
+  "name": "refrigerator",
+  "label": "refrigerator",
+  "frame": "cam_01:11",
+  "items": [
+   "p0-test-0443",
+   "p0-test-0458"
+  ],
+  "tile": 63
+ },
+ {
+  "scene": "hs_ai_050_003",
+  "oid": 131,
+  "name": "chair",
+  "label": "chair",
+  "frame": "cam_00:5",
+  "items": [
+   "p0-test-0461"
+  ],
+  "tile": 64
+ },
+ {
+  "scene": "hs_ai_050_003",
+  "oid": 156,
+  "name": "TV",
+  "label": "television",
+  "frame": "cam_00:5",
+  "items": [
+   "p0-test-0461"
+  ],
+  "tile": 65
+ },
+ {
+  "scene": "hs_ai_051_005",
+  "oid": 8,
+  "name": "table",
+  "label": "table",
+  "frame": "cam_01:5",
+  "items": [
+   "p0-test-0455"
+  ],
+  "tile": 66
+ },
+ {
+  "scene": "hs_ai_051_005",
+  "oid": 11,
+  "name": "sofa",
+  "label": "sofa",
+  "frame": "cam_01:80",
+  "items": [
+   "p0-test-0455"
+  ],
+  "tile": 67
+ },
+ {
+  "scene": "hs_ai_051_005",
+  "oid": 20,
+  "name": "bookshelf",
+  "label": "bookshelf",
+  "frame": "cam_01:5",
+  "items": [
+   "p0-test-0455"
+  ],
+  "tile": 68
+ },
+ {
+  "scene": "hs_ai_052_008",
+  "oid": 3,
+  "name": "cabinet",
+  "label": "cabinet",
+  "frame": "cam_00:65",
+  "items": [
+   "p0-test-0473"
+  ],
+  "tile": 69
+ },
+ {
+  "scene": "hs_ai_054_005",
+  "oid": 2,
+  "name": "sofa",
+  "label": "sofa",
+  "frame": "cam_01:5",
+  "items": [
+   "p0-test-0445"
+  ],
+  "tile": 70
+ },
+ {
+  "scene": "hs_ai_054_005",
+  "oid": 14,
+  "name": "TV",
+  "label": "television",
+  "frame": "cam_01:5",
+  "items": [
+   "p0-test-0445",
+   "p0-test-0445"
+  ],
+  "tile": 71
+ },
+ {
+  "scene": "hs_ai_054_006",
+  "oid": 2,
+  "name": "table",
+  "label": "table",
+  "frame": "cam_01:0",
+  "items": [
+   "p0-test-0463"
+  ],
+  "tile": 72
+ },
+ {
+  "scene": "hs_ai_054_006",
+  "oid": 45,
+  "name": "bookshelf",
+  "label": "bookshelf",
+  "frame": "cam_01:0",
+  "items": [
+   "p0-test-0463"
+  ],
+  "tile": 73
+ },
+ {
+  "scene": "hs_ai_054_006",
+  "oid": 81,
+  "name": "sofa",
+  "label": "sofa",
+  "frame": "cam_00:80",
+  "items": [
+   "p0-test-0439",
+   "p0-test-0460"
+  ],
+  "tile": 74
+ },
+ {
+  "scene": "hs_ai_054_006",
+  "oid": 85,
+  "name": "chair",
+  "label": "chair",
+  "frame": "cam_00:80",
+  "items": [
+   "p0-test-0439",
+   "p0-test-0460"
+  ],
+  "tile": 75
+ },
+ {
+  "scene": "hs_ai_054_006",
+  "oid": 86,
+  "name": "table",
+  "label": "table",
+  "frame": "cam_00:90",
+  "items": [
+   "p0-test-0439",
+   "p0-test-0460"
+  ],
+  "tile": 76
+ },
+ {
+  "scene": "hs_ai_054_006",
+  "oid": 93,
+  "name": "TV",
+  "label": "television",
+  "frame": "cam_00:15",
+  "items": [
+   "p0-test-0463"
+  ],
+  "tile": 77
+ }
+]

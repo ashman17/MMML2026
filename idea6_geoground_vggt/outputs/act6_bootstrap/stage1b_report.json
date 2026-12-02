@@ -1,0 +1,38 @@
+{
+  "steps": 1200,
+  "seconds": 335.1,
+  "geo_scale_final": 0.1881,
+  "sat_test_zero_image_yaw_acc": 1.0,
+  "sat_test_zero_image_4quad_acc": 0.7935,
+  "quad_n": 92,
+  "losses": [
+    {
+      "step": 1,
+      "loss": 0.3931
+    },
+    {
+      "step": 200,
+      "loss": 0.2996
+    },
+    {
+      "step": 400,
+      "loss": 0.289
+    },
+    {
+      "step": 600,
+      "loss": 0.3536
+    },
+    {
+      "step": 800,
+      "loss": 0.3031
+    },
+    {
+      "step": 1000,
+      "loss": 0.2361
+    },
+    {
+      "step": 1200,
+      "loss": 0.2834
+    }
+  ]
+}

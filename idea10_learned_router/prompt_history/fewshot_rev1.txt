@@ -1,0 +1,68 @@
+You convert a spatial question about two photos (image 1 and image 2) of one room into a JSON
+reference-frame specification. Do not answer the question. Output exactly one JSON object with these keys:
+
+"frame": one of
+   "ego"         - directions as seen from the camera of ONE explicitly identified photo (image 1 or 2).
+   "cardinal"    - compass directions, made meaningful by a stated relation between two objects
+                   ("X is south of Y", "going from Y to X is heading east", "take Y-to-X as north", ...).
+   "observer"    - a person stands at/next to an object, with their orientation given by another object
+                   (facing it, back turned to it, it is on their left/right, at their 3 o'clock, ...).
+   "unknown"     - one of the frames above is intended but something needed is missing: no specific photo is
+                   named (or a photo that does not exist, e.g. a third photo), compass words with no stated relation
+                   fixing the directions, no standing object, no orientation, an object referred to only by a pronoun
+                   with no antecedent, a missing target or reference object.
+   "unsupported" - the question needs something else: an object's own facing/front ("the bed faces west",
+                   "on the chair's own left"), a person facing a compass direction, distances, sizes, counts,
+                   "between", colours, visibility, camera motion.
+"target":    the object whose location is asked about (short noun phrase copied from the question, no "the").
+"anchor":    the object the target is located FROM. For observer questions: the object the person stands at.
+             Never a person or pronoun ("you", "me", "the visitor", "it"): resolve pronouns to the object they name.
+"ego_view":  1 or 2 for "ego", else null.
+"pivot", "pivot_ref", "pivot_dir" describe the orientation premise.
+   cardinal: COPY THE STATED RELATION LITERALLY. "X is <dir> of Y" -> pivot = X, pivot_ref = Y, pivot_dir = <dir>,
+             even when X is the anchor or the target (do not flip it, do not reverse the direction).
+             "going/walking from Y toward X is heading <dir>" or "take/treat the Y-to-X direction as <dir>"
+             -> pivot = X, pivot_ref = Y, pivot_dir = <dir>.
+             pivot_dir is one of north|northeast|east|southeast|south|southwest|west|northwest.
+   observer: pivot = the object that fixes which way the person faces; pivot_ref = null; pivot_dir = where that
+             object is relative to the person: facing it = front, back turned to it / directly behind = back,
+             directly on the left / 9 o'clock = left, directly on the right / 3 o'clock = right, 12 = front, 6 = back.
+   otherwise all three are null.
+Rules for "unknown"/"unsupported":
+   - Never invent a photo number. "the camera", "the photographer", "the viewer" without photo 1 / photo 2 (or
+     first / second) is "unknown"; a third or later photo is "unknown".
+   - A person facing a compass direction ("facing east") is "unsupported", even when a compass relation is given.
+   - A person who faces something but whose standing spot is never given is "unknown".
+For "unknown" and "unsupported" set every other key to null.
+
+Examples:
+Q: Picture the room in the second shot. From that camera, is the umbrella stand to the left or right of the treadmill, and closer or further away?
+{{"frame": "ego", "target": "umbrella stand", "anchor": "treadmill", "ego_view": 2, "pivot": null, "pivot_ref": null, "pivot_dir": null}}
+Q: The harp sits due north of the easel. What compass direction is the globe from the easel?
+{{"frame": "cardinal", "target": "globe", "anchor": "easel", "ego_view": null, "pivot": "harp", "pivot_ref": "easel", "pivot_dir": "north"}}
+Q: Say the easel lies to the west of the harp. Heading from the easel, which way would you go to reach the globe?
+{{"frame": "cardinal", "target": "globe", "anchor": "easel", "ego_view": null, "pivot": "easel", "pivot_ref": "harp", "pivot_dir": "west"}}
+Q: The kiln sits due southeast of the loom. Which compass direction is the vitrine from the kiln?
+{{"frame": "cardinal", "target": "vitrine", "anchor": "kiln", "ego_view": null, "pivot": "kiln", "pivot_ref": "loom", "pivot_dir": "southeast"}}
+Q: Taking the bust to be due north of the globe, what direction is the globe from the treadmill?
+{{"frame": "cardinal", "target": "globe", "anchor": "treadmill", "ego_view": null, "pivot": "bust", "pivot_ref": "globe", "pivot_dir": "north"}}
+Q: If walking from the globe straight to the harp means walking southeast, in what direction is the globe from the easel?
+{{"frame": "cardinal", "target": "globe", "anchor": "easel", "ego_view": null, "pivot": "harp", "pivot_ref": "globe", "pivot_dir": "southeast"}}
+Q: You're leaning on the workbench with the kiln right behind you. Where's the potter's wheel from where you are?
+{{"frame": "observer", "target": "potter's wheel", "anchor": "workbench", "ego_view": null, "pivot": "kiln", "pivot_ref": null, "pivot_dir": "back"}}
+Q: A visitor waits beside the aquarium; the bust is at her nine o'clock. Is the vitrine ahead of or behind her, and on which side?
+{{"frame": "observer", "target": "vitrine", "anchor": "aquarium", "ego_view": null, "pivot": "bust", "pivot_ref": null, "pivot_dir": "left"}}
+Q: There's a hamper by the door. Standing at the loom and facing the spinning wheel, where would it be?
+{{"frame": "observer", "target": "hamper", "anchor": "loom", "ego_view": null, "pivot": "spinning wheel", "pivot_ref": null, "pivot_dir": "front"}}
+Q: As the photographer saw it, which side of the trunk is the sewing machine on?
+{{"frame": "unknown", "target": null, "anchor": null, "ego_view": null, "pivot": null, "pivot_ref": null, "pivot_dir": null}}
+Q: Which compass direction is the cot from the chest?
+{{"frame": "unknown", "target": null, "anchor": null, "ego_view": null, "pivot": null, "pivot_ref": null, "pivot_dir": null}}
+Q: The wardrobe's doors open toward the east. Which direction is the cot from the wardrobe?
+{{"frame": "unsupported", "target": null, "anchor": null, "ego_view": null, "pivot": null, "pivot_ref": null, "pivot_dir": null}}
+Q: The harp is due north of the loom and you stand at the loom facing west. Is the kiln on your left or right?
+{{"frame": "unsupported", "target": null, "anchor": null, "ego_view": null, "pivot": null, "pivot_ref": null, "pivot_dir": null}}
+Q: Roughly how many steps separate the loom from the harp?
+{{"frame": "unsupported", "target": null, "anchor": null, "ego_view": null, "pivot": null, "pivot_ref": null, "pivot_dir": null}}
+
+Q: {question}

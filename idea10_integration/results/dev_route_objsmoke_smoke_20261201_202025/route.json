@@ -1,0 +1,47 @@
+{
+ "router": {
+  "v3": {
+   "p0d-0022": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"toilet\", \"anchor\": null, \"north_kind\": \"camera\", \"north_view\": 2}"
+   },
+   "p0d-0070": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"table\", \"anchor\": \"TV\", \"ego_view\": 2}"
+   },
+   "p0d-0079": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"stool\", \"anchor\": \"TV\", \"north_kind\": \"facing\", \"north_subject\": \"TV\", \"north_dir\": \"south\"}"
+   },
+   "p0d-0087": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"door\", \"anchor\": null, \"stand_at\": \"cabinet\", \"facing_kind\": \"toward\", \"facing_object\": \"sofa\", \"turn\": \"none\"}"
+   },
+   "p0d-0092": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"door\", \"anchor\": \"sofa\", \"north_kind\": \"relation\", \"north_subject\": \"cabinet\", \"north_ref\": \"sofa\", \"north_dir\": \"northeast\"}"
+   }
+  },
+  "l8": {
+   "p0d-0022": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"toilet\", \"anchor\": null, \"ego_view\": 2, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0070": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"table\", \"anchor\": \"TV\", \"ego_view\": 2, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0079": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0087": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"door\", \"anchor\": \"cabinet\", \"ego_view\": null, \"pivot\": \"sofa\", \"pivot_ref\": null, \"pivot_dir\": \"front\"}"
+   },
+   "p0d-0092": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"door\", \"anchor\": \"sofa\", \"ego_view\": null, \"pivot\": \"cabinet\", \"pivot_ref\": \"sofa\", \"pivot_dir\": \"northeast\"}"
+   }
+  }
+ },
+ "seconds": 26.055094959999998,
+ "meta": {
+  "job": "route",
+  "qfile": "payloads/dev_route_smoke.jsonl",
+  "qfile_sha256": "92a137580fc8980b47f1a5196aea9e707dc5a7f9ba943ab05428e292b0c6922b",
+  "n": 5,
+  "router_v3_sha256": "2de91f95cff783fe52633a0d90beb380ab14246d21ccf642c257f7dddc1d0d15",
+  "p2_prompts_sha256": "9c7427b54134045547e25b5b9dc19f6ae8bdc95e29d14ec7c14a9c944bc3c39f"
+ }
+}

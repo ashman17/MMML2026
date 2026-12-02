@@ -1,0 +1,5 @@
+{
+ "approved_by": "Zhengfei (chat reply: \"Yes, run test once\")",
+ "time": "2026-12-01 21:44:14",
+ "note": "single held-out run of idea10_proxy_bench/test under lock.json[system]"
+}

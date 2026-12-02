@@ -1,0 +1,29 @@
+{
+ "verify": {
+  "p0d-0070|As seen from the camera of image 2, is the table to the left or right of the tv, and nearer to or farther from that camera?": {
+   "p_yes": 0.037326887249946594,
+   "mass": 1.0
+  },
+  "p0d-0079|Assume the tv faces south. In which compass direction is the stool from the tv?": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "p0d-0087|You stand at the cabinet, facing the sofa. Where is the door relative to you?": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "p0d-0092|Assume the cabinet is northeast of the sofa. In which compass direction is the door from the sofa?": {
+   "p_yes": 0.9999545812606812,
+   "mass": 1.0
+  }
+ },
+ "seconds": 0.667865710000001,
+ "meta": {
+  "job": "verify",
+  "qfile": "payloads/dev_verify_smoke.jsonl",
+  "qfile_sha256": "d3d252c3ae41a9b80d3c2a2d0302ba176e6307fc27edfe6534d612352833fcac",
+  "n": 4,
+  "router_v3_sha256": "2de91f95cff783fe52633a0d90beb380ab14246d21ccf642c257f7dddc1d0d15",
+  "p2_prompts_sha256": "9c7427b54134045547e25b5b9dc19f6ae8bdc95e29d14ec7c14a9c944bc3c39f"
+ }
+}

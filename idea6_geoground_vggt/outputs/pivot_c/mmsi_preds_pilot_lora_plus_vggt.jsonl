@@ -1,0 +1,8 @@
+{"condition": "lora_plus_vggt", "id": 0, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_plus_vggt", "id": 1, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "lora_plus_vggt", "id": 2, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "lora_plus_vggt", "id": 3, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "lora_plus_vggt", "id": 4, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_plus_vggt", "id": 5, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "lora_plus_vggt", "id": 14, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "lora_plus_vggt", "id": 15, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}

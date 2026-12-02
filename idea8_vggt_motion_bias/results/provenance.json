@@ -1,0 +1,43 @@
+{
+  "diagnosis": {
+    "rows": 48,
+    "numeric_scene_ids": 48,
+    "rgb_hashes": 96
+  },
+  "holdout": {
+    "rows": 48,
+    "numeric_scene_ids": 48,
+    "rgb_hashes": 96
+  },
+  "focal_calibration": {
+    "rows": 12,
+    "numeric_scene_ids": 12,
+    "rgb_hashes": 24
+  },
+  "pilots": {
+    "rows": 48,
+    "numeric_scene_ids": 48,
+    "rgb_hashes": 96
+  },
+  "moving_camera_pose_median_deg": 0.5479122537725455,
+  "fresh_pose_median_deg": 0.2689499394729717,
+  "idea7_frozen_sources_verified": {
+    "idea7_ref_frame_reader/eval_24/modal_eval24_transfer.py": true,
+    "idea7_ref_frame_reader/eval_24/eval24_reader.py": true,
+    "idea7_ref_frame_reader/eval_24/config.py": true,
+    "idea7_ref_frame_grounder/geometry_utils.py": true,
+    "idea7_ref_frame_grounder/modal_movi_grounder.py": true,
+    "idea7_ref_frame_grounder/modal_grounder_v2.py": true,
+    "idea7_displacement_audit/names.json": true,
+    "idea7_displacement_audit/prepare.py": true,
+    "idea7_displacement_audit/infer.py": true
+  },
+  "holdout_groups": {
+    "static/left": 9,
+    "static/still": 4,
+    "static/right": 5,
+    "moving/right": 13,
+    "moving/still": 8,
+    "moving/left": 9
+  }
+}

@@ -1,0 +1,129 @@
+{
+ "verify": {
+  "p0d-0009|You stand at the camera that took image 2, facing the same way as the camera of image 2. Where is the camera that took image 1 relative to you?": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "p0d-0011|As seen from the camera of image 1, is the camera that took image 2 to the left or right of the camera of image 1, and nearer to or farther from that camera?": {
+   "p_yes": 0.0002611903182696551,
+   "mass": 1.0
+  },
+  "p0d-0070|As seen from the camera of image 2, is the table to the left or right of the tv, and nearer to or farther from that camera?": {
+   "p_yes": 0.037326887249946594,
+   "mass": 1.0
+  },
+  "p0d-0071|As seen from the camera of image 1, is the table to the left or right of the chair, and nearer to or farther from that camera?": {
+   "p_yes": 0.9999039173126221,
+   "mass": 1.0
+  },
+  "p0d-0072|As seen from the camera of image 2, is the bathtub to the left or right of the toilet, and nearer to or farther from that camera?": {
+   "p_yes": 0.2689414322376251,
+   "mass": 0.9999998807907104
+  },
+  "p0d-0073|As seen from the camera of image 1, is the tv to the left or right of the stool, and nearer to or farther from that camera?": {
+   "p_yes": 0.09534945338964462,
+   "mass": 1.0
+  },
+  "p0d-0074|As seen from the camera of image 2, is the refrigerator to the left or right of the table, and nearer to or farther from that camera?": {
+   "p_yes": 0.060086652636528015,
+   "mass": 1.0
+  },
+  "p0d-0076|As seen from the camera of image 1, is the picture to the left or right of the door, and nearer to or farther from that camera?": {
+   "p_yes": 0.9998766183853149,
+   "mass": 1.0
+  },
+  "p0d-0077|As seen from the camera of image 1, is the tv to the left or right of the sofa, and nearer to or farther from that camera?": {
+   "p_yes": 0.9988304972648621,
+   "mass": 1.0
+  },
+  "p0d-0078|As seen from the camera of image 2, is the sofa to the left or right of the door, and nearer to or farther from that camera?": {
+   "p_yes": 0.008577484637498856,
+   "mass": 1.0
+  },
+  "p0d-0079|Assume the tv faces south. In which compass direction is the stool from the tv?": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "p0d-0080|Assume the tv faces northwest. In which compass direction is the table from the tv?": {
+   "p_yes": 0.998498797416687,
+   "mass": 1.0
+  },
+  "p0d-0081|Assume the tv faces east. In which compass direction is the fireplace from the tv?": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "p0d-0083|Assume the tv faces north. In which compass direction is the stool from the table?": {
+   "p_yes": 0.9999785423278809,
+   "mass": 1.0
+  },
+  "p0d-0084|Assume the picture faces west. In which compass direction is the door from the picture?": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "p0d-0087|You stand at the cabinet, facing the sofa. Where is the door relative to you?": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "p0d-0088|You stand at the lamp, facing the bookshelf. Where is the door relative to you?": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "p0d-0089|You stand at the sofa, facing the bookshelf. Where is the tv relative to you?": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "p0d-0090|You stand at the toilet, facing the sink, then turning around. Where is the washing machine relative to you?": {
+   "p_yes": 0.003172682598233223,
+   "mass": 0.9999996423721313
+  },
+  "p0d-0091|You stand at the sofa, facing the table. Where is the lamp relative to you?": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "p0d-0092|Assume the cabinet is northeast of the sofa. In which compass direction is the door from the sofa?": {
+   "p_yes": 0.9999545812606812,
+   "mass": 1.0
+  },
+  "p0d-0093|Assume the table is north of the tv. In which compass direction is the sofa from the tv?": {
+   "p_yes": 0.8807970285415649,
+   "mass": 0.9999998807907104
+  },
+  "p0d-0094|Assume the sofa is south of the table. In which compass direction is the bookshelf from the table?": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "p0d-0095|Assume the table is southwest of the lamp. In which compass direction is the door from the lamp?": {
+   "p_yes": 0.11920291930437088,
+   "mass": 1.0
+  },
+  "p0d-0096|Assume the sink is southwest of the washing machine. In which compass direction is the toilet from the sink?": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "p0d-0096|Assume the washing machine is northeast of the sink. In which compass direction is the toilet from the sink?": {
+   "p_yes": 0.9997387528419495,
+   "mass": 1.0
+  },
+  "p0d-0097|Assume the sofa is southwest of the door. In which compass direction is the picture from the door?": {
+   "p_yes": 0.977022647857666,
+   "mass": 1.0
+  },
+  "p0d-0098|Assume the picture is northeast of the door. In which compass direction is the table from the door?": {
+   "p_yes": 0.9046505093574524,
+   "mass": 1.0
+  },
+  "p0d-0099|Assume the cabinet is southwest of the sofa. In which compass direction is the table from the sofa?": {
+   "p_yes": 0.9999938011169434,
+   "mass": 1.0
+  }
+ },
+ "seconds": 1.515533168000001,
+ "meta": {
+  "job": "verify",
+  "qfile": "payloads/dev_verify_p2.jsonl",
+  "qfile_sha256": "a3a9cc1b92ed5426bcf19ef42bca763223dee1937f65770b82e741f74ca8c6d7",
+  "n": 29,
+  "router_v3_sha256": "2de91f95cff783fe52633a0d90beb380ab14246d21ccf642c257f7dddc1d0d15",
+  "p2_prompts_sha256": "9c7427b54134045547e25b5b9dc19f6ae8bdc95e29d14ec7c14a9c944bc3c39f"
+ }
+}

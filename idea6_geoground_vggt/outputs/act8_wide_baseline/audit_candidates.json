@@ -1,0 +1,225 @@
+{
+  "candidates": {
+    "MLL-Lab/MindCube": {
+      "ok": true,
+      "gated": false,
+      "n_files": 3,
+      "sample_files": [
+        ".gitattributes",
+        "README.md",
+        "data.zip"
+      ]
+    },
+    "VLyb/MindCube-TinyBench": {
+      "ok": true,
+      "gated": false,
+      "n_files": 4328,
+      "sample_files": [
+        ".gitattributes",
+        "README.md",
+        "data/other_all_image/among/011ee9e638b75b983746252c02622e56d5477cbc8f1ae7e1a27410cbce89b282/back_168.png",
+        "data/other_all_image/among/011ee9e638b75b983746252c02622e56d5477cbc8f1ae7e1a27410cbce89b282/captions.txt",
+        "data/other_all_image/among/011ee9e638b75b983746252c02622e56d5477cbc8f1ae7e1a27410cbce89b282/front_126.png",
+        "data/other_all_image/among/011ee9e638b75b983746252c02622e56d5477cbc8f1ae7e1a27410cbce89b282/left_151.png",
+        "data/other_all_image/among/011ee9e638b75b983746252c02622e56d5477cbc8f1ae7e1a27410cbce89b282/right_198.png",
+        "data/other_all_image/among/011ee9e638b75b983746252c02622e56d5477cbc8f1ae7e1a27410cbce89b282/spatial.json",
+        "data/other_all_image/among/011ee9e638b75b983746252c02622e56d5477cbc8f1ae7e1a27410cbce89b282/transforms.json",
+        "data/other_all_image/among/07a60a723ebf3a478a81f413345b5d6da80aebd75c67e5e4e40836c09831b338/back_051.png",
+        "data/other_all_image/among/07a60a723ebf3a478a81f413345b5d6da80aebd75c67e5e4e40836c09831b338/back_168.png",
+        "data/other_all_image/among/07a60a723ebf3a478a81f413345b5d6da80aebd75c67e5e4e40836c09831b338/captions.txt",
+        "data/other_all_image/among/07a60a723ebf3a478a81f413345b5d6da80aebd75c67e5e4e40836c09831b338/front_001.png",
+        "data/other_all_image/among/07a60a723ebf3a478a81f413345b5d6da80aebd75c67e5e4e40836c09831b338/front_129.png",
+        "data/other_all_image/among/07a60a723ebf3a478a81f413345b5d6da80aebd75c67e5e4e40836c09831b338/left_029.png"
+      ]
+    },
+    "uva-cv-lab/Dynamic-RE10K": {
+      "ok": true,
+      "gated": true,
+      "n_files": 830,
+      "sample_files": [
+        ".gitattributes",
+        ".gitignore",
+        "LICENSE.md",
+        "README.md",
+        "test_zip/test_1.zip",
+        "test_zip/test_2.zip",
+        "test_zip/test_3.zip",
+        "train_zip/binary_mask_1.zip",
+        "train_zip/binary_mask_10.zip",
+        "train_zip/binary_mask_100.zip",
+        "train_zip/binary_mask_101.zip",
+        "train_zip/binary_mask_102.zip",
+        "train_zip/binary_mask_103.zip",
+        "train_zip/binary_mask_104.zip",
+        "train_zip/binary_mask_105.zip"
+      ]
+    },
+    "KangLiao/RealEstate10K-Absolute-Camera": {
+      "ok": true,
+      "gated": false,
+      "n_files": 5138,
+      "sample_files": [
+        ".gitattributes",
+        "0000cc6d8b108390.zip",
+        "00028da87cc5a4c4.zip",
+        "0002b126b0a8a685.zip",
+        "000465ebe46a98d2.zip",
+        "0005c41463fe5e01.zip",
+        "00066b3649cc07e5.zip",
+        "0006e8e3eaa8cd39.zip",
+        "0007fe14c86c4a78.zip",
+        "0008631059fd7ba6.zip",
+        "00087de44e487f80.zip",
+        "000d2139ad05dc85.zip",
+        "000e285b03f3fddf.zip",
+        "00104677f98ca3c9.zip",
+        "0010533d5f176d7b.zip"
+      ]
+    },
+    "ch-chenyu/All-Angles-Bench": {
+      "ok": true,
+      "gated": false,
+      "n_files": 42,
+      "sample_files": [
+        ".gitattributes",
+        "README.md",
+        "data.json",
+        "egohumans_scenes/01_tagging/001_tagging/cam02.jpg",
+        "egohumans_scenes/01_tagging/001_tagging/cam03.jpg",
+        "egohumans_scenes/01_tagging/001_tagging/cam04.jpg",
+        "egohumans_scenes/01_tagging/001_tagging/cam06.jpg",
+        "egohumans_scenes/01_tagging/001_tagging/cam07.jpg",
+        "egohumans_scenes/01_tagging/001_tagging/cam08.jpg",
+        "egohumans_scenes/02_lego/002_legoassemble/cam01.jpg",
+        "egohumans_scenes/02_lego/002_legoassemble/cam03.jpg",
+        "egohumans_scenes/02_lego/002_legoassemble/cam05.jpg",
+        "egohumans_scenes/02_lego/002_legoassemble/cam07.jpg",
+        "egohumans_scenes/02_lego/002_legoassemble/cam08.jpg",
+        "egohumans_scenes/03_fencing/001_fencing/cam03.jpg"
+      ]
+    },
+    "jdopensource/JoyAI-Image-OpenSpatial": {
+      "ok": true,
+      "gated": false,
+      "n_files": 15453,
+      "sample_files": [
+        ".gitattributes",
+        "README.md",
+        "data/000001.parquet",
+        "data/000002.parquet",
+        "data/000003.parquet",
+        "data/000004.parquet",
+        "data/000005.parquet",
+        "data/000006.parquet",
+        "data/000007.parquet",
+        "data/000008.parquet",
+        "data/000009.parquet",
+        "data/000010.parquet",
+        "data/000011.parquet",
+        "data/000012.parquet",
+        "data/000013.parquet"
+      ]
+    },
+    "array/SAT": {
+      "ok": true,
+      "gated": false,
+      "n_files": 6,
+      "sample_files": [
+        ".gitattributes",
+        "README.md",
+        "SAT_static.parquet",
+        "SAT_test.parquet",
+        "SAT_train.parquet",
+        "SAT_val.parquet"
+      ]
+    }
+  },
+  "search_hits": {
+    "RealEstate10K": [
+      {
+        "id": "Kunho/RealEstate10K-videos",
+        "downloads": 9042,
+        "gated": true
+      },
+      {
+        "id": "weiweihaiyong/RealEstate10K_video",
+        "downloads": 5852,
+        "gated": false
+      },
+      {
+        "id": "Hualingchu/RealEstate10K_test",
+        "downloads": 592,
+        "gated": false
+      },
+      {
+        "id": "yhz-linearalgebra/RealEstate10K-Cap",
+        "downloads": 410,
+        "gated": false
+      },
+      {
+        "id": "KangLiao/RealEstate10K-Absolute-Camera",
+        "downloads": 283,
+        "gated": false
+      },
+      {
+        "id": "DavidYan2001/RealEstate10K",
+        "downloads": 112,
+        "gated": false
+      },
+      {
+        "id": "TornadoLabs/realestate10k-cap",
+        "downloads": 101,
+        "gated": false
+      },
+      {
+        "id": "henryyzhaoo/real-estate-10k-raw",
+        "downloads": 56,
+        "gated": false
+      }
+    ],
+    "MindCube": [
+      {
+        "id": "VLyb/MindCube-TinyBench",
+        "downloads": 4016,
+        "gated": false
+      },
+      {
+        "id": "MLL-Lab/MindCube",
+        "downloads": 2270,
+        "gated": false
+      },
+      {
+        "id": "oscarqjh/MindCube_lmmseval",
+        "downloads": 886,
+        "gated": false
+      },
+      {
+        "id": "leapeto/mindcube-latent-data",
+        "downloads": 248,
+        "gated": false
+      },
+      {
+        "id": "yinbq/MindCube",
+        "downloads": 193,
+        "gated": false
+      },
+      {
+        "id": "yinbq/mindcube_results",
+        "downloads": 169,
+        "gated": false
+      },
+      {
+        "id": "Gradygu3u/spatial-mindcube-framework-release",
+        "downloads": 147,
+        "gated": false
+      },
+      {
+        "id": "pufanyi/mindcube-qa",
+        "downloads": 93,
+        "gated": false
+      }
+    ],
+    "multi-view indoor": [],
+    "Habitat Matterport": []
+  }
+}

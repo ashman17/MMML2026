@@ -1,0 +1,142 @@
+[
+{
+"n": 0,
+"scene": "ai_006_009",
+"instance_id": 6,
+"name": "window",
+"item": "h9-test-009"
+},
+{
+"n": 1,
+"scene": "ai_006_009",
+"instance_id": 22,
+"name": "shelves",
+"item": "h9-test-021"
+},
+{
+"n": 2,
+"scene": "ai_006_010",
+"instance_id": 1,
+"name": "door",
+"item": "h9-test-013"
+},
+{
+"n": 3,
+"scene": "ai_007_004",
+"instance_id": 17,
+"name": "sink",
+"item": "h9-test-022"
+},
+{
+"n": 4,
+"scene": "ai_011_007",
+"instance_id": 2,
+"name": "picture",
+"item": "h9-test-006"
+},
+{
+"n": 5,
+"scene": "ai_011_007",
+"instance_id": 9,
+"name": "table",
+"item": "h9-test-006"
+},
+{
+"n": 6,
+"scene": "ai_011_007",
+"instance_id": 13,
+"name": "window",
+"item": "h9-test-006"
+},
+{
+"n": 7,
+"scene": "ai_027_008",
+"instance_id": 21,
+"name": "refrigerator",
+"item": "h9-test-000"
+},
+{
+"n": 8,
+"scene": "ai_035_001",
+"instance_id": 23,
+"name": "bed",
+"item": "h9-test-004"
+},
+{
+"n": 9,
+"scene": "ai_037_009",
+"instance_id": 5,
+"name": "chair",
+"item": "h9-test-002"
+},
+{
+"n": 10,
+"scene": "ai_045_010",
+"instance_id": 65,
+"name": "cabinet",
+"item": "h9-test-011"
+},
+{
+"n": 11,
+"scene": "ai_045_010",
+"instance_id": 86,
+"name": "shelves",
+"item": "h9-test-011"
+},
+{
+"n": 12,
+"scene": "ai_048_005",
+"instance_id": 103,
+"name": "window",
+"item": "h9-test-024"
+},
+{
+"n": 13,
+"scene": "ai_048_005",
+"instance_id": 125,
+"name": "cabinet",
+"item": "h9-test-024"
+},
+{
+"n": 14,
+"scene": "ai_050_002",
+"instance_id": 147,
+"name": "cabinet",
+"item": "h9-test-015"
+},
+{
+"n": 15,
+"scene": "ai_050_005",
+"instance_id": 29,
+"name": "sofa",
+"item": "h9-test-007"
+},
+{
+"n": 16,
+"scene": "ai_050_005",
+"instance_id": 30,
+"name": "pillow",
+"item": "h9-test-017"
+},
+{
+"n": 17,
+"scene": "ai_050_005",
+"instance_id": 370,
+"name": "door",
+"item": "h9-test-017"
+},
+{
+"n": 18,
+"scene": "ai_051_002",
+"instance_id": 1,
+"name": "window",
+"item": "h9-test-019"
+},
+{
+"n": 19,
+"scene": "ai_051_002",
+"instance_id": 329,
+"name": "cabinet",
+"item": "h9-test-019"
+}
+]

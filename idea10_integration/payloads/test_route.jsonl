@@ -1,0 +1,302 @@
+{"key": "p0t-0000", "question": "Relative to the camera of Image 1 (its position and facing direction), in which main direction was the camera of Image 2? Choose the dominant direction only."}
+{"key": "p0t-0001", "question": "Where was the camera that took Image 1 relative to the camera of Image 2, considering camera 2's position and the way it faced? Give only the predominant direction."}
+{"key": "p0t-0002", "question": "Mostly, in which direction from camera 1, given where it stood and which way it faced, was camera 2 located? Pick the single dominant direction."}
+{"key": "p0t-0003", "question": "Imagine standing where the camera of Image 2 stood, facing its direction. In which main direction from you was the camera of Image 1?"}
+{"key": "p0t-0004", "question": "Taking the Image 2 camera as the reference (its position and heading), what is the primary direction in which the Image 1 camera lay?"}
+{"key": "p0t-0005", "question": "In which dominant direction was the second image's camera relative to the first image's camera, using the first camera's location and facing direction?"}
+{"key": "p0t-0006", "question": "Relative to camera 2's position and the way it pointed, where was camera 1 mainly located? Only the dominant direction is asked for."}
+{"key": "p0t-0007", "question": "Considering only the main direction, where was the camera of photo 1 relative to the camera of photo 2 (its position and orientation)?"}
+{"key": "p0t-0008", "question": "From the viewpoint of the camera that took Image 2, at its spot and with its facing direction, what is the predominant direction toward the camera that took Image 1?"}
+{"key": "p0t-0009", "question": "Suppose you are at the position of the Image 2 camera, facing the way it faced. Which way, mainly, was the Image 1 camera from you?"}
+{"key": "p0t-0010", "question": "Where was the photographer of Image 1 standing relative to the camera of Image 2 (its position and facing direction)? Pick the dominant direction."}
+{"key": "p0t-0011", "question": "Relative to the first camera's position and heading, in which principal direction was the second camera?"}
+{"key": "p0t-0012", "question": "In terms of its main direction only, where was the camera of Image 1 relative to the camera of Image 2, given that camera's position and the direction it faced?"}
+{"key": "p0t-0013", "question": "With camera 1 as the reference, its location as origin and its facing direction as forward, in which dominant direction was camera 2?"}
+{"key": "p0t-0014", "question": "Which single main direction best describes where the Image 1 camera was relative to the Image 2 camera, accounting for the latter's position and facing direction?"}
+{"key": "p0t-0015", "question": "Picture yourself where Image 2 was taken, looking the same way as its camera. In which main direction would the camera of Image 1 be from you?"}
+{"key": "p0t-0016", "question": "Primarily, where was camera 1 situated relative to camera 2, with camera 2's position and viewing direction as the frame? Give the dominant direction."}
+{"key": "p0t-0017", "question": "Looking at the dominant direction only, where was the camera that took the second photo relative to the camera that took the first (its position and the way it faced)?"}
+{"key": "p0t-0018", "question": "Relative to the viewpoint of Image 2, meaning where the camera stood and which way it faced, what was the main direction to the camera of Image 1?"}
+{"key": "p0t-0019", "question": "Where was camera 1 located relative to camera 2? Use camera 2's position and facing direction, and give the dominant direction."}
+{"key": "p0t-0020", "question": "Relative to the camera of Image 2, given its position and the direction it was facing, where was the camera that took Image 1?"}
+{"key": "p0t-0021", "question": "Where was the second photo taken from, relative to the camera of the first photo (its location and its facing direction)?"}
+{"key": "p0t-0022", "question": "Imagine standing where the camera of Image 1 stood, facing the way it faced. Where was the camera that took Image 2 relative to you?"}
+{"key": "p0t-0023", "question": "Taking the Image 2 camera as the reference, with its facing direction as forward, where was the Image 1 camera located?"}
+{"key": "p0t-0024", "question": "Where was the camera for photo 1 positioned with respect to the camera for photo 2, accounting for where camera 2 stood and which way it pointed?"}
+{"key": "p0t-0025", "question": "From the standpoint of camera 1 (the one that took Image 1, at its position and heading), where was camera 2 located?"}
+{"key": "p0t-0026", "question": "In the reference frame of the camera that took Image 2, defined by where it stood and which way it faced, where was the camera of Image 1?"}
+{"key": "p0t-0027", "question": "Where did the photographer stand for Image 1, relative to the position and facing direction of the camera for Image 2?"}
+{"key": "p0t-0028", "question": "Put yourself in the place of the camera that took Image 2, facing the same way it did. Where was the camera that took Image 1 relative to you?"}
+{"key": "p0t-0029", "question": "Relative to the second image's viewpoint (its position and orientation), where was the first image's camera?"}
+{"key": "p0t-0030", "question": "Which option describes the location of the Image 1 camera relative to the Image 2 camera, given the Image 2 camera's position and facing direction?"}
+{"key": "p0t-0031", "question": "Using camera 2's location and heading as the frame of reference, where was camera 1 when it took Image 1?"}
+{"key": "p0t-0032", "question": "Relative to where the first photo was taken from and the direction that camera faced, where was the camera of the second photo?"}
+{"key": "p0t-0033", "question": "Where was the Image 2 camera located with respect to the Image 1 camera, considering the Image 1 camera's position and facing direction?"}
+{"key": "p0t-0034", "question": "Suppose you are standing at the spot where Image 1 was taken, facing the way that camera faced. Where was the camera that took Image 2 relative to you?"}
+{"key": "p0t-0035", "question": "Taking camera 1 as the reference, with its position as the origin and its viewing direction as forward, where was camera 2?"}
+{"key": "p0t-0036", "question": "With respect to the camera of picture 2, considering where it was and which way it pointed, where was the camera of picture 1 positioned?"}
+{"key": "p0t-0037", "question": "Where was the camera that shot Image 2, as seen from the camera that shot Image 1 (its position, and the direction it faced)?"}
+{"key": "p0t-0038", "question": "From the viewpoint of the camera of Image 2, given its spot and its viewing direction, where was the camera of Image 1?"}
+{"key": "p0t-0039", "question": "Relative to camera 2's position and orientation, where was the camera that captured Image 1 positioned?"}
+{"key": "p0t-0040", "question": "The photographer took image 1 and then image 2. Ignoring any tilt up or down, by how much and in which direction did the camera's facing direction rotate?"}
+{"key": "p0t-0041", "question": "Compare the direction the camera faces in the two images. Going from Image 1 to Image 2, how did its heading in the horizontal plane change?"}
+{"key": "p0t-0042", "question": "From the first photo to the second, how did the camera turn horizontally, if at all?"}
+{"key": "p0t-0043", "question": "How did the camera's facing direction in the horizontal plane change from Image 1 to Image 2?"}
+{"key": "p0t-0044", "question": "Going from Image 1 to Image 2, what happened to the horizontal direction the camera was pointing?"}
+{"key": "p0t-0045", "question": "Compare the direction the lens faces in photo 1 with the direction it faces in photo 2, looking only at left-right rotation. What happened to the camera's heading?"}
+{"key": "p0t-0046", "question": "When the camera went from taking Image 1 to taking Image 2, how did its horizontal facing direction change?"}
+{"key": "p0t-0047", "question": "Relative to its heading in Image 1, how was the camera's horizontal heading different in Image 2?"}
+{"key": "p0t-0048", "question": "How did the camera rotate horizontally between shooting Image 1 and shooting Image 2?"}
+{"key": "p0t-0049", "question": "In terms of where it was facing horizontally, how did the camera change from Image 1 to Image 2?"}
+{"key": "p0t-0050", "question": "Track the camera's horizontal heading from Image 1 to Image 2. How did it change?"}
+{"key": "p0t-0051", "question": "What change in the camera's horizontal viewing direction took place from photo 1 to photo 2?"}
+{"key": "p0t-0052", "question": "From Image 1 to Image 2, how did the camera's heading shift in the horizontal plane?"}
+{"key": "p0t-0053", "question": "Which option describes how the camera's horizontal facing direction changed between the first image and the second?"}
+{"key": "p0t-0054", "question": "Going from Image 1 to Image 2, how did the way the camera faced (horizontally) change?"}
+{"key": "p0t-0055", "question": "Moving from the first image to the second, how did the camera's horizontal heading change?"}
+{"key": "p0t-0056", "question": "Comparing Image 2 with Image 1, how had the camera's horizontal heading changed?"}
+{"key": "p0t-0057", "question": "Describe the change in the camera's yaw, its horizontal facing direction, from Image 1 to Image 2."}
+{"key": "p0t-0058", "question": "By the time Image 2 was taken, how had the camera's horizontal facing direction changed since Image 1?"}
+{"key": "p0t-0059", "question": "How did the horizontal direction the camera was aimed in change from the first photo to the second?"}
+{"key": "p0t-0060", "question": "Picture 1 was shot from one particular spot in the room. At that moment, which of the four objects listed lay nearest the lens?"}
+{"key": "p0t-0061", "question": "Which of these four objects was nearest to the camera's position at the time Image 1 was taken?"}
+{"key": "p0t-0062", "question": "Relative to the camera that captured Image 2, taking into account both where it stood and which way it faced, where is the bed?"}
+{"key": "p0t-0063", "question": "Imagine you are the camera of Image 2, at its position and facing its direction. Where is the door from your point of view?"}
+{"key": "p0t-0064", "question": "Where is the stool located with respect to the second image's camera, given that camera's position and the direction it pointed?"}
+{"key": "p0t-0065", "question": "From the position of the camera that took Image 1, looking the way it was facing, where is the door?"}
+{"key": "p0t-0066", "question": "Consider the camera behind Image 2: where it was and which way it was aimed. Relative to it, where is the sink?"}
+{"key": "p0t-0067", "question": "In terms of the first image's camera, meaning its location and its facing direction, where does the table lie?"}
+{"key": "p0t-0068", "question": "Stand where the photographer was for Image 2 and face the same way. Where is the cabinet relative to you?"}
+{"key": "p0t-0069", "question": "Where is the lamp relative to the camera of Image 1, considering both the camera's position and the direction it faced?"}
+{"key": "p0t-0070", "question": "Where does the table sit relative to camera 2, the one that took Image 2, given its position and the direction it faced?"}
+{"key": "p0t-0071", "question": "Judged from the camera of Image 2, with its location and its heading, where is the TV?"}
+{"key": "p0t-0072", "question": "With respect to the camera that took the second image, considering its position and the way it was facing, where is the table?"}
+{"key": "p0t-0073", "question": "From the standpoint of the first image's camera, facing the direction it faced, where is the dishwasher?"}
+{"key": "p0t-0074", "question": "Where is the picture relative to the camera that shot Image 2, given where it was and which way it pointed?"}
+{"key": "p0t-0075", "question": "Put yourself in the place of the camera that took Image 1, in the same spot and facing the same way. Where is the picture?"}
+{"key": "p0t-0076", "question": "Considering the position of the camera for Image 1 and the direction it was facing, where is the sink?"}
+{"key": "p0t-0077", "question": "With the camera of Image 1 as the reference, both its position and where it was looking, where is the table located?"}
+{"key": "p0t-0078", "question": "Imagine standing exactly where the camera for Image 1 stood, facing the direction it faced. Where is the sink?"}
+{"key": "p0t-0079", "question": "Relative to camera 1, the one that took Image 1, and the direction it faced, where is the sofa?"}
+{"key": "p0t-0080", "question": "Taking the photographer's position and facing direction for Image 2 as the reference, where is the table?"}
+{"key": "p0t-0081", "question": "Where is the door with respect to the position and facing direction of the camera behind Image 1?"}
+{"key": "p0t-0082", "question": "From the location of the second image's camera, looking the way it looked, where is the TV?"}
+{"key": "p0t-0083", "question": "Consider the camera that produced Image 1, at its position and facing its direction. Where is the refrigerator relative to it?"}
+{"key": "p0t-0084", "question": "Relative to the camera that took Image 1, that is, where it stood and which way it faced, where is the toilet?"}
+{"key": "p0t-0085", "question": "Stand at the Image 2 camera position, facing the same direction as that camera. Where is the table relative to you?"}
+{"key": "p0t-0086", "question": "In relation to the camera of Image 1, considering its position and the direction it faced, where is the dishwasher?"}
+{"key": "p0t-0087", "question": "From the camera position of Image 1, facing where that camera faced, in which direction is the sink?"}
+{"key": "p0t-0088", "question": "Where is the fireplace relative to the camera that took Image 1, accounting for its position and the direction it pointed?"}
+{"key": "p0t-0089", "question": "Relative to camera 2, meaning its position and the direction it was facing when it took Image 2, where is the sink?"}
+{"key": "p0t-0090", "question": "With the first image's camera as the reference, both its position and the way it was pointed, where is the cabinet?"}
+{"key": "p0t-0091", "question": "If you stood where the camera of Image 1 stood and looked in the same direction, where would the sofa be?"}
+{"key": "p0t-0092", "question": "Using the second photo's camera position and the direction it faced as the reference, where is the desk?"}
+{"key": "p0t-0093", "question": "From the viewpoint of camera 2 (where it was when taking Image 2 and the way it faced), where is the stool?"}
+{"key": "p0t-0094", "question": "Relative to the position and facing direction of the Image 1 camera, in which direction is the fireplace?"}
+{"key": "p0t-0095", "question": "Put yourself at the position of the camera that took Image 1, facing its direction. Where is the sofa?"}
+{"key": "p0t-0096", "question": "Where is the TV when judged against the camera of Image 1, including both its position and the direction it was facing?"}
+{"key": "p0t-0097", "question": "Taking the camera that captured the first image as the reference point, and the direction it faced as forward, where is the table?"}
+{"key": "p0t-0098", "question": "With respect to where the camera was for Image 2 and the direction it was pointing, where is the table?"}
+{"key": "p0t-0099", "question": "From the camera position for Image 2, facing the direction that camera faced, where does the bookshelf lie?"}
+{"key": "p0t-0100", "question": "Where is the sofa relative to the camera that recorded Image 2, given its position and viewing direction?"}
+{"key": "p0t-0101", "question": "Imagine standing where Image 1 was shot, facing the camera's direction. Where is the shelf?"}
+{"key": "p0t-0102", "question": "Considering the camera of the first image, both its position and where it was pointing, where is the door located?"}
+{"key": "p0t-0103", "question": "Relative to the position and facing direction of the camera that took Image 1, where is the picture?"}
+{"key": "p0t-0104", "question": "Taking the camera of Image 2, at its position and pointing its way, as the reference, where is the toilet?"}
+{"key": "p0t-0105", "question": "Take the viewpoint of the photo 2 camera: the spot where it stood and the direction it faced. From there, where is the door located?"}
+{"key": "p0t-0106", "question": "Where is the oven relative to the camera of Image 1, considering both that camera's location and its viewing direction?"}
+{"key": "p0t-0107", "question": "The sink appears in Image 1. In relation to the camera that took that picture, taking into account its location and its heading, where is the sink?"}
+{"key": "p0t-0108", "question": "Relative to the camera for photo 1, with its position and the way it pointed both taken into account, where does the table lie?"}
+{"key": "p0t-0109", "question": "From where the camera of picture 2 stood, treating its facing direction as forward, where is the sink?"}
+{"key": "p0t-0110", "question": "Locate the table relative to the Image 2 camera, using both its position and the way it was facing."}
+{"key": "p0t-0111", "question": "Which description gives the chair's location relative to camera 1, meaning the camera that took Image 1, at its position and looking in its viewing direction?"}
+{"key": "p0t-0112", "question": "Treat the camera of the first photo as your reference, with its spot in the room and its facing direction. Where is the refrigerator relative to it?"}
+{"key": "p0t-0113", "question": "Consider the stool. Relative to the camera that shot Image 2, given where that camera was placed and where it was aimed, where does the stool lie?"}
+{"key": "p0t-0114", "question": "If you stood where the camera of Image 1 was and faced the way it faced, where would the chair be?"}
+{"key": "p0t-0115", "question": "Where is the TV in relation to the viewpoint of photo 1, that is, the camera's location and its viewing direction?"}
+{"key": "p0t-0116", "question": "With respect to the camera of Image 2, both its location and its orientation, the stool is located where?"}
+{"key": "p0t-0117", "question": "Taking camera 1 (the one that took Image 1) as the origin and its viewing direction as forward, where is the toilet?"}
+{"key": "p0t-0118", "question": "In the frame of the second image's camera, defined by where it was standing and the direction it was pointing, where is the door?"}
+{"key": "p0t-0119", "question": "Picture yourself at the exact spot from which Image 2 was taken, looking in the same direction as the camera. Where is the TV relative to you?"}
+{"key": "p0t-0120", "question": "From the standpoint of the camera that captured the first image, given its position and heading, where is the chair located?"}
+{"key": "p0t-0121", "question": "Which of these describes where the cabinet is relative to the Image 2 camera (its position and the way it faced)?"}
+{"key": "p0t-0122", "question": "The table can be seen in Image 1. Relative to the camera that took Image 2, accounting for where that camera stood and which way it faced, where is the table?"}
+{"key": "p0t-0123", "question": "Relative to the camera position and viewing direction of photo 1, where is the sofa?"}
+{"key": "p0t-0124", "question": "Measured from the camera of Image 1, with front meaning the direction it was facing, where is the stool?"}
+{"key": "p0t-0125", "question": "Consider the table shown in Image 1. Where is it relative to the second camera, the one that took Image 2, given that camera's position and facing direction?"}
+{"key": "p0t-0126", "question": "In your mind, stand where the camera of Image 2 stood and face where it faced. Where is the table from that position?"}
+{"key": "p0t-0127", "question": "Where does the cabinet lie relative to camera 2, judged from that camera's position and the direction it pointed?"}
+{"key": "p0t-0128", "question": "How is the table positioned relative to the camera that took Image 2, considering that camera's location and facing?"}
+{"key": "p0t-0129", "question": "Relative to the viewpoint of Image 2 (the spot the camera occupied and the way it faced), where is the picture?"}
+{"key": "p0t-0130", "question": "Where is the sink, as judged from the camera of Image 1 with that camera's own facing direction defining front, back, left and right?"}
+{"key": "p0t-0131", "question": "Taking into account both where the camera for Image 2 was and which way it was pointing, where is the bookshelf relative to that camera?"}
+{"key": "p0t-0132", "question": "Relative to the position and facing direction of the camera that took Image 1, where is the chair?"}
+{"key": "p0t-0133", "question": "With respect to the camera of the second image, considering where it stood and the way it faced, where is the sink?"}
+{"key": "p0t-0134", "question": "Where is the picture relative to the camera that captured Image 2, given that camera's location and the direction it faced?"}
+{"key": "p0t-0135", "question": "Consider the camera used for Image 1, at its position and pointing the way it pointed. Where is the picture relative to it?"}
+{"key": "p0t-0136", "question": "From the location of the camera that took photo 2, and relative to the direction it was facing, where is the lamp?"}
+{"key": "p0t-0137", "question": "Where is the cabinet relative to the second image's camera, taking into account both its position and its heading?"}
+{"key": "p0t-0138", "question": "Relative to the camera of Image 1 (its location and the way it was aimed), where is the oven?"}
+{"key": "p0t-0139", "question": "Picture the camera that shot Image 1 at its spot, facing the way it faced. Where is the cabinet with respect to that camera?"}
+{"key": "p0t-0140", "question": "Which of the images below was shot from the camera position nearest to the cabinet?"}
+{"key": "p0t-0141", "question": "Among the images given as choices, which was taken from the camera spot closest to the picture?"}
+{"key": "p0t-0142", "question": "Of the images below, whose camera stood closest to the sink?"}
+{"key": "p0t-0143", "question": "For which of the images below was the photographer standing nearest the sink?"}
+{"key": "p0t-0144", "question": "Considering where the camera was for each shot, which of the following images was taken nearest to the picture?"}
+{"key": "p0t-0145", "question": "Which image below has its camera position closest to the TV?"}
+{"key": "p0t-0146", "question": "Which of the listed images was captured from the location nearest the table?"}
+{"key": "p0t-0147", "question": "For which of these images was the camera closest to the bookshelf?"}
+{"key": "p0t-0148", "question": "Which one of the following images was taken by a camera standing nearest to the sink?"}
+{"key": "p0t-0149", "question": "Of the images offered as answers, which was taken from the camera position that is closest to the table?"}
+{"key": "p0t-0150", "question": "Among the shots listed below, which was taken from the camera position nearest the sink?"}
+{"key": "p0t-0151", "question": "Which photograph below was shot from the camera position closest to the picture?"}
+{"key": "p0t-0152", "question": "Which of these images did the camera take from the point nearest the stool?"}
+{"key": "p0t-0153", "question": "The TV is nearest to the camera position of which listed image?"}
+{"key": "p0t-0154", "question": "The camera was closest to the cabinet when it took which of these images?"}
+{"key": "p0t-0155", "question": "Which of these images comes from the camera spot nearest the toilet?"}
+{"key": "p0t-0156", "question": "Among the images listed, whose camera position lies closest to the cabinet?"}
+{"key": "p0t-0157", "question": "As seen by the camera of the second image, how is the TV positioned relative to the stool?"}
+{"key": "p0t-0158", "question": "From the vantage point of Image 3's camera, where is the sofa relative to the bed?"}
+{"key": "p0t-0159", "question": "In the frame of reference of the camera that took Image 3, where is the sofa positioned relative to the refrigerator?"}
+{"key": "p0t-0160", "question": "Suppose the front of the picture faces east. Which compass direction leads from the picture to the door?"}
+{"key": "p0t-0161", "question": "The picture is turned so that its front faces northeast. Going from the picture to the cabinet, which compass direction would you head?"}
+{"key": "p0t-0162", "question": "Assume the TV's screen is pointed northwest. Given that, in what compass direction is the chair located when measured from the cabinet?"}
+{"key": "p0t-0163", "question": "Here the TV faces southeast, meaning its screen points that way. From the bookshelf, which compass direction would you look to find the chair?"}
+{"key": "p0t-0164", "question": "The sink is visible in Image 1. Relative to the camera that took Image 4, at its position and facing its direction, where is the sink?"}
+{"key": "p0t-0165", "question": "Relative to where the Image 2 camera was and which way it faced, where is the door that appears in Image 3?"}
+{"key": "p0t-0166", "question": "Where is the sink, which shows up in Image 1, relative to the camera of Image 3, considering that camera's location and viewing direction?"}
+{"key": "p0t-0167", "question": "Suppose you stand at the spot where Image 5 was taken, facing the same direction as that camera did. Where is the picture (seen in Image 2) relative to you?"}
+{"key": "p0t-0168", "question": "From the perspective of the camera that took the second image, given both its position and its facing direction, where is the sink?"}
+{"key": "p0t-0169", "question": "The cabinet is visible in the first image. Taking the camera of Image 5 as the reference, with its location and the way it faced, where is the cabinet?"}
+{"key": "p0t-0170", "question": "Relative to camera 1 (the one that took Image 1, at its position and facing its direction), where is the sofa?"}
+{"key": "p0t-0171", "question": "Where is the cabinet with respect to the fifth image's camera, considering where that camera stood and where it was pointing?"}
+{"key": "p0t-0172", "question": "Relative to the camera that captured Image 4, given its spot and its heading, where is the toilet?"}
+{"key": "p0t-0173", "question": "Imagine standing where the third photo was taken, facing the way the camera faced. Where is the chair from there?"}
+{"key": "p0t-0174", "question": "Taking the Image 5 camera as the reference, with its location as the origin and its viewing direction as forward, where is the toilet?"}
+{"key": "p0t-0175", "question": "The lamp is visible in Image 4. Where is it relative to the camera that took Image 6, given that camera's position and the direction it faced?"}
+{"key": "p0t-0176", "question": "In the reference frame of the second photo's camera, set by its position and the direction it was facing, where is the fireplace?"}
+{"key": "p0t-0177", "question": "Which option correctly places the picture relative to the camera of Image 3, given where that camera was and which way it faced?"}
+{"key": "p0t-0178", "question": "Relative to the viewpoint from which Image 2 was taken (the camera's location and facing direction), where is the sink?"}
+{"key": "p0t-0179", "question": "Where is the sofa from the point of view of the camera of Image 3, using that camera's position and heading?"}
+{"key": "p0t-0180", "question": "Put yourself where the camera was for Image 6, facing the way it faced. Where is the sofa relative to you?"}
+{"key": "p0t-0181", "question": "The toilet can be seen in Image 2. Relative to the camera that took Image 4, where it was and the direction it looked, where is the toilet?"}
+{"key": "p0t-0182", "question": "Where does the bathtub lie relative to the Image 4 camera, given both its location and the direction it was pointed?"}
+{"key": "p0t-0183", "question": "Relative to camera 3, the one that took Image 3, considering its position and facing direction, where is the picture?"}
+{"key": "p0t-0184", "question": "You are standing at the refrigerator with your back to the chair, looking straight away from it. Where is the sofa, relative to you?"}
+{"key": "p0t-0185", "question": "Imagine standing at the sink and facing the refrigerator. Where is the table relative to you?"}
+{"key": "p0t-0186", "question": "Stand, in your mind, at the lamp, with the chair directly behind you so that you face straight away from it. Where does the cabinet lie relative to you?"}
+{"key": "p0t-0187", "question": "Imagine positioning yourself at the table and turning to face the TV. Where would the refrigerator be relative to you?"}
+{"key": "p0t-0188", "question": "Picture standing at the bathtub, turned toward the stool. Relative to you, where is the bed?"}
+{"key": "p0t-0189", "question": "Imagine you are at the sofa, with the picture straight behind you so that you face directly away from it. Where is the refrigerator relative to you?"}
+{"key": "p0t-0190", "question": "The table is located south of the refrigerator. In which compass direction is the sink from the refrigerator?"}
+{"key": "p0t-0191", "question": "Assume the bookshelf lies to the northeast of the picture. Which compass direction is the cabinet from the picture?"}
+{"key": "p0t-0192", "question": "North of the chair is the table. Using that, what compass direction is the cabinet from the chair?"}
+{"key": "p0t-0193", "question": "The lamp is northwest of the cabinet. Relative to the cabinet, which compass direction is the sofa?"}
+{"key": "p0t-0194", "question": "Suppose the stool is north of the bed. Then which compass direction is the bathtub from the bed?"}
+{"key": "p0t-0195", "question": "Given that the table lies north of the chair, in which compass direction is the picture from the chair?"}
+{"key": "p0t-0196", "question": "The table stands northeast of the chair. From the table, which compass direction is the sink?"}
+{"key": "p0t-0197", "question": "Southwest of the shelf is the cabinet. Which compass direction leads from the shelf to the door?"}
+{"key": "p0t-0198", "question": "The TV is located southwest of the cabinet. In which compass direction is the chair, relative to the cabinet?"}
+{"key": "p0t-0199", "question": "These 5 images were taken in sequence, in the order shown, by one camera that moved through the room. Taking the camera's position and facing direction at Image 1 as the reference, where was the camera when it took Image 5?"}
+{"key": "p0t-0200", "question": "A single camera moved and captured these five images one after another, in the order shown. Where was it for Image 5, relative to where it stood and which way it faced at Image 1?"}
+{"key": "p0t-0201", "question": "One moving camera shot the 4 images one after another, in the order shown. Compared with the camera's location and heading for Image 1, where was the camera for Image 4?"}
+{"key": "p0t-0202", "question": "The four photos come from a single moving camera and were taken consecutively in the order displayed. Relative to the first shot's camera position and viewing direction, where was the camera when it took the fourth photo?"}
+{"key": "p0t-0203", "question": "Images 1 to 5 were captured one after another, in that order, by the same camera as it moved. If you stood where the camera was for Image 1 and faced the way it faced, where was the camera for Image 5?"}
+{"key": "p0t-0204", "question": "A camera moving through the space took these 4 images in succession, in the order shown. Using the Image 1 camera's position and facing direction as reference, where was it when Image 4 was taken?"}
+{"key": "p0t-0205", "question": "The five pictures were taken in the displayed order, one right after the other, by a single moving camera. Relative to the camera at Image 1 (its location and the direction it pointed), where was the camera at Image 5?"}
+{"key": "p0t-0206", "question": "These four images were shot one after another, in the order shown, with one moving camera. Where was the camera at the fourth image, relative to its position and facing direction at the first?"}
+{"key": "p0t-0207", "question": "A single moving camera took the 5 images consecutively, in the order presented. Relative to the camera at Image 1, including the direction it was pointing, where was the camera when it captured Image 5?"}
+{"key": "p0t-0208", "question": "Six images were captured one after another, in the order shown, by one moving camera. Where, relative to the Image 1 camera's position and the direction it faced, was the camera when it took Image 6?"}
+{"key": "p0t-0209", "question": "Images 1 through 4 were recorded in sequence, in the order shown, by the same camera as it moved around. Taking where the camera was and where it pointed for Image 1 as the reference, where was the camera for Image 4?"}
+{"key": "p0t-0210", "question": "A single moving camera took these 5 shots one after the other, in the order you see them. When it took the last one, Image 5, where was it relative to its position and facing direction at Image 1?"}
+{"key": "p0t-0211", "question": "The 4 images were taken one after another, in the order shown, by one camera in motion. Imagine standing at the Image 1 camera position, facing the direction it faced. Where was the camera when it took Image 4?"}
+{"key": "p0t-0212", "question": "One moving camera took all six images in turn, in the order shown. Relative to where the camera stood for Image 1 and the way it was pointing then, where was it for Image 6?"}
+{"key": "p0t-0213", "question": "These five images form a sequence taken by a single moving camera, one after another in the order shown. Where was the camera at Image 5 compared with its position and facing direction at Image 1?"}
+{"key": "p0t-0214", "question": "Shot one after another in the order shown, the four images come from a single camera that was moving. Where was the camera for Image 4, relative to the camera's location and facing direction for Image 1?"}
+{"key": "p0t-0215", "question": "Here are 4 images taken consecutively, in the order shown, by one moving camera. With the first image's camera position and facing direction as your frame, where was the camera when the fourth image was taken?"}
+{"key": "p0t-0216", "question": "A single camera moved through the room, taking the four images one after another in the order shown. From the standpoint of the camera at Image 1, facing where it faced, where was the camera at Image 4?"}
+{"key": "p0t-0217", "question": "The camera that took these 5 images was moving, and it took them one after another in the order shown. At the time of Image 5, where was it relative to its Image 1 position and heading?"}
+{"key": "p0t-0218", "question": "All 6 images were taken in sequence, in the order shown, by one moving camera. Measured against the position and facing direction of the camera at Image 1, where was the camera when it shot Image 6?"}
+{"key": "p0t-0219", "question": "One camera moved through the scene and took the five images one after another, in the order they are shown. Where did the camera take Image 5 from, relative to where it was and which way it faced for Image 1?"}
+{"key": "p0t-0220", "question": "Take the first image's camera as your viewpoint. Where is the bookshelf relative to the door?"}
+{"key": "p0t-0221", "question": "From the viewpoint of photo 2's camera, how is the picture placed relative to the door?"}
+{"key": "p0t-0222", "question": "Assume the viewpoint of the camera for Image 1. Where is the stool relative to the cabinet?"}
+{"key": "p0t-0223", "question": "From the photographer's position and viewing direction for Image 2, where is the TV relative to the stool?"}
+{"key": "p0t-0224", "question": "Imagine looking out from the spot where Image 1 was shot, facing the same way that camera faced. From there, where is the table in relation to the lamp?"}
+{"key": "p0t-0225", "question": "Taking the perspective of the camera that captured Image 2, how is the table positioned with respect to the stool?"}
+{"key": "p0t-0226", "question": "Viewed from the position and heading of the camera for Image 1, where does the door lie relative to the bed?"}
+{"key": "p0t-0227", "question": "With the camera of the second image as the observer, which statement describes where the chair is relative to the door?"}
+{"key": "p0t-0228", "question": "Standing in for the camera that took Image 2 and facing where it faced, where would you find the lamp compared to the table?"}
+{"key": "p0t-0229", "question": "Looking through the camera that captured Image 2, where does the sofa sit relative to the picture?"}
+{"key": "p0t-0230", "question": "Picture yourself standing exactly where the photo for Image 2 was shot, looking the same way the lens pointed. From that spot, how is the bed placed compared with the table?"}
+{"key": "p0t-0231", "question": "From the perspective of the first photograph's camera, where is the table located relative to the fireplace?"}
+{"key": "p0t-0232", "question": "Where would the camera that shot Image 1 see the dishwasher, compared with the chair?"}
+{"key": "p0t-0233", "question": "Take the camera of Image 1 as the viewer. How does the position of the table compare with that of the cabinet?"}
+{"key": "p0t-0234", "question": "Using the second photo's camera as the viewpoint, which of these best describes where the TV is relative to the sofa?"}
+{"key": "p0t-0235", "question": "From the camera viewpoint of Image 1, where is the chair positioned in relation to the bookshelf?"}
+{"key": "p0t-0236", "question": "Seen through the eyes of the camera that captured Image 2, where does the chair stand relative to the shelf?"}
+{"key": "p0t-0237", "question": "Using the viewpoint of the Image 2 camera, describe where the chair is relative to the picture."}
+{"key": "p0t-0238", "question": "Picture the scene as the camera for Image 2 saw it. Relative to the chair, where is the table?"}
+{"key": "p0t-0239", "question": "Adopt the perspective of the camera that took Image 1. How is the toilet positioned relative to the bed?"}
+{"key": "p0t-0240", "question": "Consider the room from where the camera of Image 2 stood, looking the way it looked. Where is the lamp with respect to the picture?"}
+{"key": "p0t-0241", "question": "From the standpoint of the camera that recorded the second image, where is the sink compared to the TV?"}
+{"key": "p0t-0242", "question": "Use this orientation: the front of the TV faces southeast. Which compass direction is the cabinet in, relative to the TV?"}
+{"key": "p0t-0243", "question": "The TV's display side looks south. With that in mind, what compass direction is the chair from the picture?"}
+{"key": "p0t-0244", "question": "The screen of the TV is turned toward the northwest. Where does the stool lie from the TV, as a compass direction?"}
+{"key": "p0t-0245", "question": "Take the picture's front to be facing north. In compass terms, where is the chair located with respect to the picture?"}
+{"key": "p0t-0246", "question": "The picture's display side faces west. What compass direction is the table, relative to the picture?"}
+{"key": "p0t-0247", "question": "Note that the front of the picture faces north. Relative to the picture, which compass direction is the door?"}
+{"key": "p0t-0248", "question": "Let the picture's front face northwest. Which compass direction is the chair from the picture?"}
+{"key": "p0t-0249", "question": "The TV's screen is pointed to the southwest. Which compass direction is the refrigerator from the TV?"}
+{"key": "p0t-0250", "question": "With the picture's front side facing east, what is the compass direction from the picture to the chair?"}
+{"key": "p0t-0251", "question": "The picture faces north, its front pointing that way. In which compass direction is the refrigerator from the TV?"}
+{"key": "p0t-0252", "question": "Assume north is where the picture's front faces. Where is the door relative to the picture, expressed as a compass direction?"}
+{"key": "p0t-0253", "question": "Suppose the TV's screen faces northwest. In which compass direction is the table located relative to the TV?"}
+{"key": "p0t-0254", "question": "The TV faces west, with its display side pointing west. Starting from the table, which compass direction is the bookshelf?"}
+{"key": "p0t-0255", "question": "Here the TV's screen points north. What compass direction is the chair from the table?"}
+{"key": "p0t-0256", "question": "The front of the picture faces north. Taking the bookshelf as the reference, which compass direction is the TV?"}
+{"key": "p0t-0257", "question": "The picture's front side is directed west. In what compass direction is the table from the lamp?"}
+{"key": "p0t-0258", "question": "The TV faces south; its screen points that way. From the cabinet, which compass direction is the table?"}
+{"key": "p0t-0259", "question": "Given that the screen of the TV faces west, which compass direction is the chair from the TV?"}
+{"key": "p0t-0260", "question": "Treat the picture as facing northwest, with its front pointing that way. Which compass direction is the bookshelf from the sofa?"}
+{"key": "p0t-0261", "question": "The TV is oriented so that its screen faces west. Where is the bed from the TV, as a compass direction?"}
+{"key": "p0t-0262", "question": "Assume the picture faces west, its front side pointing west. From the sofa, which compass direction is the table?"}
+{"key": "p0t-0263", "question": "The front of the picture points east. In which compass direction is the table, relative to the picture?"}
+{"key": "p0t-0264", "question": "The TV faces north: its front (the display side) points north. In which compass direction is the bookshelf from the sofa?"}
+{"key": "p0t-0265", "question": "Imagine standing at the door with your back to the lamp, facing directly away from it. Where is the table relative to you?"}
+{"key": "p0t-0266", "question": "Suppose you are standing at the picture, facing straight away from the TV so that it is behind you. Where is the table from your position?"}
+{"key": "p0t-0267", "question": "You stand at the sink, looking toward the TV. Where is the door relative to you?"}
+{"key": "p0t-0268", "question": "Picture yourself at the door, facing the chair. Where does the bookshelf lie relative to you?"}
+{"key": "p0t-0269", "question": "Imagine you're at the cabinet with the chair at your back, facing directly away from it. Where is the lamp relative to you?"}
+{"key": "p0t-0270", "question": "Suppose you stand at the chair, back turned to the TV so that you face directly away from it. Where would the table be relative to you?"}
+{"key": "p0t-0271", "question": "Picture standing at the TV with your back toward the chair, looking straight away from it. Where is the picture relative to you?"}
+{"key": "p0t-0272", "question": "You are standing at the sofa, and the table is directly behind your back; you face straight away from it. Where is the chair relative to you?"}
+{"key": "p0t-0273", "question": "Imagine standing at the table while facing the shelf. Where is the chair relative to you?"}
+{"key": "p0t-0274", "question": "Put yourself at the chair, with your back to the bookshelf and facing directly away from it. Relative to you, where is the picture?"}
+{"key": "p0t-0275", "question": "The chair is east of the cabinet. Which compass direction is the TV from the cabinet?"}
+{"key": "p0t-0276", "question": "Assume that, relative to the cabinet, the table lies northeast. In which compass direction is the TV from the cabinet?"}
+{"key": "p0t-0277", "question": "The cabinet is northwest of the toilet. Starting at the toilet, which compass direction is the stool?"}
+{"key": "p0t-0278", "question": "The TV lies north of the table. Where is the picture from the table, in compass terms?"}
+{"key": "p0t-0279", "question": "Suppose the chair is southwest of the table. From the chair, in which compass direction is the refrigerator?"}
+{"key": "p0t-0280", "question": "East of the picture stands the bookshelf. Which compass direction is the table from the picture?"}
+{"key": "p0t-0281", "question": "Given: the door is southeast of the picture. What compass direction is the sofa from the picture?"}
+{"key": "p0t-0282", "question": "The door is positioned north of the sofa. Taking the door as the reference point, in which compass direction is the bed?"}
+{"key": "p0t-0283", "question": "The door lies to the west of the lamp. Which compass direction is the table from the lamp?"}
+{"key": "p0t-0284", "question": "The sink is southeast of the door. Which compass direction points from the door to the TV?"}
+{"key": "p0t-0285", "question": "Northwest of the lamp is the chair. In which compass direction is the cabinet from the lamp?"}
+{"key": "p0t-0286", "question": "Suppose that the chair lies southeast of the bookshelf. In what compass direction is the door from the bookshelf?"}
+{"key": "p0t-0287", "question": "Accept that the chair is to the southeast of the TV. In which compass direction is the table from the TV?"}
+{"key": "p0t-0288", "question": "Consider the sofa to be southwest of the bookshelf. Which compass direction would lead you from the bookshelf to the table?"}
+{"key": "p0t-0289", "question": "Assume the door is southeast of the cabinet. With the door as the reference, which compass direction is the bed?"}
+{"key": "p0t-0290", "question": "The sink is to the east of the washing machine. From the washing machine, which compass direction is the cabinet?"}
+{"key": "p0t-0291", "question": "The picture is north of the chair. In compass terms, where is the bookshelf relative to the chair?"}
+{"key": "p0t-0292", "question": "The cabinet is northwest of the washing machine. What compass direction is the sink from the washing machine?"}
+{"key": "p0t-0293", "question": "The table is located east of the picture. Which compass direction leads from the picture to the chair?"}
+{"key": "p0t-0294", "question": "Given that the sofa is southeast of the picture, in which compass direction does the chair lie as seen from the picture?"}
+{"key": "p0t-0295", "question": "Take it as given that the bookshelf sits south of the sofa. Starting at the sofa, in what compass direction is the TV?"}
+{"key": "p0t-0296", "question": "If the bookshelf is southeast of the sofa, which compass direction points from the sofa toward the picture?"}
+{"key": "p0t-0297", "question": "Note that the table is northeast of the picture. Relative to the picture, which compass direction is the lamp in?"}
+{"key": "p0t-0298", "question": "The door is south of the shelf. From the shelf, which compass direction is the chair in?"}
+{"key": "p0t-0299", "question": "Knowing that the chair stands north of the table, which compass direction is the sofa from the table?"}
+{"key": "p0t-0300", "question": "Assume the cabinet is west of the toilet. If you start at the toilet, which compass direction points to the sink?"}
+{"key": "p0t-0301", "question": "Let the picture be northwest of the door. Which compass direction describes where the refrigerator is from the door?"}

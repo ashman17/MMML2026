@@ -1,0 +1,56 @@
+{
+ "reviewed_new_objects": 7,
+ "drop_objects": [
+  [
+   "hs_ai_004_010",
+   1
+  ],
+  [
+   "hs_ai_004_010",
+   7
+  ],
+  [
+   "hs_ai_004_010",
+   16
+  ]
+ ],
+ "dropped": [
+  {
+   "scene": "hs_ai_004_010",
+   "oid": 1,
+   "name": "sofa",
+   "label": "sofa",
+   "frame": "cam_00:95",
+   "items": [
+    "p0-dev-0157"
+   ],
+   "tile": 0,
+   "reason": "unclear small object, not recognizable as a sofa"
+  },
+  {
+   "scene": "hs_ai_004_010",
+   "oid": 7,
+   "name": "chair",
+   "label": "chair",
+   "frame": "cam_01:25",
+   "items": [
+    "p0-dev-0157"
+   ],
+   "tile": 1,
+   "reason": "white box, not recognizable as a chair"
+  },
+  {
+   "scene": "hs_ai_004_010",
+   "oid": 16,
+   "name": "TV",
+   "label": "television",
+   "frame": "cam_00:95",
+   "items": [
+    "p0-dev-0157"
+   ],
+   "tile": 2,
+   "reason": "small framed object, looks like a picture not a TV"
+  }
+ ],
+ "note": "objects already reviewed in audit/recog_dev keep that verdict"
+}

@@ -1,0 +1,1863 @@
+{
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+  "image_eps": 0.02,
+  "scene_eps": 0.05,
+  "manifest_sha256": "d1724c1e3231127ac5dbac1ba933041df1f70b429c44c348f85d323cbaa3aa11",
+  "results": {
+    "by_condition": {
+      "cond1_both_pos": {
+        "groups": {
+          "all": {
+            "n": 24,
+            "paired": 8,
+            "image": 14,
+            "scene": 16,
+            "same_answer": 18,
+            "invalid": 0,
+            "paired_accuracy": 0.333333,
+            "image_accuracy": 0.583333,
+            "scene_accuracy": 0.666667,
+            "wilson95": [
+              0.1797,
+              0.5329
+            ]
+          },
+          "type1_stationary_obj_moving_cam": {
+            "n": 6,
+            "paired": 0,
+            "image": 6,
+            "scene": 0,
+            "same_answer": 5,
+            "invalid": 0,
+            "paired_accuracy": 0.0,
+            "image_accuracy": 1.0,
+            "scene_accuracy": 0.0,
+            "wilson95": [
+              0.0,
+              0.3903
+            ]
+          },
+          "disagreement": {
+            "n": 18,
+            "paired": 4,
+            "image": 10,
+            "scene": 12,
+            "same_answer": 12,
+            "invalid": 0,
+            "paired_accuracy": 0.222222,
+            "image_accuracy": 0.555556,
+            "scene_accuracy": 0.666667,
+            "wilson95": [
+              0.09,
+              0.4521
+            ]
+          },
+          "camera_only": {
+            "n": 7,
+            "paired": 0,
+            "image": 6,
+            "scene": 0,
+            "same_answer": 6,
+            "invalid": 0,
+            "paired_accuracy": 0.0,
+            "image_accuracy": 0.857143,
+            "scene_accuracy": 0.0,
+            "wilson95": [
+              0.0,
+              0.3543
+            ]
+          },
+          "type2_cam_follows_moving_obj": {
+            "n": 6,
+            "paired": 0,
+            "image": 0,
+            "scene": 6,
+            "same_answer": 5,
+            "invalid": 0,
+            "paired_accuracy": 0.0,
+            "image_accuracy": 0.0,
+            "scene_accuracy": 1.0,
+            "wilson95": [
+              0.0,
+              0.3903
+            ]
+          },
+          "both": {
+            "n": 15,
+            "paired": 6,
+            "image": 6,
+            "scene": 14,
+            "same_answer": 10,
+            "invalid": 0,
+            "paired_accuracy": 0.4,
+            "image_accuracy": 0.4,
+            "scene_accuracy": 0.933333,
+            "wilson95": [
+              0.1982,
+              0.6425
+            ]
+          },
+          "type4_agreement": {
+            "n": 6,
+            "paired": 4,
+            "image": 4,
+            "scene": 4,
+            "same_answer": 6,
+            "invalid": 0,
+            "paired_accuracy": 0.666667,
+            "image_accuracy": 0.666667,
+            "scene_accuracy": 0.666667,
+            "wilson95": [
+              0.3,
+              0.9032
+            ]
+          },
+          "agreement": {
+            "n": 6,
+            "paired": 4,
+            "image": 4,
+            "scene": 4,
+            "same_answer": 6,
+            "invalid": 0,
+            "paired_accuracy": 0.666667,
+            "image_accuracy": 0.666667,
+            "scene_accuracy": 0.666667,
+            "wilson95": [
+              0.3,
+              0.9032
+            ]
+          },
+          "object_only": {
+            "n": 2,
+            "paired": 2,
+            "image": 2,
+            "scene": 2,
+            "same_answer": 2,
+            "invalid": 0,
+            "paired_accuracy": 1.0,
+            "image_accuracy": 1.0,
+            "scene_accuracy": 1.0,
+            "wilson95": [
+              0.3424,
+              1.0
+            ]
+          },
+          "type3_opposite_directions": {
+            "n": 6,
+            "paired": 4,
+            "image": 4,
+            "scene": 6,
+            "same_answer": 2,
+            "invalid": 0,
+            "paired_accuracy": 0.666667,
+            "image_accuracy": 0.666667,
+            "scene_accuracy": 1.0,
+            "wilson95": [
+              0.3,
+              0.9032
+            ]
+          }
+        },
+        "still_breakdown": {
+          "image_still_all": {
+            "n": 8,
+            "correct": 0,
+            "accuracy": 0.0,
+            "wilson95": [
+              0.0,
+              0.3244
+            ]
+          },
+          "image_still_type2": {
+            "n": 6,
+            "correct": 0,
+            "accuracy": 0.0,
+            "wilson95": [
+              0.0,
+              0.3903
+            ]
+          },
+          "image_still_type4_agree": {
+            "n": 2,
+            "correct": 0,
+            "accuracy": 0.0,
+            "wilson95": [
+              0.0,
+              0.6576
+            ]
+          },
+          "image_false_still_on_moving": {
+            "n": 16,
+            "pred_still": 0,
+            "rate": 0.0
+          },
+          "scene_still_all": {
+            "n": 8,
+            "correct": 0,
+            "accuracy": 0.0,
+            "wilson95": [
+              0.0,
+              0.3244
+            ]
+          },
+          "scene_still_type1": {
+            "n": 6,
+            "correct": 0,
+            "accuracy": 0.0,
+            "wilson95": [
+              0.0,
+              0.3903
+            ]
+          },
+          "scene_still_type4_agree": {
+            "n": 2,
+            "correct": 0,
+            "accuracy": 0.0,
+            "wilson95": [
+              0.0,
+              0.6576
+            ]
+          },
+          "scene_false_still_on_moving": {
+            "n": 16,
+            "pred_still": 0,
+            "rate": 0.0
+          }
+        },
+        "confusion": {
+          "image": {
+            "gold=left->pred=left": 8,
+            "gold=right->pred=left": 2,
+            "gold=right->pred=right": 6,
+            "gold=still->pred=left": 6,
+            "gold=still->pred=right": 2
+          },
+          "scene": {
+            "gold=left->pred=left": 8,
+            "gold=right->pred=right": 8,
+            "gold=still->pred=left": 6,
+            "gold=still->pred=right": 2
+          }
+        }
+      },
+      "cond2_frame_pos": {
+        "groups": {
+          "all": {
+            "n": 24,
+            "paired": 12,
+            "image": 16,
+            "scene": 18,
+            "same_answer": 11,
+            "invalid": 0,
+            "paired_accuracy": 0.5,
+            "image_accuracy": 0.666667,
+            "scene_accuracy": 0.75,
+            "wilson95": [
+              0.3143,
+              0.6857
+            ]
+          },
+          "type1_stationary_obj_moving_cam": {
+            "n": 6,
+            "paired": 2,
+            "image": 6,
+            "scene": 2,
+            "same_answer": 2,
+            "invalid": 0,
+            "paired_accuracy": 0.333333,
+            "image_accuracy": 1.0,
+            "scene_accuracy": 0.333333,
+            "wilson95": [
+              0.0968,
+              0.7
+            ]
+          },
+          "disagreement": {
+            "n": 18,
+            "paired": 8,
+            "image": 12,
+            "scene": 14,
+            "same_answer": 6,
+            "invalid": 0,
+            "paired_accuracy": 0.444444,
+            "image_accuracy": 0.666667,
+            "scene_accuracy": 0.777778,
+            "wilson95": [
+              0.2456,
+              0.6628
+            ]
+          },
+          "camera_only": {
+            "n": 7,
+            "paired": 2,
+            "image": 6,
+            "scene": 2,
+            "same_answer": 3,
+            "invalid": 0,
+            "paired_accuracy": 0.285714,
+            "image_accuracy": 0.857143,
+            "scene_accuracy": 0.285714,
+            "wilson95": [
+              0.0822,
+              0.6411
+            ]
+          },
+          "type2_cam_follows_moving_obj": {
+            "n": 6,
+            "paired": 0,
+            "image": 0,
+            "scene": 6,
+            "same_answer": 4,
+            "invalid": 0,
+            "paired_accuracy": 0.0,
+            "image_accuracy": 0.0,
+            "scene_accuracy": 1.0,
+            "wilson95": [
+              0.0,
+              0.3903
+            ]
+          },
+          "both": {
+            "n": 15,
+            "paired": 8,
+            "image": 8,
+            "scene": 14,
+            "same_answer": 6,
+            "invalid": 0,
+            "paired_accuracy": 0.533333,
+            "image_accuracy": 0.533333,
+            "scene_accuracy": 0.933333,
+            "wilson95": [
+              0.3012,
+              0.7519
+            ]
+          },
+          "type4_agreement": {
+            "n": 6,
+            "paired": 4,
+            "image": 4,
+            "scene": 4,
+            "same_answer": 5,
+            "invalid": 0,
+            "paired_accuracy": 0.666667,
+            "image_accuracy": 0.666667,
+            "scene_accuracy": 0.666667,
+            "wilson95": [
+              0.3,
+              0.9032
+            ]
+          },
+          "agreement": {
+            "n": 6,
+            "paired": 4,
+            "image": 4,
+            "scene": 4,
+            "same_answer": 5,
+            "invalid": 0,
+            "paired_accuracy": 0.666667,
+            "image_accuracy": 0.666667,
+            "scene_accuracy": 0.666667,
+            "wilson95": [
+              0.3,
+              0.9032
+            ]
+          },
+          "object_only": {
+            "n": 2,
+            "paired": 2,
+            "image": 2,
+            "scene": 2,
+            "same_answer": 2,
+            "invalid": 0,
+            "paired_accuracy": 1.0,
+            "image_accuracy": 1.0,
+            "scene_accuracy": 1.0,
+            "wilson95": [
+              0.3424,
+              1.0
+            ]
+          },
+          "type3_opposite_directions": {
+            "n": 6,
+            "paired": 6,
+            "image": 6,
+            "scene": 6,
+            "same_answer": 0,
+            "invalid": 0,
+            "paired_accuracy": 1.0,
+            "image_accuracy": 1.0,
+            "scene_accuracy": 1.0,
+            "wilson95": [
+              0.6097,
+              1.0
+            ]
+          }
+        },
+        "still_breakdown": {
+          "image_still_all": {
+            "n": 8,
+            "correct": 0,
+            "accuracy": 0.0,
+            "wilson95": [
+              0.0,
+              0.3244
+            ]
+          },
+          "image_still_type2": {
+            "n": 6,
+            "correct": 0,
+            "accuracy": 0.0,
+            "wilson95": [
+              0.0,
+              0.3903
+            ]
+          },
+          "image_still_type4_agree": {
+            "n": 2,
+            "correct": 0,
+            "accuracy": 0.0,
+            "wilson95": [
+              0.0,
+              0.6576
+            ]
+          },
+          "image_false_still_on_moving": {
+            "n": 16,
+            "pred_still": 0,
+            "rate": 0.0
+          },
+          "scene_still_all": {
+            "n": 8,
+            "correct": 2,
+            "accuracy": 0.25,
+            "wilson95": [
+              0.0715,
+              0.5907
+            ]
+          },
+          "scene_still_type1": {
+            "n": 6,
+            "correct": 2,
+            "accuracy": 0.333333,
+            "wilson95": [
+              0.0968,
+              0.7
+            ]
+          },
+          "scene_still_type4_agree": {
+            "n": 2,
+            "correct": 0,
+            "accuracy": 0.0,
+            "wilson95": [
+              0.0,
+              0.6576
+            ]
+          },
+          "scene_false_still_on_moving": {
+            "n": 16,
+            "pred_still": 0,
+            "rate": 0.0
+          }
+        },
+        "confusion": {
+          "image": {
+            "gold=left->pred=left": 8,
+            "gold=right->pred=right": 8,
+            "gold=still->pred=left": 7,
+            "gold=still->pred=right": 1
+          },
+          "scene": {
+            "gold=left->pred=left": 8,
+            "gold=right->pred=right": 8,
+            "gold=still->pred=left": 4,
+            "gold=still->pred=right": 2,
+            "gold=still->pred=still": 2
+          }
+        }
+      },
+      "cond3_frame_delta": {
+        "groups": {
+          "all": {
+            "n": 24,
+            "paired": 11,
+            "image": 16,
+            "scene": 17,
+            "same_answer": 13,
+            "invalid": 0,
+            "paired_accuracy": 0.458333,
+            "image_accuracy": 0.666667,
+            "scene_accuracy": 0.708333,
+            "wilson95": [
+              0.2789,
+              0.6493
+            ]
+          },
+          "type1_stationary_obj_moving_cam": {
+            "n": 6,
+            "paired": 1,
+            "image": 6,
+            "scene": 1,
+            "same_answer": 4,
+            "invalid": 0,
+            "paired_accuracy": 0.166667,
+            "image_accuracy": 1.0,
+            "scene_accuracy": 0.166667,
+            "wilson95": [
+              0.0301,
+              0.5635
+            ]
+          },
+          "disagreement": {
+            "n": 18,
+            "paired": 7,
+            "image": 12,
+            "scene": 13,
+            "same_answer": 8,
+            "invalid": 0,
+            "paired_accuracy": 0.388889,
+            "image_accuracy": 0.666667,
+            "scene_accuracy": 0.722222,
+            "wilson95": [
+              0.2031,
+              0.6138
+            ]
+          },
+          "camera_only": {
+            "n": 7,
+            "paired": 1,
+            "image": 6,
+            "scene": 1,
+            "same_answer": 5,
+            "invalid": 0,
+            "paired_accuracy": 0.142857,
+            "image_accuracy": 0.857143,
+            "scene_accuracy": 0.142857,
+            "wilson95": [
+              0.0257,
+              0.5131
+            ]
+          },
+          "type2_cam_follows_moving_obj": {
+            "n": 6,
+            "paired": 0,
+            "image": 0,
+            "scene": 6,
+            "same_answer": 4,
+            "invalid": 0,
+            "paired_accuracy": 0.0,
+            "image_accuracy": 0.0,
+            "scene_accuracy": 1.0,
+            "wilson95": [
+              0.0,
+              0.3903
+            ]
+          },
+          "both": {
+            "n": 15,
+            "paired": 8,
+            "image": 8,
+            "scene": 14,
+            "same_answer": 6,
+            "invalid": 0,
+            "paired_accuracy": 0.533333,
+            "image_accuracy": 0.533333,
+            "scene_accuracy": 0.933333,
+            "wilson95": [
+              0.3012,
+              0.7519
+            ]
+          },
+          "type4_agreement": {
+            "n": 6,
+            "paired": 4,
+            "image": 4,
+            "scene": 4,
+            "same_answer": 5,
+            "invalid": 0,
+            "paired_accuracy": 0.666667,
+            "image_accuracy": 0.666667,
+            "scene_accuracy": 0.666667,
+            "wilson95": [
+              0.3,
+              0.9032
+            ]
+          },
+          "agreement": {
+            "n": 6,
+            "paired": 4,
+            "image": 4,
+            "scene": 4,
+            "same_answer": 5,
+            "invalid": 0,
+            "paired_accuracy": 0.666667,
+            "image_accuracy": 0.666667,
+            "scene_accuracy": 0.666667,
+            "wilson95": [
+              0.3,
+              0.9032
+            ]
+          },
+          "object_only": {
+            "n": 2,
+            "paired": 2,
+            "image": 2,
+            "scene": 2,
+            "same_answer": 2,
+            "invalid": 0,
+            "paired_accuracy": 1.0,
+            "image_accuracy": 1.0,
+            "scene_accuracy": 1.0,
+            "wilson95": [
+              0.3424,
+              1.0
+            ]
+          },
+          "type3_opposite_directions": {
+            "n": 6,
+            "paired": 6,
+            "image": 6,
+            "scene": 6,
+            "same_answer": 0,
+            "invalid": 0,
+            "paired_accuracy": 1.0,
+            "image_accuracy": 1.0,
+            "scene_accuracy": 1.0,
+            "wilson95": [
+              0.6097,
+              1.0
+            ]
+          }
+        },
+        "still_breakdown": {
+          "image_still_all": {
+            "n": 8,
+            "correct": 0,
+            "accuracy": 0.0,
+            "wilson95": [
+              0.0,
+              0.3244
+            ]
+          },
+          "image_still_type2": {
+            "n": 6,
+            "correct": 0,
+            "accuracy": 0.0,
+            "wilson95": [
+              0.0,
+              0.3903
+            ]
+          },
+          "image_still_type4_agree": {
+            "n": 2,
+            "correct": 0,
+            "accuracy": 0.0,
+            "wilson95": [
+              0.0,
+              0.6576
+            ]
+          },
+          "image_false_still_on_moving": {
+            "n": 16,
+            "pred_still": 0,
+            "rate": 0.0
+          },
+          "scene_still_all": {
+            "n": 8,
+            "correct": 1,
+            "accuracy": 0.125,
+            "wilson95": [
+              0.0224,
+              0.4709
+            ]
+          },
+          "scene_still_type1": {
+            "n": 6,
+            "correct": 1,
+            "accuracy": 0.166667,
+            "wilson95": [
+              0.0301,
+              0.5635
+            ]
+          },
+          "scene_still_type4_agree": {
+            "n": 2,
+            "correct": 0,
+            "accuracy": 0.0,
+            "wilson95": [
+              0.0,
+              0.6576
+            ]
+          },
+          "scene_false_still_on_moving": {
+            "n": 16,
+            "pred_still": 0,
+            "rate": 0.0
+          }
+        },
+        "confusion": {
+          "image": {
+            "gold=left->pred=left": 8,
+            "gold=right->pred=right": 8,
+            "gold=still->pred=left": 7,
+            "gold=still->pred=right": 1
+          },
+          "scene": {
+            "gold=left->pred=left": 8,
+            "gold=right->pred=right": 8,
+            "gold=still->pred=left": 5,
+            "gold=still->pred=right": 2,
+            "gold=still->pred=still": 1
+          }
+        }
+      }
+    },
+    "transition_summary": {
+      "c1_to_c2": {
+        "FIXED": 4,
+        "STILL_FAIL": 12,
+        "STILL_PASS": 8
+      },
+      "c2_to_c3": {
+        "REGRESSED": 1,
+        "STILL_FAIL": 12,
+        "STILL_PASS": 11
+      },
+      "c1_to_c3": {
+        "STILL_FAIL": 13,
+        "FIXED": 3,
+        "STILL_PASS": 8
+      }
+    },
+    "per_pair_table": [
+      {
+        "id": "movi-e-170",
+        "pair_type": "type1_stationary_obj_moving_cam",
+        "pair_type_title": "Type 1: Stationary object, moving camera (img=L/R, scene=still)",
+        "regime": "camera_only",
+        "target": "pink polka-dot lunch box",
+        "gold": [
+          "right",
+          "still"
+        ],
+        "du": 0.04233,
+        "dx": 0.00149,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "right",
+              "right"
+            ],
+            "image_ok": true,
+            "scene_ok": false,
+            "paired_ok": false
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "right",
+              "still"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "right",
+              "right"
+            ],
+            "image_ok": true,
+            "scene_ok": false,
+            "paired_ok": false
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "FIXED",
+          "c2_to_c3": "REGRESSED",
+          "c1_to_c3": "STILL_FAIL"
+        }
+      },
+      {
+        "id": "movi-e-202",
+        "pair_type": "type1_stationary_obj_moving_cam",
+        "pair_type_title": "Type 1: Stationary object, moving camera (img=L/R, scene=still)",
+        "regime": "camera_only",
+        "target": "white porcelain teapot",
+        "gold": [
+          "right",
+          "still"
+        ],
+        "du": 0.04396,
+        "dx": -5e-05,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "right",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": false,
+            "paired_ok": false
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "right",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": false,
+            "paired_ok": false
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "right",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": false,
+            "paired_ok": false
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_FAIL",
+          "c2_to_c3": "STILL_FAIL",
+          "c1_to_c3": "STILL_FAIL"
+        }
+      },
+      {
+        "id": "movi-e-36",
+        "pair_type": "type1_stationary_obj_moving_cam",
+        "pair_type_title": "Type 1: Stationary object, moving camera (img=L/R, scene=still)",
+        "regime": "camera_only",
+        "target": "coiled white Ethernet cable",
+        "gold": [
+          "left",
+          "still"
+        ],
+        "du": -0.15433,
+        "dx": -0.00797,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": false,
+            "paired_ok": false
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": false,
+            "paired_ok": false
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": false,
+            "paired_ok": false
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_FAIL",
+          "c2_to_c3": "STILL_FAIL",
+          "c1_to_c3": "STILL_FAIL"
+        }
+      },
+      {
+        "id": "movi-e-560",
+        "pair_type": "type1_stationary_obj_moving_cam",
+        "pair_type_title": "Type 1: Stationary object, moving camera (img=L/R, scene=still)",
+        "regime": "camera_only",
+        "target": "yellow wooden rolling lion toy",
+        "gold": [
+          "left",
+          "still"
+        ],
+        "du": -0.09725,
+        "dx": -0.00051,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": false,
+            "paired_ok": false
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": false,
+            "paired_ok": false
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": false,
+            "paired_ok": false
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_FAIL",
+          "c2_to_c3": "STILL_FAIL",
+          "c1_to_c3": "STILL_FAIL"
+        }
+      },
+      {
+        "id": "movi-e-731",
+        "pair_type": "type1_stationary_obj_moving_cam",
+        "pair_type_title": "Type 1: Stationary object, moving camera (img=L/R, scene=still)",
+        "regime": "camera_only",
+        "target": "brown Rayna ankle boot",
+        "gold": [
+          "left",
+          "still"
+        ],
+        "du": -0.04179,
+        "dx": -0.00022,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": false,
+            "paired_ok": false
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "left",
+              "right"
+            ],
+            "image_ok": true,
+            "scene_ok": false,
+            "paired_ok": false
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": false,
+            "paired_ok": false
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_FAIL",
+          "c2_to_c3": "STILL_FAIL",
+          "c1_to_c3": "STILL_FAIL"
+        }
+      },
+      {
+        "id": "movi-e-963",
+        "pair_type": "type1_stationary_obj_moving_cam",
+        "pair_type_title": "Type 1: Stationary object, moving camera (img=L/R, scene=still)",
+        "regime": "camera_only",
+        "target": "tan leather boat shoe",
+        "gold": [
+          "right",
+          "still"
+        ],
+        "du": 0.06919,
+        "dx": 0.0,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "right",
+              "right"
+            ],
+            "image_ok": true,
+            "scene_ok": false,
+            "paired_ok": false
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "right",
+              "still"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "right",
+              "still"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "FIXED",
+          "c2_to_c3": "STILL_PASS",
+          "c1_to_c3": "FIXED"
+        }
+      },
+      {
+        "id": "movi-e-190",
+        "pair_type": "type2_cam_follows_moving_obj",
+        "pair_type_title": "Type 2: Camera follows moving object (img=still, scene=L/R)",
+        "regime": "both",
+        "target": "white HP ink-cartridge box",
+        "gold": [
+          "still",
+          "right"
+        ],
+        "du": 0.00134,
+        "dx": 0.23044,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "right",
+              "right"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "right",
+              "right"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "right",
+              "right"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_FAIL",
+          "c2_to_c3": "STILL_FAIL",
+          "c1_to_c3": "STILL_FAIL"
+        }
+      },
+      {
+        "id": "movi-e-277",
+        "pair_type": "type2_cam_follows_moving_obj",
+        "pair_type_title": "Type 2: Camera follows moving object (img=still, scene=L/R)",
+        "regime": "both",
+        "target": "white porcelain teapot",
+        "gold": [
+          "still",
+          "left"
+        ],
+        "du": -0.00028,
+        "dx": -0.30009,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_FAIL",
+          "c2_to_c3": "STILL_FAIL",
+          "c1_to_c3": "STILL_FAIL"
+        }
+      },
+      {
+        "id": "movi-e-37",
+        "pair_type": "type2_cam_follows_moving_obj",
+        "pair_type_title": "Type 2: Camera follows moving object (img=still, scene=L/R)",
+        "regime": "both",
+        "target": "white porcelain teapot",
+        "gold": [
+          "still",
+          "left"
+        ],
+        "du": -0.00933,
+        "dx": -0.22191,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_FAIL",
+          "c2_to_c3": "STILL_FAIL",
+          "c1_to_c3": "STILL_FAIL"
+        }
+      },
+      {
+        "id": "movi-e-753",
+        "pair_type": "type2_cam_follows_moving_obj",
+        "pair_type_title": "Type 2: Camera follows moving object (img=still, scene=L/R)",
+        "regime": "both",
+        "target": "multicolored wooden ladybug bead toy",
+        "gold": [
+          "still",
+          "right"
+        ],
+        "du": -0.00459,
+        "dx": 0.19436,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "right",
+              "right"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "left",
+              "right"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "left",
+              "right"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_FAIL",
+          "c2_to_c3": "STILL_FAIL",
+          "c1_to_c3": "STILL_FAIL"
+        }
+      },
+      {
+        "id": "movi-e-878",
+        "pair_type": "type2_cam_follows_moving_obj",
+        "pair_type_title": "Type 2: Camera follows moving object (img=still, scene=L/R)",
+        "regime": "both",
+        "target": "dark brown UGG ankle boot",
+        "gold": [
+          "still",
+          "left"
+        ],
+        "du": -0.00822,
+        "dx": -0.12801,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_FAIL",
+          "c2_to_c3": "STILL_FAIL",
+          "c1_to_c3": "STILL_FAIL"
+        }
+      },
+      {
+        "id": "movi-e-889",
+        "pair_type": "type2_cam_follows_moving_obj",
+        "pair_type_title": "Type 2: Camera follows moving object (img=still, scene=L/R)",
+        "regime": "both",
+        "target": "pink plant pot",
+        "gold": [
+          "still",
+          "right"
+        ],
+        "du": -0.00545,
+        "dx": 0.18038,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "left",
+              "right"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "left",
+              "right"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "left",
+              "right"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_FAIL",
+          "c2_to_c3": "STILL_FAIL",
+          "c1_to_c3": "STILL_FAIL"
+        }
+      },
+      {
+        "id": "movi-e-168",
+        "pair_type": "type3_opposite_directions",
+        "pair_type_title": "Type 3: Opposite directions (img=L/R, scene=R/L)",
+        "regime": "both",
+        "target": "black-and-red HyperX headset box",
+        "gold": [
+          "left",
+          "right"
+        ],
+        "du": -0.06874,
+        "dx": 1.01488,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "left",
+              "right"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "left",
+              "right"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "left",
+              "right"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_PASS",
+          "c2_to_c3": "STILL_PASS",
+          "c1_to_c3": "STILL_PASS"
+        }
+      },
+      {
+        "id": "movi-e-215",
+        "pair_type": "type3_opposite_directions",
+        "pair_type_title": "Type 3: Opposite directions (img=L/R, scene=R/L)",
+        "regime": "both",
+        "target": "brown toy squirrel figurine",
+        "gold": [
+          "right",
+          "left"
+        ],
+        "du": 0.60174,
+        "dx": -0.1546,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "right",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "right",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "right",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_PASS",
+          "c2_to_c3": "STILL_PASS",
+          "c1_to_c3": "STILL_PASS"
+        }
+      },
+      {
+        "id": "movi-e-308",
+        "pair_type": "type3_opposite_directions",
+        "pair_type_title": "Type 3: Opposite directions (img=L/R, scene=R/L)",
+        "regime": "both",
+        "target": "light-blue plastic double dog dish",
+        "gold": [
+          "left",
+          "right"
+        ],
+        "du": -0.04477,
+        "dx": 0.15884,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "left",
+              "right"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "left",
+              "right"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "left",
+              "right"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_PASS",
+          "c2_to_c3": "STILL_PASS",
+          "c1_to_c3": "STILL_PASS"
+        }
+      },
+      {
+        "id": "movi-e-396",
+        "pair_type": "type3_opposite_directions",
+        "pair_type_title": "Type 3: Opposite directions (img=L/R, scene=R/L)",
+        "regime": "both",
+        "target": "pink plant pot",
+        "gold": [
+          "right",
+          "left"
+        ],
+        "du": 0.05538,
+        "dx": -0.14135,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "right",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "right",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "FIXED",
+          "c2_to_c3": "STILL_PASS",
+          "c1_to_c3": "FIXED"
+        }
+      },
+      {
+        "id": "movi-e-416",
+        "pair_type": "type3_opposite_directions",
+        "pair_type_title": "Type 3: Opposite directions (img=L/R, scene=R/L)",
+        "regime": "both",
+        "target": "silver-grey supplement bottle with a red stripe",
+        "gold": [
+          "right",
+          "left"
+        ],
+        "du": 0.08167,
+        "dx": -0.1405,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": false,
+            "scene_ok": true,
+            "paired_ok": false
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "right",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "right",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "FIXED",
+          "c2_to_c3": "STILL_PASS",
+          "c1_to_c3": "FIXED"
+        }
+      },
+      {
+        "id": "movi-e-858",
+        "pair_type": "type3_opposite_directions",
+        "pair_type_title": "Type 3: Opposite directions (img=L/R, scene=R/L)",
+        "regime": "both",
+        "target": "white-and-blue Epson ink-cartridge box",
+        "gold": [
+          "left",
+          "right"
+        ],
+        "du": -0.08033,
+        "dx": 0.20232,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "left",
+              "right"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "left",
+              "right"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "left",
+              "right"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_PASS",
+          "c2_to_c3": "STILL_PASS",
+          "c1_to_c3": "STILL_PASS"
+        }
+      },
+      {
+        "id": "movi-d-139",
+        "pair_type": "type4_agreement",
+        "pair_type_title": "Type 4: Agreement (img == scene)",
+        "regime": "object_only",
+        "target": "pink plant pot",
+        "gold": [
+          "right",
+          "right"
+        ],
+        "du": 0.22479,
+        "dx": 0.82312,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "right",
+              "right"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "right",
+              "right"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "right",
+              "right"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_PASS",
+          "c2_to_c3": "STILL_PASS",
+          "c1_to_c3": "STILL_PASS"
+        }
+      },
+      {
+        "id": "movi-d-249",
+        "pair_type": "type4_agreement",
+        "pair_type_title": "Type 4: Agreement (img == scene)",
+        "regime": "object_only",
+        "target": "tan brimmed hat",
+        "gold": [
+          "left",
+          "left"
+        ],
+        "du": -0.35,
+        "dx": -2.01944,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_PASS",
+          "c2_to_c3": "STILL_PASS",
+          "c1_to_c3": "STILL_PASS"
+        }
+      },
+      {
+        "id": "movi-e-275",
+        "pair_type": "type4_agreement",
+        "pair_type_title": "Type 4: Agreement (img == scene)",
+        "regime": "both",
+        "target": "silver-grey supplement bottle with a red stripe",
+        "gold": [
+          "still",
+          "still"
+        ],
+        "du": -0.00874,
+        "dx": 0.00787,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": false,
+            "scene_ok": false,
+            "paired_ok": false
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "left",
+              "right"
+            ],
+            "image_ok": false,
+            "scene_ok": false,
+            "paired_ok": false
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "left",
+              "right"
+            ],
+            "image_ok": false,
+            "scene_ok": false,
+            "paired_ok": false
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_FAIL",
+          "c2_to_c3": "STILL_FAIL",
+          "c1_to_c3": "STILL_FAIL"
+        }
+      },
+      {
+        "id": "movi-e-663",
+        "pair_type": "type4_agreement",
+        "pair_type_title": "Type 4: Agreement (img == scene)",
+        "regime": "both",
+        "target": "tan round plant pot",
+        "gold": [
+          "left",
+          "left"
+        ],
+        "du": -0.22208,
+        "dx": -0.73575,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_PASS",
+          "c2_to_c3": "STILL_PASS",
+          "c1_to_c3": "STILL_PASS"
+        }
+      },
+      {
+        "id": "movi-e-862",
+        "pair_type": "type4_agreement",
+        "pair_type_title": "Type 4: Agreement (img == scene)",
+        "regime": "both",
+        "target": "red plastic bowl",
+        "gold": [
+          "right",
+          "right"
+        ],
+        "du": 0.45671,
+        "dx": 1.76394,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "right",
+              "right"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "right",
+              "right"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "right",
+              "right"
+            ],
+            "image_ok": true,
+            "scene_ok": true,
+            "paired_ok": true
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_PASS",
+          "c2_to_c3": "STILL_PASS",
+          "c1_to_c3": "STILL_PASS"
+        }
+      },
+      {
+        "id": "movi-e-978",
+        "pair_type": "type4_agreement",
+        "pair_type_title": "Type 4: Agreement (img == scene)",
+        "regime": "camera_only",
+        "target": "blue ceramic orchid pot",
+        "gold": [
+          "still",
+          "still"
+        ],
+        "du": -0.00887,
+        "dx": -0.00065,
+        "conditions": {
+          "cond1_both_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": false,
+            "scene_ok": false,
+            "paired_ok": false
+          },
+          "cond2_frame_pos": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": false,
+            "scene_ok": false,
+            "paired_ok": false
+          },
+          "cond3_frame_delta": {
+            "pred": [
+              "left",
+              "left"
+            ],
+            "image_ok": false,
+            "scene_ok": false,
+            "paired_ok": false
+          }
+        },
+        "transitions": {
+          "c1_to_c2": "STILL_FAIL",
+          "c2_to_c3": "STILL_FAIL",
+          "c1_to_c3": "STILL_FAIL"
+        }
+      }
+    ]
+  }
+}

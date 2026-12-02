@@ -1,0 +1,2899 @@
+{
+ "f1": {
+  "i9v3:h9-test-002:obs_at_premise:036704": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-003:obs_camera:640453": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-012:obs_compass:395752": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-025:ego:373719": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-042:card_rel_north:723958": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-022:obs_compass:059863": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9b:h9b-test-009:ego:373719": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-027:card_camera:592991": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-016:obs_camera:054075": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-036:ego:373719": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-007:obs_object_facing:342378": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-015:card_camera:455715": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-000:obs_toward_turn90:991951": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8c:h8-test-042:card_rel_reversed:452322": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-calib-007:obs_toward_turn180:000948": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-043:obs_toward_turn270:103416": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-calib-012:ego:388770": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8c:h8-test-046:card_rel_north:723958": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-calib-008:obs_at_premise:036704": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-046:obs_toward_turn0:047298": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-028:card_facing:241495": {
+   "raw": "To determine the compass direction of the window from the chair, we need to analyze",
+   "pred": null
+  },
+  "i8c:h8-calib-018:card_rel_other:502430": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-032:obs_compass:229347": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-029:card_camera:793758": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9b:h9b-test-001:ego:373719": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i9b:h9b-test-012:obs_toward_turn180:000948": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9b:h9b-test-007:card_camera:601714": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-012:card_rel_north:723958": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-018:ego:373719": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-002:obs_at_premise:036704": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-026:obs_compass:570209": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-045:card_camera:601714": {
+   "raw": "```\nA\n```",
+   "pred": "A"
+  },
+  "i9b:h9b-test-014:obs_compass:256817": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-008:card_camera:909325": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9b:h9b-test-012:card_rel_query_from_premise:496337": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i9v3:h9-test-013:card_rel_north:723958": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-002:card_rel_north:723958": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-037:obs_camera:640453": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-030:obs_toward_turn270:103416": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-009:card_rel_query_from_premise:201493": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8c:h8-test-044:obs_toward_turn90:991951": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-029:card_rel_other:306519": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-044:obs_toward_turn0:047298": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-011:obs_toward_turn90:991951": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-026:card_rel_north:723958": {
+   "raw": "To determine the compass direction of the window from the table, we need to analyze",
+   "pred": null
+  },
+  "i8v2:h8r-test-020:ego:373719": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-028:obs_at_premise:036704": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-024:obs_toward_turn90:991951": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-027:card_rel_other:536420": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-007:obs_toward_turn270:103416": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9b:h9b-test-013:obs_toward_turn270:103416": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8c:h8-calib-014:ego:373719": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-013:card_camera:529271": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-042:obs_toward_turn90:991951": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-001:obs_object_facing:342378": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i9v3:h9-test-012:card_rel_other:051936": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8c:h8-test-046:obs_toward_turn180:000948": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-024:card_rel_other:306519": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-024:card_rel_reversed:382253": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i9b:h9b-test-000:ego:373719": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-calib-019:ego:388770": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-014:obs_toward_turn90:991951": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i9v3:h9-test-002:card_facing:142372": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-011:obs_toward_turn90:991951": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-045:card_rel_reversed:295089": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-033:card_rel_query_from_premise:080714": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-047:obs_camera:640453": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-025:card_facing:341818": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-027:card_rel_query_from_premise:496337": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-023:obs_toward_turn90:991951": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-023:obs_toward_turn90:991951": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9b:h9b-test-015:card_rel_other:463814": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-025:card_camera:592991": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-011:card_rel_query_from_premise:080714": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-006:card_rel_other:477838": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8c:h8-calib-005:obs_at_premise:036704": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-009:obs_toward_turn0:047298": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-029:card_rel_reversed:920007": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-023:obs_toward_turn180:000948": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9b:h9b-test-000:obs_at_premise:036704": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-008:obs_compass:402464": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9b:h9b-test-014:obs_toward_turn90:991951": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-009:obs_camera:054075": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-046:card_facing:341818": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-006:card_rel_reversed:452322": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i9b:h9b-test-014:card_rel_other:051936": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-023:card_camera:592991": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-012:card_facing:913521": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8c:h8-calib-020:obs_toward_turn180:000948": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9b:h9b-test-013:card_rel_other:477838": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8c:h8-calib-013:ego:373719": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-006:obs_at_premise:036704": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-006:card_facing:796529": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-015:obs_camera:054075": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-calib-010:card_rel_north:723958": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-044:card_rel_query_from_premise:201493": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-calib-019:obs_toward_turn90:991951": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-calib-019:obs_toward_turn180:000948": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-001:obs_toward_turn90:991951": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-024:card_rel_north:723958": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-010:obs_toward_turn180:000948": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-008:card_rel_reversed:961475": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-025:card_rel_reversed:920007": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-025:obs_toward_turn0:047298": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-011:card_rel_other:162114": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-022:ego:373719": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i9v3:h9-test-024:obs_compass:456120": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-001:obs_at_premise:036704": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9b:h9b-test-001:card_camera:280743": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-023:card_facing:913521": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-044:card_rel_north:723958": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-026:card_camera:793758": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9b:h9b-test-009:card_camera:601714": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i9b:h9b-test-013:obs_toward_turn0:047298": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i9b:h9b-test-012:obs_toward_turn270:103416": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9b:h9b-test-015:obs_toward_turn0:047298": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-013:obs_at_premise:036704": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-033:obs_at_premise:036704": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-000:obs_at_premise:036704": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-021:obs_toward_turn270:103416": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-035:card_camera:601700": {
+   "raw": "```\nB\n```",
+   "pred": "B"
+  },
+  "i8c:h8-calib-009:card_rel_other:051936": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-013:card_rel_other:536420": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-030:card_facing:549167": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-030:card_camera:761145": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-023:obs_compass:457975": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i9b:h9b-test-013:obs_toward_turn90:991951": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-023:card_facing:549167": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-024:card_rel_query_from_premise:548996": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9b:h9b-test-003:obs_compass:953551": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-calib-009:card_rel_query_from_premise:080714": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-028:card_rel_reversed:452322": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-043:obs_object_facing:342378": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-014:obs_compass:256817": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-010:obs_toward_turn270:103416": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-018:obs_object_facing:342378": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-calib-020:obs_at_premise:036704": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-calib-018:obs_compass:925937": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-009:card_rel_north:723958": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i9b:h9b-test-014:obs_toward_turn270:103416": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9b:h9b-test-014:card_rel_north:723958": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-010:obs_camera:054075": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-047:obs_toward_turn270:103416": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-022:card_rel_other:477838": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-019:card_camera:601700": {
+   "raw": "```\nC\n```",
+   "pred": "C"
+  },
+  "i8c:h8-test-035:obs_camera:640453": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-008:ego:373719": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-011:obs_at_premise:036704": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-043:obs_toward_turn0:047298": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-028:obs_toward_turn270:103416": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-021:obs_camera:640453": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-009:obs_toward_turn270:103416": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-012:ego:373719": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-025:obs_toward_turn180:000948": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8c:h8-calib-018:obs_toward_turn270:103416": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9b:h9b-test-005:obs_camera:640453": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-014:obs_toward_turn0:047298": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-024:card_rel_query_from_premise:201493": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-023:obs_object_facing:342378": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9b:h9b-test-015:obs_toward_turn180:000948": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-046:card_rel_other:051936": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-026:obs_camera:054075": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-014:card_rel_north:723958": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i9b:h9b-test-014:obs_toward_turn0:047298": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i9b:h9b-test-004:card_rel_north:723958": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-010:card_rel_query_from_premise:765944": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-001:obs_toward_turn180:000948": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-023:obs_toward_turn0:047298": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-011:obs_at_premise:036704": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8c:h8-test-022:card_rel_north:723958": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i9b:h9b-test-000:obs_object_facing:342378": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-calib-018:card_rel_reversed:295089": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8c:h8-test-023:obs_toward_turn270:103416": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-017:ego:373719": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-009:card_camera:455715": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-030:obs_compass:177513": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-040:ego:388770": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-030:card_rel_other:536420": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i9b:h9b-test-005:card_rel_reversed:933181": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8c:h8-test-024:card_rel_reversed:961475": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-014:card_rel_reversed:933181": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-008:card_rel_north:723958": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-022:card_rel_query_from_premise:080714": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-000:obs_object_facing:342378": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-013:card_rel_reversed:295089": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8c:h8-calib-007:card_rel_north:723958": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-023:obs_camera:640453": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-006:card_facing:549167": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-005:card_rel_other:162114": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-012:obs_at_premise:036704": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-011:obs_toward_turn180:000948": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-023:obs_compass:602622": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-027:obs_camera:054075": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i9v3:h9-test-023:obs_toward_turn180:000948": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-011:obs_toward_turn270:103416": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-035:ego:388770": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-029:obs_toward_turn90:991951": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-013:card_rel_query_from_premise:973753": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9b:h9b-test-013:obs_toward_turn180:000948": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-000:card_rel_reversed:412282": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-018:obs_toward_turn0:047298": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-024:obs_toward_turn0:047298": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-023:obs_toward_turn90:991951": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i9v3:h9-test-011:obs_toward_turn0:047298": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8c:h8-calib-008:obs_toward_turn0:047298": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-028:obs_compass:209360": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-014:obs_toward_turn270:103416": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-009:obs_toward_turn90:991951": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-017:card_camera:529271": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-042:obs_toward_turn180:000948": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8c:h8-calib-007:card_facing:913521": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8c:h8-calib-021:ego:373719": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-023:obs_toward_turn270:103416": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-009:obs_at_premise:036704": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-023:obs_at_premise:036704": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8c:h8-calib-020:card_rel_other:536420": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-033:card_facing:142372": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8c:h8-test-022:obs_toward_turn90:991951": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-020:obs_toward_turn0:047298": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-002:card_rel_north:723958": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-000:obs_at_premise:036704": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-007:card_camera:592991": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i9b:h9b-test-000:obs_compass:626847": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9b:h9b-test-005:card_facing:142372": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-023:card_rel_other:463814": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i9v3:h9-test-011:obs_compass:912949": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-008:card_rel_north:723958": {
+   "raw": "To determine the compass direction of the window from the cabinet, we need to use",
+   "pred": null
+  },
+  "i8c:h8-calib-001:card_rel_reversed:920007": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-011:ego:373719": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8c:h8-calib-015:card_camera:464956": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-018:obs_camera:054075": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-001:obs_toward_turn0:047298": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9b:h9b-test-014:card_camera:592991": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-023:obs_toward_turn0:047298": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i9v3:h9-test-010:card_rel_reversed:382253": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8c:h8-calib-021:obs_compass:252986": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-008:card_rel_other:477838": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9b:h9b-test-015:card_rel_north:723958": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-006:card_rel_query_from_premise:496337": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-021:card_camera:601714": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-002:obs_toward_turn270:103416": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-010:obs_compass:252986": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-013:obs_at_premise:036704": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-022:obs_at_premise:036704": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8c:h8-calib-000:obs_compass:912949": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-023:obs_camera:054075": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-024:obs_toward_turn270:103416": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-019:ego:373719": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-044:obs_toward_turn270:103416": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9b:h9b-test-003:obs_toward_turn90:991951": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-006:obs_camera:640453": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-042:obs_toward_turn0:047298": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9b:h9b-test-004:obs_object_facing:342378": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-024:obs_toward_turn0:047298": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-009:card_rel_north:723958": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-025:obs_toward_turn90:991951": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-002:ego:388770": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8c:h8-calib-009:obs_toward_turn0:047298": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-002:obs_toward_turn0:047298": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-021:card_rel_north:723958": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9b:h9b-test-012:card_rel_other:536420": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-025:obs_camera:054075": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-004:obs_at_premise:036704": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9b:h9b-test-000:card_rel_other:502430": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-002:card_rel_reversed:412282": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-023:card_camera:298319": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-025:obs_toward_turn270:103416": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-043:card_camera:909325": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-calib-007:card_rel_other:477838": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i9v3:h9-test-018:card_camera:769115": {
+   "raw": "```\nB\n```",
+   "pred": "B"
+  },
+  "i8c:h8-test-023:card_rel_query_from_premise:765944": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-004:obs_compass:456120": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9b:h9b-test-014:obs_toward_turn180:000948": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-021:obs_toward_turn180:000948": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9b:h9b-test-014:card_facing:241495": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8c:h8-test-030:card_rel_query_from_premise:496337": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-006:ego:388770": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i9b:h9b-test-003:obs_toward_turn180:000948": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9b:h9b-test-013:obs_compass:741019": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-010:card_rel_reversed:295089": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-007:obs_toward_turn90:991951": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-030:card_rel_reversed:961475": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-011:obs_object_facing:342378": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-028:card_rel_other:162114": {
+   "raw": "To determine the direction of the table relative to the television, we need to analyze",
+   "pred": null
+  },
+  "i9b:h9b-test-010:ego:373719": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-043:obs_camera:054075": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-calib-021:obs_toward_turn0:047298": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9b:h9b-test-003:card_rel_query_from_premise:683471": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9b:h9b-test-015:card_rel_reversed:933181": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-010:card_camera:298319": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-021:ego:388770": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-010:ego:388770": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-042:card_facing:464654": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-046:obs_object_facing:342378": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-024:card_rel_query_from_premise:765944": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-002:card_camera:793758": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-011:card_rel_north:723958": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-002:obs_toward_turn180:000948": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9v3:h9-test-013:card_camera:769115": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-008:ego:388770": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-007:obs_toward_turn0:047298": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-018:obs_toward_turn90:991951": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-024:ego:388770": {
+   "raw": "```\nB\n```",
+   "pred": "B"
+  },
+  "i8c:h8-test-032:card_rel_north:723958": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-008:card_rel_query_from_premise:080714": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9b:h9b-test-014:obs_camera:640453": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-000:obs_toward_turn180:000948": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9b:h9b-test-013:card_rel_reversed:382253": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-calib-018:obs_toward_turn180:000948": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-047:obs_at_premise:036704": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-007:obs_object_facing:342378": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-023:obs_toward_turn270:103416": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9b:h9b-test-006:ego:373719": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-024:obs_toward_turn270:103416": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-033:obs_camera:640453": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8c:h8-test-032:obs_camera:640453": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-calib-009:card_rel_north:723958": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-044:obs_toward_turn180:000948": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-calib-006:card_rel_north:723958": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i9v3:h9-test-012:card_rel_query_from_premise:973753": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-026:card_rel_reversed:920007": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-023:card_rel_query_from_premise:434932": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-024:obs_toward_turn180:000948": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-023:obs_toward_turn180:000948": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-011:obs_toward_turn0:047298": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-009:card_rel_query_from_premise:683471": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8c:h8-calib-010:ego:373719": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-025:obs_camera:640453": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-045:card_rel_query_from_premise:973753": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-002:card_rel_query_from_premise:434932": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-003:card_camera:769115": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-007:obs_toward_turn180:000948": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-001:card_rel_other:536420": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-013:obs_compass:279041": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-008:obs_at_premise:036704": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i9b:h9b-test-014:obs_at_premise:036704": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9b:h9b-test-003:card_rel_reversed:775328": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-022:obs_camera:640453": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-000:card_rel_other:463814": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-024:obs_toward_turn270:103416": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-calib-014:obs_camera:054075": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-023:card_rel_reversed:382253": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-007:obs_toward_turn90:991951": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i9v3:h9-test-014:obs_camera:640453": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-008:obs_toward_turn90:991951": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-029:obs_toward_turn270:103416": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-030:obs_compass:395752": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-009:obs_compass:177513": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-calib-004:card_rel_query_from_premise:973753": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-028:obs_toward_turn90:991951": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9v3:h9-test-007:card_rel_reversed:412282": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-019:card_camera:769115": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-029:obs_toward_turn180:000948": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i9b:h9b-test-011:card_camera:909325": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-018:ego:388770": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-calib-011:obs_toward_turn0:047298": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i9v3:h9-test-000:obs_toward_turn270:103416": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8c:h8-test-024:obs_toward_turn90:991951": {
+   "raw": "A",
+   "pred": "A"
+  },
+  "i8c:h8-calib-020:obs_compass:256817": {
+   "raw": "D",
+   "pred": "D"
+  },
+  "i8c:h8-test-029:card_rel_query_from_premise:765944": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-014:obs_at_premise:036704": {
+   "raw": "A",
+   "pred": "A"
+  }
+ },
+ "f2": {
+  "i9v3:h9-test-002:obs_at_premise:036704": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-003:obs_camera:640453": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-012:obs_compass:395752": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-025:ego:373719": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-042:card_rel_north:723958": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-022:obs_compass:059863": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9b:h9b-test-009:ego:373719": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-027:card_camera:592991": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-016:obs_camera:054075": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-036:ego:373719": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-calib-007:obs_object_facing:342378": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-015:card_camera:455715": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-000:obs_toward_turn90:991951": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-042:card_rel_reversed:452322": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-007:obs_toward_turn180:000948": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-043:obs_toward_turn270:103416": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-calib-012:ego:388770": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-test-046:card_rel_north:723958": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-008:obs_at_premise:036704": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-046:obs_toward_turn0:047298": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-test-028:card_facing:241495": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-018:card_rel_other:502430": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-032:obs_compass:229347": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-test-029:card_camera:793758": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9b:h9b-test-001:ego:373719": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9b:h9b-test-012:obs_toward_turn180:000948": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9b:h9b-test-007:card_camera:601714": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-012:card_rel_north:723958": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9v3:h9-test-018:ego:373719": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-002:obs_at_premise:036704": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-026:obs_compass:570209": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-045:card_camera:601714": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9b:h9b-test-014:obs_compass:256817": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-008:card_camera:909325": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9b:h9b-test-012:card_rel_query_from_premise:496337": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9v3:h9-test-013:card_rel_north:723958": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-002:card_rel_north:723958": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-037:obs_camera:640453": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-030:obs_toward_turn270:103416": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-009:card_rel_query_from_premise:201493": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-044:obs_toward_turn90:991951": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-029:card_rel_other:306519": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-test-044:obs_toward_turn0:047298": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-011:obs_toward_turn90:991951": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-026:card_rel_north:723958": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-020:ego:373719": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-028:obs_at_premise:036704": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-024:obs_toward_turn90:991951": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-027:card_rel_other:536420": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-calib-007:obs_toward_turn270:103416": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9b:h9b-test-013:obs_toward_turn270:103416": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-calib-014:ego:373719": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-013:card_camera:529271": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-042:obs_toward_turn90:991951": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-001:obs_object_facing:342378": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9v3:h9-test-012:card_rel_other:051936": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-046:obs_toward_turn180:000948": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-024:card_rel_other:306519": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9v3:h9-test-024:card_rel_reversed:382253": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9b:h9b-test-000:ego:373719": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-019:ego:388770": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-014:obs_toward_turn90:991951": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9v3:h9-test-002:card_facing:142372": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9v3:h9-test-011:obs_toward_turn90:991951": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-045:card_rel_reversed:295089": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-033:card_rel_query_from_premise:080714": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-047:obs_camera:640453": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-025:card_facing:341818": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-027:card_rel_query_from_premise:496337": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-023:obs_toward_turn90:991951": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-023:obs_toward_turn90:991951": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9b:h9b-test-015:card_rel_other:463814": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-025:card_camera:592991": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-011:card_rel_query_from_premise:080714": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-006:card_rel_other:477838": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-005:obs_at_premise:036704": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9v3:h9-test-009:obs_toward_turn0:047298": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-029:card_rel_reversed:920007": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-023:obs_toward_turn180:000948": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9b:h9b-test-000:obs_at_premise:036704": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9v3:h9-test-008:obs_compass:402464": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9b:h9b-test-014:obs_toward_turn90:991951": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9v3:h9-test-009:obs_camera:054075": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-046:card_facing:341818": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9v3:h9-test-006:card_rel_reversed:452322": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9b:h9b-test-014:card_rel_other:051936": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-023:card_camera:592991": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-012:card_facing:913521": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-020:obs_toward_turn180:000948": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9b:h9b-test-013:card_rel_other:477838": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-calib-013:ego:373719": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-calib-006:obs_at_premise:036704": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-calib-006:card_facing:796529": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9v3:h9-test-015:obs_camera:054075": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-calib-010:card_rel_north:723958": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-044:card_rel_query_from_premise:201493": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-019:obs_toward_turn90:991951": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-calib-019:obs_toward_turn180:000948": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-001:obs_toward_turn90:991951": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-024:card_rel_north:723958": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-010:obs_toward_turn180:000948": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9v3:h9-test-008:card_rel_reversed:961475": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-025:card_rel_reversed:920007": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-025:obs_toward_turn0:047298": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-011:card_rel_other:162114": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-022:ego:373719": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9v3:h9-test-024:obs_compass:456120": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9v3:h9-test-001:obs_at_premise:036704": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9b:h9b-test-001:card_camera:280743": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-023:card_facing:913521": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-044:card_rel_north:723958": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-026:card_camera:793758": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9b:h9b-test-009:card_camera:601714": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9b:h9b-test-013:obs_toward_turn0:047298": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9b:h9b-test-012:obs_toward_turn270:103416": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9b:h9b-test-015:obs_toward_turn0:047298": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9v3:h9-test-013:obs_at_premise:036704": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-033:obs_at_premise:036704": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-000:obs_at_premise:036704": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-calib-021:obs_toward_turn270:103416": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-035:card_camera:601700": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-009:card_rel_other:051936": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-013:card_rel_other:536420": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-030:card_facing:549167": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-030:card_camera:761145": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9v3:h9-test-023:obs_compass:457975": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9b:h9b-test-013:obs_toward_turn90:991951": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9v3:h9-test-023:card_facing:549167": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9v3:h9-test-024:card_rel_query_from_premise:548996": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9b:h9b-test-003:obs_compass:953551": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-calib-009:card_rel_query_from_premise:080714": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-028:card_rel_reversed:452322": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-043:obs_object_facing:342378": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-014:obs_compass:256817": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-010:obs_toward_turn270:103416": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-calib-018:obs_object_facing:342378": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-calib-020:obs_at_premise:036704": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-calib-018:obs_compass:925937": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9v3:h9-test-009:card_rel_north:723958": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9b:h9b-test-014:obs_toward_turn270:103416": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9b:h9b-test-014:card_rel_north:723958": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-010:obs_camera:054075": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-047:obs_toward_turn270:103416": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-022:card_rel_other:477838": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9v3:h9-test-019:card_camera:601700": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-035:obs_camera:640453": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9v3:h9-test-008:ego:373719": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-calib-011:obs_at_premise:036704": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-043:obs_toward_turn0:047298": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-028:obs_toward_turn270:103416": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9v3:h9-test-021:obs_camera:640453": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-calib-009:obs_toward_turn270:103416": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-012:ego:373719": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-025:obs_toward_turn180:000948": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-calib-018:obs_toward_turn270:103416": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9b:h9b-test-005:obs_camera:640453": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-014:obs_toward_turn0:047298": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-024:card_rel_query_from_premise:201493": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9v3:h9-test-023:obs_object_facing:342378": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9b:h9b-test-015:obs_toward_turn180:000948": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-test-046:card_rel_other:051936": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-026:obs_camera:054075": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-014:card_rel_north:723958": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9b:h9b-test-014:obs_toward_turn0:047298": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9b:h9b-test-004:card_rel_north:723958": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9v3:h9-test-010:card_rel_query_from_premise:765944": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-001:obs_toward_turn180:000948": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-023:obs_toward_turn0:047298": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-011:obs_at_premise:036704": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-test-022:card_rel_north:723958": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9b:h9b-test-000:obs_object_facing:342378": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-calib-018:card_rel_reversed:295089": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-test-023:obs_toward_turn270:103416": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-017:ego:373719": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9v3:h9-test-009:card_camera:455715": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-030:obs_compass:177513": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-040:ego:388770": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-030:card_rel_other:536420": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9b:h9b-test-005:card_rel_reversed:933181": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-024:card_rel_reversed:961475": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-014:card_rel_reversed:933181": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-008:card_rel_north:723958": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9v3:h9-test-022:card_rel_query_from_premise:080714": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-calib-000:obs_object_facing:342378": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9v3:h9-test-013:card_rel_reversed:295089": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-007:card_rel_north:723958": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9v3:h9-test-023:obs_camera:640453": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-006:card_facing:549167": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-calib-005:card_rel_other:162114": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9v3:h9-test-012:obs_at_premise:036704": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9v3:h9-test-011:obs_toward_turn180:000948": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-023:obs_compass:602622": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-test-027:obs_camera:054075": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9v3:h9-test-023:obs_toward_turn180:000948": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-011:obs_toward_turn270:103416": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-035:ego:388770": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-029:obs_toward_turn90:991951": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9v3:h9-test-013:card_rel_query_from_premise:973753": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9b:h9b-test-013:obs_toward_turn180:000948": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-000:card_rel_reversed:412282": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-calib-018:obs_toward_turn0:047298": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-024:obs_toward_turn0:047298": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9v3:h9-test-023:obs_toward_turn90:991951": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9v3:h9-test-011:obs_toward_turn0:047298": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-calib-008:obs_toward_turn0:047298": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-028:obs_compass:209360": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-014:obs_toward_turn270:103416": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-calib-009:obs_toward_turn90:991951": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-017:card_camera:529271": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-042:obs_toward_turn180:000948": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-007:card_facing:913521": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-021:ego:373719": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-023:obs_toward_turn270:103416": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9v3:h9-test-009:obs_at_premise:036704": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-023:obs_at_premise:036704": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-calib-020:card_rel_other:536420": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-033:card_facing:142372": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-test-022:obs_toward_turn90:991951": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-calib-020:obs_toward_turn0:047298": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9v3:h9-test-002:card_rel_north:723958": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-calib-000:obs_at_premise:036704": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-007:card_camera:592991": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9b:h9b-test-000:obs_compass:626847": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9b:h9b-test-005:card_facing:142372": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-023:card_rel_other:463814": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9v3:h9-test-011:obs_compass:912949": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-008:card_rel_north:723958": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-calib-001:card_rel_reversed:920007": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-011:ego:373719": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-calib-015:card_camera:464956": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-calib-018:obs_camera:054075": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-001:obs_toward_turn0:047298": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9b:h9b-test-014:card_camera:592991": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-023:obs_toward_turn0:047298": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9v3:h9-test-010:card_rel_reversed:382253": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-021:obs_compass:252986": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-008:card_rel_other:477838": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9b:h9b-test-015:card_rel_north:723958": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-006:card_rel_query_from_premise:496337": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-021:card_camera:601714": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9v3:h9-test-002:obs_toward_turn270:103416": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9v3:h9-test-010:obs_compass:252986": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-013:obs_at_premise:036704": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-022:obs_at_premise:036704": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-calib-000:obs_compass:912949": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-023:obs_camera:054075": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-024:obs_toward_turn270:103416": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-019:ego:373719": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-test-044:obs_toward_turn270:103416": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9b:h9b-test-003:obs_toward_turn90:991951": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-006:obs_camera:640453": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-042:obs_toward_turn0:047298": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9b:h9b-test-004:obs_object_facing:342378": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9v3:h9-test-024:obs_toward_turn0:047298": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-009:card_rel_north:723958": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-025:obs_toward_turn90:991951": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9v3:h9-test-002:ego:388770": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-calib-009:obs_toward_turn0:047298": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-002:obs_toward_turn0:047298": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-calib-021:card_rel_north:723958": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9b:h9b-test-012:card_rel_other:536420": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-025:obs_camera:054075": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-004:obs_at_premise:036704": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9b:h9b-test-000:card_rel_other:502430": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-002:card_rel_reversed:412282": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-023:card_camera:298319": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-025:obs_toward_turn270:103416": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-test-043:card_camera:909325": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-calib-007:card_rel_other:477838": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9v3:h9-test-018:card_camera:769115": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-023:card_rel_query_from_premise:765944": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-004:obs_compass:456120": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9b:h9b-test-014:obs_toward_turn180:000948": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-021:obs_toward_turn180:000948": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9b:h9b-test-014:card_facing:241495": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-030:card_rel_query_from_premise:496337": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9v3:h9-test-006:ego:388770": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9b:h9b-test-003:obs_toward_turn180:000948": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9b:h9b-test-013:obs_compass:741019": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-010:card_rel_reversed:295089": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9v3:h9-test-007:obs_toward_turn90:991951": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-030:card_rel_reversed:961475": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-011:obs_object_facing:342378": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-028:card_rel_other:162114": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9b:h9b-test-010:ego:373719": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-043:obs_camera:054075": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-021:obs_toward_turn0:047298": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9b:h9b-test-003:card_rel_query_from_premise:683471": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9b:h9b-test-015:card_rel_reversed:933181": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9v3:h9-test-010:card_camera:298319": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-021:ego:388770": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9v3:h9-test-010:ego:388770": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-test-042:card_facing:464654": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-046:obs_object_facing:342378": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-024:card_rel_query_from_premise:765944": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-002:card_camera:793758": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9v3:h9-test-011:card_rel_north:723958": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-002:obs_toward_turn180:000948": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9v3:h9-test-013:card_camera:769115": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-008:ego:388770": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-007:obs_toward_turn0:047298": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-018:obs_toward_turn90:991951": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-024:ego:388770": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-032:card_rel_north:723958": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-008:card_rel_query_from_premise:080714": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9b:h9b-test-014:obs_camera:640453": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-000:obs_toward_turn180:000948": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9b:h9b-test-013:card_rel_reversed:382253": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-calib-018:obs_toward_turn180:000948": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-047:obs_at_premise:036704": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-007:obs_object_facing:342378": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9v3:h9-test-023:obs_toward_turn270:103416": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9b:h9b-test-006:ego:373719": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9v3:h9-test-024:obs_toward_turn270:103416": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-033:obs_camera:640453": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-test-032:obs_camera:640453": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-calib-009:card_rel_north:723958": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-044:obs_toward_turn180:000948": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-calib-006:card_rel_north:723958": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9v3:h9-test-012:card_rel_query_from_premise:973753": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-026:card_rel_reversed:920007": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-023:card_rel_query_from_premise:434932": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-024:obs_toward_turn180:000948": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-023:obs_toward_turn180:000948": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-011:obs_toward_turn0:047298": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9v3:h9-test-009:card_rel_query_from_premise:683471": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-010:ego:373719": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-test-025:obs_camera:640453": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-045:card_rel_query_from_premise:973753": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9v3:h9-test-002:card_rel_query_from_premise:434932": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9v3:h9-test-003:card_camera:769115": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-007:obs_toward_turn180:000948": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-calib-001:card_rel_other:536420": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-013:obs_compass:279041": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9v3:h9-test-008:obs_at_premise:036704": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9b:h9b-test-014:obs_at_premise:036704": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9b:h9b-test-003:card_rel_reversed:775328": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9v3:h9-test-022:obs_camera:640453": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9v3:h9-test-000:card_rel_other:463814": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-024:obs_toward_turn270:103416": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-calib-014:obs_camera:054075": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-023:card_rel_reversed:382253": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-007:obs_toward_turn90:991951": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i9v3:h9-test-014:obs_camera:640453": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-calib-008:obs_toward_turn90:991951": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-029:obs_toward_turn270:103416": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-030:obs_compass:395752": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-009:obs_compass:177513": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-calib-004:card_rel_query_from_premise:973753": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-028:obs_toward_turn90:991951": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i9v3:h9-test-007:card_rel_reversed:412282": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8v2:h8r-test-019:card_camera:769115": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-test-029:obs_toward_turn180:000948": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i9b:h9b-test-011:card_camera:909325": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8v2:h8r-test-018:ego:388770": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8c:h8-calib-011:obs_toward_turn0:047298": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i9v3:h9-test-000:obs_toward_turn270:103416": {
+   "raw": "``A``",
+   "pred": "A"
+  },
+  "i8c:h8-test-024:obs_toward_turn90:991951": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-calib-020:obs_compass:256817": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8c:h8-test-029:card_rel_query_from_premise:765944": {
+   "raw": "``C``",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-014:obs_at_premise:036704": {
+   "raw": "``A``",
+   "pred": "A"
+  }
+ },
+ "seconds": 184.462032795,
+ "meta": {
+  "payload_sha256": "7f3288c66f701de3bcf2bf55595ad1d0ff1ce5293649b64534a65446bef085be",
+  "n_rows": 361
+ }
+}

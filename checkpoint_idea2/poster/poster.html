@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From Camera Pose to Object Motion in Multi-View QA</title>
+<link rel="stylesheet" href="poster.css">
+</head>
+<body>
+<article class="poster">
+<header>
+  <p class="course">CARNEGIE MELLON UNIVERSITY · 11-777 MULTIMODAL MACHINE LEARNING</p>
+  <h1>From Camera Pose to Object Motion in Multi-View QA</h1>
+  <p class="authors">Ashman Mehra · Wen-Chi Tsai · Zhengfei Li · Mike Pupat</p>
+</header>
+<main>
+  <section class="motivation">
+    <h2>Did the object move?</h2>
+    <p>Across two views, a model has to recognize the same object and tell whether the object moved or the camera changed viewpoint.</p>
+    <figure class="pair">
+      <img src="../figures/cable_pair.svg" alt="Two MOVi frames show the same white cable. Circles mark the cable center in each view.">
+      <figcaption>Coiled white cable in two views of a simulated scene.</figcaption>
+    </figure>
+    <div class="reference-answers">
+      <p><span>In the image</span><strong>LEFT</strong></p>
+      <p><span>In the scene</span><strong>STILL</strong></p>
+    </div>
+    <p>The cable shifts left in the picture as the camera moves. Its horizontal position relative to the scene stays within the still tolerance.</p>
+    <h3>Where we test</h3>
+    <p><strong>MMSI-Bench</strong> has 1,000 multiple-choice questions about spatial reasoning across images. It tests benchmark answer accuracy.</p>
+    <p><strong>MOVi</strong> is a simulator with known object centers and camera poses. Two questions about the same pair let us test image motion and scene motion independently.</p>
+    <p class="callout"><strong>Midterm result.</strong> Camera-pose hints raised camera-motion accuracy from <strong>14.9% to 37.8%</strong> on 74 questions. Several object-related categories declined.</p>
+  </section>
+  <section class="method">
+    <h2>Geometry in the question’s reference frame</h2>
+    <p>We ground a question in the images by tracking the named object and measuring its motion in the frame the question asks about.</p>
+    <figure class="pipeline">
+      <img src="../figures/grounding_pipeline.svg" alt="Object tracking and camera geometry supply image and scene motion. The question selects a reference frame. A tolerance determines the three-way answer.">
+    </figure>
+    <h3>Using geometry to adapt a VLM</h3>
+    <p>For benchmark QA, we also adapted a VLM on external examples labeled with estimated 3D geometry. At test time, the model reads the images, question, and continuous camera-pose hints.</p>
+    <p class="callout"><strong>What the controls isolate.</strong> Simulator evidence lets us test the reader with known coordinates. Frozen predicted evidence tests the grounder with the same decision rule.</p>
+  </section>
+  <section class="results">
+    <h2>What the experiments show</h2>
+    <figure>
+      <h3>Benchmark accuracy improves overall</h3>
+      <img src="../figures/mmsi_headlines.svg" alt="Qwen3-VL accuracy increases from 30.2% to 35.3% and 34.6% overall. Scores fall from 36.4% to 28.3% and 26.3% on multi-image reasoning.">
+      <figcaption>Qwen3-VL, two adaptation seeds. Multi-image reasoning accuracy fell.</figcaption>
+    </figure>
+    <figure>
+      <h3>The reader benefits from explicit coordinates and rules</h3>
+      <img src="../figures/reader_interface.svg" alt="On 24 controlled MOVi pairs, Qwen gets 2 right from the images, 8 with both sets of verified coordinates, 24 with routed and thresholded verified evidence, and 17 with routed and thresholded predictions.">
+      <figcaption>Pair accuracy requires both the image and scene questions to be right.</figcaption>
+    </figure>
+    <figure>
+      <h3>Small scene movements are easy to miss</h3>
+      <img src="../figures/motion_bands.svg" alt="The frozen grounder calls eight of twelve small, five of twelve moderate, and one of twelve large movements still.">
+      <figcaption>On 48 fresh, visibility-filtered MOVi scenes, the grounder got <strong>46/48</strong> image answers and <strong>29/48</strong> scene answers right.</figcaption>
+    </figure>
+  </section>
+</main>
+<footer><strong>11-777 checkpoint · November 2026</strong><span>Image and scene motion refer to horizontal endpoint displacement.</span></footer>
+</article>
+</body>
+</html>

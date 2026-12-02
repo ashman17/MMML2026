@@ -1,0 +1,15 @@
+{
+ "cond": "c",
+ "seed": 42,
+ "n_train": 8,
+ "kinds": {
+  "mv": 8
+ },
+ "train_seconds": 11.8,
+ "loss": [
+  {
+   "step": 8,
+   "loss_mean_last": 3.2764
+  }
+ ]
+}

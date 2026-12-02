@@ -1,0 +1,51 @@
+{
+ "f1": {
+  "i9v3:h9-test-002:obs_at_premise:036704": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-003:obs_camera:640453": {
+   "raw": "C",
+   "pred": "C"
+  },
+  "i8v2:h8r-test-012:obs_compass:395752": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-025:ego:373719": {
+   "raw": "B",
+   "pred": "B"
+  },
+  "i8c:h8-test-042:card_rel_north:723958": {
+   "raw": "C",
+   "pred": "C"
+  }
+ },
+ "f2": {
+  "i9v3:h9-test-002:obs_at_premise:036704": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-003:obs_camera:640453": {
+   "raw": "``D``",
+   "pred": "D"
+  },
+  "i8v2:h8r-test-012:obs_compass:395752": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-025:ego:373719": {
+   "raw": "``B``",
+   "pred": "B"
+  },
+  "i8c:h8-test-042:card_rel_north:723958": {
+   "raw": "``A``",
+   "pred": "A"
+  }
+ },
+ "seconds": 21.112845444,
+ "meta": {
+  "payload_sha256": "7f3288c66f701de3bcf2bf55595ad1d0ff1ce5293649b64534a65446bef085be",
+  "n_rows": 5
+ }
+}

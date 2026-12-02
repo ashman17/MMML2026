@@ -1,0 +1,6 @@
+{"pair_id": "hy-ai_005_008-50-70", "view": 1, "target": "stainless steel sink", "anchor": "stainless steel chair", "label": "northeast", "scene": "ai_005_008", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_005_008-50-70", "view": 1, "target": "stainless steel sink", "anchor": "stainless steel fridge", "label": "southwest", "scene": "ai_005_008", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_005_008-50-70", "view": 1, "target": "stainless steel chair", "anchor": "stainless steel fridge", "label": "southwest", "scene": "ai_005_008", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_008_006-31-71", "view": 2, "target": "sofa", "anchor": "table", "label": "northeast", "scene": "ai_008_006", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_008_006-31-71", "view": 2, "target": "sofa", "anchor": "door", "label": "southwest", "scene": "ai_008_006", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_008_006-31-71", "view": 2, "target": "table", "anchor": "door", "label": "southwest", "scene": "ai_008_006", "outcome": "ambiguous_name", "inst_correct": true}

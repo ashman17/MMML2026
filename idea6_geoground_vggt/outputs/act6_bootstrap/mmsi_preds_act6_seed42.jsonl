@@ -1,0 +1,1269 @@
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 0, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 1, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 2, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 3, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 4, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 5, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 14, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 15, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 16, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 17, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 18, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 30, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 31, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 32, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 33, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 34, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 35, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 36, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 37, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 38, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 39, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 40, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 41, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 42, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 43, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 44, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 45, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 46, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 47, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 48, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 49, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 50, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 51, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 52, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 53, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 54, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 81, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 82, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 83, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 84, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 85, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 86, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 87, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 88, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 89, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 90, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 91, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 92, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 93, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 94, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 95, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 96, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 97, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 98, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 159, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 164, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 165, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 166, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 167, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 168, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 169, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 170, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 171, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 172, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 173, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 174, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 181, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 182, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 197, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 198, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 199, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 200, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 201, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 202, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 210, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 211, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 212, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 213, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 238, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 239, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 240, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 241, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 242, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 243, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 244, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 245, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 246, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 247, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 248, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 254, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 255, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 256, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 257, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 258, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 272, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 273, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 274, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 275, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 276, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 285, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 286, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 287, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 288, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 289, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 316, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 317, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 318, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 319, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 320, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 321, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 322, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 323, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 324, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 326, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 327, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 328, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 329, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 330, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 331, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 332, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 333, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 334, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 348, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 349, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 350, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 351, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 352, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 353, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 354, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 361, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 362, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 363, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 364, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 365, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 366, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 367, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 368, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 369, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 370, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 371, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 372, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 373, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 374, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 375, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 376, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 424, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 425, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 426, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 427, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 428, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 441, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 442, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 443, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 444, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 445, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 446, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 453, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 454, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 455, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 456, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 457, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 458, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 488, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 489, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 490, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 491, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 492, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 493, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 494, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 495, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 497, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 498, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 499, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 500, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 501, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 502, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 503, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 504, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 505, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 506, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 507, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 525, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 526, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 527, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 528, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 529, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 530, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 531, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 532, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 539, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 540, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 541, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 542, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 543, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 544, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 545, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 546, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 547, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 548, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 549, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 550, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 551, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 552, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 553, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 554, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 555, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 556, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 557, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 558, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 559, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 584, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 585, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 586, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 587, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 588, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 611, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 612, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 613, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 614, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 615, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 616, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 617, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 626, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 627, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 628, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 629, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 630, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 631, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 666, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 667, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 668, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 669, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 670, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 671, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 672, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 673, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 674, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 675, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 677, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 678, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 679, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 680, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 681, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 682, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 683, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 701, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 702, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 703, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 704, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 705, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 706, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 707, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 725, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 726, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 727, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 728, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 729, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 730, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 781, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 796, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 797, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 798, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 799, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 800, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 803, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 804, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 805, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 811, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 812, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 813, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 814, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 815, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 816, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 817, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 818, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 821, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 822, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 825, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 829, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 830, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 834, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 836, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 837, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 844, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 845, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 846, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 847, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 866, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 867, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 868, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 869, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 879, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 880, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 881, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 882, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 883, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 884, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 911, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 912, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 913, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 914, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 915, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 916, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 924, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 925, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 926, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 927, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 928, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 929, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 946, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 947, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 948, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 949, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 950, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 959, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 960, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 961, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 962, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 963, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 964, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 991, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 992, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 993, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 994, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 995, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 996, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 997, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 998, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 999, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 28, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 29, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 129, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 130, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 131, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 132, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 133, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 147, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 148, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 149, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 176, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 177, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 178, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 179, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 180, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 229, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 230, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 249, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 250, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 251, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 252, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 253, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 303, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 304, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 305, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 377, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 378, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 379, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 380, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 381, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 382, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 383, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 384, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 385, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 386, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 418, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 419, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 420, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 421, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 422, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 423, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 475, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 476, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 477, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 560, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 561, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 562, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 563, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 564, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 565, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 566, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 567, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 568, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 569, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 570, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 571, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 572, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 573, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 574, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 575, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 579, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 580, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 581, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 582, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 583, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 650, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 651, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 652, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 708, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 709, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 710, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 711, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 712, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 713, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 714, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 786, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 787, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 789, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 806, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 807, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 839, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 840, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 841, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 842, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 843, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 900, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 918, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 919, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 920, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 921, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 922, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 923, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 982, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_no_vggt", "regime": "direct", "seed": 42, "id": 983, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 0, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 1, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 2, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 3, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 4, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 5, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 14, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 15, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 16, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 17, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 18, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 30, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 31, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 32, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 33, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 34, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 35, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 36, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 37, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 38, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 39, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 40, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 41, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 42, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 43, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 44, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 45, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 46, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 47, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 48, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 49, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 50, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 51, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 52, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 53, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 54, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 81, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 82, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 83, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 84, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 85, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 86, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 87, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 88, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 89, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 90, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 91, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 92, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 93, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 94, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 95, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 96, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 97, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 98, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 159, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 164, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 165, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 166, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 167, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 168, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 169, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 170, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 171, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 172, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 173, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 174, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 181, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 182, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 197, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 198, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 199, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 200, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 201, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 202, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 210, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 211, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 212, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 213, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 238, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 239, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 240, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 241, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 242, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 243, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 244, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 245, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 246, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 247, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 248, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 254, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 255, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 256, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 257, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 258, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 272, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 273, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 274, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 275, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 276, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 285, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 286, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 287, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 288, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 289, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 316, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 317, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 318, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 319, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 320, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 321, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 322, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 323, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 324, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 326, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 327, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 328, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 329, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 330, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 331, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 332, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 333, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 334, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 348, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 349, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 350, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 351, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 352, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 353, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 354, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 361, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 362, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 363, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 364, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 365, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 366, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 367, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 368, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 369, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 370, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 371, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 372, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 373, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 374, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 375, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 376, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 424, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 425, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 426, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 427, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 428, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 441, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 442, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 443, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 444, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 445, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 446, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 453, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 454, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 455, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 456, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 457, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 458, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 488, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 489, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 490, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 491, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 492, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 493, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 494, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 495, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 497, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 498, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 499, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 500, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 501, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 502, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 503, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 504, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 505, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 506, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 507, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 525, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 526, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 527, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 528, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 529, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 530, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 531, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 532, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 539, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 540, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 541, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 542, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 543, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 544, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 545, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 546, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 547, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 548, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 549, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 550, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 551, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 552, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 553, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 554, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 555, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 556, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 557, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 558, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 559, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 584, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 585, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 586, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 587, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 588, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 611, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 612, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 613, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 614, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 615, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 616, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 617, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 626, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 627, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 628, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 629, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 630, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 631, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 666, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 667, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 668, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 669, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 670, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 671, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 672, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 673, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 674, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 675, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 677, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 678, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 679, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 680, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 681, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 682, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 683, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 701, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 702, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 703, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 704, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 705, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 706, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 707, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 725, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 726, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 727, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 728, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 729, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 730, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 781, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 796, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 797, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 798, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 799, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 800, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 803, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 804, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 805, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 811, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 812, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 813, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 814, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 815, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 816, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 817, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 818, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 821, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 822, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 825, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 829, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 830, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 834, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 836, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 837, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 844, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 845, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 846, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 847, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 866, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 867, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 868, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 869, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 879, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 880, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 881, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 882, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 883, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 884, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 911, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 912, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 913, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 914, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 915, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 916, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 924, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 925, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 926, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 927, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 928, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 929, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 946, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 947, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 948, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 949, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 950, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 959, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 960, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 961, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 962, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 963, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 964, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 991, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 992, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 993, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 994, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 995, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 996, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 997, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 998, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 999, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 28, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 29, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 129, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 130, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 131, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 132, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 133, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 147, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 148, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 149, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 176, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 177, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 178, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 179, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 180, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 229, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 230, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 249, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 250, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 251, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 252, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 253, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 303, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 304, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 305, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 377, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 378, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 379, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 380, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 381, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 382, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 383, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 384, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 385, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 386, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 418, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 419, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 420, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 421, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 422, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 423, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 475, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 476, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 477, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 560, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 561, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 562, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 563, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 564, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 565, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 566, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 567, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 568, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 569, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 570, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 571, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 572, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 573, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 574, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 575, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 579, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 580, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 581, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 582, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 583, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 650, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 651, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 652, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 708, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 709, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 710, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 711, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 712, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 713, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 714, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 786, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 787, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 789, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 806, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 807, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 839, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 840, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 841, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 842, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 843, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 900, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 918, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 919, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 920, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 921, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 922, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 923, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 982, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_lora_pose_text", "regime": "direct", "seed": 42, "id": 983, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 0, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 1, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 2, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 3, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 4, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 5, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 14, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 15, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 16, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 17, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 18, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 30, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 31, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 32, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 33, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 34, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 35, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 36, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 37, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 38, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 39, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 40, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 41, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 42, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 43, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 44, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 45, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 46, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 47, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 48, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 49, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 50, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 51, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 52, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 53, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 54, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 81, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 82, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 83, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 84, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 85, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 86, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 87, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 88, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 89, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 90, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 91, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 92, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 93, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 94, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 95, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 96, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 97, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 98, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 159, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 164, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 165, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 166, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 167, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 168, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 169, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 170, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 171, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 172, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 173, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 174, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 181, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 182, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 197, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 198, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 199, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 200, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 201, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 202, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 210, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 211, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 212, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 213, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 238, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 239, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 240, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 241, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 242, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 243, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 244, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 245, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 246, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 247, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 248, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 254, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 255, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 256, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 257, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 258, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 272, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 273, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 274, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 275, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 276, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 285, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 286, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 287, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 288, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 289, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 316, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 317, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 318, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 319, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 320, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 321, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 322, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 323, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 324, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 326, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 327, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 328, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 329, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 330, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 331, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 332, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 333, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 334, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 348, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 349, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 350, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 351, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 352, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 353, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 354, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 361, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 362, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 363, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 364, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 365, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 366, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 367, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 368, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 369, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 370, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 371, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 372, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 373, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 374, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 375, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 376, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 424, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 425, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 426, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 427, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 428, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 441, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 442, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 443, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 444, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 445, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 446, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 453, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 454, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 455, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 456, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 457, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 458, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 488, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 489, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 490, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 491, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 492, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 493, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 494, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 495, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 497, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 498, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 499, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 500, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 501, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 502, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 503, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 504, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 505, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 506, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 507, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 525, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 526, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 527, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 528, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 529, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 530, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 531, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 532, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 539, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 540, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 541, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 542, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 543, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 544, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 545, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 546, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 547, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 548, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 549, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 550, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 551, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 552, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 553, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 554, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 555, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 556, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 557, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 558, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 559, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 584, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 585, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 586, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 587, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 588, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 611, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 612, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 613, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 614, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 615, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 616, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 617, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 626, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 627, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 628, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 629, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 630, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 631, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 666, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 667, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 668, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 669, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 670, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 671, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 672, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 673, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 674, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 675, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 677, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 678, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 679, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 680, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 681, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 682, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 683, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 701, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 702, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 703, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 704, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 705, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 706, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 707, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 725, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 726, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 727, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 728, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 729, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 730, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 781, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 796, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 797, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 798, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 799, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 800, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 803, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 804, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 805, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 811, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 812, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 813, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 814, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 815, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 816, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 817, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 818, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 821, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 822, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 825, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 829, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 830, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 834, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 836, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 837, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 844, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 845, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 846, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 847, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 866, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 867, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 868, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 869, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 879, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 880, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 881, "category": "Motion (Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 882, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 883, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 884, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 911, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 912, "category": "Motion (Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 913, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 914, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 915, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 916, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 924, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 925, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 926, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 927, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 928, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 929, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 946, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 947, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 948, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 949, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 950, "category": "Positional Relationship (Cam.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 959, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 960, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 961, "category": "Motion (Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 962, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 963, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 964, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 991, "category": "Motion (Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 992, "category": "Motion (Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 993, "category": "Motion (Cam.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 994, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 995, "category": "Motion (Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 996, "category": "Motion (Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 997, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 998, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 999, "category": "Positional Relationship (Cam.\u2013Cam.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 28, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 29, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 129, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 130, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 131, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 132, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 133, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 147, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 148, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 149, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 176, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 177, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 178, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 179, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 180, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 229, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 230, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 249, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 250, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 251, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 252, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 253, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 303, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 304, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 305, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 377, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 378, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 379, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 380, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 381, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 382, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 383, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 384, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 385, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 386, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 418, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 419, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 420, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 421, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 422, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 423, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 475, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 476, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 477, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 560, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 561, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 562, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 563, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 564, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 565, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 566, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 567, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 568, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 569, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 570, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 571, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 572, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 573, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 574, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 575, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 579, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 580, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 581, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 582, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 583, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 650, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 651, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 652, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 708, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 709, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 710, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 711, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 712, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 713, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 714, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 786, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 787, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 789, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 806, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 807, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 839, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 840, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 841, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 842, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 843, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 900, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 918, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 919, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``B``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 920, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 921, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``D``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 922, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 923, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``C``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 982, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}
+{"condition": "boot_dual_channel_vggt", "regime": "direct", "seed": 42, "id": 983, "category": "Positional Relationship (Obj.\u2013Obj.)", "response_text": "``A``"}

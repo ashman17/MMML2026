@@ -1,0 +1,17 @@
+{
+ "run": "e_text_s42",
+ "datasets": [
+  "train",
+  "hs_train",
+  "sat_reg"
+ ],
+ "condition": "text",
+ "epochs": 2.0,
+ "lr": 5e-05,
+ "seed": 42,
+ "n_items": 2965,
+ "n_steps": 5930,
+ "train_seconds": 2701.6,
+ "final_loss_avg200": 0.22738262119759384,
+ "request_seconds": 2728
+}

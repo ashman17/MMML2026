@@ -1,0 +1,29 @@
+{
+ "adapter2": "c",
+ "adapter3": "c",
+ "router_rule": "v3",
+ "step1_adapters": {
+  "2": {
+   "scores": {
+    "orig": "34/75",
+    "c": "41/75"
+   },
+   "chosen": "c"
+  },
+  "3+": {
+   "scores": {
+    "orig": "8/25",
+    "c": "13/25"
+   },
+   "chosen": "c"
+  }
+ },
+ "step2_router_rules": {
+  "v3": "58/100",
+  "l8": "56/100",
+  "v3>l8": "58/100",
+  "l8>v3": "58/100"
+ },
+ "no_explicit": "54/100",
+ "vlm_run": "results/dev_vlm_run1_full_20261201_203137"
+}

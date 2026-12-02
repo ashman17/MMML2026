@@ -1,0 +1,28 @@
+
+wave3 14 22 total 70 106
+{'covis': 5002, 'cross': 1689, 'div_covis_cardinal': 387, 'div_covis_ego': 888, 'div_covis_observer': 521, 'div_cross_cardinal': 1016, 'div_cross_ego': 1589, 'div_cross_observer': 1201, 'lab_covis_cardinal': 4098, 'lab_covis_ego': 5718, 'lab_covis_observer': 4785, 'lab_cross_cardinal': 2040, 'lab_cross_ego': 2303, 'lab_cross_observer': 2115}
+{'calib/covis': (2380, 33), 'calib/cross': (1287, 30), 'test/covis': (12221, 48), 'test/cross': (5171, 44)}
+
+network bytes this stage: 0.31 GB
+
+ "n_items": 52,
+ "filled": {
+  "calib/covis/cardinal": 2,
+  "calib/covis/ego": 2,
+  "calib/covis/observer": 2,
+  "calib/cross/cardinal/div": 3,
+  "calib/cross/cardinal/nondiv": 3,
+  "calib/cross/ego/div": 3,
+  "calib/cross/ego/nondiv": 3,
+  "calib/cross/observer/div": 3,
+  "calib/cross/observer/nondiv": 3,
+  "test/covis/cardinal": 3,
+  "test/covis/ego": 3,
+--
+ "unfilled_slots": {
+  "test/cross/cardinal/div": 1,
+  "test/cross/cardinal/nondiv": 1,
+  "test/cross/observer/nondiv": 2
+ }
+}
+

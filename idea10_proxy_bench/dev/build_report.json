@@ -1,0 +1,120 @@
+{
+ "split": "dev",
+ "n": 100,
+ "dropped_before_target": {
+  "recognizability": 33,
+  "recompute": 10,
+  "ego_distance_reading": 8
+ },
+ "a2_type_fill": {
+  "mv_premise_dir": 1,
+  "mv_traj": 1,
+  "ego": 1,
+  "obj_in_cam_quad": 6,
+  "facing": 2
+ },
+ "a5_trimmed_covis_objobj": [],
+ "by_type": {
+  "cam_cam": 20,
+  "cam_obj": 25,
+  "multi": 25,
+  "obj_obj": 30
+ },
+ "by_subtype": {
+  "cam_pos_card": 7,
+  "cam_pos_quad": 7,
+  "cam_turn": 6,
+  "closest_obj": 2,
+  "obj_in_cam_quad": 23,
+  "mv_closest_cam": 4,
+  "mv_ego": 2,
+  "mv_facing": 1,
+  "mv_objcam": 6,
+  "mv_observer": 2,
+  "mv_premise_dir": 4,
+  "mv_traj": 6,
+  "ego": 9,
+  "facing": 8,
+  "observer": 5,
+  "premise_dir": 8
+ },
+ "shortfall": {
+  "closest_obj": "2/8",
+  "premise_dir": "8/9",
+  "observer": "5/7",
+  "mv_ego": "2/3",
+  "mv_closest_cam": "4/5"
+ },
+ "by_source": {
+  "arkit": 50,
+  "hypersim": 50
+ },
+ "gold_letters_by_type": {
+  "cam_cam": {
+   "C": 5,
+   "D": 5,
+   "A": 5,
+   "B": 5
+  },
+  "cam_obj": {
+   "B": 6,
+   "D": 6,
+   "C": 6,
+   "A": 7
+  },
+  "multi": {
+   "C": 6,
+   "B": 6,
+   "D": 6,
+   "A": 7
+  },
+  "obj_obj": {
+   "B": 8,
+   "A": 8,
+   "D": 7,
+   "C": 7
+  }
+ },
+ "object_items_cross": 56,
+ "object_items": 74,
+ "scenes": [
+  "ak_41159870",
+  "ak_42445002",
+  "ak_42445147",
+  "ak_42447210",
+  "ak_42897677",
+  "ak_42898477",
+  "ak_44358173",
+  "ak_44796412",
+  "ak_45261080",
+  "ak_45261269",
+  "ak_45261658",
+  "ak_47115244",
+  "ak_47115384",
+  "ak_47115448",
+  "ak_47331491",
+  "ak_47332124",
+  "ak_47333564",
+  "ak_48017884",
+  "ak_48017901",
+  "ak_48018523",
+  "hs_ai_004_010",
+  "hs_ai_013_010",
+  "hs_ai_018_005",
+  "hs_ai_019_001",
+  "hs_ai_019_006",
+  "hs_ai_021_001",
+  "hs_ai_027_001",
+  "hs_ai_035_006",
+  "hs_ai_035_007",
+  "hs_ai_039_005",
+  "hs_ai_039_008",
+  "hs_ai_041_009",
+  "hs_ai_042_004",
+  "hs_ai_046_005",
+  "hs_ai_051_001",
+  "hs_ai_052_004",
+  "hs_ai_053_004",
+  "hs_ai_054_001"
+ ]
+}

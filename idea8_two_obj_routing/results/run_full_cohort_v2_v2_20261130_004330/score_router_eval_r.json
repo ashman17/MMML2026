@@ -1,0 +1,66 @@
+{
+ "llm": {
+  "tuple": "61/62",
+  "tuple_wilson": [
+   0.914,
+   0.997
+  ],
+  "frame": "61/62",
+  "under_flagged": "11/12",
+  "tuple_rate": 0.984,
+  "frame_rate": 0.984,
+  "under_rate": 0.917
+ },
+ "rule": {
+  "tuple": "10/62",
+  "tuple_wilson": [
+   0.09,
+   0.272
+  ],
+  "frame": "25/62",
+  "under_flagged": "11/12",
+  "tuple_rate": 0.161,
+  "frame_rate": 0.403,
+  "under_rate": 0.917
+ },
+ "G1_pass": true,
+ "failure_slots": {
+  "frame_type": 1,
+  "frame_type+target+anchor+premise": 1
+ },
+ "failures": [
+  [
+   "h8r-test-023#2",
+   [
+    "frame_type"
+   ],
+   "A cook is standing at the fridge, turned toward the shelving. From the cook's point of view, is the sink ahead or behind, and on the left or the right?",
+   {
+    "frame_type": "unknown",
+    "ego_view": null,
+    "target": "sink",
+    "anchor": "fridge",
+    "premise": "shelving",
+    "guard": "ego_without_image"
+   }
+  ],
+  [
+   "under-9#1",
+   [
+    "frame_type",
+    "target",
+    "anchor",
+    "premise"
+   ],
+   "Using north as your reference, which way is the bathtub from the toilet?",
+   {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "bathtub",
+    "anchor": "toilet",
+    "premise": "north",
+    "guard": null
+   }
+  ]
+ ]
+}

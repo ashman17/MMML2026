@@ -1,0 +1,62 @@
+<unknown>:0: DeprecationError: 2026-11-04: Python 3.10 is EOL and Modal will not support it in version 1.7.0. Please upgrade your local Python to 3.11 or later.
+[modal-client] 2026-11-30T01:00:46-0500 Timed out waiting for final app logs.
+
+✓ Initialized. View run at 
+https://modal.com/apps/zhengfel/main/ap-5gpYF82LGCLXFppO5Za7GC
+✓ Created objects.
+├── ✓ Uploaded 
+│   /Users/zhengfeili/2026_Fall/11777/11777Project/MMML2026/idea8_two_obj_routin
+│   g/modal_pilot.py
+├── ✓ Uploaded 
+│   /Users/zhengfeili/2026_Fall/11777/11777Project/MMML2026/idea7_ref_frame_grou
+│   nder/geometry_utils.py
+├── ✓ Uploaded 
+│   /Users/zhengfeili/2026_Fall/11777/11777Project/MMML2026/idea8_two_obj_routin
+│   g/idea6_compat.py
+├── ✓ Uploaded 
+│   /Users/zhengfeili/2026_Fall/11777/11777Project/MMML2026/idea8_two_obj_routin
+│   g/router_v2.py
+├── ✓ Uploaded 
+│   /Users/zhengfeili/2026_Fall/11777/11777Project/MMML2026/idea8_two_obj_routin
+│   g/router.py
+└── ✓ Created Function extract.
+/opt/vggt/vggt/models/vggt.py:65: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+`torch_dtype` is deprecated! Use `dtype` instead!
+
+[1ALoading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+[1ALoading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.41it/s]
+[1ALoading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.22it/s]
+[1ALoading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.17it/s]
+[1ALoading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.40it/s]
+[1ALoading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.33it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+You are using a model of type sam2_video to instantiate a model of type sam2. This is not supported for all configurations of models and can yield errors.
+
+[1ALoading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+[1ALoading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.07it/s]
+[1ALoading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.06s/it]
+[1ALoading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.10s/it]
+[1ALoading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.07it/s]
+[1ALoading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.02it/s]
+/usr/local/lib/python3.11/site-packages/peft/config.py:165: UserWarning: Unexpected keyword arguments ['alora_invocation_tokens', 'arrow_config', 'astra_config', 'ensure_weight_tying', 'kasa_config', 'lora_ga_config', 'monteclora_config', 'peft_version', 'use_bdlora', 'velora_config'] for class LoraConfig, these are ignored. This probably means that you're loading a configuration file that was saved using a higher version of the library and additional parameters have been introduced since. It is highly recommended to upgrade the PEFT version before continuing (e.g. by running `pip install -U peft`).
+  warnings.warn(
+{
+ "timings_s": {
+  "vggt": 16.967741148,
+  "qwen_load": 9.389515114999998,
+  "router": 100.03895566100002,
+  "f1": 8.946059124000016,
+  "grounding": 846.305039895,
+  "f2": 23.363430375000007,
+  "total": 1006.128487496
+ },
+ "n_items": 31,
+ "n_router": 74,
+ "tag": "run_full_cohort_v2_v2_20261130_004330"
+}
+saved /Users/zhengfeili/2026_Fall/11777/11777Project/MMML2026/idea8_two_obj_routing/results/run_full_cohort_v2_v2_20261130_004330
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/zhengfel/main/ap-5gpYF82LGCLXFppO5Za7GC
+

@@ -1,0 +1,1207 @@
+{
+ "reviewed_objects": 318,
+ "criterion": "named object clearly visible and recognizable as the given name in its GT-mask crop",
+ "drop_objects": [
+  [
+   "ak_41125478",
+   1
+  ],
+  [
+   "ak_41126980",
+   1
+  ],
+  [
+   "ak_41126980",
+   2
+  ],
+  [
+   "ak_42444872",
+   9
+  ],
+  [
+   "ak_42446579",
+   6
+  ],
+  [
+   "ak_42447226",
+   0
+  ],
+  [
+   "ak_42447226",
+   9
+  ],
+  [
+   "ak_42897911",
+   9
+  ],
+  [
+   "ak_42897911",
+   15
+  ],
+  [
+   "ak_42898345",
+   0
+  ],
+  [
+   "ak_42899435",
+   3
+  ],
+  [
+   "ak_42899559",
+   2
+  ],
+  [
+   "ak_42899750",
+   0
+  ],
+  [
+   "ak_43896510",
+   4
+  ],
+  [
+   "ak_44796279",
+   3
+  ],
+  [
+   "ak_44796279",
+   4
+  ],
+  [
+   "ak_44796498",
+   3
+  ],
+  [
+   "ak_45261294",
+   2
+  ],
+  [
+   "ak_45261294",
+   3
+  ],
+  [
+   "ak_45662846",
+   20
+  ],
+  [
+   "ak_45662846",
+   22
+  ],
+  [
+   "ak_47204274",
+   0
+  ],
+  [
+   "ak_47204674",
+   10
+  ],
+  [
+   "ak_47331008",
+   9
+  ],
+  [
+   "ak_47331512",
+   2
+  ],
+  [
+   "ak_47331512",
+   3
+  ],
+  [
+   "ak_47331711",
+   12
+  ],
+  [
+   "ak_47332952",
+   12
+  ],
+  [
+   "ak_47333239",
+   13
+  ],
+  [
+   "ak_47334205",
+   13
+  ],
+  [
+   "ak_47334205",
+   21
+  ],
+  [
+   "ak_47669968",
+   38
+  ],
+  [
+   "ak_47670074",
+   5
+  ],
+  [
+   "ak_47895520",
+   3
+  ],
+  [
+   "hs_ai_006_006",
+   128
+  ],
+  [
+   "hs_ai_007_007",
+   9
+  ],
+  [
+   "hs_ai_007_007",
+   33
+  ],
+  [
+   "hs_ai_007_009",
+   4
+  ],
+  [
+   "hs_ai_016_006",
+   113
+  ],
+  [
+   "hs_ai_017_007",
+   11
+  ],
+  [
+   "hs_ai_018_003",
+   1
+  ],
+  [
+   "hs_ai_018_003",
+   43
+  ],
+  [
+   "hs_ai_021_009",
+   43
+  ],
+  [
+   "hs_ai_021_009",
+   74
+  ],
+  [
+   "hs_ai_022_010",
+   3
+  ],
+  [
+   "hs_ai_033_008",
+   176
+  ],
+  [
+   "hs_ai_035_009",
+   5
+  ],
+  [
+   "hs_ai_043_008",
+   9
+  ],
+  [
+   "hs_ai_044_003",
+   13
+  ],
+  [
+   "hs_ai_044_005",
+   25
+  ],
+  [
+   "hs_ai_044_008",
+   28
+  ],
+  [
+   "hs_ai_044_008",
+   32
+  ],
+  [
+   "hs_ai_045_001",
+   2
+  ],
+  [
+   "hs_ai_045_001",
+   174
+  ],
+  [
+   "hs_ai_045_005",
+   105
+  ],
+  [
+   "hs_ai_045_005",
+   106
+  ],
+  [
+   "hs_ai_046_002",
+   168
+  ],
+  [
+   "hs_ai_046_003",
+   58
+  ],
+  [
+   "hs_ai_048_009",
+   64
+  ],
+  [
+   "hs_ai_050_003",
+   6
+  ],
+  [
+   "hs_ai_050_003",
+   14
+  ],
+  [
+   "hs_ai_050_004",
+   35
+  ],
+  [
+   "hs_ai_051_004",
+   161
+  ],
+  [
+   "hs_ai_051_005",
+   2
+  ],
+  [
+   "hs_ai_051_005",
+   146
+  ],
+  [
+   "hs_ai_052_003",
+   16
+  ],
+  [
+   "hs_ai_052_009",
+   392
+  ],
+  [
+   "hs_ai_052_009",
+   641
+  ],
+  [
+   "hs_ai_053_007",
+   2
+  ],
+  [
+   "hs_ai_054_006",
+   117
+  ],
+  [
+   "hs_ai_055_006",
+   90
+  ],
+  [
+   "hs_ai_055_006",
+   752
+  ]
+ ],
+ "dropped": [
+  {
+   "scene": "ak_41125478",
+   "oid": 1,
+   "name": "stool",
+   "label": "stool",
+   "frame": "2085.964",
+   "items": [
+    "p0-test-0337"
+   ],
+   "tile": 1,
+   "reason": "bench at foot of bed, ambiguous as 'stool'"
+  },
+  {
+   "scene": "ak_41126980",
+   "oid": 1,
+   "name": "toilet",
+   "label": "toilet",
+   "frame": "1351.312",
+   "items": [
+    "p0-test-0152"
+   ],
+   "tile": 5,
+   "reason": "toilet hidden behind towel"
+  },
+  {
+   "scene": "ak_41126980",
+   "oid": 2,
+   "name": "cabinet",
+   "label": "cabinet",
+   "frame": "1351.312",
+   "items": [
+    "p0-test-0152"
+   ],
+   "tile": 6,
+   "reason": "not recognizable as a cabinet"
+  },
+  {
+   "scene": "ak_42444872",
+   "oid": 9,
+   "name": "sofa",
+   "label": "sofa",
+   "frame": "98016.196",
+   "items": [
+    "p0-test-0178",
+    "p0-test-0242"
+   ],
+   "tile": 8,
+   "reason": "armchair edge, ambiguous as 'sofa'"
+  },
+  {
+   "scene": "ak_42446579",
+   "oid": 6,
+   "name": "table",
+   "label": "table",
+   "frame": "205839.570",
+   "items": [
+    "p0-test-0283"
+   ],
+   "tile": 14,
+   "reason": "shoe rack, not a table"
+  },
+  {
+   "scene": "ak_42447226",
+   "oid": 0,
+   "name": "table",
+   "label": "table",
+   "frame": "212430.641",
+   "items": [
+    "p0-test-0130",
+    "p0-test-0226"
+   ],
+   "tile": 15,
+   "reason": "shoe rack, not a table"
+  },
+  {
+   "scene": "ak_42447226",
+   "oid": 9,
+   "name": "sink",
+   "label": "sink",
+   "frame": "212368.633",
+   "items": [
+    "p0-test-0130"
+   ],
+   "tile": 16,
+   "reason": "unclear object"
+  },
+  {
+   "scene": "ak_42897911",
+   "oid": 9,
+   "name": "fireplace",
+   "label": "fireplace",
+   "frame": "530791.080",
+   "items": [
+    "p0-test-0260"
+   ],
+   "tile": 23,
+   "reason": "thin sliver behind door"
+  },
+  {
+   "scene": "ak_42897911",
+   "oid": 15,
+   "name": "chair",
+   "label": "chair",
+   "frame": "530959.078",
+   "items": [
+    "p0-test-0137"
+   ],
+   "tile": 24,
+   "reason": "chair barely visible at edge"
+  },
+  {
+   "scene": "ak_42898345",
+   "oid": 0,
+   "name": "bathtub",
+   "label": "bathtub",
+   "frame": "509316.730",
+   "items": [
+    "p0-test-0093",
+    "p0-test-0097",
+    "p0-test-0113",
+    "p0-test-0124",
+    "p0-test-0156",
+    "p0-test-0166"
+   ],
+   "tile": 26,
+   "reason": "bathtub edge only"
+  },
+  {
+   "scene": "ak_42899435",
+   "oid": 3,
+   "name": "table",
+   "label": "table",
+   "frame": "188624.750",
+   "items": [
+    "p0-test-0091",
+    "p0-test-0099"
+   ],
+   "tile": 39,
+   "reason": "open shelf unit, not a table"
+  },
+  {
+   "scene": "ak_42899559",
+   "oid": 2,
+   "name": "table",
+   "label": "table",
+   "frame": "199455.821",
+   "items": [
+    "p0-test-0264"
+   ],
+   "tile": 41,
+   "reason": "thin sliver at door"
+  },
+  {
+   "scene": "ak_42899750",
+   "oid": 0,
+   "name": "cabinet",
+   "label": "cabinet",
+   "frame": "247407.342",
+   "items": [
+    "p0-test-0311"
+   ],
+   "tile": 42,
+   "reason": "barely visible"
+  },
+  {
+   "scene": "ak_43896510",
+   "oid": 4,
+   "name": "table",
+   "label": "table",
+   "frame": "33454.390",
+   "items": [
+    "p0-test-0280"
+   ],
+   "tile": 54,
+   "reason": "TV stand at corner, ambiguous as 'table'"
+  },
+  {
+   "scene": "ak_44796279",
+   "oid": 3,
+   "name": "toilet",
+   "label": "toilet",
+   "frame": "898.483",
+   "items": [
+    "p0-test-0224"
+   ],
+   "tile": 58,
+   "reason": "crop shows a chair, toilet not visible"
+  },
+  {
+   "scene": "ak_44796279",
+   "oid": 4,
+   "name": "chair",
+   "label": "chair",
+   "frame": "792.475",
+   "items": [
+    "p0-test-0332"
+   ],
+   "tile": 59,
+   "reason": "tiny or far away, cannot verify identity"
+  },
+  {
+   "scene": "ak_44796498",
+   "oid": 3,
+   "name": "stool",
+   "label": "stool",
+   "frame": "1526.390",
+   "items": [
+    "p0-test-0095",
+    "p0-test-0150"
+   ],
+   "tile": 66,
+   "reason": "wooden chest, not a stool"
+  },
+  {
+   "scene": "ak_45261294",
+   "oid": 2,
+   "name": "sofa",
+   "label": "sofa",
+   "frame": "16242.557",
+   "items": [
+    "p0-test-0002",
+    "p0-test-0010",
+    "p0-test-0045",
+    "p0-test-0050",
+    "p0-test-0058",
+    "p0-test-0139"
+   ],
+   "tile": 71,
+   "reason": "recliner armchair, not a sofa"
+  },
+  {
+   "scene": "ak_45261294",
+   "oid": 3,
+   "name": "stool",
+   "label": "stool",
+   "frame": "16249.555",
+   "items": [
+    "p0-test-0045",
+    "p0-test-0050",
+    "p0-test-0058"
+   ],
+   "tile": 72,
+   "reason": "unclear object under cloth"
+  },
+  {
+   "scene": "ak_45662846",
+   "oid": 20,
+   "name": "chair",
+   "label": "chair",
+   "frame": "12310.758",
+   "items": [
+    "p0-test-0143"
+   ],
+   "tile": 84,
+   "reason": "bar stool named 'chair'"
+  },
+  {
+   "scene": "ak_45662846",
+   "oid": 22,
+   "name": "chair",
+   "label": "chair",
+   "frame": "12301.761",
+   "items": [
+    "p0-test-0248"
+   ],
+   "tile": 85,
+   "reason": "bar stool named 'chair'"
+  },
+  {
+   "scene": "ak_47204274",
+   "oid": 0,
+   "name": "bathtub",
+   "label": "bathtub",
+   "frame": "12722.282",
+   "items": [
+    "p0-test-0119"
+   ],
+   "tile": 87,
+   "reason": "crop shows a plant, bathtub not visible"
+  },
+  {
+   "scene": "ak_47204674",
+   "oid": 10,
+   "name": "table",
+   "label": "table",
+   "frame": "12334.758",
+   "items": [
+    "p0-test-0000",
+    "p0-test-0056",
+    "p0-test-0266"
+   ],
+   "tile": 92,
+   "reason": "upholstered ottoman, not a table"
+  },
+  {
+   "scene": "ak_47331008",
+   "oid": 9,
+   "name": "table",
+   "label": "table",
+   "frame": "181859.808",
+   "items": [
+    "p0-test-0122",
+    "p0-test-0167"
+   ],
+   "tile": 96,
+   "reason": "basket edge, not a table"
+  },
+  {
+   "scene": "ak_47331512",
+   "oid": 2,
+   "name": "table",
+   "label": "table",
+   "frame": "155345.922",
+   "items": [
+    "p0-test-0233"
+   ],
+   "tile": 100,
+   "reason": "unclear small object"
+  },
+  {
+   "scene": "ak_47331512",
+   "oid": 3,
+   "name": "cabinet",
+   "label": "cabinet",
+   "frame": "155348.921",
+   "items": [
+    "p0-test-0240"
+   ],
+   "tile": 101,
+   "reason": "tiny or far away, cannot verify identity"
+  },
+  {
+   "scene": "ak_47331711",
+   "oid": 12,
+   "name": "sofa",
+   "label": "sofa",
+   "frame": "11297.728",
+   "items": [
+    "p0-test-0288"
+   ],
+   "tile": 103,
+   "reason": "tiny edge behind counter"
+  },
+  {
+   "scene": "ak_47332952",
+   "oid": 12,
+   "name": "dishwasher",
+   "label": "dishwasher",
+   "frame": "21915.008",
+   "items": [
+    "p0-test-0188"
+   ],
+   "tile": 110,
+   "reason": "tiny or far away, cannot verify identity"
+  },
+  {
+   "scene": "ak_47333239",
+   "oid": 13,
+   "name": "bed",
+   "label": "bed",
+   "frame": "32209.085",
+   "items": [
+    "p0-test-0286"
+   ],
+   "tile": 113,
+   "reason": "edge only"
+  },
+  {
+   "scene": "ak_47334205",
+   "oid": 13,
+   "name": "chair",
+   "label": "chair",
+   "frame": "103844.083",
+   "items": [
+    "p0-test-0236"
+   ],
+   "tile": 120,
+   "reason": "thin unclear object"
+  },
+  {
+   "scene": "ak_47334205",
+   "oid": 21,
+   "name": "TV",
+   "label": "tv_monitor",
+   "frame": "103957.088",
+   "items": [
+    "p0-test-0255"
+   ],
+   "tile": 121,
+   "reason": "edge only"
+  },
+  {
+   "scene": "ak_47669968",
+   "oid": 38,
+   "name": "sofa",
+   "label": "sofa",
+   "frame": "27698.314",
+   "items": [
+    "p0-test-0066"
+   ],
+   "tile": 129,
+   "reason": "armchair, ambiguous as 'sofa'"
+  },
+  {
+   "scene": "ak_47670074",
+   "oid": 5,
+   "name": "cabinet",
+   "label": "cabinet",
+   "frame": "38651.932",
+   "items": [
+    "p0-test-0033",
+    "p0-test-0046",
+    "p0-test-0051",
+    "p0-test-0069",
+    "p0-test-0128"
+   ],
+   "tile": 133,
+   "reason": "tiny or far away, cannot verify identity"
+  },
+  {
+   "scene": "ak_47895520",
+   "oid": 3,
+   "name": "bathtub",
+   "label": "bathtub",
+   "frame": "452769.216",
+   "items": [
+    "p0-test-0102"
+   ],
+   "tile": 138,
+   "reason": "crop shows floor, bathtub not visible"
+  },
+  {
+   "scene": "hs_ai_006_006",
+   "oid": 128,
+   "name": "door",
+   "label": "door",
+   "frame": "cam_00:73",
+   "items": [
+    "p0-test-0013"
+   ],
+   "tile": 156,
+   "reason": "door hidden behind plant"
+  },
+  {
+   "scene": "hs_ai_007_007",
+   "oid": 9,
+   "name": "door",
+   "label": "door",
+   "frame": "cam_00:20",
+   "items": [
+    "p0-test-0225"
+   ],
+   "tile": 157,
+   "reason": "thin sliver"
+  },
+  {
+   "scene": "hs_ai_007_007",
+   "oid": 33,
+   "name": "table",
+   "label": "table",
+   "frame": "cam_00:55",
+   "items": [
+    "p0-test-0245"
+   ],
+   "tile": 158,
+   "reason": "table hidden among chairs"
+  },
+  {
+   "scene": "hs_ai_007_009",
+   "oid": 4,
+   "name": "cabinet",
+   "label": "cabinet",
+   "frame": "cam_01:40",
+   "items": [
+    "p0-test-0100",
+    "p0-test-0104",
+    "p0-test-0120",
+    "p0-test-0161"
+   ],
+   "tile": 159,
+   "reason": "corner edge only"
+  },
+  {
+   "scene": "hs_ai_016_006",
+   "oid": 113,
+   "name": "refrigerator",
+   "label": "refrigerator",
+   "frame": "cam_00:75",
+   "items": [
+    "p0-test-0189"
+   ],
+   "tile": 175,
+   "reason": "edge only"
+  },
+  {
+   "scene": "hs_ai_017_007",
+   "oid": 11,
+   "name": "shelf",
+   "label": "shelves",
+   "frame": "cam_01:40",
+   "items": [
+    "p0-test-0011"
+   ],
+   "tile": 177,
+   "reason": "unclear small object"
+  },
+  {
+   "scene": "hs_ai_018_003",
+   "oid": 1,
+   "name": "door",
+   "label": "door",
+   "frame": "cam_00:20",
+   "items": [
+    "p0-test-0092",
+    "p0-test-0125"
+   ],
+   "tile": 183,
+   "reason": "thin sliver"
+  },
+  {
+   "scene": "hs_ai_018_003",
+   "oid": 43,
+   "name": "door",
+   "label": "door",
+   "frame": "cam_01:15",
+   "items": [
+    "p0-test-0015"
+   ],
+   "tile": 190,
+   "reason": "tiny or far away, cannot verify identity"
+  },
+  {
+   "scene": "hs_ai_021_009",
+   "oid": 43,
+   "name": "cabinet",
+   "label": "cabinet",
+   "frame": "cam_00:75",
+   "items": [
+    "p0-test-0106"
+   ],
+   "tile": 192,
+   "reason": "tiny or far away, cannot verify identity"
+  },
+  {
+   "scene": "hs_ai_021_009",
+   "oid": 74,
+   "name": "door",
+   "label": "door",
+   "frame": "cam_00:30",
+   "items": [
+    "p0-test-0106",
+    "p0-test-0229"
+   ],
+   "tile": 193,
+   "reason": "thin sliver at edge"
+  },
+  {
+   "scene": "hs_ai_022_010",
+   "oid": 3,
+   "name": "TV",
+   "label": "television",
+   "frame": "cam_00:90",
+   "items": [
+    "p0-test-0320"
+   ],
+   "tile": 198,
+   "reason": "tiny or far away, cannot verify identity"
+  },
+  {
+   "scene": "hs_ai_033_008",
+   "oid": 176,
+   "name": "door",
+   "label": "door",
+   "frame": "cam_00:8",
+   "items": [
+    "p0-test-0227",
+    "p0-test-0334"
+   ],
+   "tile": 208,
+   "reason": "tiny or far away, cannot verify identity"
+  },
+  {
+   "scene": "hs_ai_035_009",
+   "oid": 5,
+   "name": "desk",
+   "label": "desk",
+   "frame": "cam_00:12",
+   "items": [
+    "p0-test-0055",
+    "p0-test-0086",
+    "p0-test-0112"
+   ],
+   "tile": 215,
+   "reason": "desk hidden behind railing"
+  },
+  {
+   "scene": "hs_ai_043_008",
+   "oid": 9,
+   "name": "lamp",
+   "label": "lamp",
+   "frame": "cam_01:55",
+   "items": [
+    "p0-test-0087"
+   ],
+   "tile": 226,
+   "reason": "decorative branches, not a lamp"
+  },
+  {
+   "scene": "hs_ai_044_003",
+   "oid": 13,
+   "name": "door",
+   "label": "door",
+   "frame": "cam_02:75",
+   "items": [
+    "p0-test-0231"
+   ],
+   "tile": 229,
+   "reason": "thin sliver"
+  },
+  {
+   "scene": "hs_ai_044_005",
+   "oid": 25,
+   "name": "door",
+   "label": "door",
+   "frame": "cam_01:85",
+   "items": [
+    "p0-test-0160",
+    "p0-test-0258"
+   ],
+   "tile": 232,
+   "reason": "thin dark sliver"
+  },
+  {
+   "scene": "hs_ai_044_008",
+   "oid": 28,
+   "name": "cabinet",
+   "label": "cabinet",
+   "frame": "cam_01:35",
+   "items": [
+    "p0-test-0025",
+    "p0-test-0070"
+   ],
+   "tile": 233,
+   "reason": "crop shows a plant"
+  },
+  {
+   "scene": "hs_ai_044_008",
+   "oid": 32,
+   "name": "door",
+   "label": "door",
+   "frame": "cam_00:30",
+   "items": [
+    "p0-test-0036"
+   ],
+   "tile": 234,
+   "reason": "edge only"
+  },
+  {
+   "scene": "hs_ai_045_001",
+   "oid": 2,
+   "name": "dresser",
+   "label": "dresser",
+   "frame": "cam_01:30",
+   "items": [
+    "p0-test-0134",
+    "p0-test-0148"
+   ],
+   "tile": 239,
+   "reason": "wardrobe, not a dresser"
+  },
+  {
+   "scene": "hs_ai_045_001",
+   "oid": 174,
+   "name": "sofa",
+   "label": "sofa",
+   "frame": "cam_01:50",
+   "items": [
+    "p0-test-0134"
+   ],
+   "tile": 241,
+   "reason": "tiny or far away, cannot verify identity"
+  },
+  {
+   "scene": "hs_ai_045_005",
+   "oid": 105,
+   "name": "cabinet",
+   "label": "cabinet",
+   "frame": "cam_01:15",
+   "items": [
+    "p0-test-0018"
+   ],
+   "tile": 248,
+   "reason": "hidden behind chairs"
+  },
+  {
+   "scene": "hs_ai_045_005",
+   "oid": 106,
+   "name": "door",
+   "label": "door",
+   "frame": "cam_01:95",
+   "items": [
+    "p0-test-0023",
+    "p0-test-0065"
+   ],
+   "tile": 249,
+   "reason": "hidden behind chairs"
+  },
+  {
+   "scene": "hs_ai_046_002",
+   "oid": 168,
+   "name": "sofa",
+   "label": "sofa",
+   "frame": "cam_00:25",
+   "items": [
+    "p0-test-0257"
+   ],
+   "tile": 255,
+   "reason": "tiny or far away, cannot verify identity"
+  },
+  {
+   "scene": "hs_ai_046_003",
+   "oid": 58,
+   "name": "door",
+   "label": "door",
+   "frame": "cam_01:43",
+   "items": [
+    "p0-test-0016",
+    "p0-test-0074",
+    "p0-test-0076",
+    "p0-test-0085"
+   ],
+   "tile": 260,
+   "reason": "thin sliver"
+  },
+  {
+   "scene": "hs_ai_048_009",
+   "oid": 64,
+   "name": "lamp",
+   "label": "lamp",
+   "frame": "cam_00:71",
+   "items": [
+    "p0-test-0145"
+   ],
+   "tile": 278,
+   "reason": "unclear object"
+  },
+  {
+   "scene": "hs_ai_050_003",
+   "oid": 6,
+   "name": "door",
+   "label": "door",
+   "frame": "cam_00:5",
+   "items": [
+    "p0-test-0123",
+    "p0-test-0170"
+   ],
+   "tile": 280,
+   "reason": "thin sliver"
+  },
+  {
+   "scene": "hs_ai_050_003",
+   "oid": 14,
+   "name": "bookshelf",
+   "label": "bookshelf",
+   "frame": "cam_01:11",
+   "items": [
+    "p0-test-0169"
+   ],
+   "tile": 282,
+   "reason": "thin edge"
+  },
+  {
+   "scene": "hs_ai_050_004",
+   "oid": 35,
+   "name": "picture",
+   "label": "picture",
+   "frame": "cam_00:70",
+   "items": [
+    "p0-test-0121",
+    "p0-test-0172"
+   ],
+   "tile": 289,
+   "reason": "small dark unclear object"
+  },
+  {
+   "scene": "hs_ai_051_004",
+   "oid": 161,
+   "name": "door",
+   "label": "door",
+   "frame": "cam_00:60",
+   "items": [
+    "p0-test-0325"
+   ],
+   "tile": 296,
+   "reason": "dark panel, not clearly a door"
+  },
+  {
+   "scene": "hs_ai_051_005",
+   "oid": 2,
+   "name": "TV",
+   "label": "television",
+   "frame": "cam_02:35",
+   "items": [
+    "p0-test-0014",
+    "p0-test-0014",
+    "p0-test-0142"
+   ],
+   "tile": 297,
+   "reason": "unclear red/black panel"
+  },
+  {
+   "scene": "hs_ai_051_005",
+   "oid": 146,
+   "name": "sofa",
+   "label": "sofa",
+   "frame": "cam_02:25",
+   "items": [
+    "p0-test-0014",
+    "p0-test-0068",
+    "p0-test-0142"
+   ],
+   "tile": 299,
+   "reason": "tiny or far away, cannot verify identity"
+  },
+  {
+   "scene": "hs_ai_052_003",
+   "oid": 16,
+   "name": "refrigerator",
+   "label": "refrigerator",
+   "frame": "cam_01:43",
+   "items": [
+    "p0-test-0194",
+    "p0-test-0234",
+    "p0-test-0331"
+   ],
+   "tile": 300,
+   "reason": "tiny or far away, cannot verify identity"
+  },
+  {
+   "scene": "hs_ai_052_009",
+   "oid": 392,
+   "name": "cabinet",
+   "label": "cabinet",
+   "frame": "cam_01:59",
+   "items": [
+    "p0-test-0273"
+   ],
+   "tile": 305,
+   "reason": "tiny or far away, cannot verify identity"
+  },
+  {
+   "scene": "hs_ai_052_009",
+   "oid": 641,
+   "name": "cabinet",
+   "label": "cabinet",
+   "frame": "cam_00:20",
+   "items": [
+    "p0-test-0287"
+   ],
+   "tile": 306,
+   "reason": "tiny or far away, cannot verify identity"
+  },
+  {
+   "scene": "hs_ai_053_007",
+   "oid": 2,
+   "name": "door",
+   "label": "door",
+   "frame": "cam_01:15",
+   "items": [
+    "p0-test-0336"
+   ],
+   "tile": 307,
+   "reason": "thin dark sliver"
+  },
+  {
+   "scene": "hs_ai_054_006",
+   "oid": 117,
+   "name": "bed",
+   "label": "bed",
+   "frame": "cam_00:80",
+   "items": [
+    "p0-test-0168"
+   ],
+   "tile": 315,
+   "reason": "tiny or far away, cannot verify identity"
+  },
+  {
+   "scene": "hs_ai_055_006",
+   "oid": 90,
+   "name": "cabinet",
+   "label": "cabinet",
+   "frame": "cam_00:75",
+   "items": [
+    "p0-test-0136"
+   ],
+   "tile": 316,
+   "reason": "unclear hanging object"
+  },
+  {
+   "scene": "hs_ai_055_006",
+   "oid": 752,
+   "name": "door",
+   "label": "door",
+   "frame": "cam_01:55",
+   "items": [
+    "p0-test-0136",
+    "p0-test-0247"
+   ],
+   "tile": 317,
+   "reason": "tiny or far away, cannot verify identity"
+  }
+ ]
+}

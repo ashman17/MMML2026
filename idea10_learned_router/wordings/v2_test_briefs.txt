@@ -1,0 +1,999 @@
+id: t2-000
+objects (canonical names): bookshelf, door, picture
+what to write: A person stands at the bookshelf; the door is directly to their left. Ask where the picture is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: As short as possible while keeping every fact.
+
+id: t2-001
+objects (canonical names): bed, cabinet, window
+what to write: A room is given an imaginary compass. Fact to state: the cabinet is due north of the bed. Ask for the compass direction (north, northeast, ...) of the window as seen from the bed. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Add one irrelevant clause that mentions the radiator (it must not change what is asked).
+
+id: t2-002
+objects (canonical names): door, television, window
+what to write: A room is given an imaginary compass. Fact to state: the window is due north of the door. Ask for the compass direction (north, northeast, ...) of the television as seen from the door. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Plain, direct question.
+
+id: t2-003
+objects (canonical names): bookshelf, sofa, television
+what to write: Two photos of one room. Ask where the television is relative to the bookshelf, as seen from the camera that took photo 1. The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-004
+objects (canonical names): door, television, window
+what to write: A room is given an imaginary compass. Fact to state: the television is due north of the door. Ask for the compass direction (north, northeast, ...) of the window as seen from the door. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Add one irrelevant clause that mentions the fan (it must not change what is asked).
+
+id: t2-005
+objects (canonical names): bookshelf, table, television
+what to write: Ask whether the bookshelf is to the table's own left or right, as defined by the way the table itself is oriented (its front), not by any camera or person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Plain, direct question.
+
+id: t2-006
+objects (canonical names): door, sofa, television
+what to write: A person stands at the door; the television is directly to their left. Ask where the sofa is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: As short as possible while keeping every fact.
+
+id: t2-007
+objects (canonical names): cabinet, chair, table
+what to write: Ask how far apart the table and the cabinet are (a distance, in meters or steps), not a direction. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-008
+objects (canonical names): bookshelf, cabinet, table
+what to write: A person stands at the bookshelf; the table is directly to their left. Ask where the cabinet is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Plain, direct question.
+
+id: t2-009
+objects (canonical names): cabinet, chair, table
+what to write: State which compass direction the chair itself FACES (its front side points, e.g., west) and ask for the compass direction of the table from the chair. No other object is said to be north/south/... of anything. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: As short as possible while keeping every fact.
+
+id: t2-010
+objects (canonical names): chair, table, television
+what to write: A person stands at the table; the television is directly to their right. Ask where the chair is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Casual, conversational tone.
+
+id: t2-011
+objects (canonical names): counter, table, window
+what to write: A room is given an imaginary compass. Fact to state: the window is due north of the table. Ask which way the counter is from the table under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-012
+objects (canonical names): bed, cabinet, window
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the bed to the cabinet means heading southeast. Ask which way the window is from the bed under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-013
+objects (canonical names): cabinet, sofa, window
+what to write: A person stands at the sofa; the cabinet is directly behind them (their back is turned to it). Ask where the window is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Plain, direct question.
+
+id: t2-014
+objects (canonical names): bookshelf, picture, table
+what to write: A person stands at the bookshelf; the picture is directly to their left. Ask where the table is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-015
+objects (canonical names): picture, sofa, table
+what to write: A room is given an imaginary compass. Fact to state: the picture is due southeast of the sofa. Ask which way the sofa is from the table under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Plain, direct question.
+
+id: t2-016
+objects (canonical names): sofa, table, television
+what to write: A person stands at the table; they are facing the sofa. Ask where the television is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-017
+objects (canonical names): bookshelf, cabinet, chair
+what to write: A person stands at the bookshelf; the chair is directly to their left. Ask where the cabinet is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: As short as possible while keeping every fact.
+
+id: t2-018
+objects (canonical names): door, sofa, television
+what to write: A person stands at the sofa; the television is directly behind them (their back is turned to it). Ask where the door is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Add one irrelevant clause that mentions the coat rack (it must not change what is asked).
+
+id: t2-019
+objects (canonical names): counter, table, window
+what to write: A room is given an imaginary compass. Fact to state: the table is due southwest of the counter. Ask which way the counter is from the window under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-020
+objects (canonical names): door, shelves, table
+what to write: A person stands at the shelves; the door is directly to their right. Ask where the table is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Formal, precise wording.
+
+id: t2-021
+objects (canonical names): bookshelf, cabinet, window
+what to write: A person stands at the bookshelf; they are facing the window. Ask where the cabinet is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-022
+objects (canonical names): chair, table, television
+what to write: A room is given an imaginary compass. Fact to state: the television is due southeast of the table. Ask which way the chair is from the table under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-023
+objects (canonical names): cabinet, table, tv
+what to write: A room is given an imaginary compass. Fact to state: the cabinet is due north of the tv. Ask which way the table is from the tv under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Plain, direct question.
+
+id: t2-024
+objects (canonical names): sofa, table, television
+what to write: Combine two conventions: state that the table is due north of the television, then say a person stands at the television facing east (a compass direction, not an object), and ask whether the sofa is on their left or right. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: As short as possible while keeping every fact.
+
+id: t2-025
+objects (canonical names): picture, table, window
+what to write: Two photos of one room. Ask where the table is relative to the picture, as seen from the camera that took photo 1 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: Add one irrelevant clause that mentions the rug (it must not change what is asked).
+
+id: t2-026
+objects (canonical names): chair, fireplace, table
+what to write: A person stands at the table; the fireplace is directly behind them (their back is turned to it). Ask where the chair is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-027
+objects (canonical names): bookshelf, picture, shelves
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the shelves to the picture means heading northwest. Ask which way the shelves is from the bookshelf under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Plain, direct question.
+
+id: t2-028
+objects (canonical names): chair, table, television
+what to write: Ask where the television is relative to the table 'from the camera's point of view' or 'as the photographer saw it', but do NOT say which of the two photos is meant (the question must be ambiguous between them). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-029
+objects (canonical names): bed, cabinet, window
+what to write: A room is given an imaginary compass. Fact to state: the bed is due west of the window. Ask which way the bed is from the cabinet under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-030
+objects (canonical names): picture, sofa, table
+what to write: Ask where 'it' (or 'that thing') is relative to the table as seen from the camera of photo 1, without ever saying what 'it' refers to. No earlier sentence may name the object. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Plain, direct question.
+
+id: t2-031
+objects (canonical names): picture, sofa, table
+what to write: A person stands at the picture; they are facing the sofa. Ask where the table is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-032
+objects (canonical names): picture, table, window
+what to write: A room is given an imaginary compass. Fact to state: the window is due southwest of the table. Ask which way the table is from the picture under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-033
+objects (canonical names): chair, table, television
+what to write: A person stands at the chair; the table is directly to their right. Ask where the television is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-034
+objects (canonical names): counter, door, shelves
+what to write: A room is given an imaginary compass. Fact to state: the door is due north of the counter. Ask which way the shelves is from the counter under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-035
+objects (canonical names): chair, fireplace, tv
+what to write: A room is given an imaginary compass. Fact to state: the tv is due south of the chair. Ask which way the chair is from the fireplace under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-036
+objects (canonical names): bookshelf, cabinet, window
+what to write: Two photos of one room. Ask where the window is relative to the cabinet, as seen from the camera that took photo 2. The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-037
+objects (canonical names): picture, sofa, table
+what to write: Say that someone is facing the table and ask where the picture is relative to them (front/back, left/right), but do NOT say where the person is standing. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-038
+objects (canonical names): bookshelf, picture, shelves
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the bookshelf to the picture means heading east. Ask which way the bookshelf is from the shelves under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-039
+objects (canonical names): bed, cabinet, window
+what to write: Two photos of one room. Ask where the bed is relative to the cabinet, as seen from the camera that took photo 1 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-040
+objects (canonical names): bookshelf, cabinet, table
+what to write: Ask how far apart the cabinet and the table are (a distance, in meters or steps), not a direction. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-041
+objects (canonical names): cabinet, chair, window
+what to write: A person stands at the cabinet; the window is directly to their right. Ask where the chair is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-042
+objects (canonical names): cabinet, sink, toilet
+what to write: Two photos of one room. Ask where the sink is relative to the toilet, as seen from the camera that took photo 1 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-043
+objects (canonical names): cabinet, sink, toilet
+what to write: A room is given an imaginary compass. Fact to state: the cabinet is due west of the sink. Ask which way the sink is from the toilet under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-044
+objects (canonical names): bed, cabinet, window
+what to write: A person stands at the cabinet; the window is directly behind them (their back is turned to it). Ask where the bed is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: As short as possible while keeping every fact.
+
+id: t2-045
+objects (canonical names): door, television, window
+what to write: A room is given an imaginary compass. Fact to state: the window is due east of the door. Ask for the compass direction (north, northeast, ...) of the door as seen from the television. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: As short as possible while keeping every fact.
+
+id: t2-046
+objects (canonical names): bookshelf, picture, table
+what to write: A person stands at the bookshelf; the picture is directly to their right. Ask where the table is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-047
+objects (canonical names): bookshelf, picture, table
+what to write: Two photos of one room. Ask where the picture is relative to the bookshelf, as seen from the camera that took photo 2. The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-048
+objects (canonical names): door, shelves, table
+what to write: Two photos of one room. Ask where the shelves is relative to the table, as seen from the camera that took photo 2. The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Add one irrelevant clause that mentions the rug (it must not change what is asked).
+
+id: t2-049
+objects (canonical names): sink, sofa
+what to write: Two photos of one room. Ask where the sink is relative to the sofa, as seen from the camera that took photo 1. The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-050
+objects (canonical names): bookshelf, picture, table
+what to write: A room is given an imaginary compass. Fact to state: the table is due north of the picture. Ask for the compass direction (north, northeast, ...) of the bookshelf as seen from the picture. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Plain, direct question.
+
+id: t2-051
+objects (canonical names): chair, television, window
+what to write: Two photos of one room. Ask where the window is relative to the television, as seen from the camera that took photo 2 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-052
+objects (canonical names): bookshelf, sofa, television
+what to write: A person stands at the sofa; the television is directly behind them (their back is turned to it). Ask where the bookshelf is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Plain, direct question.
+
+id: t2-053
+objects (canonical names): bookshelf, table, television
+what to write: Ask which is larger, the table or the television, or how many tables are in the room. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Casual, conversational tone.
+
+id: t2-054
+objects (canonical names): bookshelf, picture, shelves
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the shelves to the bookshelf means heading south. Ask for the compass direction (north, northeast, ...) of the shelves as seen from the picture. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Put the actual question first and the setup facts after it.
+
+id: t2-055
+objects (canonical names): cabinet, sink, toilet
+what to write: A room is given an imaginary compass. Fact to state: the toilet is due north of the cabinet. Ask which way the cabinet is from the sink under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Add one irrelevant clause that mentions the ottoman (it must not change what is asked).
+
+id: t2-056
+objects (canonical names): cabinet, sofa, window
+what to write: Ask how far apart the cabinet and the window are (a distance, in meters or steps), not a direction. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-057
+objects (canonical names): cabinet, sofa, window
+what to write: Two photos of one room. Ask where the sofa is relative to the cabinet, as seen from the camera that took photo 1. The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-058
+objects (canonical names): picture, table, window
+what to write: A room is given an imaginary compass. Fact to state: the table is due southwest of the picture. Ask which way the window is from the table under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-059
+objects (canonical names): bookshelf, table, television
+what to write: A room is given an imaginary compass. Fact to state: the bookshelf is due west of the table. Ask which way the television is from the bookshelf under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-060
+objects (canonical names): chair, fireplace, tv
+what to write: A person stands at the fireplace; they are facing the chair. Ask where the tv is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: As short as possible while keeping every fact.
+
+id: t2-061
+objects (canonical names): cabinet, sink, toilet
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the sink to the toilet means heading north. Ask which way the cabinet is from the sink under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Add one irrelevant clause that mentions the clock (it must not change what is asked).
+
+id: t2-062
+objects (canonical names): door, television, window
+what to write: Say that someone is standing at the door and ask whether the television is on their left or right, but do NOT say which way they are facing or what is in front of/behind them. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-063
+objects (canonical names): bookshelf, door, picture
+what to write: Ask which is larger, the bookshelf or the door, or how many bookshelfs are in the room. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Formal, precise wording.
+
+id: t2-064
+objects (canonical names): door, shelves, table
+what to write: Say that someone is facing the table and ask where the door is relative to them (front/back, left/right), but do NOT say where the person is standing. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Plain, direct question.
+
+id: t2-065
+objects (canonical names): bookshelf, sofa, television
+what to write: Ask whether the television lies between the sofa and the bookshelf. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: As short as possible while keeping every fact.
+
+id: t2-066
+objects (canonical names): chair, television, window
+what to write: Combine two conventions: state that the window is due north of the chair, then say a person stands at the chair facing east (a compass direction, not an object), and ask whether the television is on their left or right. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Formal, precise wording.
+
+id: t2-067
+objects (canonical names): picture, table, window
+what to write: A room is given an imaginary compass. Fact to state: the table is due north of the picture. Ask which way the window is from the picture under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: As short as possible while keeping every fact.
+
+id: t2-068
+objects (canonical names): bookshelf, cabinet, chair
+what to write: A person stands at the chair; they are facing the cabinet. Ask where the bookshelf is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-069
+objects (canonical names): picture, sofa, table
+what to write: A person stands at the picture; the table is directly to their right. Ask where the sofa is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Formal, precise wording.
+
+id: t2-070
+objects (canonical names): cabinet, lamp, window
+what to write: A person stands at the cabinet; the window is directly to their right. Ask where the lamp is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-071
+objects (canonical names): bookshelf, table, television
+what to write: Ask which is larger, the bookshelf or the table, or how many bookshelfs are in the room. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: As short as possible while keeping every fact.
+
+id: t2-072
+objects (canonical names): bookshelf, picture, shelves
+what to write: Say that someone is facing the shelves and ask where the picture is relative to them (front/back, left/right), but do NOT say where the person is standing. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-073
+objects (canonical names): cabinet, sofa, window
+what to write: A person stands at the sofa; they are facing the window. Ask where the cabinet is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-074
+objects (canonical names): bed, cabinet, window
+what to write: A person stands at the cabinet; the bed is directly to their right. Ask where the window is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-075
+objects (canonical names): bookshelf, cabinet, window
+what to write: A room is given an imaginary compass. Fact to state: the cabinet is due northeast of the bookshelf. Ask which way the bookshelf is from the window under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-076
+objects (canonical names): counter, table, window
+what to write: A room is given an imaginary compass. Fact to state: the window is due southwest of the table. Ask which way the counter is from the table under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-077
+objects (canonical names): chair, television, window
+what to write: Two photos of one room. Ask where the television is relative to the window, as seen from the camera that took photo 1. The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Add one irrelevant clause that mentions the clock (it must not change what is asked).
+
+id: t2-078
+objects (canonical names): bed, cabinet, window
+what to write: A person stands at the window; they are facing the cabinet. Ask where the bed is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Formal, precise wording.
+
+id: t2-079
+objects (canonical names): cabinet, chair, window
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the window to the cabinet means heading northwest. Ask which way the window is from the chair under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Add one irrelevant clause that mentions the rug (it must not change what is asked).
+
+id: t2-080
+objects (canonical names): cabinet, sofa, window
+what to write: A person stands at the cabinet; the window is directly behind them (their back is turned to it). Ask where the sofa is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Plain, direct question.
+
+id: t2-081
+objects (canonical names): chair, fireplace, table
+what to write: Ask for the compass direction (north, east, ...) of the chair from the table, but give NO information that fixes where north is (no object is said to be north/south/... of anything). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Casual, conversational tone.
+
+id: t2-082
+objects (canonical names): bookshelf, table, television
+what to write: A person stands at the table; the television is directly behind them (their back is turned to it). Ask where the bookshelf is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Plain, direct question.
+
+id: t2-083
+objects (canonical names): cabinet, fireplace, tv
+what to write: A room is given an imaginary compass. Fact to state: the tv is due southeast of the fireplace. Ask which way the tv is from the cabinet under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-084
+objects (canonical names): chair, television, window
+what to write: A room is given an imaginary compass. Fact to state: the window is due northwest of the chair. Ask which way the window is from the television under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-085
+objects (canonical names): door, lamp, picture
+what to write: Say that someone is standing at the picture and ask whether the door is on their left or right, but do NOT say which way they are facing or what is in front of/behind them. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-086
+objects (canonical names): cabinet, fireplace, tv
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the fireplace to the cabinet means heading northwest. Ask which way the fireplace is from the tv under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-087
+objects (canonical names): bed, cabinet, window
+what to write: Ask for the compass direction (north, east, ...) of the window from the cabinet, but give NO information that fixes where north is (no object is said to be north/south/... of anything). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Casual, conversational tone.
+
+id: t2-088
+objects (canonical names): door, television, window
+what to write: A person stands at the television; the window is directly to their right. Ask where the door is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-089
+objects (canonical names): bed, cabinet, window
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the bed to the cabinet means heading northeast. Ask for the compass direction (north, northeast, ...) of the bed as seen from the window. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Put the actual question first and the setup facts after it.
+
+id: t2-090
+objects (canonical names): cabinet, chair, table
+what to write: A room is given an imaginary compass. Fact to state: the cabinet is due southeast of the chair. Ask which way the cabinet is from the table under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-091
+objects (canonical names): chair, table, television
+what to write: A person stands at the television; the chair is directly behind them (their back is turned to it). Ask where the table is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Formal, precise wording.
+
+id: t2-092
+objects (canonical names): chair, fireplace, tv
+what to write: A room is given an imaginary compass. Fact to state: the tv is due north of the chair. Ask which way the fireplace is from the chair under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: As short as possible while keeping every fact.
+
+id: t2-093
+objects (canonical names): picture, sofa, table
+what to write: A room is given an imaginary compass. Fact to state: the table is due north of the sofa. Ask which way the picture is from the sofa under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Add one irrelevant clause that mentions the mirror (it must not change what is asked).
+
+id: t2-094
+objects (canonical names): cabinet, sink, toilet
+what to write: A person stands at the toilet; the cabinet is directly to their right. Ask where the sink is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-095
+objects (canonical names): picture, sofa, table
+what to write: A person stands at the picture; the sofa is directly to their right. Ask where the table is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Casual, conversational tone.
+
+id: t2-096
+objects (canonical names): bookshelf, table, television
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the bookshelf to the television means heading southeast. Ask which way the table is from the bookshelf under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-097
+objects (canonical names): chair, table, television
+what to write: A room is given an imaginary compass. Fact to state: the television is due north of the table. Ask which way the chair is from the table under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Casual, conversational tone.
+
+id: t2-098
+objects (canonical names): bookshelf, cabinet, chair
+what to write: A room is given an imaginary compass. Fact to state: the chair is due southwest of the bookshelf. Ask which way the cabinet is from the chair under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-099
+objects (canonical names): bookshelf, door, picture
+what to write: A room is given an imaginary compass. Fact to state: the picture is due southeast of the door. Ask which way the bookshelf is from the picture under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-100
+objects (canonical names): counter, door, shelves
+what to write: State which compass direction the shelves itself FACES (its front side points, e.g., west) and ask for the compass direction of the counter from the shelves. No other object is said to be north/south/... of anything. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Plain, direct question.
+
+id: t2-101
+objects (canonical names): counter, television
+what to write: Two photos of one room. Ask where the counter is relative to the television, as seen from the camera that took photo 2 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-102
+objects (canonical names): picture, table, window
+what to write: Say that someone is standing at the picture and ask whether the table is on their left or right, but do NOT say which way they are facing or what is in front of/behind them. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Formal, precise wording.
+
+id: t2-103
+objects (canonical names): cabinet, sofa, window
+what to write: Say that someone is standing at the sofa and ask whether the cabinet is on their left or right, but do NOT say which way they are facing or what is in front of/behind them. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-104
+objects (canonical names): cabinet, table, tv
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the cabinet to the table means heading southeast. Ask which way the tv is from the cabinet under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Plain, direct question.
+
+id: t2-105
+objects (canonical names): bookshelf, picture, table
+what to write: Ask whether the table lies between the picture and the bookshelf. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: As short as possible while keeping every fact.
+
+id: t2-106
+objects (canonical names): bed, cabinet, window
+what to write: A room is given an imaginary compass. Fact to state: the window is due north of the bed. Ask which way the bed is from the cabinet under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-107
+objects (canonical names): bookshelf, sofa, television
+what to write: A room is given an imaginary compass. Fact to state: the bookshelf is due north of the television. Ask which way the sofa is from the television under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-108
+objects (canonical names): chair, fireplace, shelf
+what to write: A room is given an imaginary compass. Fact to state: the fireplace is due north of the chair. Ask which way the shelf is from the fireplace under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Add one irrelevant clause that mentions the radiator (it must not change what is asked).
+
+id: t2-109
+objects (canonical names): bookshelf, cabinet, window
+what to write: A room is given an imaginary compass. Fact to state: the cabinet is due north of the bookshelf. Ask which way the window is from the bookshelf under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Add one irrelevant clause that mentions the coat rack (it must not change what is asked).
+
+id: t2-110
+objects (canonical names): bookshelf, sofa, television
+what to write: A room is given an imaginary compass. Fact to state: the bookshelf is due north of the sofa. Ask which way the sofa is from the television under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-111
+objects (canonical names): door, picture, window
+what to write: Ask where the picture is relative to the door 'from the camera's point of view' or 'as the photographer saw it', but do NOT say which of the two photos is meant (the question must be ambiguous between them). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Casual, conversational tone.
+
+id: t2-112
+objects (canonical names): picture, sofa, table
+what to write: A room is given an imaginary compass. Fact to state: the sofa is due north of the table. Ask which way the picture is from the sofa under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-113
+objects (canonical names): cabinet, table, television
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the television to the cabinet means heading east. Ask which way the television is from the table under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Casual, conversational tone.
+
+id: t2-114
+objects (canonical names): cabinet, table, television
+what to write: Combine two conventions: state that the table is due north of the cabinet, then say a person stands at the cabinet facing east (a compass direction, not an object), and ask whether the television is on their left or right. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Formal, precise wording.
+
+id: t2-115
+objects (canonical names): door, shelves, table
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the door to the shelves means heading southeast. Ask which way the door is from the table under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Formal, precise wording.
+
+id: t2-116
+objects (canonical names): sofa, table, television
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the sofa to the television means heading southwest. Ask which way the table is from the sofa under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Formal, precise wording.
+
+id: t2-117
+objects (canonical names): cabinet, table, tv
+what to write: A person stands at the cabinet; the tv is directly to their right. Ask where the table is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Add one irrelevant clause that mentions the clock (it must not change what is asked).
+
+id: t2-118
+objects (canonical names): chair, table, television
+what to write: Ask where the television is relative to the chair 'from the camera's point of view' or 'as the photographer saw it', but do NOT say which of the two photos is meant (the question must be ambiguous between them). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: As short as possible while keeping every fact.
+
+id: t2-119
+objects (canonical names): door, television, window
+what to write: Ask for the compass direction (north, east, ...) of the television from the door, but give NO information that fixes where north is (no object is said to be north/south/... of anything). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Casual, conversational tone.
+
+id: t2-120
+objects (canonical names): bookshelf, cabinet, window
+what to write: A room is given an imaginary compass. Fact to state: the cabinet is due northwest of the window. Ask which way the window is from the bookshelf under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Plain, direct question.
+
+id: t2-121
+objects (canonical names): bookshelf, table, television
+what to write: A room is given an imaginary compass. Fact to state: the table is due north of the bookshelf. Ask for the compass direction (north, northeast, ...) of the television as seen from the bookshelf. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Formal, precise wording.
+
+id: t2-122
+objects (canonical names): bookshelf, door, picture
+what to write: A room is given an imaginary compass. Fact to state: the picture is due north of the bookshelf. Ask for the compass direction (north, northeast, ...) of the door as seen from the bookshelf. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-123
+objects (canonical names): bookshelf, cabinet, chair
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the chair to the bookshelf means heading west. Ask which way the chair is from the cabinet under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Add one irrelevant clause that mentions the speaker (it must not change what is asked).
+
+id: t2-124
+objects (canonical names): bed, cabinet, window
+what to write: A person stands at the window; the cabinet is directly to their right. Ask where the bed is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Plain, direct question.
+
+id: t2-125
+objects (canonical names): bookshelf, door, picture
+what to write: A person stands at the picture; they are facing the door. Ask where the bookshelf is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-126
+objects (canonical names): door, television, window
+what to write: A person stands at the window; they are facing the television. Ask where the door is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-127
+objects (canonical names): cabinet, table, television
+what to write: There are only two photos. Ask where the cabinet is relative to the television as seen from the camera of a THIRD or fourth photo (one that does not exist). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-128
+objects (canonical names): bookshelf, door, picture
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the picture to the bookshelf means heading south. Ask which way the picture is from the door under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Casual, conversational tone.
+
+id: t2-129
+objects (canonical names): cabinet, chair, table
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the chair to the cabinet means heading southwest. Ask which way the table is from the chair under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-130
+objects (canonical names): bookshelf, cabinet, table
+what to write: State which compass direction the cabinet itself FACES (its front side points, e.g., west) and ask for the compass direction of the table from the cabinet. No other object is said to be north/south/... of anything. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-131
+objects (canonical names): cabinet, chair, window
+what to write: A person stands at the cabinet; they are facing the chair. Ask where the window is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-132
+objects (canonical names): bookshelf, cabinet, table
+what to write: A room is given an imaginary compass. Fact to state: the bookshelf is due north of the table. Ask which way the cabinet is from the table under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: As short as possible while keeping every fact.
+
+id: t2-133
+objects (canonical names): chair, table, television
+what to write: A person stands at the chair; the television is directly behind them (their back is turned to it). Ask where the table is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: As short as possible while keeping every fact.
+
+id: t2-134
+objects (canonical names): door, television, window
+what to write: A person stands at the door; they are facing the television. Ask where the window is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Add one irrelevant clause that mentions the coat rack (it must not change what is asked).
+
+id: t2-135
+objects (canonical names): chair, table, television
+what to write: There are only two photos. Ask where the television is relative to the table as seen from the camera of a THIRD or fourth photo (one that does not exist). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: As short as possible while keeping every fact.
+
+id: t2-136
+objects (canonical names): counter, door, shelves
+what to write: A person stands at the door; they are facing the shelves. Ask where the counter is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-137
+objects (canonical names): chair, table, television
+what to write: A room is given an imaginary compass. Fact to state: the table is due south of the chair. Ask which way the table is from the television under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Casual, conversational tone.
+
+id: t2-138
+objects (canonical names): picture, table, window
+what to write: Say that someone is facing the table and ask where the picture is relative to them (front/back, left/right), but do NOT say where the person is standing. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-139
+objects (canonical names): chair, table, television
+what to write: Two photos of one room. Ask where the television is relative to the chair, as seen from the camera that took photo 2. The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-140
+objects (canonical names): door, sofa, television
+what to write: A person stands at the television; they are facing the door. Ask where the sofa is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-141
+objects (canonical names): cabinet, chair, table
+what to write: Ask where the chair is relative to the table 'from the camera's point of view' or 'as the photographer saw it', but do NOT say which of the two photos is meant (the question must be ambiguous between them). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-142
+objects (canonical names): door, sofa, television
+what to write: A person stands at the sofa; the television is directly to their left. Ask where the door is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-143
+objects (canonical names): cabinet, chair, table
+what to write: A person stands at the table; the chair is directly to their left. Ask where the cabinet is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-144
+objects (canonical names): bookshelf, sofa, television
+what to write: A room is given an imaginary compass. Fact to state: the sofa is due north of the television. Ask which way the bookshelf is from the television under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Casual, conversational tone.
+
+id: t2-145
+objects (canonical names): cabinet, fireplace, tv
+what to write: A room is given an imaginary compass. Fact to state: the tv is due southeast of the fireplace. Ask which way the cabinet is from the tv under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-146
+objects (canonical names): bookshelf, door, picture
+what to write: A room is given an imaginary compass. Fact to state: the bookshelf is due north of the door. Ask for the compass direction (north, northeast, ...) of the picture as seen from the door. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Casual, conversational tone.
+
+id: t2-147
+objects (canonical names): sofa, table, television
+what to write: A room is given an imaginary compass. Fact to state: the sofa is due north of the television. Ask which way the table is from the television under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Casual, conversational tone.
+
+id: t2-148
+objects (canonical names): bookshelf, table, television
+what to write: Ask whether the television is to the bookshelf's own left or right, as defined by the way the bookshelf itself is oriented (its front), not by any camera or person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Casual, conversational tone.
+
+id: t2-149
+objects (canonical names): bookshelf, television
+what to write: Two photos of one room. Ask where the bookshelf is relative to the television, as seen from the camera that took photo 2. The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-150
+objects (canonical names): cabinet, table, tv
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the cabinet to the table means heading northeast. Ask for the compass direction (north, northeast, ...) of the tv as seen from the cabinet. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-151
+objects (canonical names): bookshelf, door, picture
+what to write: A person stands at the picture; the door is directly to their right. Ask where the bookshelf is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Add one irrelevant clause that mentions the nightstand (it must not change what is asked).
+
+id: t2-152
+objects (canonical names): bookshelf, door, picture
+what to write: Two photos of one room. Ask where the bookshelf is relative to the picture, as seen from the camera that took photo 2. The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Add one irrelevant clause that mentions the nightstand (it must not change what is asked).
+
+id: t2-153
+objects (canonical names): bookshelf, sofa, television
+what to write: A room is given an imaginary compass. Fact to state: the sofa is due north of the bookshelf. Ask which way the television is from the bookshelf under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-154
+objects (canonical names): bookshelf, cabinet, table
+what to write: A person stands at the bookshelf; they are facing the table. Ask where the cabinet is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-155
+objects (canonical names): bookshelf, picture, table
+what to write: A room is given an imaginary compass. Fact to state: the table is due north of the bookshelf. Ask for the compass direction (north, northeast, ...) of the picture as seen from the bookshelf. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-156
+objects (canonical names): bookshelf, picture, table
+what to write: A room is given an imaginary compass. Fact to state: the picture is due north of the bookshelf. Ask which way the table is from the picture under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Add one irrelevant clause that mentions the ottoman (it must not change what is asked).
+
+id: t2-157
+objects (canonical names): bookshelf, picture, table
+what to write: A person stands at the bookshelf; they are facing the table. Ask where the picture is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Formal, precise wording.
+
+id: t2-158
+objects (canonical names): cabinet, chair, window
+what to write: A room is given an imaginary compass. Fact to state: the chair is due northeast of the window. Ask for the compass direction (north, northeast, ...) of the cabinet as seen from the window. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-159
+objects (canonical names): bookshelf, picture, shelves
+what to write: A room is given an imaginary compass. Fact to state: the shelves is due east of the bookshelf. Ask which way the picture is from the shelves under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-160
+objects (canonical names): door, sofa, television
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the door to the sofa means heading north. Ask which way the door is from the television under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Plain, direct question.
+
+id: t2-161
+objects (canonical names): chair, table, television
+what to write: A person stands at the chair; they are facing the television. Ask where the table is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-162
+objects (canonical names): cabinet, chair, table
+what to write: A person stands at the chair; they are facing the cabinet. Ask where the table is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Add one irrelevant clause that mentions the nightstand (it must not change what is asked).
+
+id: t2-163
+objects (canonical names): pillow, television
+what to write: Two photos of one room. Ask where the television is relative to the pillow, as seen from the camera that took photo 2 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: As short as possible while keeping every fact.
+
+id: t2-164
+objects (canonical names): bookshelf, cabinet, chair
+what to write: A person stands at the cabinet; the chair is directly to their left. Ask where the bookshelf is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-165
+objects (canonical names): cabinet, fireplace, tv
+what to write: A room is given an imaginary compass. Fact to state: the tv is due south of the fireplace. Ask which way the cabinet is from the tv under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-166
+objects (canonical names): chair, fireplace, tv
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the chair to the fireplace means heading east. Ask for the compass direction (north, northeast, ...) of the tv as seen from the chair. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Embed the question in a short everyday scenario (one or two sentences of context).
+
+id: t2-167
+objects (canonical names): bookshelf, picture, shelves
+what to write: Ask whether the bookshelf is to the shelves's own left or right, as defined by the way the shelves itself is oriented (its front), not by any camera or person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-168
+objects (canonical names): bed, cabinet, window
+what to write: Ask where 'it' (or 'that thing') is relative to the cabinet as seen from the camera of photo 2, without ever saying what 'it' refers to. No earlier sentence may name the object. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Casual, conversational tone.
+
+id: t2-169
+objects (canonical names): cabinet, sink, toilet
+what to write: A person stands at the sink; the cabinet is directly to their left. Ask where the toilet is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: As short as possible while keeping every fact.
+
+id: t2-170
+objects (canonical names): picture, table, window
+what to write: A person stands at the window; the picture is directly to their left. Ask where the table is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Plain, direct question.
+
+id: t2-171
+objects (canonical names): picture, table, window
+what to write: There are only two photos. Ask where the picture is relative to the table as seen from the camera of a THIRD or fourth photo (one that does not exist). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-172
+objects (canonical names): bookshelf, sofa, television
+what to write: Two photos of one room. Ask where the bookshelf is relative to the television, as seen from the camera that took photo 1. The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Add one irrelevant clause that mentions the rug (it must not change what is asked).
+
+id: t2-173
+objects (canonical names): picture, table, window
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the picture to the table means heading northwest. Ask which way the window is from the picture under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Add one irrelevant clause that mentions the curtain (it must not change what is asked).
+
+id: t2-174
+objects (canonical names): sofa, table, television
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the television to the table means heading northwest. Ask which way the sofa is from the television under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: As short as possible while keeping every fact.
+
+id: t2-175
+objects (canonical names): cabinet, chair, table
+what to write: Two photos of one room. Ask where the table is relative to the chair, as seen from the camera that took photo 2. The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Formal, precise wording.
+
+id: t2-176
+objects (canonical names): counter, door, shelves
+what to write: A person stands at the shelves; the door is directly behind them (their back is turned to it). Ask where the counter is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Formal, precise wording.
+
+id: t2-177
+objects (canonical names): door, television, window
+what to write: Two photos of one room. Ask where the window is relative to the door, as seen from the camera that took photo 1. The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-178
+objects (canonical names): picture, sofa
+what to write: Two photos of one room. Ask where the sofa is relative to the picture, as seen from the camera that took photo 2. The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-179
+objects (canonical names): door, television, window
+what to write: Ask whether the door lies between the window and the television. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Formal, precise wording.
+
+id: t2-180
+objects (canonical names): bed, cabinet, window
+what to write: A person stands at the bed; they are facing the window. Ask where the cabinet is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Formal, precise wording.
+
+id: t2-181
+objects (canonical names): chair, fireplace, table
+what to write: A person stands at the chair; the fireplace is directly to their right. Ask where the table is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Casual, conversational tone.
+
+id: t2-182
+objects (canonical names): picture, sofa, table
+what to write: A room is given an imaginary compass. Fact to state: the sofa is due northeast of the picture. Ask for the compass direction (north, northeast, ...) of the sofa as seen from the table. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-183
+objects (canonical names): bookshelf, picture, table
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the bookshelf to the table means heading southeast. Ask which way the picture is from the bookshelf under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Formal, precise wording.
+
+id: t2-184
+objects (canonical names): chair, fireplace, table
+what to write: A person stands at the chair; they are facing the fireplace. Ask where the table is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-185
+objects (canonical names): chair, fireplace, tv
+what to write: A person stands at the fireplace; the chair is directly to their left. Ask where the tv is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-186
+objects (canonical names): cabinet, fireplace, tv
+what to write: Two photos of one room. Ask where the cabinet is relative to the fireplace, as seen from the camera that took photo 2 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: Formal, precise wording.
+
+id: t2-187
+objects (canonical names): chair, television, window
+what to write: A room is given an imaginary compass. Fact to state: walking in a straight line from the window to the chair means heading west. Ask which way the window is from the television under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: As short as possible while keeping every fact.
+
+id: t2-188
+objects (canonical names): bookshelf, cabinet, table
+what to write: A room is given an imaginary compass. Fact to state: the table is due east of the bookshelf. Ask which way the table is from the cabinet under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-189
+objects (canonical names): bookshelf, cabinet, chair
+what to write: A room is given an imaginary compass. Fact to state: the chair is due northeast of the bookshelf. Ask which way the chair is from the cabinet under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-190
+objects (canonical names): bookshelf, table, television
+what to write: A person stands at the table; they are facing the television. Ask where the bookshelf is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Add one irrelevant clause that mentions the radiator (it must not change what is asked).
+
+id: t2-191
+objects (canonical names): cabinet, table, television
+what to write: Ask for the compass direction (north, east, ...) of the table from the cabinet, but give NO information that fixes where north is (no object is said to be north/south/... of anything). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: As short as possible while keeping every fact.
+
+id: t2-192
+objects (canonical names): cabinet, lamp, window
+what to write: Two photos of one room. Ask where the lamp is relative to the cabinet, as seen from the camera that took photo 2 (left or right of it, and nearer to or farther from that camera). The photo must be identified unambiguously (first/second, photo 1/2, image 1/2, etc.).
+style: Long-winded, with some hedging or filler that does not change the meaning.
+
+id: t2-193
+objects (canonical names): cabinet, table, tv
+what to write: A room is given an imaginary compass. Fact to state: the cabinet is due northwest of the tv. Ask which way the cabinet is from the table under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Formal, precise wording.
+
+id: t2-194
+objects (canonical names): door, shelves, table
+what to write: A room is given an imaginary compass. Fact to state: the door is due west of the table. Ask which way the shelves is from the door under that compass. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which). Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-195
+objects (canonical names): bookshelf, sofa, television
+what to write: Ask where 'it' (or 'that thing') is relative to the bookshelf as seen from the camera of photo 2, without ever saying what 'it' refers to. No earlier sentence may name the object. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Formal, precise wording.
+
+id: t2-196
+objects (canonical names): cabinet, lamp, window
+what to write: A person stands at the window; they are facing the cabinet. Ask where the lamp is relative to that person. You may address the reader as 'you' or describe a third person. Do NOT spell out the possible answers: no 'left or right', 'nearer or farther', 'in front or behind', 'which compass direction (north, east, ...)' or similar lists. Just ask where it is / which way it is / how it is positioned, as people often do.
+style: Plain, direct question.
+
+id: t2-197
+objects (canonical names): door, lamp, picture
+what to write: A person stands at the door; the picture is directly to their left. Ask where the lamp is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Put the actual question first and the setup facts after it.
+
+id: t2-198
+objects (canonical names): door, television, window
+what to write: A room is given an imaginary compass. Fact to state: the window is due southeast of the door. Ask for the compass direction (north, northeast, ...) of the television as seen from the door. Keep the stated fact's meaning exactly (you may reword it, but do not swap which object is north/south/... of which).
+style: After first naming an object, refer back to it at least once with a pronoun such as 'it' or 'that one'.
+
+id: t2-199
+objects (canonical names): picture, sofa, table
+what to write: A person stands at the table; the picture is directly behind them (their back is turned to it). Ask where the sofa is relative to that person (in front or behind, and to the left or right). You may address the reader as 'you' or describe a third person.
+style: Add one irrelevant clause that mentions the trash can (it must not change what is asked).

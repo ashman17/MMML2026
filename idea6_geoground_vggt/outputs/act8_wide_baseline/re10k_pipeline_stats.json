@@ -1,0 +1,54 @@
+{
+  "mine": {
+    "n_chunks_scanned": 120,
+    "n_scenes_scanned": 1619,
+    "n_pairs_kept": 1215,
+    "parquet_mb": 131.62,
+    "rot_deg_percentiles_10_25_50_75_90": [
+      2.5,
+      8.6,
+      21.8,
+      39.6,
+      61.4
+    ],
+    "frac_rot_gt_35deg": 0.297,
+    "frac_rot_gt_60deg": 0.106,
+    "seconds": 243.8
+  },
+  "vggt": {
+    "n_pairs": 1215,
+    "rot_err_percentiles_25_50_75_90": [
+      1.02,
+      2.16,
+      4.45,
+      8.59
+    ],
+    "frac_rot_err_le_15deg": 0.951,
+    "frac_rot_err_le_25deg": 0.96,
+    "seconds": 120.4
+  },
+  "boot": {
+    "n_good_pairs": 1163,
+    "n_cam_obj": 2150,
+    "cam_obj_natural_quadrants": {
+      "back right": 165,
+      "front right": 903,
+      "back left": 147,
+      "front left": 935
+    },
+    "n_cross_obj_obj": 791,
+    "cross_obj_obj_cam1_quads": {
+      "front left": 297,
+      "front right": 313,
+      "back left": 92,
+      "back right": 89
+    },
+    "cross_obj_obj_cardinals": {
+      "northwest": 297,
+      "northeast": 313,
+      "southwest": 92,
+      "southeast": 89
+    },
+    "seconds": 149.6
+  }
+}

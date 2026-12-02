@@ -1,0 +1,5 @@
+{"id": "idev-000", "arm": "A", "seed": 42, "response": "``C``", "pred": "C"}
+{"id": "idev-001", "arm": "A", "seed": 42, "response": "``D``", "pred": "D"}
+{"id": "idev-002", "arm": "A", "seed": 42, "response": "``C``", "pred": "C"}
+{"id": "idev-003", "arm": "A", "seed": 42, "response": "``B``", "pred": "B"}
+{"id": "idev-004", "arm": "A", "seed": 42, "response": "``C``", "pred": "C"}

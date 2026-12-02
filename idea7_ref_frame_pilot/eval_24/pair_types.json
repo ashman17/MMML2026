@@ -1,0 +1,194 @@
+{
+  "movi-e-36": {
+    "pair_type": "type1_stationary_obj_moving_cam",
+    "regime": "camera_only",
+    "gold_image": "left",
+    "gold_scene": "still",
+    "asset": "Shaxon_100_Molded_Category_6_RJ45RJ45_Shielded_Patch_Cord_White",
+    "target": "coiled white Ethernet cable"
+  },
+  "movi-e-37": {
+    "pair_type": "type2_cam_follows_moving_obj",
+    "regime": "both",
+    "gold_image": "still",
+    "gold_scene": "left",
+    "asset": "Threshold_Porcelain_Teapot_White",
+    "target": "white porcelain teapot"
+  },
+  "movi-d-139": {
+    "pair_type": "type4_agreement",
+    "regime": "object_only",
+    "gold_image": "right",
+    "gold_scene": "right",
+    "asset": "Cole_Hardware_Electric_Pot_Assortment_55",
+    "target": "pink plant pot"
+  },
+  "movi-e-168": {
+    "pair_type": "type3_opposite_directions",
+    "regime": "both",
+    "gold_image": "left",
+    "gold_scene": "right",
+    "asset": "HyperX_Cloud_II_Headset_Gun_Metal",
+    "target": "black-and-red HyperX headset box"
+  },
+  "movi-e-170": {
+    "pair_type": "type1_stationary_obj_moving_cam",
+    "regime": "camera_only",
+    "gold_image": "right",
+    "gold_scene": "still",
+    "asset": "Paul_Frank_Dot_Lunch_Box",
+    "target": "pink polka-dot lunch box"
+  },
+  "movi-e-190": {
+    "pair_type": "type2_cam_follows_moving_obj",
+    "regime": "both",
+    "gold_image": "still",
+    "gold_scene": "right",
+    "asset": "Office_Depot_HP_920XL_920_High_Yield_Black_and_Standard_CMY_Color_Ink_Cartridges",
+    "target": "white HP ink-cartridge box"
+  },
+  "movi-e-202": {
+    "pair_type": "type1_stationary_obj_moving_cam",
+    "regime": "camera_only",
+    "gold_image": "right",
+    "gold_scene": "still",
+    "asset": "Threshold_Porcelain_Teapot_White",
+    "target": "white porcelain teapot"
+  },
+  "movi-e-215": {
+    "pair_type": "type3_opposite_directions",
+    "regime": "both",
+    "gold_image": "right",
+    "gold_scene": "left",
+    "asset": "Squirrel",
+    "target": "brown toy squirrel figurine"
+  },
+  "movi-d-249": {
+    "pair_type": "type4_agreement",
+    "regime": "object_only",
+    "gold_image": "left",
+    "gold_scene": "left",
+    "asset": "Retail_Leadership_Summit",
+    "target": "tan brimmed hat"
+  },
+  "movi-e-275": {
+    "pair_type": "type4_agreement",
+    "regime": "both",
+    "gold_image": "still",
+    "gold_scene": "still",
+    "asset": "QAbsorb_CoQ10",
+    "target": "silver-grey supplement bottle with a red stripe"
+  },
+  "movi-e-277": {
+    "pair_type": "type2_cam_follows_moving_obj",
+    "regime": "both",
+    "gold_image": "still",
+    "gold_scene": "left",
+    "asset": "Threshold_Porcelain_Teapot_White",
+    "target": "white porcelain teapot"
+  },
+  "movi-e-308": {
+    "pair_type": "type3_opposite_directions",
+    "regime": "both",
+    "gold_image": "left",
+    "gold_scene": "right",
+    "asset": "Grreat_Choice_Dog_Double_Dish_Plastic_Blue",
+    "target": "light-blue plastic double dog dish"
+  },
+  "movi-e-396": {
+    "pair_type": "type3_opposite_directions",
+    "regime": "both",
+    "gold_image": "right",
+    "gold_scene": "left",
+    "asset": "Cole_Hardware_Electric_Pot_Assortment_55",
+    "target": "pink plant pot"
+  },
+  "movi-e-416": {
+    "pair_type": "type3_opposite_directions",
+    "regime": "both",
+    "gold_image": "right",
+    "gold_scene": "left",
+    "asset": "QAbsorb_CoQ10",
+    "target": "silver-grey supplement bottle with a red stripe"
+  },
+  "movi-e-560": {
+    "pair_type": "type1_stationary_obj_moving_cam",
+    "regime": "camera_only",
+    "gold_image": "left",
+    "gold_scene": "still",
+    "asset": "My_First_Rolling_Lion",
+    "target": "yellow wooden rolling lion toy"
+  },
+  "movi-e-663": {
+    "pair_type": "type4_agreement",
+    "regime": "both",
+    "gold_image": "left",
+    "gold_scene": "left",
+    "asset": "Ecoforms_Plant_Container_B4_Har",
+    "target": "tan round plant pot"
+  },
+  "movi-e-731": {
+    "pair_type": "type1_stationary_obj_moving_cam",
+    "regime": "camera_only",
+    "gold_image": "left",
+    "gold_scene": "still",
+    "asset": "Rayna_BootieWP",
+    "target": "brown Rayna ankle boot"
+  },
+  "movi-e-753": {
+    "pair_type": "type2_cam_follows_moving_obj",
+    "regime": "both",
+    "gold_image": "still",
+    "gold_scene": "right",
+    "asset": "LADYBUG_BEAD",
+    "target": "multicolored wooden ladybug bead toy"
+  },
+  "movi-e-858": {
+    "pair_type": "type3_opposite_directions",
+    "regime": "both",
+    "gold_image": "left",
+    "gold_scene": "right",
+    "asset": "Epson_Ink_Cartridge_Black_200",
+    "target": "white-and-blue Epson ink-cartridge box"
+  },
+  "movi-e-862": {
+    "pair_type": "type4_agreement",
+    "regime": "both",
+    "gold_image": "right",
+    "gold_scene": "right",
+    "asset": "Bradshaw_International_11642_7_Qt_MP_Plastic_Bowl",
+    "target": "red plastic bowl"
+  },
+  "movi-e-878": {
+    "pair_type": "type2_cam_follows_moving_obj",
+    "regime": "both",
+    "gold_image": "still",
+    "gold_scene": "left",
+    "asset": "UGG_Jena_Womens_Java_7",
+    "target": "dark brown UGG ankle boot"
+  },
+  "movi-e-889": {
+    "pair_type": "type2_cam_follows_moving_obj",
+    "regime": "both",
+    "gold_image": "still",
+    "gold_scene": "right",
+    "asset": "Cole_Hardware_Electric_Pot_Assortment_55",
+    "target": "pink plant pot"
+  },
+  "movi-e-963": {
+    "pair_type": "type1_stationary_obj_moving_cam",
+    "regime": "camera_only",
+    "gold_image": "right",
+    "gold_scene": "still",
+    "asset": "Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH",
+    "target": "tan leather boat shoe"
+  },
+  "movi-e-978": {
+    "pair_type": "type4_agreement",
+    "regime": "camera_only",
+    "gold_image": "still",
+    "gold_scene": "still",
+    "asset": "Down_To_Earth_Ceramic_Orchid_Pot_Asst_Blue",
+    "target": "blue ceramic orchid pot"
+  }
+}

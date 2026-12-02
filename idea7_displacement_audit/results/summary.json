@@ -1,0 +1,418 @@
+{
+  "pilot": {
+    "v2": {
+      "n": 24,
+      "pair": 17,
+      "image": 24,
+      "scene": 17,
+      "true_still": 8,
+      "called_still": 13,
+      "still_tp": 8,
+      "moving": 16,
+      "false_still": 5,
+      "confusion": [
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          1,
+          6,
+          1
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ],
+      "motion_counts": {
+        "verified_still": 8,
+        "correct_sign_moving": 9,
+        "correct_sign_subthreshold": 4,
+        "wrong_sign": 3
+      }
+    },
+    "v2b": {
+      "n": 24,
+      "pair": 18,
+      "image": 24,
+      "scene": 18,
+      "true_still": 8,
+      "called_still": 13,
+      "still_tp": 8,
+      "moving": 16,
+      "false_still": 5,
+      "confusion": [
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          0,
+          7,
+          1
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ],
+      "motion_counts": {
+        "verified_still": 8,
+        "correct_sign_moving": 10,
+        "correct_sign_subthreshold": 4,
+        "wrong_sign": 2
+      }
+    },
+    "no_flow": {
+      "n": 24,
+      "pair": 13,
+      "image": 24,
+      "scene": 13,
+      "true_still": 8,
+      "called_still": 10,
+      "still_tp": 4,
+      "moving": 16,
+      "false_still": 6,
+      "confusion": [
+        [
+          2,
+          1,
+          5
+        ],
+        [
+          0,
+          7,
+          1
+        ],
+        [
+          3,
+          1,
+          4
+        ]
+      ],
+      "motion_counts": {
+        "verified_still": 8,
+        "wrong_sign": 5,
+        "correct_sign_moving": 9,
+        "correct_sign_subthreshold": 2
+      }
+    },
+    "raw_pose": {
+      "n": 24,
+      "pair": 17,
+      "image": 24,
+      "scene": 17,
+      "true_still": 8,
+      "called_still": 13,
+      "still_tp": 8,
+      "moving": 16,
+      "false_still": 5,
+      "confusion": [
+        [
+          3,
+          1,
+          4
+        ],
+        [
+          1,
+          6,
+          1
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ],
+      "motion_counts": {
+        "verified_still": 8,
+        "correct_sign_moving": 9,
+        "correct_sign_subthreshold": 4,
+        "wrong_sign": 3
+      }
+    },
+    "candidate": {
+      "n": 24,
+      "pair": 18,
+      "image": 24,
+      "scene": 18,
+      "true_still": 8,
+      "called_still": 7,
+      "still_tp": 6,
+      "moving": 16,
+      "false_still": 1,
+      "confusion": [
+        [
+          6,
+          2,
+          0
+        ],
+        [
+          1,
+          6,
+          1
+        ],
+        [
+          1,
+          1,
+          6
+        ]
+      ],
+      "motion_counts": {
+        "verified_still": 8,
+        "correct_sign_moving": 12,
+        "correct_sign_subthreshold": 1,
+        "wrong_sign": 3
+      }
+    },
+    "verified": {
+      "n": 24,
+      "pair": 24,
+      "image": 24,
+      "scene": 24,
+      "true_still": 8,
+      "called_still": 8,
+      "still_tp": 8,
+      "moving": 16,
+      "false_still": 0,
+      "confusion": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ],
+      "motion_counts": {
+        "verified_still": 8,
+        "correct_sign_moving": 16
+      }
+    }
+  },
+  "fresh": {
+    "v2": {
+      "n": 48,
+      "pair": 29,
+      "image": 46,
+      "scene": 29,
+      "true_still": 12,
+      "called_still": 23,
+      "still_tp": 9,
+      "moving": 36,
+      "false_still": 14,
+      "confusion": [
+        [
+          8,
+          2,
+          8
+        ],
+        [
+          0,
+          12,
+          6
+        ],
+        [
+          1,
+          2,
+          9
+        ]
+      ],
+      "motion_counts": {
+        "correct_sign_moving": 20,
+        "verified_still": 12,
+        "wrong_sign": 7,
+        "correct_sign_subthreshold": 9
+      }
+    },
+    "v2b": {
+      "n": 48,
+      "pair": 29,
+      "image": 46,
+      "scene": 29,
+      "true_still": 12,
+      "called_still": 23,
+      "still_tp": 9,
+      "moving": 36,
+      "false_still": 14,
+      "confusion": [
+        [
+          8,
+          2,
+          8
+        ],
+        [
+          0,
+          12,
+          6
+        ],
+        [
+          1,
+          2,
+          9
+        ]
+      ],
+      "motion_counts": {
+        "correct_sign_moving": 20,
+        "verified_still": 12,
+        "wrong_sign": 7,
+        "correct_sign_subthreshold": 9
+      }
+    },
+    "no_flow": {
+      "n": 48,
+      "pair": 27,
+      "image": 46,
+      "scene": 27,
+      "true_still": 12,
+      "called_still": 22,
+      "still_tp": 8,
+      "moving": 36,
+      "false_still": 14,
+      "confusion": [
+        [
+          8,
+          3,
+          7
+        ],
+        [
+          0,
+          11,
+          7
+        ],
+        [
+          3,
+          1,
+          8
+        ]
+      ],
+      "motion_counts": {
+        "correct_sign_moving": 19,
+        "verified_still": 12,
+        "correct_sign_subthreshold": 8,
+        "wrong_sign": 9
+      }
+    },
+    "raw_pose": {
+      "n": 48,
+      "pair": 28,
+      "image": 46,
+      "scene": 28,
+      "true_still": 12,
+      "called_still": 24,
+      "still_tp": 9,
+      "moving": 36,
+      "false_still": 15,
+      "confusion": [
+        [
+          7,
+          2,
+          9
+        ],
+        [
+          0,
+          12,
+          6
+        ],
+        [
+          1,
+          2,
+          9
+        ]
+      ],
+      "motion_counts": {
+        "correct_sign_moving": 19,
+        "verified_still": 12,
+        "wrong_sign": 7,
+        "correct_sign_subthreshold": 10
+      }
+    },
+    "candidate": {
+      "n": 48,
+      "pair": 32,
+      "image": 46,
+      "scene": 33,
+      "true_still": 12,
+      "called_still": 12,
+      "still_tp": 6,
+      "moving": 36,
+      "false_still": 6,
+      "confusion": [
+        [
+          11,
+          3,
+          4
+        ],
+        [
+          0,
+          16,
+          2
+        ],
+        [
+          3,
+          3,
+          6
+        ]
+      ],
+      "motion_counts": {
+        "correct_sign_moving": 27,
+        "verified_still": 12,
+        "wrong_sign": 7,
+        "correct_sign_subthreshold": 2
+      }
+    },
+    "verified": {
+      "n": 48,
+      "pair": 48,
+      "image": 48,
+      "scene": 48,
+      "true_still": 12,
+      "called_still": 12,
+      "still_tp": 12,
+      "moving": 36,
+      "false_still": 0,
+      "confusion": [
+        [
+          18,
+          0,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ],
+      "motion_counts": {
+        "correct_sign_moving": 36,
+        "verified_still": 12
+      }
+    }
+  },
+  "worker_seconds": [
+    130.72,
+    124.54
+  ],
+  "modal_app": [
+    "ap-0QDtt3dlKkybzk71qYFLgz",
+    "ap-0QDtt3dlKkybzk71qYFLgz"
+  ]
+}

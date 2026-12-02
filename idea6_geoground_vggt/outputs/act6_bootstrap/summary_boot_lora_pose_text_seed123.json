@@ -1,0 +1,16 @@
+{
+  "condition": "boot_lora_pose_text",
+  "seed": 123,
+  "n_train": 3600,
+  "train_seconds": 1240.1,
+  "eval_seconds": 135.1,
+  "geo_scale_final": null,
+  "sat_test_real_4opt": {
+    "cam_acc": 0.9565,
+    "obj_acc": 0.3478
+  },
+  "blink_mv_real": {
+    "acc": 0.9925,
+    "n": 133
+  }
+}

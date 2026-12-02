@@ -1,0 +1,290 @@
+{
+ "round1": {
+  "audited": 45,
+  "excluded": 9,
+  "note": "objects in rotated scenes 48458665/41125700 judged unauditable here; handled by the B3 upright rule"
+ },
+ "excluded_objects": [
+  {
+   "scene": "43895960",
+   "object_id": 25,
+   "reason": "shelf: box on a bin/box, shelf not identifiable"
+  },
+  {
+   "scene": "47204857",
+   "object_id": 2,
+   "reason": "bathtub: box on wall/door, no bathtub visible"
+  },
+  {
+   "scene": "47204857",
+   "object_id": 3,
+   "reason": "sink: vanity top, basin not visible"
+  },
+  {
+   "scene": "47204857",
+   "object_id": 0,
+   "reason": "table: box is the vanity unit (label does not match)"
+  },
+  {
+   "scene": "48458704",
+   "object_id": 8,
+   "reason": "washer: appliance not visible behind cabinets"
+  },
+  {
+   "scene": "43895960",
+   "object_id": 28,
+   "reason": "dishwasher: not visible behind bar stools"
+  },
+  {
+   "scene": "47333452",
+   "object_id": 26,
+   "reason": "table: table not visible (chair back / cabinets)"
+  },
+  {
+   "scene": "47333452",
+   "object_id": 23,
+   "reason": "washer: ambiguous white appliance"
+  },
+  {
+   "scene": "47430983",
+   "object_id": 15,
+   "reason": "shelf: blurred, not identifiable"
+  },
+  {
+   "scene": "41418138",
+   "object_id": 2,
+   "reason": "tv_monitor is a desktop computer monitor (name 'TV' misleading)"
+  },
+  {
+   "scene": "43895960",
+   "object_id": 27,
+   "reason": "table is a kitchen island / breakfast bar"
+  }
+ ],
+ "audited_objects": [
+  [
+   "41254954",
+   2
+  ],
+  [
+   "41254954",
+   4
+  ],
+  [
+   "41254954",
+   6
+  ],
+  [
+   "42444904",
+   0
+  ],
+  [
+   "42444904",
+   4
+  ],
+  [
+   "42898577",
+   2
+  ],
+  [
+   "42898577",
+   3
+  ],
+  [
+   "42898577",
+   4
+  ],
+  [
+   "42898577",
+   8
+  ],
+  [
+   "43649417",
+   1
+  ],
+  [
+   "43649417",
+   7
+  ],
+  [
+   "43649417",
+   8
+  ],
+  [
+   "43895910",
+   2
+  ],
+  [
+   "43895910",
+   12
+  ],
+  [
+   "43895960",
+   0
+  ],
+  [
+   "43895960",
+   1
+  ],
+  [
+   "43895960",
+   25
+  ],
+  [
+   "43895960",
+   28
+  ],
+  [
+   "43896517",
+   11
+  ],
+  [
+   "43896517",
+   23
+  ],
+  [
+   "44358557",
+   1
+  ],
+  [
+   "44358557",
+   9
+  ],
+  [
+   "45260925",
+   4
+  ],
+  [
+   "45260925",
+   5
+  ],
+  [
+   "45260925",
+   7
+  ],
+  [
+   "47204390",
+   0
+  ],
+  [
+   "47204390",
+   1
+  ],
+  [
+   "47204857",
+   0
+  ],
+  [
+   "47204857",
+   2
+  ],
+  [
+   "47204857",
+   3
+  ],
+  [
+   "47333452",
+   2
+  ],
+  [
+   "47333452",
+   23
+  ],
+  [
+   "47333452",
+   26
+  ],
+  [
+   "47430983",
+   9
+  ],
+  [
+   "47430983",
+   15
+  ],
+  [
+   "47430983",
+   18
+  ],
+  [
+   "48458704",
+   1
+  ],
+  [
+   "48458704",
+   8
+  ],
+  [
+   "48458704",
+   11
+  ],
+  [
+   "41418138",
+   1
+  ],
+  [
+   "41418138",
+   2
+  ],
+  [
+   "41418138",
+   3
+  ],
+  [
+   "42897939",
+   10
+  ],
+  [
+   "42897939",
+   12
+  ],
+  [
+   "42898100",
+   4
+  ],
+  [
+   "42898100",
+   5
+  ],
+  [
+   "42898100",
+   8
+  ],
+  [
+   "43649417",
+   6
+  ],
+  [
+   "43895960",
+   21
+  ],
+  [
+   "43895960",
+   27
+  ],
+  [
+   "45260925",
+   3
+  ],
+  [
+   "45261179",
+   0
+  ],
+  [
+   "45261179",
+   1
+  ],
+  [
+   "45261179",
+   2
+  ]
+ ],
+ "round2": {
+  "audited": 12,
+  "excluded": 2
+ },
+ "round3": {
+  "audited": 3,
+  "excluded": 0
+ }
+}

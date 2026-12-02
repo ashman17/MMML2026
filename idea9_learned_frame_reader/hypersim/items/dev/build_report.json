@@ -1,0 +1,20 @@
+{
+ "role": "dev",
+ "n_items": 3,
+ "quota": {
+  "cross": 4,
+  "covis": 2,
+  "cap_cross": 4,
+  "cap_covis": 2
+ },
+ "by_slot": {
+  "cross/cardinal/nondiv": 1,
+  "covis/ego": 2
+ },
+ "rejections": {
+  "object_too_small": 12,
+  "low_overlap": 46
+ },
+ "scenes": 3,
+ "items_sha256": "47026e15ccbae9115cb5948dd6512a6af6c37f8a235ed8c2c1cb0997975d0a87"
+}

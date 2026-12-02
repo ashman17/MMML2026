@@ -1,0 +1,8 @@
+{
+ "created": "2026-11-30T06:21:26",
+ "paraphrases_sha256": "32974dc6b0431d1b493e7c1414e960fc49a0b4fb84fb0aa3b59ca980a3941a9b",
+ "cohort_v3_items_sha256": "21c34902abc33f73156b4492f5903fd319f6f7bcfb921ae49c165c265183e00e",
+ "review": "All 50 item questions and 12 underspecified checked by hand against specs before inference; no exclusions. Writer flags: h9-test-000/009 share a spec (different scenes); synonyms used (couch, TV, fridge, cupboard, washbasin, countertop, doorway, cushion, bookcase, shelving unit, framed picture).",
+ "excluded_keys": [],
+ "pipeline_question": "k=1"
+}

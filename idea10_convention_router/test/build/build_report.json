@@ -1,0 +1,66 @@
+{
+ "stats": {
+  "overlap": 127,
+  "qa_excluded": 133,
+  "qa_excluded_view": 28,
+  "trimmed_covis": 6,
+  "shortfall": {
+   "ego": 1,
+   "card_rel_north": 2,
+   "card_rel_other": 1,
+   "card_rel_reversed": 1,
+   "card_facing": 1,
+   "obs_toward_turn0": 1,
+   "obs_turn": 1,
+   "obs_compass": 2,
+   "obs_object_facing": 2
+  }
+ },
+ "n_items": 54,
+ "by_convention": {
+  "ego": 9,
+  "obs_turn": 9,
+  "card_rel_other": 8,
+  "card_facing": 7,
+  "card_camera": 6,
+  "card_rel_north": 3,
+  "obs_compass": 3,
+  "obs_toward_turn0": 3,
+  "card_rel_query_from_premise": 3,
+  "card_rel_reversed": 2,
+  "obs_object_facing": 1
+ },
+ "by_stratum": {
+  "cross": 27,
+  "covis": 27
+ },
+ "scenes": [
+  "ai_007_005",
+  "ai_015_008",
+  "ai_015_010",
+  "ai_018_001",
+  "ai_018_004",
+  "ai_019_001",
+  "ai_021_001",
+  "ai_027_001",
+  "ai_035_002",
+  "ai_035_006",
+  "ai_035_007",
+  "ai_036_005",
+  "ai_039_004",
+  "ai_039_005",
+  "ai_039_008",
+  "ai_042_002",
+  "ai_048_001",
+  "ai_048_002",
+  "ai_051_001",
+  "ai_054_001",
+  "ai_054_009"
+ ],
+ "gold_letters": {
+  "A": 14,
+  "B": 14,
+  "C": 13,
+  "D": 13
+ }
+}

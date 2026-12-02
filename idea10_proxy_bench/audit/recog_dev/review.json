@@ -1,0 +1,324 @@
+{
+ "reviewed_objects": 95,
+ "criterion": "named object clearly visible and recognizable as the given name in its GT-mask crop",
+ "drop_objects": [
+  [
+   "ak_41126709",
+   3
+  ],
+  [
+   "ak_43896426",
+   4
+  ],
+  [
+   "ak_47115244",
+   1
+  ],
+  [
+   "ak_47331491",
+   4
+  ],
+  [
+   "ak_47332192",
+   10
+  ],
+  [
+   "ak_48018334",
+   2
+  ],
+  [
+   "hs_ai_018_005",
+   63
+  ],
+  [
+   "hs_ai_027_004",
+   5
+  ],
+  [
+   "hs_ai_030_002",
+   79
+  ],
+  [
+   "hs_ai_041_009",
+   14
+  ],
+  [
+   "hs_ai_046_008",
+   126
+  ],
+  [
+   "hs_ai_046_008",
+   244
+  ],
+  [
+   "hs_ai_048_001",
+   3
+  ],
+  [
+   "hs_ai_048_001",
+   103
+  ],
+  [
+   "hs_ai_048_001",
+   160
+  ],
+  [
+   "hs_ai_051_001",
+   152
+  ],
+  [
+   "hs_ai_052_004",
+   2
+  ],
+  [
+   "hs_ai_054_001",
+   86
+  ]
+ ],
+ "dropped": [
+  {
+   "scene": "ak_41126709",
+   "oid": 3,
+   "name": "cabinet",
+   "label": "cabinet",
+   "frame": "3640.988",
+   "items": [
+    "p0-dev-0084"
+   ],
+   "tile": 0,
+   "reason": "black box/bin, not a recognizable cabinet"
+  },
+  {
+   "scene": "ak_43896426",
+   "oid": 4,
+   "name": "chair",
+   "label": "chair",
+   "frame": "19170.464",
+   "items": [
+    "p0-dev-0067",
+    "p0-dev-0085"
+   ],
+   "tile": 8,
+   "reason": "crop shows a door edge, chair not visible"
+  },
+  {
+   "scene": "ak_47115244",
+   "oid": 1,
+   "name": "table",
+   "label": "table",
+   "frame": "97670.496",
+   "items": [
+    "p0-dev-0004",
+    "p0-dev-0025",
+    "p0-dev-0036",
+    "p0-dev-0045",
+    "p0-dev-0059"
+   ],
+   "tile": 21,
+   "reason": "table hidden behind sofa arm"
+  },
+  {
+   "scene": "ak_47331491",
+   "oid": 4,
+   "name": "chair",
+   "label": "chair",
+   "frame": "153167.639",
+   "items": [
+    "p0-dev-0086"
+   ],
+   "tile": 26,
+   "reason": "bean bag, ambiguous as 'chair'"
+  },
+  {
+   "scene": "ak_47332192",
+   "oid": 10,
+   "name": "table",
+   "label": "table",
+   "frame": "263210.032",
+   "items": [
+    "p0-dev-0101"
+   ],
+   "tile": 30,
+   "reason": "unclear object behind glass"
+  },
+  {
+   "scene": "ak_48018334",
+   "oid": 2,
+   "name": "dishwasher",
+   "label": "dishwasher",
+   "frame": "116229.027",
+   "items": [
+    "p0-dev-0066"
+   ],
+   "tile": 39,
+   "reason": "dishwasher barely visible at frame corner"
+  },
+  {
+   "scene": "hs_ai_018_005",
+   "oid": 63,
+   "name": "refrigerator",
+   "label": "refrigerator",
+   "frame": "cam_01:45",
+   "items": [
+    "p0-dev-0035",
+    "p0-dev-0061",
+    "p0-dev-0062"
+   ],
+   "tile": 45,
+   "reason": "tall panel, not recognizable as a refrigerator"
+  },
+  {
+   "scene": "hs_ai_027_004",
+   "oid": 5,
+   "name": "refrigerator",
+   "label": "refrigerator",
+   "frame": "cam_01:15",
+   "items": [
+    "p0-dev-0099",
+    "p0-dev-0110"
+   ],
+   "tile": 54,
+   "reason": "tiny, too far to verify"
+  },
+  {
+   "scene": "hs_ai_030_002",
+   "oid": 79,
+   "name": "shelf",
+   "label": "shelves",
+   "frame": "cam_00:70",
+   "items": [
+    "p0-dev-0088"
+   ],
+   "tile": 56,
+   "reason": "unclear object, not recognizable as a shelf"
+  },
+  {
+   "scene": "hs_ai_041_009",
+   "oid": 14,
+   "name": "door",
+   "label": "door",
+   "frame": "cam_00:50",
+   "items": [
+    "p0-dev-0112"
+   ],
+   "tile": 64,
+   "reason": "dark opening, not clearly a door"
+  },
+  {
+   "scene": "hs_ai_046_008",
+   "oid": 126,
+   "name": "refrigerator",
+   "label": "refrigerator",
+   "frame": "cam_00:5",
+   "items": [
+    "p0-dev-0034",
+    "p0-dev-0060",
+    "p0-dev-0063"
+   ],
+   "tile": 74,
+   "reason": "tiny white panel, not recognizable as a refrigerator"
+  },
+  {
+   "scene": "hs_ai_046_008",
+   "oid": 244,
+   "name": "TV",
+   "label": "television",
+   "frame": "cam_00:10",
+   "items": [
+    "p0-dev-0011",
+    "p0-dev-0011",
+    "p0-dev-0037",
+    "p0-dev-0060"
+   ],
+   "tile": 76,
+   "reason": "small red panel, not a TV"
+  },
+  {
+   "scene": "hs_ai_048_001",
+   "oid": 3,
+   "name": "TV",
+   "label": "television",
+   "frame": "cam_00:55",
+   "items": [
+    "p0-dev-0001",
+    "p0-dev-0003",
+    "p0-dev-0007",
+    "p0-dev-0007",
+    "p0-dev-0049"
+   ],
+   "tile": 77,
+   "reason": "black panel at frame edge, ambiguous as TV"
+  },
+  {
+   "scene": "hs_ai_048_001",
+   "oid": 103,
+   "name": "table",
+   "label": "table",
+   "frame": "cam_00:20",
+   "items": [
+    "p0-dev-0003",
+    "p0-dev-0013",
+    "p0-dev-0047",
+    "p0-dev-0049"
+   ],
+   "tile": 79,
+   "reason": "tiny, too far to verify"
+  },
+  {
+   "scene": "hs_ai_048_001",
+   "oid": 160,
+   "name": "refrigerator",
+   "label": "refrigerator",
+   "frame": "cam_01:6",
+   "items": [
+    "p0-dev-0001",
+    "p0-dev-0007",
+    "p0-dev-0013",
+    "p0-dev-0047"
+   ],
+   "tile": 80,
+   "reason": "tiny, too far to verify"
+  },
+  {
+   "scene": "hs_ai_051_001",
+   "oid": 152,
+   "name": "door",
+   "label": "door",
+   "frame": "cam_00:95",
+   "items": [
+    "p0-dev-0031"
+   ],
+   "tile": 86,
+   "reason": "not recognizable as a door"
+  },
+  {
+   "scene": "hs_ai_052_004",
+   "oid": 2,
+   "name": "cabinet",
+   "label": "cabinet",
+   "frame": "cam_00:5",
+   "items": [
+    "p0-dev-0069",
+    "p0-dev-0092"
+   ],
+   "tile": 89,
+   "reason": "tiny, too far to verify"
+  },
+  {
+   "scene": "hs_ai_054_001",
+   "oid": 86,
+   "name": "bookshelf",
+   "label": "bookshelf",
+   "frame": "cam_00:45",
+   "items": [
+    "p0-dev-0005",
+    "p0-dev-0029",
+    "p0-dev-0030",
+    "p0-dev-0043",
+    "p0-dev-0051"
+   ],
+   "tile": 94,
+   "reason": "narrow dark panel, not recognizable as a bookshelf"
+  }
+ ]
+}

@@ -1,0 +1,6125 @@
+{
+ "lock_tau": 0.95,
+ "runs": [
+  "results/test_route_full_20261201_161200",
+  "results/test_extract_merged",
+  "results/test_verify_full_20261201_161353",
+  "results/test_orient_full_20261201_173410",
+  "results/test_vlm_full_20261201_173409"
+ ],
+ "G1_routing": {
+  "A0": {
+   "executable": {
+    "k": 15,
+    "n": 54,
+    "acc": 0.2778,
+    "wilson": [
+     0.1762,
+     0.4089
+    ],
+    "str": "15/54"
+   },
+   "abstain": {
+    "k": 25,
+    "n": 30,
+    "acc": 0.8333,
+    "wilson": [
+     0.6644,
+     0.9266
+    ],
+    "str": "25/30"
+   }
+  },
+  "A1": {
+   "executable": {
+    "k": 26,
+    "n": 54,
+    "acc": 0.4815,
+    "wilson": [
+     0.3539,
+     0.6115
+    ],
+    "str": "26/54"
+   },
+   "abstain": {
+    "k": 25,
+    "n": 30,
+    "acc": 0.8333,
+    "wilson": [
+     0.6644,
+     0.9266
+    ],
+    "str": "25/30"
+   }
+  },
+  "A2": {
+   "executable": {
+    "k": 54,
+    "n": 54,
+    "acc": 1.0,
+    "wilson": [
+     0.9336,
+     1.0
+    ],
+    "str": "54/54"
+   },
+   "abstain": {
+    "k": 30,
+    "n": 30,
+    "acc": 1.0,
+    "wilson": [
+     0.8865,
+     1.0
+    ],
+    "str": "30/30"
+   }
+  },
+  "G1_pass": true,
+  "by_convention_A2": {
+   "card_camera": {
+    "k": 6,
+    "n": 6,
+    "acc": 1.0,
+    "wilson": [
+     0.6097,
+     1.0
+    ],
+    "str": "6/6"
+   },
+   "card_facing": {
+    "k": 7,
+    "n": 7,
+    "acc": 1.0,
+    "wilson": [
+     0.6457,
+     1.0
+    ],
+    "str": "7/7"
+   },
+   "card_rel_north": {
+    "k": 3,
+    "n": 3,
+    "acc": 1.0,
+    "wilson": [
+     0.4385,
+     1.0
+    ],
+    "str": "3/3"
+   },
+   "card_rel_other": {
+    "k": 8,
+    "n": 8,
+    "acc": 1.0,
+    "wilson": [
+     0.6756,
+     1.0
+    ],
+    "str": "8/8"
+   },
+   "card_rel_query_from_premise": {
+    "k": 3,
+    "n": 3,
+    "acc": 1.0,
+    "wilson": [
+     0.4385,
+     1.0
+    ],
+    "str": "3/3"
+   },
+   "card_rel_reversed": {
+    "k": 2,
+    "n": 2,
+    "acc": 1.0,
+    "wilson": [
+     0.3424,
+     1.0
+    ],
+    "str": "2/2"
+   },
+   "ego": {
+    "k": 9,
+    "n": 9,
+    "acc": 1.0,
+    "wilson": [
+     0.7009,
+     1.0
+    ],
+    "str": "9/9"
+   },
+   "obs_compass": {
+    "k": 3,
+    "n": 3,
+    "acc": 1.0,
+    "wilson": [
+     0.4385,
+     1.0
+    ],
+    "str": "3/3"
+   },
+   "obs_object_facing": {
+    "k": 1,
+    "n": 1,
+    "acc": 1.0,
+    "wilson": [
+     0.2065,
+     1.0
+    ],
+    "str": "1/1"
+   },
+   "obs_toward_turn0": {
+    "k": 3,
+    "n": 3,
+    "acc": 1.0,
+    "wilson": [
+     0.4385,
+     1.0
+    ],
+    "str": "3/3"
+   },
+   "obs_turn": {
+    "k": 9,
+    "n": 9,
+    "acc": 1.0,
+    "wilson": [
+     0.7009,
+     1.0
+    ],
+    "str": "9/9"
+   },
+   "unk_no_facing": {
+    "k": 3,
+    "n": 3,
+    "acc": 1.0,
+    "wilson": [
+     0.4385,
+     1.0
+    ],
+    "str": "3/3"
+   },
+   "unk_no_image": {
+    "k": 3,
+    "n": 3,
+    "acc": 1.0,
+    "wilson": [
+     0.4385,
+     1.0
+    ],
+    "str": "3/3"
+   },
+   "unk_no_premise": {
+    "k": 3,
+    "n": 3,
+    "acc": 1.0,
+    "wilson": [
+     0.4385,
+     1.0
+    ],
+    "str": "3/3"
+   },
+   "unk_no_standing": {
+    "k": 3,
+    "n": 3,
+    "acc": 1.0,
+    "wilson": [
+     0.4385,
+     1.0
+    ],
+    "str": "3/3"
+   },
+   "unk_pronoun_anchor": {
+    "k": 3,
+    "n": 3,
+    "acc": 1.0,
+    "wilson": [
+     0.4385,
+     1.0
+    ],
+    "str": "3/3"
+   },
+   "uns_between": {
+    "k": 3,
+    "n": 3,
+    "acc": 1.0,
+    "wilson": [
+     0.4385,
+     1.0
+    ],
+    "str": "3/3"
+   },
+   "uns_clock": {
+    "k": 3,
+    "n": 3,
+    "acc": 1.0,
+    "wilson": [
+     0.4385,
+     1.0
+    ],
+    "str": "3/3"
+   },
+   "uns_distance": {
+    "k": 3,
+    "n": 3,
+    "acc": 1.0,
+    "wilson": [
+     0.4385,
+     1.0
+    ],
+    "str": "3/3"
+   },
+   "uns_two_premises": {
+    "k": 3,
+    "n": 3,
+    "acc": 1.0,
+    "wilson": [
+     0.4385,
+     1.0
+    ],
+    "str": "3/3"
+   },
+   "uns_vertical": {
+    "k": 3,
+    "n": 3,
+    "acc": 1.0,
+    "wilson": [
+     0.4385,
+     1.0
+    ],
+    "str": "3/3"
+   }
+  }
+ },
+ "G3_framefit": {
+  "accept_correct": {
+   "k": 54,
+   "n": 54,
+   "acc": 1.0,
+   "wilson": [
+    0.9336,
+    1.0
+   ],
+   "str": "54/54"
+  },
+  "reject_mismatch": {
+   "k": 46,
+   "n": 54,
+   "acc": 0.8519,
+   "wilson": [
+    0.734,
+    0.923
+   ],
+   "str": "46/54"
+  },
+  "reject_by_kind": {
+   "perturb:dir_rotate": {
+    "k": 4,
+    "n": 4,
+    "acc": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ],
+    "str": "4/4"
+   },
+   "perturb:ego_view": {
+    "k": 4,
+    "n": 4,
+    "acc": 1.0,
+    "wilson": [
+     0.5101,
+     1.0
+    ],
+    "str": "4/4"
+   },
+   "perturb:north_kind_swap": {
+    "k": 13,
+    "n": 13,
+    "acc": 1.0,
+    "wilson": [
+     0.7719,
+     1.0
+    ],
+    "str": "13/13"
+   },
+   "perturb:premise_subject": {
+    "k": 3,
+    "n": 6,
+    "acc": 0.5,
+    "wilson": [
+     0.1876,
+     0.8124
+    ],
+    "str": "3/6"
+   },
+   "perturb:swap_target_anchor": {
+    "k": 8,
+    "n": 13,
+    "acc": 0.6154,
+    "wilson": [
+     0.3552,
+     0.8229
+    ],
+    "str": "8/13"
+   },
+   "perturb:turn": {
+    "k": 14,
+    "n": 14,
+    "acc": 1.0,
+    "wilson": [
+     0.7847,
+     1.0
+    ],
+    "str": "14/14"
+   }
+  },
+  "G3_pass": true
+ },
+ "arms": {
+  "A0": {
+   "correct_all": {
+    "k": 16,
+    "n": 54,
+    "acc": 0.2963,
+    "wilson": [
+     0.1914,
+     0.4283
+    ],
+    "str": "16/54"
+   },
+   "stab_coverage": {
+    "k": 40,
+    "n": 54,
+    "acc": 0.7407,
+    "wilson": [
+     0.6107,
+     0.8388
+    ],
+    "str": "40/54"
+   },
+   "stab_accepted_acc": {
+    "k": 16,
+    "n": 40,
+    "acc": 0.4,
+    "wilson": [
+     0.2635,
+     0.554
+    ],
+    "str": "16/40"
+   }
+  },
+  "A1": {
+   "correct_all": {
+    "k": 25,
+    "n": 54,
+    "acc": 0.463,
+    "wilson": [
+     0.3369,
+     0.5939
+    ],
+    "str": "25/54"
+   },
+   "stab_coverage": {
+    "k": 40,
+    "n": 54,
+    "acc": 0.7407,
+    "wilson": [
+     0.6107,
+     0.8388
+    ],
+    "str": "40/54"
+   },
+   "stab_accepted_acc": {
+    "k": 24,
+    "n": 40,
+    "acc": 0.6,
+    "wilson": [
+     0.446,
+     0.7365
+    ],
+    "str": "24/40"
+   }
+  },
+  "A2": {
+   "correct_all": {
+    "k": 47,
+    "n": 54,
+    "acc": 0.8704,
+    "wilson": [
+     0.7558,
+     0.9358
+    ],
+    "str": "47/54"
+   },
+   "stab_coverage": {
+    "k": 50,
+    "n": 54,
+    "acc": 0.9259,
+    "wilson": [
+     0.8245,
+     0.9708
+    ],
+    "str": "50/54"
+   },
+   "stab_accepted_acc": {
+    "k": 47,
+    "n": 50,
+    "acc": 0.94,
+    "wilson": [
+     0.8378,
+     0.9794
+    ],
+    "str": "47/50"
+   }
+  },
+  "A3": {
+   "coverage": {
+    "k": 50,
+    "n": 54,
+    "acc": 0.9259,
+    "wilson": [
+     0.8245,
+     0.9708
+    ],
+    "str": "50/54"
+   },
+   "accepted_acc": {
+    "k": 47,
+    "n": 50,
+    "acc": 0.94,
+    "wilson": [
+     0.8378,
+     0.9794
+    ],
+    "str": "47/50"
+   }
+  },
+  "oracle": {
+   "k": 52,
+   "n": 54,
+   "acc": 0.963,
+   "wilson": [
+    0.8746,
+    0.9898
+   ],
+   "str": "52/54"
+  },
+  "F1": {
+   "k": 12,
+   "n": 54,
+   "acc": 0.2222,
+   "wilson": [
+    0.132,
+    0.3494
+   ],
+   "str": "12/54"
+  },
+  "F2": {
+   "k": 16,
+   "n": 54,
+   "acc": 0.2963,
+   "wilson": [
+    0.1914,
+    0.4283
+   ],
+   "str": "16/54"
+  }
+ },
+ "G2_accepted": {
+  "best_baseline": "F2",
+  "A3_accepted": {
+   "k": 47,
+   "n": 50,
+   "acc": 0.94,
+   "wilson": [
+    0.8378,
+    0.9794
+   ],
+   "str": "47/50"
+  },
+  "baseline_on_same": {
+   "k": 13,
+   "n": 50,
+   "acc": 0.26,
+   "wilson": [
+    0.1587,
+    0.3955
+   ],
+   "str": "13/50"
+  },
+  "F1_on_same": {
+   "k": 12,
+   "n": 50,
+   "acc": 0.24,
+   "wilson": [
+    0.143,
+    0.3741
+   ],
+   "str": "12/50"
+  },
+  "F2_on_same": {
+   "k": 13,
+   "n": 50,
+   "acc": 0.26,
+   "wilson": [
+    0.1587,
+    0.3955
+   ],
+   "str": "13/50"
+  },
+  "diff_pp": 68.0,
+  "mcnemar": {
+   "p": 1.076841726899147e-09,
+   "b": 35,
+   "c": 1
+  },
+  "ci95_scene_cluster": [
+   0.5417,
+   0.8
+  ],
+  "coverage": {
+   "k": 50,
+   "n": 54,
+   "acc": 0.9259,
+   "wilson": [
+    0.8245,
+    0.9708
+   ],
+   "str": "50/54"
+  },
+  "G2_pass": true
+ },
+ "hybrids": {
+  "F1": {
+   "hybrid_A3": {
+    "k": 47,
+    "n": 54,
+    "acc": 0.8704,
+    "wilson": [
+     0.7558,
+     0.9358
+    ],
+    "str": "47/54"
+   },
+   "hybrid_A0": {
+    "k": 18,
+    "n": 54,
+    "acc": 0.3333,
+    "wilson": [
+     0.2224,
+     0.4664
+    ],
+    "str": "18/54"
+   },
+   "pure": {
+    "k": 12,
+    "n": 54,
+    "acc": 0.2222,
+    "wilson": [
+     0.132,
+     0.3494
+    ],
+    "str": "12/54"
+   },
+   "A3_vs_A0": {
+    "mcnemar": {
+     "p": 3.725290298461914e-09,
+     "b": 29,
+     "c": 0
+    },
+    "ci95_scene_cluster": [
+     0.3929,
+     0.6792
+    ]
+   },
+   "A3_vs_pure": {
+    "mcnemar": {
+     "p": 5.529727786779404e-10,
+     "b": 36,
+     "c": 1
+    },
+    "ci95_scene_cluster": [
+     0.4912,
+     0.7895
+    ]
+   }
+  },
+  "F2": {
+   "hybrid_A3": {
+    "k": 50,
+    "n": 54,
+    "acc": 0.9259,
+    "wilson": [
+     0.8245,
+     0.9708
+    ],
+    "str": "50/54"
+   },
+   "hybrid_A0": {
+    "k": 21,
+    "n": 54,
+    "acc": 0.3889,
+    "wilson": [
+     0.2704,
+     0.5221
+    ],
+    "str": "21/54"
+   },
+   "pure": {
+    "k": 16,
+    "n": 54,
+    "acc": 0.2963,
+    "wilson": [
+     0.1914,
+     0.4283
+    ],
+    "str": "16/54"
+   },
+   "A3_vs_A0": {
+    "mcnemar": {
+     "p": 3.725290298461914e-09,
+     "b": 29,
+     "c": 0
+    },
+    "ci95_scene_cluster": [
+     0.4,
+     0.6667
+    ]
+   },
+   "A3_vs_pure": {
+    "mcnemar": {
+     "p": 1.076841726899147e-09,
+     "b": 35,
+     "c": 1
+    },
+    "ci95_scene_cluster": [
+     0.5,
+     0.75
+    ]
+   }
+  }
+ },
+ "per_convention": {
+  "card_camera": {
+   "n": 6,
+   "A0_ok": 0,
+   "A1_ok": 0,
+   "A2_ok": 6,
+   "A3_cov": 6,
+   "A3_ok": 6,
+   "oracle_ok": 5,
+   "F1_ok": 1,
+   "F2_ok": 1
+  },
+  "card_facing": {
+   "n": 7,
+   "A0_ok": 2,
+   "A1_ok": 1,
+   "A2_ok": 6,
+   "A3_cov": 6,
+   "A3_ok": 6,
+   "oracle_ok": 7,
+   "F1_ok": 1,
+   "F2_ok": 1
+  },
+  "card_rel_north": {
+   "n": 3,
+   "A0_ok": 3,
+   "A1_ok": 3,
+   "A2_ok": 3,
+   "A3_cov": 3,
+   "A3_ok": 3,
+   "oracle_ok": 3,
+   "F1_ok": 0,
+   "F2_ok": 0
+  },
+  "card_rel_other": {
+   "n": 8,
+   "A0_ok": 0,
+   "A1_ok": 7,
+   "A2_ok": 7,
+   "A3_cov": 7,
+   "A3_ok": 7,
+   "oracle_ok": 8,
+   "F1_ok": 1,
+   "F2_ok": 2
+  },
+  "card_rel_query_from_premise": {
+   "n": 3,
+   "A0_ok": 0,
+   "A1_ok": 0,
+   "A2_ok": 2,
+   "A3_cov": 2,
+   "A3_ok": 2,
+   "oracle_ok": 3,
+   "F1_ok": 0,
+   "F2_ok": 1
+  },
+  "card_rel_reversed": {
+   "n": 2,
+   "A0_ok": 0,
+   "A1_ok": 0,
+   "A2_ok": 2,
+   "A3_cov": 2,
+   "A3_ok": 2,
+   "oracle_ok": 2,
+   "F1_ok": 0,
+   "F2_ok": 0
+  },
+  "ego": {
+   "n": 9,
+   "A0_ok": 8,
+   "A1_ok": 8,
+   "A2_ok": 8,
+   "A3_cov": 9,
+   "A3_ok": 8,
+   "oracle_ok": 8,
+   "F1_ok": 4,
+   "F2_ok": 5
+  },
+  "obs_compass": {
+   "n": 3,
+   "A0_ok": 1,
+   "A1_ok": 1,
+   "A2_ok": 2,
+   "A3_cov": 3,
+   "A3_ok": 2,
+   "oracle_ok": 3,
+   "F1_ok": 1,
+   "F2_ok": 0
+  },
+  "obs_object_facing": {
+   "n": 1,
+   "A0_ok": 0,
+   "A1_ok": 0,
+   "A2_ok": 1,
+   "A3_cov": 1,
+   "A3_ok": 1,
+   "oracle_ok": 1,
+   "F1_ok": 0,
+   "F2_ok": 0
+  },
+  "obs_toward_turn0": {
+   "n": 3,
+   "A0_ok": 2,
+   "A1_ok": 2,
+   "A2_ok": 2,
+   "A3_cov": 2,
+   "A3_ok": 2,
+   "oracle_ok": 3,
+   "F1_ok": 1,
+   "F2_ok": 3
+  },
+  "obs_turn": {
+   "n": 9,
+   "A0_ok": 0,
+   "A1_ok": 3,
+   "A2_ok": 8,
+   "A3_cov": 9,
+   "A3_ok": 8,
+   "oracle_ok": 9,
+   "F1_ok": 3,
+   "F2_ok": 3
+  },
+  "stratum:covis": {
+   "n": 27,
+   "A0_ok": 6,
+   "A1_ok": 11,
+   "A2_ok": 22,
+   "A3_cov": 24,
+   "A3_ok": 22,
+   "oracle_ok": 25,
+   "F1_ok": 6,
+   "F2_ok": 8
+  },
+  "stratum:cross": {
+   "n": 27,
+   "A0_ok": 10,
+   "A1_ok": 14,
+   "A2_ok": 25,
+   "A3_cov": 26,
+   "A3_ok": 25,
+   "oracle_ok": 27,
+   "F1_ok": 6,
+   "F2_ok": 8
+  }
+ },
+ "routing_rows": [
+  {
+   "key": "p1t-abst-uns_between-2",
+   "label": "unsupported",
+   "convention": "uns_between",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-045",
+   "label": "cardinal",
+   "convention": "card_camera",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-031",
+   "label": "cardinal",
+   "convention": "card_rel_other",
+   "A0": false,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-046",
+   "label": "cardinal",
+   "convention": "card_camera",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-unk_no_facing-2",
+   "label": "unknown",
+   "convention": "unk_no_facing",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-unk_no_standing-1",
+   "label": "unknown",
+   "convention": "unk_no_standing",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-019",
+   "label": "observer",
+   "convention": "obs_turn",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-025",
+   "label": "cardinal",
+   "convention": "card_rel_other",
+   "A0": false,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-003",
+   "label": "ego",
+   "convention": "ego",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-030",
+   "label": "cardinal",
+   "convention": "card_rel_query_from_premise",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-051",
+   "label": "cardinal",
+   "convention": "card_rel_query_from_premise",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-uns_distance-2",
+   "label": "unsupported",
+   "convention": "uns_distance",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-015",
+   "label": "observer",
+   "convention": "obs_turn",
+   "A0": false,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-010",
+   "label": "observer",
+   "convention": "obs_turn",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-uns_two_premises-1",
+   "label": "unsupported",
+   "convention": "uns_two_premises",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-unk_no_image-0",
+   "label": "unknown",
+   "convention": "unk_no_image",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-027",
+   "label": "observer",
+   "convention": "obs_toward_turn0",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-uns_distance-0",
+   "label": "unsupported",
+   "convention": "uns_distance",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-018",
+   "label": "cardinal",
+   "convention": "card_rel_north",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-uns_distance-1",
+   "label": "unsupported",
+   "convention": "uns_distance",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-uns_clock-0",
+   "label": "unsupported",
+   "convention": "uns_clock",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-unk_no_image-2",
+   "label": "unknown",
+   "convention": "unk_no_image",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-050",
+   "label": "ego",
+   "convention": "ego",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-032",
+   "label": "cardinal",
+   "convention": "card_rel_north",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-020",
+   "label": "cardinal",
+   "convention": "card_camera",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-unk_pronoun_anchor-0",
+   "label": "unknown",
+   "convention": "unk_pronoun_anchor",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-053",
+   "label": "observer",
+   "convention": "obs_turn",
+   "A0": false,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-016",
+   "label": "cardinal",
+   "convention": "card_camera",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-029",
+   "label": "ego",
+   "convention": "ego",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-unk_pronoun_anchor-2",
+   "label": "unknown",
+   "convention": "unk_pronoun_anchor",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-008",
+   "label": "cardinal",
+   "convention": "card_facing",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-006",
+   "label": "cardinal",
+   "convention": "card_rel_other",
+   "A0": false,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-uns_clock-2",
+   "label": "unsupported",
+   "convention": "uns_clock",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-039",
+   "label": "cardinal",
+   "convention": "card_rel_reversed",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-unk_no_standing-0",
+   "label": "unknown",
+   "convention": "unk_no_standing",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-uns_between-1",
+   "label": "unsupported",
+   "convention": "uns_between",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-024",
+   "label": "cardinal",
+   "convention": "card_camera",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-037",
+   "label": "cardinal",
+   "convention": "card_camera",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-034",
+   "label": "observer",
+   "convention": "obs_turn",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-uns_between-0",
+   "label": "unsupported",
+   "convention": "uns_between",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-033",
+   "label": "ego",
+   "convention": "ego",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-001",
+   "label": "observer",
+   "convention": "obs_turn",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-044",
+   "label": "cardinal",
+   "convention": "card_rel_other",
+   "A0": false,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-049",
+   "label": "cardinal",
+   "convention": "card_rel_query_from_premise",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-040",
+   "label": "observer",
+   "convention": "obs_toward_turn0",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-038",
+   "label": "observer",
+   "convention": "obs_turn",
+   "A0": false,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-uns_vertical-2",
+   "label": "unsupported",
+   "convention": "uns_vertical",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-unk_no_premise-0",
+   "label": "unknown",
+   "convention": "unk_no_premise",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-041",
+   "label": "cardinal",
+   "convention": "card_rel_other",
+   "A0": false,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-uns_clock-1",
+   "label": "unsupported",
+   "convention": "uns_clock",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-048",
+   "label": "cardinal",
+   "convention": "card_facing",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-002",
+   "label": "observer",
+   "convention": "obs_turn",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-unk_no_premise-2",
+   "label": "unknown",
+   "convention": "unk_no_premise",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-000",
+   "label": "ego",
+   "convention": "ego",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-uns_two_premises-0",
+   "label": "unsupported",
+   "convention": "uns_two_premises",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-028",
+   "label": "observer",
+   "convention": "obs_compass",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-052",
+   "label": "cardinal",
+   "convention": "card_facing",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-007",
+   "label": "observer",
+   "convention": "obs_turn",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-026",
+   "label": "cardinal",
+   "convention": "card_facing",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-unk_no_standing-2",
+   "label": "unknown",
+   "convention": "unk_no_standing",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-036",
+   "label": "observer",
+   "convention": "obs_compass",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-035",
+   "label": "cardinal",
+   "convention": "card_rel_north",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-004",
+   "label": "cardinal",
+   "convention": "card_rel_other",
+   "A0": false,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-023",
+   "label": "ego",
+   "convention": "ego",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-021",
+   "label": "observer",
+   "convention": "obs_compass",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-042",
+   "label": "cardinal",
+   "convention": "card_rel_reversed",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-017",
+   "label": "ego",
+   "convention": "ego",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-unk_no_premise-1",
+   "label": "unknown",
+   "convention": "unk_no_premise",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-uns_two_premises-2",
+   "label": "unsupported",
+   "convention": "uns_two_premises",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-043",
+   "label": "observer",
+   "convention": "obs_toward_turn0",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-013",
+   "label": "cardinal",
+   "convention": "card_facing",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-unk_no_facing-1",
+   "label": "unknown",
+   "convention": "unk_no_facing",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-009",
+   "label": "cardinal",
+   "convention": "card_rel_other",
+   "A0": false,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-uns_vertical-0",
+   "label": "unsupported",
+   "convention": "uns_vertical",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-011",
+   "label": "ego",
+   "convention": "ego",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-047",
+   "label": "observer",
+   "convention": "obs_object_facing",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-uns_vertical-1",
+   "label": "unsupported",
+   "convention": "uns_vertical",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-012",
+   "label": "cardinal",
+   "convention": "card_facing",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-014",
+   "label": "cardinal",
+   "convention": "card_rel_other",
+   "A0": false,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-unk_pronoun_anchor-1",
+   "label": "unknown",
+   "convention": "unk_pronoun_anchor",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-022",
+   "label": "cardinal",
+   "convention": "card_facing",
+   "A0": false,
+   "A1": false,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-unk_no_image-1",
+   "label": "unknown",
+   "convention": "unk_no_image",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-005",
+   "label": "ego",
+   "convention": "ego",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  },
+  {
+   "key": "p1t-abst-unk_no_facing-0",
+   "label": "unknown",
+   "convention": "unk_no_facing",
+   "A0": true,
+   "A1": true,
+   "A2": true
+  }
+ ],
+ "gate_rows": [
+  {
+   "key": "p1t-045|gold",
+   "item": "p1t-045",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "couch",
+    "anchor": "bookshelf",
+    "north": {
+     "kind": "camera",
+     "view": 1,
+     "direction": "southwest"
+    }
+   },
+   "convention": "card_camera",
+   "audit": true,
+   "p_yes": 0.9999938011169434,
+   "accept": true
+  },
+  {
+   "key": "p1t-045|perturb:north_kind_swap",
+   "item": "p1t-045",
+   "kind": "perturb:north_kind_swap",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "couch",
+    "anchor": "bookshelf",
+    "north": {
+     "kind": "camera",
+     "view": 2,
+     "direction": "southwest"
+    }
+   },
+   "convention": "card_camera",
+   "audit": false,
+   "p_yes": 0.01798621006309986,
+   "accept": false
+  },
+  {
+   "key": "p1t-031|gold",
+   "item": "p1t-031",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "counter",
+    "anchor": "cabinet",
+    "north": {
+     "kind": "relation",
+     "subject": "picture",
+     "reference": "cabinet",
+     "direction": "southeast"
+    }
+   },
+   "convention": "card_rel_other",
+   "audit": true,
+   "p_yes": 0.9999785423278809,
+   "accept": true
+  },
+  {
+   "key": "p1t-031|perturb:premise_subject",
+   "item": "p1t-031",
+   "kind": "perturb:premise_subject",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "counter",
+    "anchor": "cabinet",
+    "north": {
+     "kind": "relation",
+     "subject": "counter",
+     "reference": "cabinet",
+     "direction": "southeast"
+    }
+   },
+   "convention": "card_rel_other",
+   "audit": true,
+   "p_yes": 0.9999251365661621,
+   "accept": true
+  },
+  {
+   "key": "p1t-046|gold",
+   "item": "p1t-046",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "chair",
+    "anchor": "bed",
+    "north": {
+     "kind": "camera",
+     "view": 1,
+     "direction": "west"
+    }
+   },
+   "convention": "card_camera",
+   "audit": true,
+   "p_yes": 1.0,
+   "accept": true
+  },
+  {
+   "key": "p1t-046|perturb:swap_target_anchor",
+   "item": "p1t-046",
+   "kind": "perturb:swap_target_anchor",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "bed",
+    "anchor": "chair",
+    "north": {
+     "kind": "camera",
+     "view": 1,
+     "direction": "west"
+    }
+   },
+   "convention": "card_camera",
+   "audit": true,
+   "p_yes": 0.00020342698553577065,
+   "accept": false
+  },
+  {
+   "key": "p1t-019|gold",
+   "item": "p1t-019",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "observer",
+    "target": "fridge",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "door",
+     "facing": {
+      "kind": "toward",
+      "object": "counter"
+     },
+     "turn": 90
+    }
+   },
+   "convention": "obs_turn",
+   "audit": true,
+   "p_yes": 0.9990890026092529,
+   "accept": true
+  },
+  {
+   "key": "p1t-019|perturb:turn",
+   "item": "p1t-019",
+   "kind": "perturb:turn",
+   "correct": false,
+   "spec": {
+    "frame": "observer",
+    "target": "fridge",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "door",
+     "facing": {
+      "kind": "toward",
+      "object": "counter"
+     },
+     "turn": 0
+    }
+   },
+   "convention": "obs_turn",
+   "audit": false,
+   "p_yes": 8.764246928194552e-08,
+   "accept": false
+  },
+  {
+   "key": "p1t-025|gold",
+   "item": "p1t-025",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "door",
+    "anchor": "pillow",
+    "north": {
+     "kind": "relation",
+     "subject": "picture",
+     "reference": "pillow",
+     "direction": "east"
+    }
+   },
+   "convention": "card_rel_other",
+   "audit": true,
+   "p_yes": 0.9997387528419495,
+   "accept": true
+  },
+  {
+   "key": "p1t-025|perturb:dir_rotate",
+   "item": "p1t-025",
+   "kind": "perturb:dir_rotate",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "door",
+    "anchor": "pillow",
+    "north": {
+     "kind": "relation",
+     "subject": "picture",
+     "reference": "pillow",
+     "direction": "southeast"
+    }
+   },
+   "convention": "card_rel_other",
+   "audit": false,
+   "p_yes": 5.04347383412096e-07,
+   "accept": false
+  },
+  {
+   "key": "p1t-003|gold",
+   "item": "p1t-003",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "ego",
+    "target": "chair",
+    "anchor": "picture",
+    "ego_view": 1
+   },
+   "convention": "ego",
+   "audit": true,
+   "p_yes": 0.9999997615814209,
+   "accept": true
+  },
+  {
+   "key": "p1t-003|perturb:swap_target_anchor",
+   "item": "p1t-003",
+   "kind": "perturb:swap_target_anchor",
+   "correct": false,
+   "spec": {
+    "frame": "ego",
+    "target": "picture",
+    "anchor": "chair",
+    "ego_view": 1
+   },
+   "convention": "ego",
+   "audit": true,
+   "p_yes": 0.9914224743843079,
+   "accept": true
+  },
+  {
+   "key": "p1t-030|gold",
+   "item": "p1t-030",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "lamp",
+    "anchor": "picture",
+    "north": {
+     "kind": "relation",
+     "subject": "picture",
+     "reference": "table",
+     "direction": "west"
+    }
+   },
+   "convention": "card_rel_query_from_premise",
+   "audit": true,
+   "p_yes": 1.0,
+   "accept": true
+  },
+  {
+   "key": "p1t-030|perturb:swap_target_anchor",
+   "item": "p1t-030",
+   "kind": "perturb:swap_target_anchor",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "picture",
+    "anchor": "lamp",
+    "north": {
+     "kind": "relation",
+     "subject": "picture",
+     "reference": "table",
+     "direction": "west"
+    }
+   },
+   "convention": "card_rel_query_from_premise",
+   "audit": true,
+   "p_yes": 1.67014204635052e-05,
+   "accept": false
+  },
+  {
+   "key": "p1t-051|gold",
+   "item": "p1t-051",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "window",
+    "anchor": "couch",
+    "north": {
+     "kind": "relation",
+     "subject": "couch",
+     "reference": "bookcase",
+     "direction": "northeast"
+    }
+   },
+   "convention": "card_rel_query_from_premise",
+   "audit": true,
+   "p_yes": 0.9997387528419495,
+   "accept": true
+  },
+  {
+   "key": "p1t-051|perturb:north_kind_swap",
+   "item": "p1t-051",
+   "kind": "perturb:north_kind_swap",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "window",
+    "anchor": "couch",
+    "north": {
+     "kind": "facing",
+     "subject": "couch",
+     "direction": "northeast"
+    }
+   },
+   "convention": "card_rel_query_from_premise",
+   "audit": false,
+   "p_yes": 4.139937814784389e-08,
+   "accept": false
+  },
+  {
+   "key": "p1t-015|gold",
+   "item": "p1t-015",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "observer",
+    "target": "toilet",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "bathtub",
+     "facing": {
+      "kind": "toward",
+      "object": "towel"
+     },
+     "turn": 90
+    }
+   },
+   "convention": "obs_turn",
+   "audit": true,
+   "p_yes": 0.9999645948410034,
+   "accept": true
+  },
+  {
+   "key": "p1t-015|perturb:turn",
+   "item": "p1t-015",
+   "kind": "perturb:turn",
+   "correct": false,
+   "spec": {
+    "frame": "observer",
+    "target": "toilet",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "bathtub",
+     "facing": {
+      "kind": "toward",
+      "object": "towel"
+     },
+     "turn": 180
+    }
+   },
+   "convention": "obs_turn",
+   "audit": false,
+   "p_yes": 0.622459352016449,
+   "accept": false
+  },
+  {
+   "key": "p1t-010|gold",
+   "item": "p1t-010",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "observer",
+    "target": "lamp",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "television",
+     "facing": {
+      "kind": "toward",
+      "object": "table"
+     },
+     "turn": 270
+    }
+   },
+   "convention": "obs_turn",
+   "audit": true,
+   "p_yes": 0.999998927116394,
+   "accept": true
+  },
+  {
+   "key": "p1t-010|perturb:turn",
+   "item": "p1t-010",
+   "kind": "perturb:turn",
+   "correct": false,
+   "spec": {
+    "frame": "observer",
+    "target": "lamp",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "television",
+     "facing": {
+      "kind": "toward",
+      "object": "table"
+     },
+     "turn": 180
+    }
+   },
+   "convention": "obs_turn",
+   "audit": false,
+   "p_yes": 0.006692850962281227,
+   "accept": false
+  },
+  {
+   "key": "p1t-027|gold",
+   "item": "p1t-027",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "observer",
+    "target": "bathtub",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "towel",
+     "facing": {
+      "kind": "toward",
+      "object": "sink"
+     },
+     "turn": 0
+    }
+   },
+   "convention": "obs_toward_turn0",
+   "audit": true,
+   "p_yes": 1.0,
+   "accept": true
+  },
+  {
+   "key": "p1t-027|perturb:turn",
+   "item": "p1t-027",
+   "kind": "perturb:turn",
+   "correct": false,
+   "spec": {
+    "frame": "observer",
+    "target": "bathtub",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "towel",
+     "facing": {
+      "kind": "toward",
+      "object": "sink"
+     },
+     "turn": 180
+    }
+   },
+   "convention": "obs_toward_turn0",
+   "audit": false,
+   "p_yes": 9.610241977497935e-05,
+   "accept": false
+  },
+  {
+   "key": "p1t-018|gold",
+   "item": "p1t-018",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "tub",
+    "anchor": "toilet",
+    "north": {
+     "kind": "relation",
+     "subject": "towel",
+     "reference": "toilet",
+     "direction": "north"
+    }
+   },
+   "convention": "card_rel_north",
+   "audit": true,
+   "p_yes": 0.9999985694885254,
+   "accept": true
+  },
+  {
+   "key": "p1t-018|perturb:north_kind_swap",
+   "item": "p1t-018",
+   "kind": "perturb:north_kind_swap",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "tub",
+    "anchor": "toilet",
+    "north": {
+     "kind": "facing",
+     "subject": "towel",
+     "direction": "north"
+    }
+   },
+   "convention": "card_rel_north",
+   "audit": false,
+   "p_yes": 0.0011695103021338582,
+   "accept": false
+  },
+  {
+   "key": "p1t-050|gold",
+   "item": "p1t-050",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "ego",
+    "target": "lamp",
+    "anchor": "picture",
+    "ego_view": 2
+   },
+   "convention": "ego",
+   "audit": true,
+   "p_yes": 1.0,
+   "accept": true
+  },
+  {
+   "key": "p1t-050|perturb:swap_target_anchor",
+   "item": "p1t-050",
+   "kind": "perturb:swap_target_anchor",
+   "correct": false,
+   "spec": {
+    "frame": "ego",
+    "target": "picture",
+    "anchor": "lamp",
+    "ego_view": 2
+   },
+   "convention": "ego",
+   "audit": true,
+   "p_yes": 0.9626730680465698,
+   "accept": true
+  },
+  {
+   "key": "p1t-032|gold",
+   "item": "p1t-032",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "counter",
+    "anchor": "picture",
+    "north": {
+     "kind": "relation",
+     "subject": "cabinet",
+     "reference": "picture",
+     "direction": "north"
+    }
+   },
+   "convention": "card_rel_north",
+   "audit": true,
+   "p_yes": 0.9999039173126221,
+   "accept": true
+  },
+  {
+   "key": "p1t-032|perturb:north_kind_swap",
+   "item": "p1t-032",
+   "kind": "perturb:north_kind_swap",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "counter",
+    "anchor": "picture",
+    "north": {
+     "kind": "facing",
+     "subject": "cabinet",
+     "direction": "north"
+    }
+   },
+   "convention": "card_rel_north",
+   "audit": false,
+   "p_yes": 0.000552778656128794,
+   "accept": false
+  },
+  {
+   "key": "p1t-020|gold",
+   "item": "p1t-020",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "pillow",
+    "anchor": "door",
+    "north": {
+     "kind": "camera",
+     "view": 1,
+     "direction": "west"
+    }
+   },
+   "convention": "card_camera",
+   "audit": true,
+   "p_yes": 1.0,
+   "accept": true
+  },
+  {
+   "key": "p1t-020|perturb:north_kind_swap",
+   "item": "p1t-020",
+   "kind": "perturb:north_kind_swap",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "pillow",
+    "anchor": "door",
+    "north": {
+     "kind": "camera",
+     "view": 2,
+     "direction": "west"
+    }
+   },
+   "convention": "card_camera",
+   "audit": false,
+   "p_yes": 0.060086652636528015,
+   "accept": false
+  },
+  {
+   "key": "p1t-053|gold",
+   "item": "p1t-053",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "observer",
+    "target": "bathtub",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "window",
+     "facing": {
+      "kind": "toward",
+      "object": "chair"
+     },
+     "turn": 180
+    }
+   },
+   "convention": "obs_turn",
+   "audit": true,
+   "p_yes": 0.9999997615814209,
+   "accept": true
+  },
+  {
+   "key": "p1t-053|perturb:turn",
+   "item": "p1t-053",
+   "kind": "perturb:turn",
+   "correct": false,
+   "spec": {
+    "frame": "observer",
+    "target": "bathtub",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "window",
+     "facing": {
+      "kind": "toward",
+      "object": "chair"
+     },
+     "turn": 0
+    }
+   },
+   "convention": "obs_turn",
+   "audit": false,
+   "p_yes": 0.0007096704212017357,
+   "accept": false
+  },
+  {
+   "key": "p1t-016|gold",
+   "item": "p1t-016",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "toilet",
+    "anchor": "towel",
+    "north": {
+     "kind": "camera",
+     "view": 1,
+     "direction": "south"
+    }
+   },
+   "convention": "card_camera",
+   "audit": true,
+   "p_yes": 1.0,
+   "accept": true
+  },
+  {
+   "key": "p1t-016|perturb:dir_rotate",
+   "item": "p1t-016",
+   "kind": "perturb:dir_rotate",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "toilet",
+    "anchor": "towel",
+    "north": {
+     "kind": "camera",
+     "view": 1,
+     "direction": "southwest"
+    }
+   },
+   "convention": "card_camera",
+   "audit": false,
+   "p_yes": 2.51099923076481e-08,
+   "accept": false
+  },
+  {
+   "key": "p1t-029|gold",
+   "item": "p1t-029",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "ego",
+    "target": "cabinet",
+    "anchor": "couch",
+    "ego_view": 1
+   },
+   "convention": "ego",
+   "audit": true,
+   "p_yes": 1.0,
+   "accept": true
+  },
+  {
+   "key": "p1t-029|perturb:swap_target_anchor",
+   "item": "p1t-029",
+   "kind": "perturb:swap_target_anchor",
+   "correct": false,
+   "spec": {
+    "frame": "ego",
+    "target": "couch",
+    "anchor": "cabinet",
+    "ego_view": 1
+   },
+   "convention": "ego",
+   "audit": true,
+   "p_yes": 0.562176525592804,
+   "accept": false
+  },
+  {
+   "key": "p1t-008|gold",
+   "item": "p1t-008",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "lamp",
+    "anchor": "cabinet",
+    "north": {
+     "kind": "facing",
+     "subject": "TV",
+     "direction": "west"
+    }
+   },
+   "convention": "card_facing",
+   "audit": true,
+   "p_yes": 0.9999977350234985,
+   "accept": true
+  },
+  {
+   "key": "p1t-008|perturb:swap_target_anchor",
+   "item": "p1t-008",
+   "kind": "perturb:swap_target_anchor",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "cabinet",
+    "anchor": "lamp",
+    "north": {
+     "kind": "facing",
+     "subject": "TV",
+     "direction": "west"
+    }
+   },
+   "convention": "card_facing",
+   "audit": true,
+   "p_yes": 1.0129991096619051e-05,
+   "accept": false
+  },
+  {
+   "key": "p1t-006|gold",
+   "item": "p1t-006",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "television",
+    "anchor": "window",
+    "north": {
+     "kind": "relation",
+     "subject": "sofa",
+     "reference": "window",
+     "direction": "northwest"
+    }
+   },
+   "convention": "card_rel_other",
+   "audit": true,
+   "p_yes": 0.9980732202529907,
+   "accept": true
+  },
+  {
+   "key": "p1t-006|perturb:swap_target_anchor",
+   "item": "p1t-006",
+   "kind": "perturb:swap_target_anchor",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "window",
+    "anchor": "television",
+    "north": {
+     "kind": "relation",
+     "subject": "sofa",
+     "reference": "window",
+     "direction": "northwest"
+    }
+   },
+   "convention": "card_rel_other",
+   "audit": true,
+   "p_yes": 1.855391076333035e-07,
+   "accept": false
+  },
+  {
+   "key": "p1t-039|gold",
+   "item": "p1t-039",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "bathtub",
+    "anchor": "table",
+    "north": {
+     "kind": "relation",
+     "subject": "table",
+     "reference": "door",
+     "direction": "west"
+    }
+   },
+   "convention": "card_rel_reversed",
+   "audit": true,
+   "p_yes": 0.9999998807907104,
+   "accept": true
+  },
+  {
+   "key": "p1t-039|perturb:premise_subject",
+   "item": "p1t-039",
+   "kind": "perturb:premise_subject",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "bathtub",
+    "anchor": "table",
+    "north": {
+     "kind": "relation",
+     "subject": "bathtub",
+     "reference": "door",
+     "direction": "west"
+    }
+   },
+   "convention": "card_rel_reversed",
+   "audit": true,
+   "p_yes": 0.4378235340118408,
+   "accept": false
+  },
+  {
+   "key": "p1t-024|gold",
+   "item": "p1t-024",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "picture",
+    "anchor": "TV",
+    "north": {
+     "kind": "camera",
+     "view": 2,
+     "direction": "southwest"
+    }
+   },
+   "convention": "card_camera",
+   "audit": true,
+   "p_yes": 0.9999998807907104,
+   "accept": true
+  },
+  {
+   "key": "p1t-024|perturb:swap_target_anchor",
+   "item": "p1t-024",
+   "kind": "perturb:swap_target_anchor",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "TV",
+    "anchor": "picture",
+    "north": {
+     "kind": "camera",
+     "view": 2,
+     "direction": "southwest"
+    }
+   },
+   "convention": "card_camera",
+   "audit": true,
+   "p_yes": 0.9988304972648621,
+   "accept": true
+  },
+  {
+   "key": "p1t-037|gold",
+   "item": "p1t-037",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "bookcase",
+    "anchor": "pillow",
+    "north": {
+     "kind": "camera",
+     "view": 2,
+     "direction": "northeast"
+    }
+   },
+   "convention": "card_camera",
+   "audit": true,
+   "p_yes": 0.9999985694885254,
+   "accept": true
+  },
+  {
+   "key": "p1t-037|perturb:north_kind_swap",
+   "item": "p1t-037",
+   "kind": "perturb:north_kind_swap",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "bookcase",
+    "anchor": "pillow",
+    "north": {
+     "kind": "camera",
+     "view": 1,
+     "direction": "northeast"
+    }
+   },
+   "convention": "card_camera",
+   "audit": false,
+   "p_yes": 0.851952850818634,
+   "accept": false
+  },
+  {
+   "key": "p1t-034|gold",
+   "item": "p1t-034",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "observer",
+    "target": "table",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "TV",
+     "facing": {
+      "kind": "toward",
+      "object": "lamp"
+     },
+     "turn": 270
+    }
+   },
+   "convention": "obs_turn",
+   "audit": true,
+   "p_yes": 0.9999039173126221,
+   "accept": true
+  },
+  {
+   "key": "p1t-034|perturb:turn",
+   "item": "p1t-034",
+   "kind": "perturb:turn",
+   "correct": false,
+   "spec": {
+    "frame": "observer",
+    "target": "table",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "TV",
+     "facing": {
+      "kind": "toward",
+      "object": "lamp"
+     },
+     "turn": 90
+    }
+   },
+   "convention": "obs_turn",
+   "audit": false,
+   "p_yes": 7.889262633398175e-06,
+   "accept": false
+  },
+  {
+   "key": "p1t-033|gold",
+   "item": "p1t-033",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "ego",
+    "target": "door",
+    "anchor": "tub",
+    "ego_view": 1
+   },
+   "convention": "ego",
+   "audit": true,
+   "p_yes": 1.0,
+   "accept": true
+  },
+  {
+   "key": "p1t-033|perturb:swap_target_anchor",
+   "item": "p1t-033",
+   "kind": "perturb:swap_target_anchor",
+   "correct": false,
+   "spec": {
+    "frame": "ego",
+    "target": "tub",
+    "anchor": "door",
+    "ego_view": 1
+   },
+   "convention": "ego",
+   "audit": true,
+   "p_yes": 0.9999785423278809,
+   "accept": true
+  },
+  {
+   "key": "p1t-001|gold",
+   "item": "p1t-001",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "observer",
+    "target": "door",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "chair",
+     "facing": {
+      "kind": "toward",
+      "object": "table"
+     },
+     "turn": 270
+    }
+   },
+   "convention": "obs_turn",
+   "audit": true,
+   "p_yes": 0.9997387528419495,
+   "accept": true
+  },
+  {
+   "key": "p1t-001|perturb:turn",
+   "item": "p1t-001",
+   "kind": "perturb:turn",
+   "correct": false,
+   "spec": {
+    "frame": "observer",
+    "target": "door",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "chair",
+     "facing": {
+      "kind": "toward",
+      "object": "table"
+     },
+     "turn": 0
+    }
+   },
+   "convention": "obs_turn",
+   "audit": false,
+   "p_yes": 6.144174221844878e-06,
+   "accept": false
+  },
+  {
+   "key": "p1t-044|gold",
+   "item": "p1t-044",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "bathtub",
+    "anchor": "cabinet",
+    "north": {
+     "kind": "relation",
+     "subject": "window",
+     "reference": "cabinet",
+     "direction": "west"
+    }
+   },
+   "convention": "card_rel_other",
+   "audit": true,
+   "p_yes": 1.0,
+   "accept": true
+  },
+  {
+   "key": "p1t-044|perturb:north_kind_swap",
+   "item": "p1t-044",
+   "kind": "perturb:north_kind_swap",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "bathtub",
+    "anchor": "cabinet",
+    "north": {
+     "kind": "facing",
+     "subject": "window",
+     "direction": "west"
+    }
+   },
+   "convention": "card_rel_other",
+   "audit": false,
+   "p_yes": 0.9820137619972229,
+   "accept": false
+  },
+  {
+   "key": "p1t-049|gold",
+   "item": "p1t-049",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "table",
+    "anchor": "couch",
+    "north": {
+     "kind": "relation",
+     "subject": "couch",
+     "reference": "lamp",
+     "direction": "northeast"
+    }
+   },
+   "convention": "card_rel_query_from_premise",
+   "audit": true,
+   "p_yes": 0.9999545812606812,
+   "accept": true
+  },
+  {
+   "key": "p1t-049|perturb:dir_rotate",
+   "item": "p1t-049",
+   "kind": "perturb:dir_rotate",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "table",
+    "anchor": "couch",
+    "north": {
+     "kind": "relation",
+     "subject": "couch",
+     "reference": "lamp",
+     "direction": "southeast"
+    }
+   },
+   "convention": "card_rel_query_from_premise",
+   "audit": false,
+   "p_yes": 3.0590220490012143e-07,
+   "accept": false
+  },
+  {
+   "key": "p1t-040|gold",
+   "item": "p1t-040",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "observer",
+    "target": "sink",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "towel",
+     "facing": {
+      "kind": "toward",
+      "object": "bathtub"
+     },
+     "turn": 0
+    }
+   },
+   "convention": "obs_toward_turn0",
+   "audit": true,
+   "p_yes": 0.9999997615814209,
+   "accept": true
+  },
+  {
+   "key": "p1t-040|perturb:turn",
+   "item": "p1t-040",
+   "kind": "perturb:turn",
+   "correct": false,
+   "spec": {
+    "frame": "observer",
+    "target": "sink",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "towel",
+     "facing": {
+      "kind": "toward",
+      "object": "bathtub"
+     },
+     "turn": 270
+    }
+   },
+   "convention": "obs_toward_turn0",
+   "audit": false,
+   "p_yes": 7.889262633398175e-06,
+   "accept": false
+  },
+  {
+   "key": "p1t-038|gold",
+   "item": "p1t-038",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "observer",
+    "target": "door",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "bathtub",
+     "facing": {
+      "kind": "toward",
+      "object": "sink"
+     },
+     "turn": 180
+    }
+   },
+   "convention": "obs_turn",
+   "audit": true,
+   "p_yes": 0.9999991655349731,
+   "accept": true
+  },
+  {
+   "key": "p1t-038|perturb:turn",
+   "item": "p1t-038",
+   "kind": "perturb:turn",
+   "correct": false,
+   "spec": {
+    "frame": "observer",
+    "target": "door",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "bathtub",
+     "facing": {
+      "kind": "toward",
+      "object": "sink"
+     },
+     "turn": 270
+    }
+   },
+   "convention": "obs_turn",
+   "audit": false,
+   "p_yes": 0.0015011823270469904,
+   "accept": false
+  },
+  {
+   "key": "p1t-041|gold",
+   "item": "p1t-041",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "bathtub",
+    "anchor": "window",
+    "north": {
+     "kind": "relation",
+     "subject": "counter",
+     "reference": "window",
+     "direction": "southeast"
+    }
+   },
+   "convention": "card_rel_other",
+   "audit": true,
+   "p_yes": 0.970687747001648,
+   "accept": true
+  },
+  {
+   "key": "p1t-041|perturb:north_kind_swap",
+   "item": "p1t-041",
+   "kind": "perturb:north_kind_swap",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "bathtub",
+    "anchor": "window",
+    "north": {
+     "kind": "facing",
+     "subject": "counter",
+     "direction": "southeast"
+    }
+   },
+   "convention": "card_rel_other",
+   "audit": false,
+   "p_yes": 0.7772998809814453,
+   "accept": false
+  },
+  {
+   "key": "p1t-048|gold",
+   "item": "p1t-048",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "picture",
+    "anchor": "lamp",
+    "north": {
+     "kind": "facing",
+     "subject": "desk",
+     "direction": "west"
+    }
+   },
+   "convention": "card_facing",
+   "audit": true,
+   "p_yes": 0.9933071732521057,
+   "accept": true
+  },
+  {
+   "key": "p1t-048|perturb:north_kind_swap",
+   "item": "p1t-048",
+   "kind": "perturb:north_kind_swap",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "picture",
+    "anchor": "lamp",
+    "north": {
+     "kind": "relation",
+     "subject": "desk",
+     "reference": "lamp",
+     "direction": "west"
+    }
+   },
+   "convention": "card_facing",
+   "audit": false,
+   "p_yes": 0.0015011823270469904,
+   "accept": false
+  },
+  {
+   "key": "p1t-002|gold",
+   "item": "p1t-002",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "observer",
+    "target": "sofa",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "window",
+     "facing": {
+      "kind": "toward",
+      "object": "TV"
+     },
+     "turn": 270
+    }
+   },
+   "convention": "obs_turn",
+   "audit": true,
+   "p_yes": 0.9999996423721313,
+   "accept": true
+  },
+  {
+   "key": "p1t-002|perturb:turn",
+   "item": "p1t-002",
+   "kind": "perturb:turn",
+   "correct": false,
+   "spec": {
+    "frame": "observer",
+    "target": "sofa",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "window",
+     "facing": {
+      "kind": "toward",
+      "object": "TV"
+     },
+     "turn": 180
+    }
+   },
+   "convention": "obs_turn",
+   "audit": false,
+   "p_yes": 0.0019267346942797303,
+   "accept": false
+  },
+  {
+   "key": "p1t-000|gold",
+   "item": "p1t-000",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "ego",
+    "target": "TV",
+    "anchor": "lamp",
+    "ego_view": 1
+   },
+   "convention": "ego",
+   "audit": true,
+   "p_yes": 1.0,
+   "accept": true
+  },
+  {
+   "key": "p1t-000|perturb:ego_view",
+   "item": "p1t-000",
+   "kind": "perturb:ego_view",
+   "correct": false,
+   "spec": {
+    "frame": "ego",
+    "target": "TV",
+    "anchor": "lamp",
+    "ego_view": 2
+   },
+   "convention": "ego",
+   "audit": false,
+   "p_yes": 4.539786823443137e-05,
+   "accept": false
+  },
+  {
+   "key": "p1t-028|gold",
+   "item": "p1t-028",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "observer",
+    "target": "picture",
+    "anchor": null,
+    "north": {
+     "kind": "relation",
+     "subject": "couch",
+     "reference": "cabinet",
+     "direction": "northwest"
+    },
+    "observer": {
+     "at": "cabinet",
+     "facing": {
+      "kind": "compass",
+      "direction": "east"
+     },
+     "turn": 0
+    }
+   },
+   "convention": "obs_compass",
+   "audit": true,
+   "p_yes": 0.999995231628418,
+   "accept": true
+  },
+  {
+   "key": "p1t-028|perturb:premise_subject",
+   "item": "p1t-028",
+   "kind": "perturb:premise_subject",
+   "correct": false,
+   "spec": {
+    "frame": "observer",
+    "target": "picture",
+    "anchor": null,
+    "north": {
+     "kind": "relation",
+     "subject": "picture",
+     "reference": "cabinet",
+     "direction": "northwest"
+    },
+    "observer": {
+     "at": "cabinet",
+     "facing": {
+      "kind": "compass",
+      "direction": "east"
+     },
+     "turn": 0
+    }
+   },
+   "convention": "obs_compass",
+   "audit": true,
+   "p_yes": 0.999987006187439,
+   "accept": true
+  },
+  {
+   "key": "p1t-052|gold",
+   "item": "p1t-052",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "sofa",
+    "anchor": "window",
+    "north": {
+     "kind": "facing",
+     "subject": "bookshelf",
+     "direction": "south"
+    }
+   },
+   "convention": "card_facing",
+   "audit": true,
+   "p_yes": 0.9999997615814209,
+   "accept": true
+  },
+  {
+   "key": "p1t-052|perturb:north_kind_swap",
+   "item": "p1t-052",
+   "kind": "perturb:north_kind_swap",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "sofa",
+    "anchor": "window",
+    "north": {
+     "kind": "relation",
+     "subject": "bookshelf",
+     "reference": "window",
+     "direction": "south"
+    }
+   },
+   "convention": "card_facing",
+   "audit": false,
+   "p_yes": 9.610241977497935e-05,
+   "accept": false
+  },
+  {
+   "key": "p1t-007|gold",
+   "item": "p1t-007",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "observer",
+    "target": "lamp",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "television",
+     "facing": {
+      "kind": "toward",
+      "object": "window"
+     },
+     "turn": 270
+    }
+   },
+   "convention": "obs_turn",
+   "audit": true,
+   "p_yes": 0.9999991655349731,
+   "accept": true
+  },
+  {
+   "key": "p1t-007|perturb:turn",
+   "item": "p1t-007",
+   "kind": "perturb:turn",
+   "correct": false,
+   "spec": {
+    "frame": "observer",
+    "target": "lamp",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "television",
+     "facing": {
+      "kind": "toward",
+      "object": "window"
+     },
+     "turn": 0
+    }
+   },
+   "convention": "obs_turn",
+   "audit": false,
+   "p_yes": 4.539786823443137e-05,
+   "accept": false
+  },
+  {
+   "key": "p1t-026|gold",
+   "item": "p1t-026",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "chair",
+    "anchor": "cabinet",
+    "north": {
+     "kind": "facing",
+     "subject": "TV",
+     "direction": "southwest"
+    }
+   },
+   "convention": "card_facing",
+   "audit": true,
+   "p_yes": 0.9999645948410034,
+   "accept": true
+  },
+  {
+   "key": "p1t-026|perturb:swap_target_anchor",
+   "item": "p1t-026",
+   "kind": "perturb:swap_target_anchor",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "cabinet",
+    "anchor": "chair",
+    "north": {
+     "kind": "facing",
+     "subject": "TV",
+     "direction": "southwest"
+    }
+   },
+   "convention": "card_facing",
+   "audit": true,
+   "p_yes": 9.610241977497935e-05,
+   "accept": false
+  },
+  {
+   "key": "p1t-036|gold",
+   "item": "p1t-036",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "observer",
+    "target": "counter",
+    "anchor": null,
+    "north": {
+     "kind": "relation",
+     "subject": "cabinet",
+     "reference": "sofa",
+     "direction": "northwest"
+    },
+    "observer": {
+     "at": "sofa",
+     "facing": {
+      "kind": "compass",
+      "direction": "south"
+     },
+     "turn": 0
+    }
+   },
+   "convention": "obs_compass",
+   "audit": true,
+   "p_yes": 0.9999251365661621,
+   "accept": true
+  },
+  {
+   "key": "p1t-036|perturb:dir_rotate",
+   "item": "p1t-036",
+   "kind": "perturb:dir_rotate",
+   "correct": false,
+   "spec": {
+    "frame": "observer",
+    "target": "counter",
+    "anchor": null,
+    "north": {
+     "kind": "relation",
+     "subject": "cabinet",
+     "reference": "sofa",
+     "direction": "northeast"
+    },
+    "observer": {
+     "at": "sofa",
+     "facing": {
+      "kind": "compass",
+      "direction": "south"
+     },
+     "turn": 0
+    }
+   },
+   "convention": "obs_compass",
+   "audit": false,
+   "p_yes": 1.760343138812459e-06,
+   "accept": false
+  },
+  {
+   "key": "p1t-035|gold",
+   "item": "p1t-035",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "table",
+    "anchor": "door",
+    "north": {
+     "kind": "relation",
+     "subject": "bathtub",
+     "reference": "door",
+     "direction": "north"
+    }
+   },
+   "convention": "card_rel_north",
+   "audit": true,
+   "p_yes": 0.9999724626541138,
+   "accept": true
+  },
+  {
+   "key": "p1t-035|perturb:north_kind_swap",
+   "item": "p1t-035",
+   "kind": "perturb:north_kind_swap",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "table",
+    "anchor": "door",
+    "north": {
+     "kind": "facing",
+     "subject": "bathtub",
+     "direction": "north"
+    }
+   },
+   "convention": "card_rel_north",
+   "audit": false,
+   "p_yes": 1.0677027830752195e-06,
+   "accept": false
+  },
+  {
+   "key": "p1t-004|gold",
+   "item": "p1t-004",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "window",
+    "anchor": "television",
+    "north": {
+     "kind": "relation",
+     "subject": "sofa",
+     "reference": "television",
+     "direction": "south"
+    }
+   },
+   "convention": "card_rel_other",
+   "audit": true,
+   "p_yes": 0.999998927116394,
+   "accept": true
+  },
+  {
+   "key": "p1t-004|perturb:premise_subject",
+   "item": "p1t-004",
+   "kind": "perturb:premise_subject",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "window",
+    "anchor": "television",
+    "north": {
+     "kind": "relation",
+     "subject": "window",
+     "reference": "television",
+     "direction": "south"
+    }
+   },
+   "convention": "card_rel_other",
+   "audit": true,
+   "p_yes": 0.9241418242454529,
+   "accept": false
+  },
+  {
+   "key": "p1t-023|gold",
+   "item": "p1t-023",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "ego",
+    "target": "door",
+    "anchor": "picture",
+    "ego_view": 2
+   },
+   "convention": "ego",
+   "audit": true,
+   "p_yes": 0.9999997615814209,
+   "accept": true
+  },
+  {
+   "key": "p1t-023|perturb:ego_view",
+   "item": "p1t-023",
+   "kind": "perturb:ego_view",
+   "correct": false,
+   "spec": {
+    "frame": "ego",
+    "target": "door",
+    "anchor": "picture",
+    "ego_view": 1
+   },
+   "convention": "ego",
+   "audit": false,
+   "p_yes": 0.9046505093574524,
+   "accept": false
+  },
+  {
+   "key": "p1t-021|gold",
+   "item": "p1t-021",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "observer",
+    "target": "picture",
+    "anchor": null,
+    "north": {
+     "kind": "relation",
+     "subject": "sofa",
+     "reference": "door",
+     "direction": "northwest"
+    },
+    "observer": {
+     "at": "door",
+     "facing": {
+      "kind": "compass",
+      "direction": "north"
+     },
+     "turn": 0
+    }
+   },
+   "convention": "obs_compass",
+   "audit": true,
+   "p_yes": 0.9999971389770508,
+   "accept": true
+  },
+  {
+   "key": "p1t-021|perturb:turn",
+   "item": "p1t-021",
+   "kind": "perturb:turn",
+   "correct": false,
+   "spec": {
+    "frame": "observer",
+    "target": "picture",
+    "anchor": null,
+    "north": {
+     "kind": "relation",
+     "subject": "sofa",
+     "reference": "door",
+     "direction": "northwest"
+    },
+    "observer": {
+     "at": "door",
+     "facing": {
+      "kind": "compass",
+      "direction": "north"
+     },
+     "turn": 270
+    }
+   },
+   "convention": "obs_compass",
+   "audit": false,
+   "p_yes": 0.14804719388484955,
+   "accept": false
+  },
+  {
+   "key": "p1t-042|gold",
+   "item": "p1t-042",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "pillow",
+    "anchor": "bookcase",
+    "north": {
+     "kind": "relation",
+     "subject": "bookcase",
+     "reference": "couch",
+     "direction": "north"
+    }
+   },
+   "convention": "card_rel_reversed",
+   "audit": true,
+   "p_yes": 1.0,
+   "accept": true
+  },
+  {
+   "key": "p1t-042|perturb:swap_target_anchor",
+   "item": "p1t-042",
+   "kind": "perturb:swap_target_anchor",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "bookcase",
+    "anchor": "pillow",
+    "north": {
+     "kind": "relation",
+     "subject": "bookcase",
+     "reference": "couch",
+     "direction": "north"
+    }
+   },
+   "convention": "card_rel_reversed",
+   "audit": true,
+   "p_yes": 8.764246928194552e-08,
+   "accept": false
+  },
+  {
+   "key": "p1t-017|gold",
+   "item": "p1t-017",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "ego",
+    "target": "door",
+    "anchor": "fridge",
+    "ego_view": 2
+   },
+   "convention": "ego",
+   "audit": true,
+   "p_yes": 0.9999997615814209,
+   "accept": true
+  },
+  {
+   "key": "p1t-017|perturb:ego_view",
+   "item": "p1t-017",
+   "kind": "perturb:ego_view",
+   "correct": false,
+   "spec": {
+    "frame": "ego",
+    "target": "door",
+    "anchor": "fridge",
+    "ego_view": 1
+   },
+   "convention": "ego",
+   "audit": false,
+   "p_yes": 5.829126530443318e-05,
+   "accept": false
+  },
+  {
+   "key": "p1t-043|gold",
+   "item": "p1t-043",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "observer",
+    "target": "cabinet",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "bathtub",
+     "facing": {
+      "kind": "toward",
+      "object": "window"
+     },
+     "turn": 0
+    }
+   },
+   "convention": "obs_toward_turn0",
+   "audit": true,
+   "p_yes": 1.0,
+   "accept": true
+  },
+  {
+   "key": "p1t-043|perturb:turn",
+   "item": "p1t-043",
+   "kind": "perturb:turn",
+   "correct": false,
+   "spec": {
+    "frame": "observer",
+    "target": "cabinet",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "bathtub",
+     "facing": {
+      "kind": "toward",
+      "object": "window"
+     },
+     "turn": 270
+    }
+   },
+   "convention": "obs_toward_turn0",
+   "audit": false,
+   "p_yes": 1.0129991096619051e-05,
+   "accept": false
+  },
+  {
+   "key": "p1t-013|gold",
+   "item": "p1t-013",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "bookshelf",
+    "anchor": "sofa",
+    "north": {
+     "kind": "facing",
+     "subject": "television",
+     "direction": "south"
+    }
+   },
+   "convention": "card_facing",
+   "audit": true,
+   "p_yes": 0.9999998807907104,
+   "accept": true
+  },
+  {
+   "key": "p1t-013|perturb:north_kind_swap",
+   "item": "p1t-013",
+   "kind": "perturb:north_kind_swap",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "bookshelf",
+    "anchor": "sofa",
+    "north": {
+     "kind": "relation",
+     "subject": "television",
+     "reference": "sofa",
+     "direction": "south"
+    }
+   },
+   "convention": "card_facing",
+   "audit": false,
+   "p_yes": 4.785094461112749e-06,
+   "accept": false
+  },
+  {
+   "key": "p1t-009|gold",
+   "item": "p1t-009",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "chair",
+    "anchor": "door",
+    "north": {
+     "kind": "relation",
+     "subject": "table",
+     "reference": "door",
+     "direction": "east"
+    }
+   },
+   "convention": "card_rel_other",
+   "audit": true,
+   "p_yes": 0.998498797416687,
+   "accept": true
+  },
+  {
+   "key": "p1t-009|perturb:premise_subject",
+   "item": "p1t-009",
+   "kind": "perturb:premise_subject",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "chair",
+    "anchor": "door",
+    "north": {
+     "kind": "relation",
+     "subject": "chair",
+     "reference": "door",
+     "direction": "east"
+    }
+   },
+   "convention": "card_rel_other",
+   "audit": true,
+   "p_yes": 0.9980732202529907,
+   "accept": true
+  },
+  {
+   "key": "p1t-011|gold",
+   "item": "p1t-011",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "ego",
+    "target": "TV",
+    "anchor": "bed",
+    "ego_view": 1
+   },
+   "convention": "ego",
+   "audit": true,
+   "p_yes": 1.0,
+   "accept": true
+  },
+  {
+   "key": "p1t-011|perturb:swap_target_anchor",
+   "item": "p1t-011",
+   "kind": "perturb:swap_target_anchor",
+   "correct": false,
+   "spec": {
+    "frame": "ego",
+    "target": "bed",
+    "anchor": "TV",
+    "ego_view": 1
+   },
+   "convention": "ego",
+   "audit": true,
+   "p_yes": 0.9980732202529907,
+   "accept": true
+  },
+  {
+   "key": "p1t-047|gold",
+   "item": "p1t-047",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "observer",
+    "target": "table",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "pillow",
+     "facing": {
+      "kind": "object_facing",
+      "object": "picture"
+     },
+     "turn": 0
+    }
+   },
+   "convention": "obs_object_facing",
+   "audit": true,
+   "p_yes": 1.0,
+   "accept": true
+  },
+  {
+   "key": "p1t-047|perturb:turn",
+   "item": "p1t-047",
+   "kind": "perturb:turn",
+   "correct": false,
+   "spec": {
+    "frame": "observer",
+    "target": "table",
+    "anchor": null,
+    "north": null,
+    "observer": {
+     "at": "pillow",
+     "facing": {
+      "kind": "object_facing",
+      "object": "picture"
+     },
+     "turn": 90
+    }
+   },
+   "convention": "obs_object_facing",
+   "audit": false,
+   "p_yes": 1.0677027830752195e-06,
+   "accept": false
+  },
+  {
+   "key": "p1t-012|gold",
+   "item": "p1t-012",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "bed",
+    "anchor": "bookshelf",
+    "north": {
+     "kind": "facing",
+     "subject": "couch",
+     "direction": "north"
+    }
+   },
+   "convention": "card_facing",
+   "audit": true,
+   "p_yes": 1.0,
+   "accept": true
+  },
+  {
+   "key": "p1t-012|perturb:premise_subject",
+   "item": "p1t-012",
+   "kind": "perturb:premise_subject",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "bed",
+    "anchor": "bookshelf",
+    "north": {
+     "kind": "facing",
+     "subject": "bed",
+     "direction": "north"
+    }
+   },
+   "convention": "card_facing",
+   "audit": true,
+   "p_yes": 4.785094461112749e-06,
+   "accept": false
+  },
+  {
+   "key": "p1t-014|gold",
+   "item": "p1t-014",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "pillow",
+    "anchor": "refrigerator",
+    "north": {
+     "kind": "relation",
+     "subject": "TV",
+     "reference": "refrigerator",
+     "direction": "northwest"
+    }
+   },
+   "convention": "card_rel_other",
+   "audit": true,
+   "p_yes": 0.9999982118606567,
+   "accept": true
+  },
+  {
+   "key": "p1t-014|perturb:north_kind_swap",
+   "item": "p1t-014",
+   "kind": "perturb:north_kind_swap",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "pillow",
+    "anchor": "refrigerator",
+    "north": {
+     "kind": "facing",
+     "subject": "TV",
+     "direction": "northwest"
+    }
+   },
+   "convention": "card_rel_other",
+   "audit": false,
+   "p_yes": 2.1444948288262822e-05,
+   "accept": false
+  },
+  {
+   "key": "p1t-022|gold",
+   "item": "p1t-022",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "cardinal",
+    "target": "television",
+    "anchor": "picture",
+    "north": {
+     "kind": "facing",
+     "subject": "chair",
+     "direction": "southeast"
+    }
+   },
+   "convention": "card_facing",
+   "audit": true,
+   "p_yes": 0.9988304972648621,
+   "accept": true
+  },
+  {
+   "key": "p1t-022|perturb:swap_target_anchor",
+   "item": "p1t-022",
+   "kind": "perturb:swap_target_anchor",
+   "correct": false,
+   "spec": {
+    "frame": "cardinal",
+    "target": "picture",
+    "anchor": "television",
+    "north": {
+     "kind": "facing",
+     "subject": "chair",
+     "direction": "southeast"
+    }
+   },
+   "convention": "card_facing",
+   "audit": true,
+   "p_yes": 0.00012339458044152707,
+   "accept": false
+  },
+  {
+   "key": "p1t-005|gold",
+   "item": "p1t-005",
+   "kind": "gold",
+   "correct": true,
+   "spec": {
+    "frame": "ego",
+    "target": "television",
+    "anchor": "lamp",
+    "ego_view": 2
+   },
+   "convention": "ego",
+   "audit": true,
+   "p_yes": 1.0,
+   "accept": true
+  },
+  {
+   "key": "p1t-005|perturb:ego_view",
+   "item": "p1t-005",
+   "kind": "perturb:ego_view",
+   "correct": false,
+   "spec": {
+    "frame": "ego",
+    "target": "television",
+    "anchor": "lamp",
+    "ego_view": 1
+   },
+   "convention": "ego",
+   "audit": false,
+   "p_yes": 0.00407013762742281,
+   "accept": false
+  }
+ ],
+ "arm_rows": [
+  {
+   "key": "p1t-045",
+   "scene": "ai_021_001",
+   "stratum": "covis",
+   "convention": "card_camera",
+   "gold": "northeast",
+   "gold_letter": "D",
+   "A0": {
+    "abstain": "route",
+    "ok": false,
+    "stab": false
+   },
+   "A1": {
+    "abstain": "route",
+    "ok": false,
+    "stab": false
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "northeast",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 11.74999713897705,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999938011169434,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "northeast",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-031",
+   "scene": "ai_018_001",
+   "stratum": "covis",
+   "convention": "card_rel_other",
+   "gold": "north",
+   "gold_letter": "A",
+   "A0": {
+    "abstain": "no_picture",
+    "ans": null,
+    "ok": false,
+    "stab": false,
+    "s4": null,
+    "s1": null
+   },
+   "A1": {
+    "abstain": "no_picture",
+    "ans": null,
+    "ok": false,
+    "stab": false,
+    "s4": null,
+    "s1": null
+   },
+   "A2": {
+    "abstain": "no_picture",
+    "ans": null,
+    "ok": false,
+    "stab": false,
+    "s4": null,
+    "s1": null,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999785423278809,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "north",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": true,
+   "A3_acc": false
+  },
+  {
+   "key": "p1t-046",
+   "scene": "ai_035_006",
+   "stratum": "covis",
+   "convention": "card_camera",
+   "gold": "south",
+   "gold_letter": "B",
+   "A0": {
+    "abstain": "route",
+    "ok": false,
+    "stab": false
+   },
+   "A1": {
+    "abstain": "route",
+    "ok": false,
+    "stab": false
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "south",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 14.749990463256836,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 1.0,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "west",
+    "ok": false,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-019",
+   "scene": "ai_048_001",
+   "stratum": "cross",
+   "convention": "obs_turn",
+   "gold": "front-left",
+   "gold_letter": "D",
+   "A0": {
+    "abstain": null,
+    "ans": "front-right",
+    "ok": false,
+    "stab": true,
+    "s4": 0.98,
+    "s1": 1.5000306367874146
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "front-right",
+    "ok": false,
+    "stab": true,
+    "s4": 0.98,
+    "s1": 1.5000306367874146
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "front-left",
+    "ok": true,
+    "stab": true,
+    "s4": 0.98,
+    "s1": 1.5000306367874146,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9990890026092529,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "front-left",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-025",
+   "scene": "ai_035_007",
+   "stratum": "cross",
+   "convention": "card_rel_other",
+   "gold": "northeast",
+   "gold_letter": "B",
+   "A0": {
+    "abstain": null,
+    "ans": "northwest",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 12.249855041503906
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "northeast",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 12.249855041503906
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "northeast",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 12.249855041503906,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9997387528419495,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "northeast",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-003",
+   "scene": "ai_015_010",
+   "stratum": "cross",
+   "convention": "ego",
+   "gold": "left and nearer",
+   "gold_letter": "A",
+   "A0": {
+    "abstain": null,
+    "ans": "left and nearer",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 11.999917984008789
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "left and nearer",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 11.999917984008789
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "left and nearer",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 11.999917984008789,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999997615814209,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "left and nearer",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-030",
+   "scene": "ai_018_004",
+   "stratum": "covis",
+   "convention": "card_rel_query_from_premise",
+   "gold": "east",
+   "gold_letter": "D",
+   "A0": {
+    "abstain": "no_table",
+    "ans": null,
+    "ok": false,
+    "stab": false,
+    "s4": null,
+    "s1": null
+   },
+   "A1": {
+    "abstain": "no_table",
+    "ans": null,
+    "ok": false,
+    "stab": false,
+    "s4": null,
+    "s1": null
+   },
+   "A2": {
+    "abstain": "no_table",
+    "ans": null,
+    "ok": false,
+    "stab": false,
+    "s4": null,
+    "s1": null,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 1.0,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "east",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": true,
+   "A3_acc": false
+  },
+  {
+   "key": "p1t-051",
+   "scene": "ai_021_001",
+   "stratum": "covis",
+   "convention": "card_rel_query_from_premise",
+   "gold": "southwest",
+   "gold_letter": "B",
+   "A0": {
+    "abstain": null,
+    "ans": "northwest",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 10.999983787536621
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "northeast",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 10.999983787536621
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "southwest",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 10.999983787536621,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9997387528419495,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "southwest",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-015",
+   "scene": "ai_039_008",
+   "stratum": "cross",
+   "convention": "obs_turn",
+   "gold": "back-left",
+   "gold_letter": "A",
+   "A0": {
+    "abstain": null,
+    "ans": "front-left",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 10.374953269958496
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "back-left",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 10.374953269958496
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "back-left",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 10.374953269958496,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999645948410034,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "back-left",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": true,
+   "F2": true,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-010",
+   "scene": "ai_042_002",
+   "stratum": "cross",
+   "convention": "obs_turn",
+   "gold": "front-right",
+   "gold_letter": "C",
+   "A0": {
+    "abstain": null,
+    "ans": "front-left",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 5.999972343444824
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "front-left",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 5.999972343444824
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "front-right",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 5.999972343444824,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.999998927116394,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "front-right",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-027",
+   "scene": "ai_007_005",
+   "stratum": "covis",
+   "convention": "obs_toward_turn0",
+   "gold": "front-right",
+   "gold_letter": "C",
+   "A0": {
+    "abstain": "no_sink",
+    "ans": null,
+    "ok": false,
+    "stab": false,
+    "s4": null,
+    "s1": null
+   },
+   "A1": {
+    "abstain": "no_sink",
+    "ans": null,
+    "ok": false,
+    "stab": false,
+    "s4": null,
+    "s1": null
+   },
+   "A2": {
+    "abstain": "no_sink",
+    "ans": null,
+    "ok": false,
+    "stab": false,
+    "s4": null,
+    "s1": null,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 1.0,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "front-right",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": true,
+   "A3_acc": false
+  },
+  {
+   "key": "p1t-018",
+   "scene": "ai_039_008",
+   "stratum": "cross",
+   "convention": "card_rel_north",
+   "gold": "north",
+   "gold_letter": "C",
+   "A0": {
+    "abstain": null,
+    "ans": "north",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 10.374953269958496
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "north",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 10.374953269958496
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "north",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 10.374953269958496,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999985694885254,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "north",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-050",
+   "scene": "ai_035_002",
+   "stratum": "covis",
+   "convention": "ego",
+   "gold": "right and nearer",
+   "gold_letter": "D",
+   "A0": {
+    "abstain": null,
+    "ans": "right and farther",
+    "ok": false,
+    "stab": true,
+    "s4": 0.9,
+    "s1": 8.749966621398926
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "right and farther",
+    "ok": false,
+    "stab": true,
+    "s4": 0.9,
+    "s1": 8.749966621398926
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "right and farther",
+    "ok": false,
+    "stab": true,
+    "s4": 0.9,
+    "s1": 8.749966621398926,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 1.0,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "right and farther",
+    "ok": false,
+    "abstain": null
+   },
+   "F1": true,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-032",
+   "scene": "ai_018_001",
+   "stratum": "covis",
+   "convention": "card_rel_north",
+   "gold": "north",
+   "gold_letter": "D",
+   "A0": {
+    "abstain": null,
+    "ans": "north",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 1.7501215934753418
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "north",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 1.7501215934753418
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "north",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 1.7501215934753418,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999039173126221,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "north",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-020",
+   "scene": "ai_035_007",
+   "stratum": "cross",
+   "convention": "card_camera",
+   "gold": "north",
+   "gold_letter": "C",
+   "A0": {
+    "abstain": "route",
+    "ok": false,
+    "stab": false
+   },
+   "A1": {
+    "abstain": "route",
+    "ok": false,
+    "stab": false
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "north",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 12.249855041503906,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 1.0,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "north",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-053",
+   "scene": "ai_039_005",
+   "stratum": "covis",
+   "convention": "obs_turn",
+   "gold": "back-right",
+   "gold_letter": "A",
+   "A0": {
+    "abstain": null,
+    "ans": "front-left",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 7.749935150146484
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "back-right",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 7.749935150146484
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "back-right",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 7.749935150146484,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999997615814209,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "back-right",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-016",
+   "scene": "ai_039_008",
+   "stratum": "cross",
+   "convention": "card_camera",
+   "gold": "east",
+   "gold_letter": "B",
+   "A0": {
+    "abstain": "route",
+    "ok": false,
+    "stab": false
+   },
+   "A1": {
+    "abstain": "route",
+    "ok": false,
+    "stab": false
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "east",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 10.374953269958496,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 1.0,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "east",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": true,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-029",
+   "scene": "ai_018_004",
+   "stratum": "covis",
+   "convention": "ego",
+   "gold": "left and farther",
+   "gold_letter": "A",
+   "A0": {
+    "abstain": null,
+    "ans": "left and farther",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": -0.7499586343765259
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "left and farther",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": -0.7499586343765259
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "left and farther",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": -0.7499586343765259,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 1.0,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "left and farther",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": true,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-008",
+   "scene": "ai_054_009",
+   "stratum": "cross",
+   "convention": "card_facing",
+   "gold": "west",
+   "gold_letter": "C",
+   "A0": {
+    "abstain": null,
+    "ans": "south",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 15.2499418258667
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "east",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 15.2499418258667
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "west",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 15.4999361038208,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999977350234985,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "west",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-006",
+   "scene": "ai_036_005",
+   "stratum": "cross",
+   "convention": "card_rel_other",
+   "gold": "west",
+   "gold_letter": "D",
+   "A0": {
+    "abstain": null,
+    "ans": "north",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 4.750027656555176
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "west",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 4.750027656555176
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "west",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 4.750027656555176,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9980732202529907,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "west",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-039",
+   "scene": "ai_015_008",
+   "stratum": "covis",
+   "convention": "card_rel_reversed",
+   "gold": "west",
+   "gold_letter": "D",
+   "A0": {
+    "abstain": null,
+    "ans": "south",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 5.500001430511475
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "east",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 5.500001430511475
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "west",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 5.500001430511475,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999998807907104,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "west",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-024",
+   "scene": "ai_051_001",
+   "stratum": "cross",
+   "convention": "card_camera",
+   "gold": "east",
+   "gold_letter": "D",
+   "A0": {
+    "abstain": "route",
+    "ok": false,
+    "stab": false
+   },
+   "A1": {
+    "abstain": "route",
+    "ok": false,
+    "stab": false
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "east",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 7.499867916107178,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999996423721313,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "east",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-037",
+   "scene": "ai_048_002",
+   "stratum": "covis",
+   "convention": "card_camera",
+   "gold": "south",
+   "gold_letter": "A",
+   "A0": {
+    "abstain": "route",
+    "ok": false,
+    "stab": false
+   },
+   "A1": {
+    "abstain": "route",
+    "ok": false,
+    "stab": false
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "south",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 11.499992370605469,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999985694885254,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "south",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": true,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-034",
+   "scene": "ai_042_002",
+   "stratum": "covis",
+   "convention": "obs_turn",
+   "gold": "back-right",
+   "gold_letter": "A",
+   "A0": {
+    "abstain": null,
+    "ans": "front-right",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 7.749985694885254
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "front-right",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 7.749985694885254
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "back-right",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 7.749985694885254,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9996646642684937,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "back-right",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-033",
+   "scene": "ai_015_008",
+   "stratum": "covis",
+   "convention": "ego",
+   "gold": "left and farther",
+   "gold_letter": "C",
+   "A0": {
+    "abstain": null,
+    "ans": "left and farther",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 9.374994277954102
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "left and farther",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 9.374994277954102
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "left and farther",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 9.374994277954102,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 1.0,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "left and farther",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": true,
+   "F2": true,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-001",
+   "scene": "ai_015_010",
+   "stratum": "cross",
+   "convention": "obs_turn",
+   "gold": "back-right",
+   "gold_letter": "B",
+   "A0": {
+    "abstain": null,
+    "ans": "front-right",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 6.999997615814209
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "front-right",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 6.999997615814209
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "back-right",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 6.999997615814209,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9997387528419495,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "back-right",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": true,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-044",
+   "scene": "ai_039_004",
+   "stratum": "covis",
+   "convention": "card_rel_other",
+   "gold": "northwest",
+   "gold_letter": "B",
+   "A0": {
+    "abstain": null,
+    "ans": "northeast",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 2.0001766681671143
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "northwest",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 2.0001766681671143
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "northwest",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 2.0001766681671143,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 1.0,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "northwest",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-049",
+   "scene": "ai_019_001",
+   "stratum": "covis",
+   "convention": "card_rel_query_from_premise",
+   "gold": "southwest",
+   "gold_letter": "C",
+   "A0": {
+    "abstain": null,
+    "ans": "northeast",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 1.2501561641693115
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "northeast",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 1.2501561641693115
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "southwest",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 1.2501561641693115,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999545812606812,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "southwest",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-040",
+   "scene": "ai_007_005",
+   "stratum": "covis",
+   "convention": "obs_toward_turn0",
+   "gold": "front-left",
+   "gold_letter": "D",
+   "A0": {
+    "abstain": null,
+    "ans": "front-left",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 6.624773025512695
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "front-left",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 6.624773025512695
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "front-left",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 6.624773025512695,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999997615814209,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "front-left",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": true,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-038",
+   "scene": "ai_007_005",
+   "stratum": "covis",
+   "convention": "obs_turn",
+   "gold": "back-left",
+   "gold_letter": "B",
+   "A0": {
+    "abstain": null,
+    "ans": "front-right",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": -1.999800205230713
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "back-left",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": -1.999800205230713
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "back-left",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": -1.999800205230713,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999991655349731,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "back-left",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": true,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-041",
+   "scene": "ai_039_004",
+   "stratum": "covis",
+   "convention": "card_rel_other",
+   "gold": "southeast",
+   "gold_letter": "C",
+   "A0": {
+    "abstain": null,
+    "ans": "northwest",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 2.250037908554077
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "southeast",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 2.250037908554077
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "southeast",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 2.250037908554077,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.970687747001648,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "southeast",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-048",
+   "scene": "ai_035_002",
+   "stratum": "covis",
+   "convention": "card_facing",
+   "gold": "north",
+   "gold_letter": "C",
+   "A0": {
+    "abstain": null,
+    "ans": "east",
+    "ok": false,
+    "stab": false,
+    "s4": 0.68,
+    "s1": 8.749966621398926
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "north",
+    "ok": true,
+    "stab": false,
+    "s4": 0.68,
+    "s1": 8.749966621398926
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "north",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 8.749966621398926,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9933071732521057,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "north",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": true,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-002",
+   "scene": "ai_036_005",
+   "stratum": "cross",
+   "convention": "obs_turn",
+   "gold": "back-right",
+   "gold_letter": "A",
+   "A0": {
+    "abstain": null,
+    "ans": "front-left",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 4.750027656555176
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "front-left",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 4.750027656555176
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "front-right",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 4.750027656555176,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999997615814209,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "back-right",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": true,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-000",
+   "scene": "ai_054_009",
+   "stratum": "cross",
+   "convention": "ego",
+   "gold": "left and farther",
+   "gold_letter": "A",
+   "A0": {
+    "abstain": null,
+    "ans": "left and farther",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 15.2499418258667
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "left and farther",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 15.2499418258667
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "left and farther",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 15.2499418258667,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 1.0,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "left and farther",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": true,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-028",
+   "scene": "ai_018_004",
+   "stratum": "covis",
+   "convention": "obs_compass",
+   "gold": "back-right",
+   "gold_letter": "C",
+   "A0": {
+    "abstain": "no_oven",
+    "ans": null,
+    "ok": false,
+    "stab": false,
+    "s4": null,
+    "s1": null
+   },
+   "A1": {
+    "abstain": "no_oven",
+    "ans": null,
+    "ok": false,
+    "stab": false,
+    "s4": null,
+    "s1": null
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "front-right",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 4.000011920928955,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.999995231628418,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "back-right",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-052",
+   "scene": "ai_021_001",
+   "stratum": "covis",
+   "convention": "card_facing",
+   "gold": "south",
+   "gold_letter": "B",
+   "A0": {
+    "abstain": "route",
+    "ok": false,
+    "stab": false
+   },
+   "A1": {
+    "abstain": "route",
+    "ok": false,
+    "stab": false
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "south",
+    "ok": true,
+    "stab": true,
+    "s4": 0.8,
+    "s1": 9.749980926513672,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999997615814209,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "south",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-007",
+   "scene": "ai_054_009",
+   "stratum": "cross",
+   "convention": "obs_turn",
+   "gold": "back-right",
+   "gold_letter": "D",
+   "A0": {
+    "abstain": null,
+    "ans": "front-right",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 12.999987602233887
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "front-right",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 12.999987602233887
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "back-right",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 12.999987602233887,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999991655349731,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "back-right",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": true,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-026",
+   "scene": "ai_051_001",
+   "stratum": "cross",
+   "convention": "card_facing",
+   "gold": "southwest",
+   "gold_letter": "A",
+   "A0": {
+    "abstain": null,
+    "ans": "southwest",
+    "ok": true,
+    "stab": true,
+    "s4": 0.8,
+    "s1": 13.749932289123535
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "southeast",
+    "ok": false,
+    "stab": true,
+    "s4": 0.94,
+    "s1": 13.749932289123535
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "southwest",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 13.749932289123535,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999921321868896,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "southwest",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-036",
+   "scene": "ai_018_001",
+   "stratum": "covis",
+   "convention": "obs_compass",
+   "gold": "back-right",
+   "gold_letter": "B",
+   "A0": {
+    "abstain": null,
+    "ans": "front-left",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 5.125003337860107
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "front-left",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 5.125003337860107
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "back-right",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 5.125003337860107,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999251365661621,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "back-right",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": true,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-035",
+   "scene": "ai_015_008",
+   "stratum": "covis",
+   "convention": "card_rel_north",
+   "gold": "north",
+   "gold_letter": "A",
+   "A0": {
+    "abstain": null,
+    "ans": "north",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 5.500001430511475
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "north",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 5.500001430511475
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "north",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 5.500001430511475,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999724626541138,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "north",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-004",
+   "scene": "ai_036_005",
+   "stratum": "cross",
+   "convention": "card_rel_other",
+   "gold": "west",
+   "gold_letter": "C",
+   "A0": {
+    "abstain": null,
+    "ans": "east",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 4.750027656555176
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "west",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 4.750027656555176
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "west",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 4.750027656555176,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.999998927116394,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "west",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": true,
+   "F2": true,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-023",
+   "scene": "ai_054_001",
+   "stratum": "cross",
+   "convention": "ego",
+   "gold": "left and farther",
+   "gold_letter": "D",
+   "A0": {
+    "abstain": null,
+    "ans": "left and farther",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 4.249892234802246
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "left and farther",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 4.249892234802246
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "left and farther",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 4.249892234802246,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999997615814209,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "left and farther",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": true,
+   "F2": true,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-021",
+   "scene": "ai_054_001",
+   "stratum": "cross",
+   "convention": "obs_compass",
+   "gold": "front-left",
+   "gold_letter": "D",
+   "A0": {
+    "abstain": null,
+    "ans": "front-left",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 6.249950408935547
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "front-left",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 6.249950408935547
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "front-left",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 6.249950408935547,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999971389770508,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "front-left",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-042",
+   "scene": "ai_048_002",
+   "stratum": "covis",
+   "convention": "card_rel_reversed",
+   "gold": "south",
+   "gold_letter": "B",
+   "A0": {
+    "abstain": null,
+    "ans": "north",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 10.49999713897705
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "north",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 10.49999713897705
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "south",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 10.49999713897705,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 1.0,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "south",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-017",
+   "scene": "ai_048_001",
+   "stratum": "cross",
+   "convention": "ego",
+   "gold": "right and nearer",
+   "gold_letter": "A",
+   "A0": {
+    "abstain": null,
+    "ans": "right and nearer",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": -1.2495512962341309
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "right and nearer",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": -1.2495512962341309
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "right and nearer",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": -1.2495512962341309,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999997615814209,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "right and nearer",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-043",
+   "scene": "ai_039_004",
+   "stratum": "covis",
+   "convention": "obs_toward_turn0",
+   "gold": "back-left",
+   "gold_letter": "C",
+   "A0": {
+    "abstain": null,
+    "ans": "back-left",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 5.499948978424072
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "back-left",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 5.499948978424072
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "back-left",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 5.499948978424072,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 1.0,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "back-left",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": true,
+   "F2": true,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-013",
+   "scene": "ai_027_001",
+   "stratum": "cross",
+   "convention": "card_facing",
+   "gold": "north",
+   "gold_letter": "B",
+   "A0": {
+    "abstain": null,
+    "ans": "north",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 14.249959945678711
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "south",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 14.249959945678711
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "north",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 14.999999046325684,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9999998807907104,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "north",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-009",
+   "scene": "ai_015_010",
+   "stratum": "cross",
+   "convention": "card_rel_other",
+   "gold": "east",
+   "gold_letter": "B",
+   "A0": {
+    "abstain": null,
+    "ans": "north",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 6.999997615814209
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "east",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 6.999997615814209
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "east",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 6.999997615814209,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.998498797416687,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "east",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-011",
+   "scene": "ai_027_001",
+   "stratum": "cross",
+   "convention": "ego",
+   "gold": "left and farther",
+   "gold_letter": "A",
+   "A0": {
+    "abstain": null,
+    "ans": "left and farther",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 8.249987602233887
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "left and farther",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 8.249987602233887
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "left and farther",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 8.249987602233887,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 1.0,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "left and farther",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-047",
+   "scene": "ai_035_007",
+   "stratum": "covis",
+   "convention": "obs_object_facing",
+   "gold": "back-right",
+   "gold_letter": "B",
+   "A0": {
+    "abstain": null,
+    "ans": "front-left",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 2.7500102519989014
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "front-left",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 2.7500102519989014
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "back-right",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 2.7500102519989014,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 1.0,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "back-right",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-012",
+   "scene": "ai_027_001",
+   "stratum": "cross",
+   "convention": "card_facing",
+   "gold": "southeast",
+   "gold_letter": "D",
+   "A0": {
+    "abstain": "no_bed",
+    "ans": null,
+    "ok": false,
+    "stab": false,
+    "s4": null,
+    "s1": null
+   },
+   "A1": {
+    "abstain": "no_bed",
+    "ans": null,
+    "ok": false,
+    "stab": false,
+    "s4": null,
+    "s1": null
+   },
+   "A2": {
+    "abstain": "no_bed",
+    "ans": null,
+    "ok": false,
+    "stab": false,
+    "s4": null,
+    "s1": null,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 1.0,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "southeast",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": false
+  },
+  {
+   "key": "p1t-014",
+   "scene": "ai_048_001",
+   "stratum": "cross",
+   "convention": "card_rel_other",
+   "gold": "northwest",
+   "gold_letter": "B",
+   "A0": {
+    "abstain": null,
+    "ans": "northeast",
+    "ok": false,
+    "stab": true,
+    "s4": 1.0,
+    "s1": -0.9997092485427856
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "northwest",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": -0.9997092485427856
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "northwest",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": -0.9997092485427856,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.999987006187439,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "northwest",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": false,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-022",
+   "scene": "ai_051_001",
+   "stratum": "cross",
+   "convention": "card_facing",
+   "gold": "south",
+   "gold_letter": "A",
+   "A0": {
+    "abstain": "route",
+    "ok": false,
+    "stab": false
+   },
+   "A1": {
+    "abstain": "route",
+    "ok": false,
+    "stab": false
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "south",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 7.499867916107178,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 0.9988304972648621,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "south",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": false,
+   "F2": true,
+   "A3_acc": true
+  },
+  {
+   "key": "p1t-005",
+   "scene": "ai_042_002",
+   "stratum": "cross",
+   "convention": "ego",
+   "gold": "left and farther",
+   "gold_letter": "C",
+   "A0": {
+    "abstain": null,
+    "ans": "left and farther",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 5.999972343444824
+   },
+   "A1": {
+    "abstain": null,
+    "ans": "left and farther",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 5.999972343444824
+   },
+   "A2": {
+    "abstain": null,
+    "ans": "left and farther",
+    "ok": true,
+    "stab": true,
+    "s4": 1.0,
+    "s1": 5.999972343444824,
+    "audit": true,
+    "audit_fails": [],
+    "p_yes": 1.0,
+    "fit": true
+   },
+   "oracle": {
+    "ans": "left and farther",
+    "ok": true,
+    "abstain": null
+   },
+   "F1": true,
+   "F2": true,
+   "A3_acc": true
+  }
+ ]
+}

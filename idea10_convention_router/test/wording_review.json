@@ -1,0 +1,6 @@
+{"reviewed_at": "2026-12-01", "reviewer": "P1 agent, by hand, all 84 rows against their answer-free descriptions",
+ "excluded": [],
+ "notes": ["all 54 object questions state exactly the described frame and ask exactly the described question",
+           "all 30 abstention questions leave the missing piece missing or ask the unsupported relation",
+           "overlap with dev wordings: 0 exact duplicates; 5 rows with token Jaccard 0.86 (formulaic structure, different objects); kept",
+           "writer notes: pronoun rows read as broken sentences by design; clock row reworded as 'taking the table to be at 12 o'clock as seen from the picture'"]}

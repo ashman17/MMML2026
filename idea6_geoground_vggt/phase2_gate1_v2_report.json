@@ -1,0 +1,897 @@
+{
+  "seed": 42,
+  "epochs": 20,
+  "n_train": 6000,
+  "vggt_heuristic_zero_shot": {
+    "sat_val": {
+      "cam_yaw_lr_binary": {
+        "acc": 1.0,
+        "n": 558,
+        "flipped_sign_acc": 0.0
+      }
+    },
+    "sat_test_real": {
+      "cam_yaw_lr_binary": {
+        "acc": 1.0,
+        "n": 23,
+        "flipped_sign_acc": 0.0
+      }
+    },
+    "blink_mv_real": {
+      "cam_lat_lr_binary": {
+        "acc": 1.0,
+        "n": 133,
+        "flipped_sign_acc": 0.0
+      }
+    }
+  },
+  "models": {
+    "full": {
+      "mode": "full",
+      "trainable_params": 6133075,
+      "train_seconds": 48.53,
+      "best_epoch": 20,
+      "sat_val": {
+        "cam_lat": {
+          "acc": 0.9861,
+          "n": 647
+        },
+        "cam_fwd": {
+          "acc": 0.9444,
+          "n": 647
+        },
+        "cam_yaw": {
+          "acc": 0.9861,
+          "n": 647
+        },
+        "cam_static": {
+          "acc": 1.0,
+          "n": 647
+        },
+        "obj_moved": {
+          "acc": 0.7898,
+          "n": 647
+        },
+        "obj_lat": {
+          "acc": 0.6217,
+          "n": 230
+        },
+        "obj_depth": {
+          "acc": 0.7043,
+          "n": 230
+        },
+        "cam_yaw_lr_binary": {
+          "acc": 0.9964,
+          "n": 558,
+          "calibration": {
+            "tau_0.50": {
+              "coverage": 1.0,
+              "acc": 0.9964,
+              "n": 558
+            },
+            "tau_0.55": {
+              "coverage": 0.9892,
+              "acc": 0.9982,
+              "n": 552
+            },
+            "tau_0.60": {
+              "coverage": 0.9857,
+              "acc": 1.0,
+              "n": 550
+            },
+            "tau_0.65": {
+              "coverage": 0.9857,
+              "acc": 1.0,
+              "n": 550
+            },
+            "tau_0.70": {
+              "coverage": 0.9857,
+              "acc": 1.0,
+              "n": 550
+            },
+            "tau_0.80": {
+              "coverage": 0.9839,
+              "acc": 1.0,
+              "n": 549
+            }
+          }
+        },
+        "macro_core_acc": 0.8387
+      },
+      "sat_test_real": {
+        "cam_lat": {
+          "acc": 0.913,
+          "n": 23
+        },
+        "cam_fwd": {
+          "acc": 0.9565,
+          "n": 23
+        },
+        "cam_yaw": {
+          "acc": 0.3478,
+          "n": 23
+        },
+        "cam_static": {
+          "acc": 0.5652,
+          "n": 23
+        },
+        "obj_moved": {
+          "acc": 0.9565,
+          "n": 23
+        },
+        "obj_lat": {
+          "acc": 0.4348,
+          "n": 23
+        },
+        "obj_depth": {
+          "acc": 0.65,
+          "n": 20
+        },
+        "cam_yaw_lr_binary": {
+          "acc": 1.0,
+          "n": 23,
+          "calibration": {
+            "tau_0.50": {
+              "coverage": 1.0,
+              "acc": 1.0,
+              "n": 23
+            },
+            "tau_0.55": {
+              "coverage": 1.0,
+              "acc": 1.0,
+              "n": 23
+            },
+            "tau_0.60": {
+              "coverage": 1.0,
+              "acc": 1.0,
+              "n": 23
+            },
+            "tau_0.65": {
+              "coverage": 1.0,
+              "acc": 1.0,
+              "n": 23
+            },
+            "tau_0.70": {
+              "coverage": 0.8696,
+              "acc": 1.0,
+              "n": 20
+            },
+            "tau_0.80": {
+              "coverage": 0.6087,
+              "acc": 1.0,
+              "n": 14
+            }
+          }
+        },
+        "macro_core_acc": 0.7098
+      },
+      "blink_mv_real": {
+        "cam_lat": {
+          "acc": 0.6992,
+          "n": 133
+        },
+        "cam_static": {
+          "acc": 0.9023,
+          "n": 133
+        },
+        "cam_lat_lr_binary": {
+          "acc": 0.9173,
+          "n": 133,
+          "calibration": {
+            "tau_0.50": {
+              "coverage": 1.0,
+              "acc": 0.9173,
+              "n": 133
+            },
+            "tau_0.55": {
+              "coverage": 0.9023,
+              "acc": 0.9833,
+              "n": 120
+            },
+            "tau_0.60": {
+              "coverage": 0.8571,
+              "acc": 1.0,
+              "n": 114
+            },
+            "tau_0.65": {
+              "coverage": 0.8421,
+              "acc": 1.0,
+              "n": 112
+            },
+            "tau_0.70": {
+              "coverage": 0.8346,
+              "acc": 1.0,
+              "n": 111
+            },
+            "tau_0.80": {
+              "coverage": 0.7519,
+              "acc": 1.0,
+              "n": 100
+            }
+          }
+        },
+        "macro_core_acc": 0.6992
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6765,
+          "val_macro": 0.6744
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.493,
+          "val_macro": 0.7767
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.4431,
+          "val_macro": 0.8034
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.4017,
+          "val_macro": 0.7759
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.3686,
+          "val_macro": 0.7753
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.3344,
+          "val_macro": 0.8216
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.3084,
+          "val_macro": 0.8007
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.2828,
+          "val_macro": 0.8287
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.2573,
+          "val_macro": 0.8198
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.2382,
+          "val_macro": 0.8076
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.2218,
+          "val_macro": 0.8346
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.2076,
+          "val_macro": 0.8189
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.1947,
+          "val_macro": 0.8192
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.1812,
+          "val_macro": 0.8331
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.1758,
+          "val_macro": 0.8359
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.1719,
+          "val_macro": 0.8301
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.1668,
+          "val_macro": 0.8354
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.1644,
+          "val_macro": 0.8286
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.1632,
+          "val_macro": 0.8338
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.1618,
+          "val_macro": 0.8387
+        }
+      ]
+    },
+    "no_vggt": {
+      "mode": "no_vggt",
+      "trainable_params": 6133075,
+      "train_seconds": 45.43,
+      "best_epoch": 17,
+      "sat_val": {
+        "cam_lat": {
+          "acc": 0.9382,
+          "n": 647
+        },
+        "cam_fwd": {
+          "acc": 0.6352,
+          "n": 647
+        },
+        "cam_yaw": {
+          "acc": 0.7527,
+          "n": 647
+        },
+        "cam_static": {
+          "acc": 0.9413,
+          "n": 647
+        },
+        "obj_moved": {
+          "acc": 0.5873,
+          "n": 647
+        },
+        "obj_lat": {
+          "acc": 0.5217,
+          "n": 230
+        },
+        "obj_depth": {
+          "acc": 0.5957,
+          "n": 230
+        },
+        "cam_yaw_lr_binary": {
+          "acc": 0.8692,
+          "n": 558,
+          "calibration": {
+            "tau_0.50": {
+              "coverage": 1.0,
+              "acc": 0.8692,
+              "n": 558
+            },
+            "tau_0.55": {
+              "coverage": 0.9624,
+              "acc": 0.8771,
+              "n": 537
+            },
+            "tau_0.60": {
+              "coverage": 0.9086,
+              "acc": 0.8915,
+              "n": 507
+            },
+            "tau_0.65": {
+              "coverage": 0.8584,
+              "acc": 0.9081,
+              "n": 479
+            },
+            "tau_0.70": {
+              "coverage": 0.8011,
+              "acc": 0.9195,
+              "n": 447
+            },
+            "tau_0.80": {
+              "coverage": 0.6756,
+              "acc": 0.9496,
+              "n": 377
+            }
+          }
+        },
+        "macro_core_acc": 0.6718
+      },
+      "sat_test_real": {
+        "cam_lat": {
+          "acc": 1.0,
+          "n": 23
+        },
+        "cam_fwd": {
+          "acc": 1.0,
+          "n": 23
+        },
+        "cam_yaw": {
+          "acc": 0.6087,
+          "n": 23
+        },
+        "cam_static": {
+          "acc": 0.8261,
+          "n": 23
+        },
+        "obj_moved": {
+          "acc": 0.7391,
+          "n": 23
+        },
+        "obj_lat": {
+          "acc": 0.4348,
+          "n": 23
+        },
+        "obj_depth": {
+          "acc": 0.7,
+          "n": 20
+        },
+        "cam_yaw_lr_binary": {
+          "acc": 0.6957,
+          "n": 23,
+          "calibration": {
+            "tau_0.50": {
+              "coverage": 1.0,
+              "acc": 0.6957,
+              "n": 23
+            },
+            "tau_0.55": {
+              "coverage": 1.0,
+              "acc": 0.6957,
+              "n": 23
+            },
+            "tau_0.60": {
+              "coverage": 1.0,
+              "acc": 0.6957,
+              "n": 23
+            },
+            "tau_0.65": {
+              "coverage": 0.9565,
+              "acc": 0.6818,
+              "n": 22
+            },
+            "tau_0.70": {
+              "coverage": 0.9565,
+              "acc": 0.6818,
+              "n": 22
+            },
+            "tau_0.80": {
+              "coverage": 0.6957,
+              "acc": 0.75,
+              "n": 16
+            }
+          }
+        },
+        "macro_core_acc": 0.7471
+      },
+      "blink_mv_real": {
+        "cam_lat": {
+          "acc": 0.015,
+          "n": 133
+        },
+        "cam_static": {
+          "acc": 0.9398,
+          "n": 133
+        },
+        "cam_lat_lr_binary": {
+          "acc": 0.5489,
+          "n": 133,
+          "calibration": {
+            "tau_0.50": {
+              "coverage": 1.0,
+              "acc": 0.5489,
+              "n": 133
+            },
+            "tau_0.55": {
+              "coverage": 0.7444,
+              "acc": 0.6061,
+              "n": 99
+            },
+            "tau_0.60": {
+              "coverage": 0.5564,
+              "acc": 0.6216,
+              "n": 74
+            },
+            "tau_0.65": {
+              "coverage": 0.3233,
+              "acc": 0.6047,
+              "n": 43
+            },
+            "tau_0.70": {
+              "coverage": 0.1805,
+              "acc": 0.75,
+              "n": 24
+            },
+            "tau_0.80": {
+              "coverage": 0.0075,
+              "acc": 1.0,
+              "n": 1
+            }
+          }
+        },
+        "macro_core_acc": 0.015
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.7804,
+          "val_macro": 0.5059
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.7594,
+          "val_macro": 0.582
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.7561,
+          "val_macro": 0.5899
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.7508,
+          "val_macro": 0.504
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.745,
+          "val_macro": 0.5472
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.7352,
+          "val_macro": 0.5602
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.7171,
+          "val_macro": 0.5545
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.7042,
+          "val_macro": 0.5608
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.6852,
+          "val_macro": 0.5864
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.6539,
+          "val_macro": 0.6055
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.6253,
+          "val_macro": 0.641
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.5944,
+          "val_macro": 0.6365
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.5632,
+          "val_macro": 0.6428
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.533,
+          "val_macro": 0.6556
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.5132,
+          "val_macro": 0.6574
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.4913,
+          "val_macro": 0.6562
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.4708,
+          "val_macro": 0.6718
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.4594,
+          "val_macro": 0.6652
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.4514,
+          "val_macro": 0.6611
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.4465,
+          "val_macro": 0.6552
+        }
+      ]
+    },
+    "vggt_only": {
+      "mode": "vggt_only",
+      "trainable_params": 6133075,
+      "train_seconds": 45.65,
+      "best_epoch": 16,
+      "sat_val": {
+        "cam_lat": {
+          "acc": 0.9876,
+          "n": 647
+        },
+        "cam_fwd": {
+          "acc": 0.9258,
+          "n": 647
+        },
+        "cam_yaw": {
+          "acc": 0.9861,
+          "n": 647
+        },
+        "cam_static": {
+          "acc": 1.0,
+          "n": 647
+        },
+        "obj_moved": {
+          "acc": 0.8516,
+          "n": 647
+        },
+        "obj_lat": {
+          "acc": 0.5304,
+          "n": 230
+        },
+        "obj_depth": {
+          "acc": 0.6826,
+          "n": 230
+        },
+        "cam_yaw_lr_binary": {
+          "acc": 0.9964,
+          "n": 558,
+          "calibration": {
+            "tau_0.50": {
+              "coverage": 1.0,
+              "acc": 0.9964,
+              "n": 558
+            },
+            "tau_0.55": {
+              "coverage": 0.9928,
+              "acc": 0.9964,
+              "n": 554
+            },
+            "tau_0.60": {
+              "coverage": 0.9875,
+              "acc": 0.9982,
+              "n": 551
+            },
+            "tau_0.65": {
+              "coverage": 0.9857,
+              "acc": 0.9982,
+              "n": 550
+            },
+            "tau_0.70": {
+              "coverage": 0.9839,
+              "acc": 1.0,
+              "n": 549
+            },
+            "tau_0.80": {
+              "coverage": 0.9821,
+              "acc": 1.0,
+              "n": 548
+            }
+          }
+        },
+        "macro_core_acc": 0.8273
+      },
+      "sat_test_real": {
+        "cam_lat": {
+          "acc": 0.9565,
+          "n": 23
+        },
+        "cam_fwd": {
+          "acc": 0.913,
+          "n": 23
+        },
+        "cam_yaw": {
+          "acc": 0.4348,
+          "n": 23
+        },
+        "cam_static": {
+          "acc": 0.6957,
+          "n": 23
+        },
+        "obj_moved": {
+          "acc": 0.9565,
+          "n": 23
+        },
+        "obj_lat": {
+          "acc": 0.4783,
+          "n": 23
+        },
+        "obj_depth": {
+          "acc": 0.6,
+          "n": 20
+        },
+        "cam_yaw_lr_binary": {
+          "acc": 1.0,
+          "n": 23,
+          "calibration": {
+            "tau_0.50": {
+              "coverage": 1.0,
+              "acc": 1.0,
+              "n": 23
+            },
+            "tau_0.55": {
+              "coverage": 1.0,
+              "acc": 1.0,
+              "n": 23
+            },
+            "tau_0.60": {
+              "coverage": 1.0,
+              "acc": 1.0,
+              "n": 23
+            },
+            "tau_0.65": {
+              "coverage": 1.0,
+              "acc": 1.0,
+              "n": 23
+            },
+            "tau_0.70": {
+              "coverage": 0.9565,
+              "acc": 1.0,
+              "n": 22
+            },
+            "tau_0.80": {
+              "coverage": 0.7826,
+              "acc": 1.0,
+              "n": 18
+            }
+          }
+        },
+        "macro_core_acc": 0.7232
+      },
+      "blink_mv_real": {
+        "cam_lat": {
+          "acc": 0.7368,
+          "n": 133
+        },
+        "cam_static": {
+          "acc": 0.9173,
+          "n": 133
+        },
+        "cam_lat_lr_binary": {
+          "acc": 1.0,
+          "n": 133,
+          "calibration": {
+            "tau_0.50": {
+              "coverage": 1.0,
+              "acc": 1.0,
+              "n": 133
+            },
+            "tau_0.55": {
+              "coverage": 0.9699,
+              "acc": 1.0,
+              "n": 129
+            },
+            "tau_0.60": {
+              "coverage": 0.9624,
+              "acc": 1.0,
+              "n": 128
+            },
+            "tau_0.65": {
+              "coverage": 0.9398,
+              "acc": 1.0,
+              "n": 125
+            },
+            "tau_0.70": {
+              "coverage": 0.9173,
+              "acc": 1.0,
+              "n": 122
+            },
+            "tau_0.80": {
+              "coverage": 0.8496,
+              "acc": 1.0,
+              "n": 113
+            }
+          }
+        },
+        "macro_core_acc": 0.7368
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.676,
+          "val_macro": 0.7078
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.5073,
+          "val_macro": 0.7708
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.4687,
+          "val_macro": 0.8016
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.4565,
+          "val_macro": 0.7713
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.4439,
+          "val_macro": 0.7793
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.4389,
+          "val_macro": 0.7767
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.4318,
+          "val_macro": 0.8075
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.4245,
+          "val_macro": 0.7898
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.4222,
+          "val_macro": 0.8139
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.4168,
+          "val_macro": 0.7885
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.4118,
+          "val_macro": 0.8053
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.4045,
+          "val_macro": 0.8075
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.4001,
+          "val_macro": 0.7938
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.3929,
+          "val_macro": 0.8191
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.3875,
+          "val_macro": 0.8194
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.3838,
+          "val_macro": 0.8273
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.3811,
+          "val_macro": 0.8247
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.3777,
+          "val_macro": 0.8206
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.3737,
+          "val_macro": 0.8242
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.374,
+          "val_macro": 0.8227
+        }
+      ]
+    }
+  }
+}

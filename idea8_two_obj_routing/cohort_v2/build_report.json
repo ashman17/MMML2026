@@ -1,0 +1,15 @@
+{
+ "n_items": 31,
+ "unfilled": {
+  "cross/cardinal/div": 1
+ },
+ "rejections": {
+  "low_overlap": 1222,
+  "qa_excluded": 393,
+  "object_too_small": 211,
+  "centroid_vs_bbox": 22,
+  "shortcut_flip": 1
+ },
+ "scenes": 18,
+ "unaudited_objects": 0
+}

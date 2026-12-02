@@ -1,0 +1,8 @@
+{"pair_id": "hy-ai_005_008-50-70", "name": "stainless steel sink", "G": {"iid": null, "status": "bad_mask"}, "O": {"iid": 20, "status": "ok", "frac": 0.5116465863453815}, "G_cls": null, "O_cls": "sink", "mapped": true}
+{"pair_id": "hy-ai_005_008-50-70", "name": "stainless steel chair", "G": null, "O": {"iid": 5, "status": "ok", "frac": 0.7293934681181959}, "G_cls": null, "O_cls": "chair", "mapped": true}
+{"pair_id": "hy-ai_005_008-50-70", "name": "stainless steel fridge", "G": null, "O": {"iid": 19, "status": "ok", "frac": 1.0}, "G_cls": null, "O_cls": "otherstructure", "mapped": true}
+{"pair_id": "hy-ai_005_008-50-70", "name": "glass table", "G": {"iid": 2, "status": "ok", "frac": 0.8748027354024198}, "O": {"iid": 2, "status": "ok", "frac": 0.5753581661891117}, "G_cls": "table", "O_cls": "table", "mapped": true}
+{"pair_id": "hy-ai_008_006-31-71", "name": "white chair", "G": {"iid": 4, "status": "ok", "frac": 0.9993014930585873}, "O": {"iid": 4, "status": "ok", "frac": 1.0}, "G_cls": "chair", "O_cls": "chair", "mapped": true}
+{"pair_id": "hy-ai_008_006-31-71", "name": "glass table", "G": {"iid": 8, "status": "ok", "frac": 0.8439743105402342}, "O": {"iid": 8, "status": "ok", "frac": 1.0}, "G_cls": "table", "O_cls": "table", "mapped": true}
+{"pair_id": "hy-ai_008_006-31-71", "name": "sofa", "G": {"iid": 7, "status": "ok", "frac": 0.7493577392421323}, "O": {"iid": 7, "status": "ok", "frac": 0.8833333333333333}, "G_cls": "chair", "O_cls": "chair", "mapped": true}
+{"pair_id": "hy-ai_008_006-31-71", "name": "table", "G": {"iid": 8, "status": "ok", "frac": 0.836489439184268}, "O": {"iid": 8, "status": "ok", "frac": 0.7660747091243111}, "G_cls": "table", "O_cls": "table", "mapped": true}

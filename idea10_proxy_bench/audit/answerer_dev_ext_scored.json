@@ -1,0 +1,137 @@
+[
+ {
+  "qid": "p0-dev-0145",
+  "subtype": "ego",
+  "gold": "right and nearer",
+  "answerer": "right and nearer",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0146",
+  "subtype": "ego",
+  "gold": "right and nearer",
+  "answerer": "right and nearer",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0147",
+  "subtype": "ego",
+  "gold": "right and nearer",
+  "answerer": "right and nearer",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0149",
+  "subtype": "premise_dir",
+  "gold": "southwest",
+  "answerer": "southwest",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0151",
+  "subtype": "premise_dir",
+  "gold": "northeast",
+  "answerer": "northeast",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0152",
+  "subtype": "premise_dir",
+  "gold": "west",
+  "answerer": "west",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0153",
+  "subtype": "facing",
+  "gold": "northwest",
+  "answerer": "northwest",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0154",
+  "subtype": "facing",
+  "gold": "northeast",
+  "answerer": "northeast",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0155",
+  "subtype": "facing",
+  "gold": "east",
+  "answerer": "east",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0158",
+  "subtype": "observer",
+  "gold": "front-right",
+  "answerer": "front-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0159",
+  "subtype": "obj_in_cam_quad",
+  "gold": "front-left",
+  "answerer": "front-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0160",
+  "subtype": "obj_in_cam_quad",
+  "gold": "front-left",
+  "answerer": "front-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0161",
+  "subtype": "obj_in_cam_quad",
+  "gold": "front-right",
+  "answerer": "front-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0162",
+  "subtype": "obj_in_cam_quad",
+  "gold": "front-left",
+  "answerer": "front-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0163",
+  "subtype": "closest_obj",
+  "gold": "sofa",
+  "answerer": "sofa",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ }
+]

@@ -1,0 +1,63 @@
+{
+ "created": "2026-12-01T01:01:38",
+ "note": "Locked before any reader training or held-out inference. MMSI-Bench untouched.",
+ "sha256": {
+  "reader/data/train/items.jsonl": "a8349f8eb563144227be75833d4cbda4e0aa090afe0ae16067b032f2121aedd7",
+  "reader/data/validation/items.jsonl": "2edce87af3c40a5d968898cf942f6598b5ef211e6f959cfad54c7948ea9100ee",
+  "reader/data/hs_train/items.jsonl": "9af18b2c47f6de78d78f80e259cec6a99a0bac8764cdfef42863966d4dd87fcd",
+  "reader/data/eval_movi/rows.jsonl": "f4bbc2bcbcad8d4bcb93051129dc07c03b505fac926218a2bd2bb7b42d2bf93c",
+  "reader/data/heldout_cohort_v3/items.jsonl": "2065ed5b5d56dd1d7e82c0530fa8d16133c2a88e07e7f5a665ceee1b6775547f",
+  "reader/data/heldout_cohort_b/items.jsonl": "98dcde264ed23be7c115feecc50dd5a553a3f025fd2f8677e2d66783f43dc92a",
+  "reader/data/heldout_sat_test/items.jsonl": "ea5b2b0071e35ead9887e8aef882995f6da4775ca8ab4e78ceb61e3743fc37a8",
+  "reader/prompts.py": "92c264fde934cb569c869cf7a426c44d963be0e613238cd43bf3546e6269baa6",
+  "reader/modal_reader.py": "defb2045af9c22d6f6b191a195cdfb72687869193fcf7f09a9a3e32393058474",
+  "reader/eval_arms.py": "5207552cc4164564d7c692d94d0c7a1ff456b0c4dd25310de4efc1c83da23387",
+  "reader/blind_readout.py": "2b603fda275a3cd666cb86acefd5212acf7996b1e7700cb33b24b7304c7e4cc0",
+  "reader/blind_readout_fit.pkl": "244d8eb8135923620f7b03556b269e361b8bfa287dc477e6f6444bba5aa1c2e6",
+  "reader/run_train.py": "0f1a444d946fd6081f9edf65ce77558f11b5529a775d1c8f29ab3658df4389e6",
+  "eval_wordings/blind_v1.json": "f59c3eb062b5b3cccf1124e1772469b84ea831b90a1090b9fea00fc93f323962",
+  "hypersim/scene_split_v2.json": "baf7f524ca2cfe07e2b5904a8f470f4ecb8a09f31be913c18f84f0f619c01769",
+  "hypersim/convert.py": "182a14a818e6032656f57ad104407b1aa5fbd04067cf964495a8c37c6581389e",
+  "reader/score.py": "6a07a553a07aaa0d97c6b77a36774a566e1ad73110ed007093a816bff4b9acb1"
+ },
+ "training": {
+  "mix": [
+   "train (MOVi 1800)",
+   "hs_train (Hypersim 665)",
+   "sat_reg (SAT obj_movement 500, sampled on volume seed 20261201)"
+  ],
+  "lora": {
+   "r": 16,
+   "alpha": 32,
+   "dropout": 0.05,
+   "targets": "q,k,v,o,gate,up,down",
+   "lr": 5e-05,
+   "epochs": 2,
+   "grad_accum": 8,
+   "seed": 42
+  },
+  "runs": {
+   "d": "d_mm_s42 (condition mm)",
+   "e": "e_text_s42 (condition text, identical data)"
+  }
+ },
+ "c_prime": {
+  "kind": "thr",
+  "k": {
+   "image": 0.9,
+   "scene": 0.35
+  },
+  "fit": "MOVi train, chosen on MOVi validation",
+  "routing": "Qwen router frame (same as arm c)"
+ },
+ "gates": {
+  "primary_cohort": "432 pooled held-out MOVi answers with blind wording; two-object (cohort_v3 25 + ARKit 16) secondary",
+  "P1": "d non-inferior to c (paired difference 95% lower bound >= -3 pp), also on the still subsets; d > b (McNemar p < .05)",
+  "P2": "on pooled held-out answers (432 MOVi blind + 41 two-object), d beats c', e and dswap, each McNemar p < .05 after Holm; harm(d) <= harm(c') + 3 pp; on items where c' is wrong, rescue(d) > rescue(dswap)",
+  "P3_descriptive": "template wording within 5 pp of blind; ARKit d >= c; SAT_test d >= frozen - 5 pp",
+  "interpretation": "d > c only = learned calibration; fusion claim requires P2",
+  "second_seed": "only if P1 or P2 passes",
+  "deferred": "RE10K static false-motion probe and unseen-tau probe were not built in this round"
+ },
+ "scorer_locked": "2026-12-01T01:27:10 (before any held-out output was read)"
+}

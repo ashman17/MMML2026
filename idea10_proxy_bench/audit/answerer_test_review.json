@@ -1,0 +1,117 @@
+{
+ "n_checked": 349,
+ "agree": 341,
+ "disagreements_reviewed": [
+  {
+   "qid": "p0-test-0072",
+   "subtype": "mv_ego",
+   "gold": "right and farther",
+   "answerer": "right and farther",
+   "agree": true,
+   "ambiguous": true,
+   "note": "L/R: image-bearing says L, camera-frame lateral offset says R (used lateral; ref fw -0.36, tgt fw 1.38)",
+   "verdict": "answerer agreed with gold but flagged the image-angle vs lateral-offset reading of left/right; dropped by the A3b rule (tools/ego_dist_check.py), not by this review"
+  },
+  {
+   "qid": "p0-test-0356",
+   "subtype": "cam_turn",
+   "gold": "turned right",
+   "answerer": "turned around",
+   "agree": false,
+   "ambiguous": false,
+   "note": "",
+   "verdict": "kept: answerer error. Recomputing the signed heading change directly from the packet's two camera headings gives the gold bin with margin >= 15 deg; the answerer's letters are inconsistent with its own sheet (all 8 are cam_turn items in one answerer batch)."
+  },
+  {
+   "qid": "p0-test-0357",
+   "subtype": "cam_turn",
+   "gold": "turned left",
+   "answerer": "turned around",
+   "agree": false,
+   "ambiguous": false,
+   "note": "",
+   "verdict": "kept: answerer error. Recomputing the signed heading change directly from the packet's two camera headings gives the gold bin with margin >= 15 deg; the answerer's letters are inconsistent with its own sheet (all 8 are cam_turn items in one answerer batch)."
+  },
+  {
+   "qid": "p0-test-0358",
+   "subtype": "cam_turn",
+   "gold": "about the same direction",
+   "answerer": "turned around",
+   "agree": false,
+   "ambiguous": false,
+   "note": "",
+   "verdict": "kept: answerer error. Recomputing the signed heading change directly from the packet's two camera headings gives the gold bin with margin >= 15 deg; the answerer's letters are inconsistent with its own sheet (all 8 are cam_turn items in one answerer batch)."
+  },
+  {
+   "qid": "p0-test-0360",
+   "subtype": "cam_turn",
+   "gold": "turned around",
+   "answerer": "turned right",
+   "agree": false,
+   "ambiguous": false,
+   "note": "",
+   "verdict": "kept: answerer error. Recomputing the signed heading change directly from the packet's two camera headings gives the gold bin with margin >= 15 deg; the answerer's letters are inconsistent with its own sheet (all 8 are cam_turn items in one answerer batch)."
+  },
+  {
+   "qid": "p0-test-0361",
+   "subtype": "cam_turn",
+   "gold": "about the same direction",
+   "answerer": "turned left",
+   "agree": false,
+   "ambiguous": false,
+   "note": "",
+   "verdict": "kept: answerer error. Recomputing the signed heading change directly from the packet's two camera headings gives the gold bin with margin >= 15 deg; the answerer's letters are inconsistent with its own sheet (all 8 are cam_turn items in one answerer batch)."
+  },
+  {
+   "qid": "p0-test-0363",
+   "subtype": "cam_turn",
+   "gold": "turned left",
+   "answerer": "turned right",
+   "agree": false,
+   "ambiguous": false,
+   "note": "",
+   "verdict": "kept: answerer error. Recomputing the signed heading change directly from the packet's two camera headings gives the gold bin with margin >= 15 deg; the answerer's letters are inconsistent with its own sheet (all 8 are cam_turn items in one answerer batch)."
+  },
+  {
+   "qid": "p0-test-0364",
+   "subtype": "cam_turn",
+   "gold": "turned left",
+   "answerer": "turned right",
+   "agree": false,
+   "ambiguous": false,
+   "note": "",
+   "verdict": "kept: answerer error. Recomputing the signed heading change directly from the packet's two camera headings gives the gold bin with margin >= 15 deg; the answerer's letters are inconsistent with its own sheet (all 8 are cam_turn items in one answerer batch)."
+  },
+  {
+   "qid": "p0-test-0365",
+   "subtype": "cam_turn",
+   "gold": "turned right",
+   "answerer": "turned around",
+   "agree": false,
+   "ambiguous": false,
+   "note": "",
+   "verdict": "kept: answerer error. Recomputing the signed heading change directly from the packet's two camera headings gives the gold bin with margin >= 15 deg; the answerer's letters are inconsistent with its own sheet (all 8 are cam_turn items in one answerer batch)."
+  },
+  {
+   "qid": "p0-test-0420",
+   "subtype": "ego",
+   "gold": "left and farther",
+   "answerer": "left and farther",
+   "agree": true,
+   "ambiguous": true,
+   "note": "chair vs picture: picture is behind camera; lateral offset says left (A), image-bearing says right (B)",
+   "verdict": "answerer agreed with gold but flagged the image-angle vs lateral-offset reading of left/right; dropped by the A3b rule (tools/ego_dist_check.py), not by this review"
+  },
+  {
+   "qid": "p0-test-0422",
+   "subtype": "ego",
+   "gold": "right and nearer",
+   "answerer": "right and nearer",
+   "agree": true,
+   "ambiguous": true,
+   "note": "sofa is behind camera; lateral offset says right (C), bearing says left (D)",
+   "verdict": "answerer agreed with gold but flagged the image-angle vs lateral-offset reading of left/right; dropped by the A3b rule (tools/ego_dist_check.py), not by this review"
+  }
+ ],
+ "drop": []
+}

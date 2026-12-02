@@ -1,0 +1,515 @@
+{"key": "i9v3:h9-test-002:obs_at_premise:036704", "question": "Imagine standing at the TV and looking toward the door. Is the pillow in front of you or behind you, and is it on your left or your right?"}
+{"key": "i8v2:h8r-test-003:obs_camera:640453", "question": "Someone stands at the table, facing the same direction the camera was pointing when it took image 1. From that person's point of view, is the chair in front of or behind them, and to their left or right?"}
+{"key": "i8v2:h8r-test-012:obs_compass:395752", "question": "Assume the couch lies southwest of the fridge. A person standing at the fridge faces west; where is the TV relative to them, ahead or behind, and left or right?"}
+{"key": "i8c:h8-test-025:ego:373719", "question": "Looking from the viewpoint of the camera that captured the first photo, is the toilet to the left or right of the bathtub, and is it nearer to or farther from that camera than the bathtub is?"}
+{"key": "i8c:h8-test-042:card_rel_north:723958", "question": "If the sofa sits due north of the television, in which compass direction is the door from the television?"}
+{"key": "i8c:h8-test-022:obs_compass:059863", "question": "Suppose the bathtub is northwest of the toilet. Picture yourself at the toilet facing east: are the shelves in front of you or behind you, and on your left or right?"}
+{"key": "i9b:h9b-test-009:ego:373719", "question": "From the point of view of the camera that took image 1, does the chair appear to the left or the right of the TV, and is it closer to or farther from the camera than the TV?"}
+{"key": "i8c:h8-test-027:card_camera:592991", "question": "Given that the second photo was shot with the camera pointing northwest, which compass direction is the sofa from the bookshelf?"}
+{"key": "i8v2:h8r-test-028:uns_clock", "question": "Viewed from the television, the chair is at 12 o'clock. At what clock position is the table from the television?"}
+{"key": "i8v2:h8r-test-016:obs_camera:054075", "question": "A person stands by the couch, facing whichever way the camera of picture 2 was pointing. Where is the television relative to them: in front or behind, and to the left or right?"}
+{"key": "i8c:h8-test-036:ego:373719", "question": "In the view of the camera that took image 1, is the bookshelf left or right of the bed, and is it nearer to that camera or farther from it than the bed?"}
+{"key": "i8c:h8-calib-007:obs_object_facing:342378", "question": "Imagine standing at the chair and facing the same direction the sofa faces. Is the dresser in front of you or behind you, and is it to your left or right?"}
+{"key": "i8v2:h8r-test-015:card_camera:455715", "question": "The camera for image 2 was facing south. In which compass direction is the door from the counter?"}
+{"key": "i8v2:h8r-test-000:obs_toward_turn90:991951", "question": "You're standing at the television looking at the door, and then you turn 90 degrees to your right. Where is the table now relative to you, front or back, left or right?"}
+{"key": "i8c:h8-test-042:card_rel_reversed:452322", "question": "Assuming the TV is located to the east of the sofa, what compass direction is the door from the TV?"}
+{"key": "i8c:h8-calib-007:obs_toward_turn180:000948", "question": "A person stands at the chair facing the sofa, then does an about-face. Is the dresser now in front of or behind them, and on their left or their right?"}
+{"key": "i8c:h8-test-043:obs_toward_turn270:103416", "question": "Imagine you are at the picture facing the couch, and then you turn left by 90 degrees. Is the table ahead of you or behind you, and on which side, left or right?"}
+{"key": "i8c:h8-calib-012:ego:388770", "question": "From the viewpoint of the camera that took the second photo, is the door to the left or the right of the shelves, and is it nearer to or farther from that camera than the shelves?"}
+{"key": "i8c:h8-calib-020:uns_vertical", "question": "Does the TV sit higher up than the bookshelf, vertically speaking?"}
+{"key": "i8c:h8-test-046:card_rel_north:723958", "question": "Taking the picture to be north of the lamp, in which compass direction is the door from the lamp?"}
+{"key": "i8c:h8-calib-008:obs_at_premise:036704", "question": "Someone standing at the bed is facing the cabinet. Where is the window relative to that person: in front or behind, and left or right?"}
+{"key": "i9v3:h9-test-011:uns_two_premises", "question": "Suppose the door is east of the shelves, and a person at the shelves is facing the door. In which compass direction is the table from the shelves, and is it on the person's left or right?"}
+{"key": "i8c:h8-test-046:obs_toward_turn0:047298", "question": "Picture yourself standing at the lamp, facing the picture. Is the door in front of you or behind you, and is it on your left or right?"}
+{"key": "i8c:h8-test-028:card_facing:241495", "question": "Assume the TV faces south, meaning its front points south. In which compass direction is the window from the chair?"}
+{"key": "i8c:h8-calib-018:card_rel_other:502430", "question": "In which compass direction is the window from the cabinet, if the bookshelf lies northeast of the cabinet?"}
+{"key": "i8c:h8-test-032:obs_compass:229347", "question": "The television is situated northeast of the picture. If a person stands at the picture facing west, where is the cabinet relative to them, front or back and left or right?"}
+{"key": "i8c:h8-test-029:card_camera:793758", "question": "Image 2 was taken with the camera pointing east. Given that, in which compass direction is the cabinet from the chair?"}
+{"key": "i9b:h9b-test-001:ego:373719", "question": "From the perspective of the camera that took image 1, is the shelf on the left or right of the cabinet, and is it closer to or farther from that camera than the cabinet?"}
+{"key": "i8c:h8-calib-021:card_facing:241495", "question": "Suppose the table faces south, with its front pointing south. What compass direction is the cabinet from the bookshelf?"}
+{"key": "i8c:h8-test-044:uns_distance", "question": "Which is closer to the bed: the desk or the cabinet?"}
+{"key": "i9b:h9b-test-012:obs_toward_turn180:000948", "question": "Imagine standing at the cabinet facing the table, then turning around to face the opposite way. Where is the chair relative to you now, in front or behind, left or right?"}
+{"key": "i9b:h9b-test-007:card_camera:601714", "question": "Assume picture 2 was captured with the camera facing north. In which compass direction is the couch from the sink?"}
+{"key": "i8v2:h8r-test-012:card_rel_north:723958", "question": "If the sofa is due north of the fridge, in which compass direction does the television lie from the fridge?"}
+{"key": "i9v3:h9-test-018:ego:373719", "question": "Seen from the camera that took image 1, is the TV to the left or right of the chair, and is it nearer to or farther from the camera than the chair?"}
+{"key": "i8c:h8-test-033:unk_no_facing", "question": "A person is standing at the table, but we aren't told which way they are facing. Is the television on their left or their right?"}
+{"key": "i8v2:h8r-test-002:obs_at_premise:036704", "question": "Someone stands at the window and faces the TV. Where is the sofa relative to them: ahead or behind, and to the left or right?"}
+{"key": "i8c:h8-test-030:unk_pronoun_anchor", "question": "As seen from image 1, where is the sofa relative to it?"}
+{"key": "i8c:h8-test-031:uns_distance", "question": "Which one is closer to the picture, the television or the cabinet?"}
+{"key": "i8v2:h8r-test-026:obs_compass:570209", "question": "The counter lies southeast of the table. Imagine standing at the table facing south: is the window in front of you or behind you, and to your left or right?"}
+{"key": "i8c:h8-test-047:card_facing:786311", "question": "Given that the window faces northwest (its front points northwest), in which compass direction is the picture from the door?"}
+{"key": "i8v2:h8r-test-013:obs_object_facing:342378", "question": "Picture yourself at the chair, facing the same way the pillow faces. Is the door in front of or behind you, and on your left or your right?"}
+{"key": "i8c:h8-test-045:card_camera:601714", "question": "Image 2 was shot with the camera facing north. Which compass direction is the door from the picture?"}
+{"key": "i9v3:h9-test-008:unk_no_standing", "question": "Someone is facing the cabinet, though it isn't said where they are standing. Is the chair to their left or right?"}
+{"key": "i9b:h9b-test-014:obs_compass:256817", "question": "The fireplace is east of the chair. A person stands at the chair facing north; is the shelf in front of or behind them, and is it on their left or right?"}
+{"key": "i8v2:h8r-test-008:card_camera:909325", "question": "If the first image was taken with the camera facing north, in which compass direction is the table from the desk?"}
+{"key": "i8c:h8-calib-007:unk_no_image", "question": "From the camera's perspective, is the dresser to the left or right of the chair?"}
+{"key": "i9b:h9b-test-012:card_rel_query_from_premise:496337", "question": "Assume the table is located east of the cabinet. Going from the table, which compass direction would you head to reach the chair?"}
+{"key": "i8v2:h8r-test-029:uns_two_premises", "question": "The door is to the east of the window, and a person at the window faces the door. Which compass direction is the TV from the window, and is it on the person's left or right?"}
+{"key": "i9v3:h9-test-013:card_rel_north:723958", "question": "Given that the TV is north of the window, what compass direction is the door from the window?"}
+{"key": "i8v2:h8r-test-002:card_rel_north:723958", "question": "With the window lying north of the television, in which compass direction is the couch from the television?"}
+{"key": "i8c:h8-test-037:obs_camera:640453", "question": "Imagine standing at the picture, facing the direction the camera of the first photo was pointing. Where is the bed relative to you, in front or behind, and left or right?"}
+{"key": "i8v2:h8r-test-030:obs_toward_turn270:103416", "question": "A person standing at the window faces the television, then turns 90 degrees to their left. Is the door now in front of or behind them, and to their left or right?"}
+{"key": "i8v2:h8r-test-009:card_rel_query_from_premise:201493", "question": "Suppose the chair is west of the lamp. In which compass direction is the window from the chair?"}
+{"key": "i9v3:h9-test-011:unk_pronoun_anchor", "question": "In image 1, where is the table relative to it?"}
+{"key": "i8c:h8-test-044:obs_toward_turn90:991951", "question": "Stand at the bed facing the cabinet, then rotate 90\u00b0 clockwise. Where is the desk relative to you: front or back, and left or right?"}
+{"key": "i8c:h8-test-029:card_rel_other:306519", "question": "Taking the window to be east of the chair, in which compass direction is the cabinet from the chair?"}
+{"key": "i8c:h8-test-044:obs_toward_turn0:047298", "question": "Someone stands at the bed, facing the cabinet. Is the desk in front of or behind that person, and on their left or right?"}
+{"key": "i9v3:h9-test-009:unk_no_premise", "question": "What compass direction is the television from the window?"}
+{"key": "i8v2:h8r-test-011:obs_toward_turn90:991951", "question": "Imagine you're at the TV, facing the picture, and you turn 90 degrees to your right. Where is the door relative to you now, front or back and left or right?"}
+{"key": "i8v2:h8r-test-026:card_rel_north:723958", "question": "The counter is north of the table. In which compass direction is the window from the table?"}
+{"key": "i8v2:h8r-test-020:ego:373719", "question": "From where the camera that took image 1 stood, is the TV to the left or right of the counter, and is it nearer to or farther from that camera than the counter?"}
+{"key": "i8v2:h8r-test-028:obs_at_premise:036704", "question": "A person stands at the chair facing the television. Is the table in front of them or behind them, and on their left or right?"}
+{"key": "i8v2:h8r-test-024:obs_toward_turn90:991951", "question": "Picture yourself at the television facing the couch, then turn right by 90 degrees. Where is the table relative to you, ahead or behind, left or right?"}
+{"key": "i8v2:h8r-test-027:card_rel_other:536420", "question": "If the picture sits south of the television, in which compass direction is the door from the television?"}
+{"key": "i9b:h9b-test-014:obs_object_facing:342378", "question": "Someone stands at the chair, facing the same direction the fireplace faces. Is the shelf in front of or behind them, and on their left or right?"}
+{"key": "i8c:h8-calib-007:obs_toward_turn270:103416", "question": "You stand at the chair facing the couch and then turn 90 degrees to your left. Is the dresser in front of you or behind you, and on your left or right?"}
+{"key": "i8c:h8-test-031:unk_no_facing", "question": "Imagine a person standing at the picture; which way they face isn't specified. Is the television on their left or right?"}
+{"key": "i8c:h8-test-022:unk_no_standing", "question": "A person faces the bathtub, but their position is not given. Are the shelves to their left or right?"}
+{"key": "i9b:h9b-test-013:obs_toward_turn270:103416", "question": "Imagine standing at the TV and facing the chair, then turning 90 degrees counterclockwise. Is the fireplace in front of or behind you now, and to your left or right?"}
+{"key": "i8c:h8-calib-014:ego:373719", "question": "From the viewpoint of the camera that took the first shot, is the pillow to the left or right of the chair, and closer to or farther from that camera than the chair?"}
+{"key": "i8v2:h8r-test-013:card_camera:529271", "question": "Assume the camera faced west when image 2 was taken. In which compass direction is the door from the chair?"}
+{"key": "i8c:h8-test-042:obs_toward_turn90:991951", "question": "A person at the television is facing the couch and then turns 90 degrees to their right. Where is the door relative to the person: in front or behind, left or right?"}
+{"key": "i8v2:h8r-test-001:obs_object_facing:342378", "question": "Imagine standing at the chair and facing the same way the dresser faces. Where is the sofa relative to you: in front or behind, and left or right?"}
+{"key": "i9v3:h9-test-012:card_rel_other:051936", "question": "The TV is located southwest of the refrigerator. In which compass direction is the sofa from the refrigerator?"}
+{"key": "i8c:h8-test-046:obs_toward_turn180:000948", "question": "Someone stands at the lamp facing the picture and then turns around. Is the door now in front of or behind them, and on their left or right?"}
+{"key": "i8v2:h8r-test-024:card_rel_other:306519", "question": "Given the couch is east of the television, in which compass direction is the table from the television?"}
+{"key": "i9v3:h9-test-024:card_rel_reversed:382253", "question": "Suppose the window lies northeast of the cabinet. What compass direction is the sofa from the window?"}
+{"key": "i9b:h9b-test-000:ego:373719", "question": "From the camera that took image 1, does the toilet appear to the left or the right of the cabinet, and is it nearer to or farther from that camera than the cabinet?"}
+{"key": "i8c:h8-calib-019:ego:388770", "question": "Using the viewpoint of the camera that took image 2, is the lamp to the left or right of the cabinet, and is it closer to or farther from the camera than the cabinet?"}
+{"key": "i8v2:h8r-test-014:obs_toward_turn90:991951", "question": "Imagine you stand at the desk looking toward the pillow, then turn 90 degrees to your right. Where is the door relative to you, front or back and left or right?"}
+{"key": "i8v2:h8r-test-009:uns_two_premises", "question": "Suppose the chair is east of the lamp, and someone at the lamp is facing the chair. In which compass direction is the window from the lamp, and is it on that person's left or right?"}
+{"key": "i9v3:h9-test-002:card_facing:142372", "question": "Assume the TV faces north, with its front pointing north. In which compass direction is the pillow from the door?"}
+{"key": "i9v3:h9-test-011:obs_toward_turn90:991951", "question": "A person at the shelves faces the door, then turns 90 degrees to the right. Is the table in front of or behind the person, and on their left or right?"}
+{"key": "i8c:h8-test-045:card_rel_reversed:295089", "question": "The picture is northwest of the window. Which compass direction is the door from the picture?"}
+{"key": "i8c:h8-test-033:card_rel_query_from_premise:080714", "question": "Assume the chair is southeast of the table. In which compass direction is the television from the chair?"}
+{"key": "i8c:h8-test-045:unk_no_standing", "question": "Someone faces the window; where they stand is not stated. Is the door on their left or right?"}
+{"key": "i8c:h8-test-047:obs_camera:640453", "question": "Picture a person at the door, facing the same way the camera of image 1 was pointing. Where is the picture relative to that person: in front or behind, left or right?"}
+{"key": "i9v3:h9-test-006:uns_vertical", "question": "Is the window higher up than the table?"}
+{"key": "i9v3:h9-test-011:card_facing:241495", "question": "Given that the door faces south (its front points south), in which compass direction is the table from the shelves?"}
+{"key": "i8v2:h8r-test-025:card_facing:341818", "question": "If the shelves face west, meaning their front points west, in which compass direction is the bathtub from the toilet?"}
+{"key": "i8v2:h8r-test-027:card_rel_query_from_premise:496337", "question": "Assuming the picture is east of the TV, in which compass direction is the door from the picture?"}
+{"key": "i8v2:h8r-test-023:obs_toward_turn90:991951", "question": "Stand at the fridge facing the shelves, then turn 90 degrees to your right. Is the sink in front of you or behind you, and on your left or your right?"}
+{"key": "i8c:h8-test-023:obs_toward_turn90:991951", "question": "A person stands at the table facing the chair, then rotates 90\u00b0 clockwise. Where is the television relative to them: front or back, left or right?"}
+{"key": "i9b:h9b-test-015:card_rel_other:463814", "question": "The chair is situated west of the table. Which way, by compass, is the cabinet from the table?"}
+{"key": "i8c:h8-test-025:card_camera:592991", "question": "Given that the second shot was taken with the camera facing northwest, what compass direction is the toilet from the bathtub?"}
+{"key": "i9v3:h9-test-024:obs_object_facing:342378", "question": "Someone stands at the window, facing the same way the cabinet faces. Is the couch in front of or behind them, and to their left or right?"}
+{"key": "i8v2:h8r-test-011:card_rel_query_from_premise:080714", "question": "With the picture lying southeast of the television, in which compass direction is the door from the picture?"}
+{"key": "i8v2:h8r-test-006:card_rel_other:477838", "question": "If the fridge is southeast of the sofa, in which compass direction is the table from the sofa?"}
+{"key": "i8c:h8-calib-005:obs_at_premise:036704", "question": "Picture yourself standing at the cabinet, facing the bed. Is the window ahead of or behind you, and on your left or right?"}
+{"key": "i9v3:h9-test-009:obs_toward_turn0:047298", "question": "A person stands at the window, facing the couch. Where is the television relative to them, in front or behind and left or right?"}
+{"key": "i8c:h8-test-029:card_rel_reversed:920007", "question": "Assume the chair is due south of the window. In which compass direction is the cabinet from the chair?"}
+{"key": "i8c:h8-test-023:obs_toward_turn180:000948", "question": "Imagine standing at the table facing the chair, then doing an about-face. Where is the TV relative to you now, in front or behind, and to your left or right?"}
+{"key": "i9b:h9b-test-000:obs_at_premise:036704", "question": "Someone at the sink is facing the cabinet. Is the toilet in front of or behind them, and on their left or right?"}
+{"key": "i9v3:h9-test-008:obs_compass:402464", "question": "The cabinet lies northwest of the window. If you stand at the window facing south, is the chair in front of you or behind you, and is it to your left or right?"}
+{"key": "i9b:h9b-test-014:obs_toward_turn90:991951", "question": "A person stands at the chair facing the fireplace and turns 90 degrees to their right. Where is the shelf relative to them: in front or behind, left or right?"}
+{"key": "i9v3:h9-test-009:obs_camera:054075", "question": "Imagine standing at the window, facing the direction the camera of picture 2 was pointing. Is the TV in front of or behind you, and on your left or right?"}
+{"key": "i8c:h8-test-046:card_facing:341818", "question": "Suppose the picture faces west, its front pointing west. In which compass direction is the door from the lamp?"}
+{"key": "i9v3:h9-test-006:card_rel_reversed:452322", "question": "The table is located east of the picture. What compass direction is the window from the table?"}
+{"key": "i9b:h9b-test-014:card_rel_other:051936", "question": "Given that the fireplace is southwest of the chair, in which compass direction is the shelf from the chair?"}
+{"key": "i8c:h8-test-023:card_camera:592991", "question": "Assume image 2 was taken with the camera pointing northwest. In which compass direction is the television from the table?"}
+{"key": "i8v2:h8r-test-012:card_facing:913521", "question": "The couch faces southeast (its front points southeast). In which compass direction is the TV from the fridge?"}
+{"key": "i9b:h9b-test-004:uns_clock", "question": "From the table, the cabinet is at 12 o'clock. At which clock position is the TV from the table?"}
+{"key": "i8c:h8-calib-020:obs_toward_turn180:000948", "question": "Someone stands at the bookshelf facing the table, and then turns around. Where is the television relative to them: front or back, and left or right?"}
+{"key": "i9b:h9b-test-013:card_rel_other:477838", "question": "Assume the chair is southeast of the TV. What compass direction is the fireplace from the TV?"}
+{"key": "i8c:h8-calib-013:ego:373719", "question": "From the viewpoint of the camera that took image 1, is the desk to the left or right of the TV, and nearer to or farther from that camera than the TV?"}
+{"key": "i8c:h8-calib-006:obs_at_premise:036704", "question": "Picture yourself standing at the shelves, facing the counter. Is the door in front of you or behind you, and on your left or right?"}
+{"key": "i8c:h8-calib-019:unk_no_premise", "question": "In which compass direction is the lamp from the cabinet?"}
+{"key": "i8c:h8-calib-006:card_facing:796529", "question": "Suppose the shelves face southwest (their front points southwest). In which compass direction is the door from the counter?"}
+{"key": "i9v3:h9-test-000:unk_no_facing", "question": "A person stands at the window, though the direction they're facing isn't given. Is the TV on their left or right?"}
+{"key": "i9v3:h9-test-015:obs_camera:054075", "question": "Someone stands at the lamp, facing the same way the camera of the second photo was pointing. Where is the chair relative to them, in front or behind, and to the left or right?"}
+{"key": "i8v2:h8r-test-012:obs_object_facing:342378", "question": "Imagine standing at the fridge, facing the same way the couch faces. Is the television in front of or behind you, and on your left or right?"}
+{"key": "i8c:h8-calib-010:card_rel_north:723958", "question": "Assuming the shelves are north of the bookshelf, in which compass direction is the picture from the bookshelf?"}
+{"key": "i8c:h8-test-044:card_rel_query_from_premise:201493", "question": "If the cabinet is west of the bed, what compass direction is the desk from the cabinet?"}
+{"key": "i8c:h8-calib-019:obs_toward_turn90:991951", "question": "A person stands at the cabinet facing the window, then turns 90 degrees to their right. Where is the lamp relative to them, front or back and left or right?"}
+{"key": "i8c:h8-calib-019:obs_toward_turn180:000948", "question": "Stand at the cabinet facing the window, then turn around. Is the lamp now in front of you or behind you, and on your left or right?"}
+{"key": "i8c:h8-calib-005:unk_no_image", "question": "From the camera's perspective, is the window left or right of the bed?"}
+{"key": "i8c:h8-calib-007:unk_no_premise", "question": "What compass direction is the dresser from the chair?"}
+{"key": "i8v2:h8r-test-001:obs_toward_turn90:991951", "question": "Imagine you're at the chair, facing the dresser, and you turn right by 90 degrees. Where is the sofa relative to you, ahead or behind, left or right?"}
+{"key": "i9v3:h9-test-012:card_facing:913521", "question": "Assume the TV faces southeast, its front pointing southeast. In which compass direction is the couch from the refrigerator?"}
+{"key": "i8v2:h8r-test-024:card_rel_north:723958", "question": "Suppose the couch is north of the television. In which compass direction is the table from the television?"}
+{"key": "i8v2:h8r-test-010:obs_toward_turn180:000948", "question": "Someone at the window is facing the TV and then turns around. Where is the door relative to them now: in front or behind, and on the left or right?"}
+{"key": "i9v3:h9-test-008:card_rel_reversed:961475", "question": "Assume the window is southeast of the cabinet. In which compass direction is the chair from the window?"}
+{"key": "i8v2:h8r-test-023:unk_no_facing", "question": "A person stands at the fridge, but which way they're facing isn't stated. Is the sink on their left or their right?"}
+{"key": "i8v2:h8r-test-025:card_rel_reversed:920007", "question": "If the toilet lies south of the shelves, in which compass direction is the bathtub from the toilet?"}
+{"key": "i8v2:h8r-test-025:obs_toward_turn0:047298", "question": "Picture yourself standing at the toilet, facing the shelves. Is the bathtub in front of you or behind you, and to your left or right?"}
+{"key": "i8v2:h8r-test-011:card_rel_other:162114", "question": "Given that the picture is northwest of the television, what compass direction is the door from the television?"}
+{"key": "i8v2:h8r-test-022:ego:373719", "question": "From the viewpoint of the camera that took image 1, is the door to the left or right of the TV, and is it nearer to or farther from that camera than the TV?"}
+{"key": "i8c:h8-calib-019:card_facing:786311", "question": "Suppose the window faces northwest, meaning its front points northwest. In which compass direction is the lamp from the cabinet?"}
+{"key": "i9v3:h9-test-024:obs_compass:456120", "question": "The cabinet is due north of the window. Imagine standing at the window facing north: is the couch in front of you or behind you, and on your left or right?"}
+{"key": "i9v3:h9-test-001:obs_at_premise:036704", "question": "A person stands at the television, facing the chair. Is the table in front of or behind them, and on their left or right?"}
+{"key": "i8v2:h8r-test-010:uns_between", "question": "Is the door located between the window and the television?"}
+{"key": "i9v3:h9-test-009:unk_no_standing", "question": "Someone is facing the sofa, but where they are standing isn't specified. Is the television to their left or right?"}
+{"key": "i9b:h9b-test-003:uns_vertical", "question": "Is the table higher up than the chair?"}
+{"key": "i9b:h9b-test-001:card_camera:280743", "question": "Assume the first photo was taken with the camera facing west. In which compass direction is the shelf from the cabinet?"}
+{"key": "i9v3:h9-test-024:uns_distance", "question": "Which is closer to the window: the sofa or the cabinet?"}
+{"key": "i8v2:h8r-test-023:card_facing:913521", "question": "Assume the shelves face southeast (their front points southeast). In which compass direction is the sink from the refrigerator?"}
+{"key": "i8c:h8-test-044:card_rel_north:723958", "question": "Suppose the cabinet is north of the bed. Which compass direction is the desk from the bed?"}
+{"key": "i8c:h8-test-043:uns_clock", "question": "From the picture, the couch is at 12 o'clock. At which clock position is the table from the picture?"}
+{"key": "i8c:h8-test-026:card_camera:793758", "question": "Picture 2 was taken with the camera facing east. In which compass direction is the fridge from the sofa?"}
+{"key": "i9b:h9b-test-009:card_camera:601714", "question": "Given that image 2 was taken with the camera facing north, in which compass direction is the chair from the TV?"}
+{"key": "i9b:h9b-test-014:unk_no_facing", "question": "Someone is standing at the chair; the direction they face is not given. Is the shelf on their left or right?"}
+{"key": "i9b:h9b-test-013:obs_toward_turn0:047298", "question": "Imagine standing at the TV, facing the chair. Is the fireplace in front of you or behind you, and on your left or right?"}
+{"key": "i8v2:h8r-test-013:uns_two_premises", "question": "The pillow is east of the chair, and a person at the chair is facing the pillow. In which compass direction is the door from the chair, and is it on the person's left or right?"}
+{"key": "i9b:h9b-test-012:obs_toward_turn270:103416", "question": "A person at the cabinet faces the table and then turns 90 degrees to their left. Is the chair in front of or behind them, and on their left or right?"}
+{"key": "i9b:h9b-test-015:obs_toward_turn0:047298", "question": "Someone stands at the table looking toward the chair. Where is the cabinet relative to them, in front or behind, and left or right?"}
+{"key": "i8c:h8-calib-005:unk_pronoun_anchor", "question": "Looking at image 1, where is the window relative to it?"}
+{"key": "i9v3:h9-test-011:unk_no_standing", "question": "A person faces the door, but it isn't stated where they're standing. Is the table on their left or their right?"}
+{"key": "i9v3:h9-test-013:obs_at_premise:036704", "question": "Imagine standing at the TV, facing the window. Where is the door relative to you: ahead or behind, and left or right?"}
+{"key": "i8c:h8-test-033:obs_at_premise:036704", "question": "Someone standing at the chair faces the table. Is the television in front of or behind that person, and to their left or right?"}
+{"key": "i9v3:h9-test-011:unk_no_image", "question": "From the camera's perspective, is the table to the left or right of the shelves?"}
+{"key": "i8v2:h8r-test-000:obs_at_premise:036704", "question": "A person stands at the door, facing the television. Is the table in front of them or behind them, and on their left or right?"}
+{"key": "i8c:h8-calib-021:obs_toward_turn270:103416", "question": "Imagine you are at the bookshelf facing the table, and then you turn 90 degrees to your left. Where is the cabinet relative to you, front or back and left or right?"}
+{"key": "i8c:h8-test-035:card_camera:601700", "question": "Assume image 2 was taken with the camera facing southeast. In which compass direction is the window from the door?"}
+{"key": "i8c:h8-calib-009:card_rel_other:051936", "question": "If the table is located southwest of the cabinet, in what compass direction can the picture be found from the cabinet?"}
+{"key": "i9b:h9b-test-000:uns_two_premises", "question": "Suppose the sink is east of the cabinet and a person at the cabinet faces the sink. Which compass direction is the toilet from the cabinet, and is it on the person's left or right?"}
+{"key": "i8v2:h8r-test-013:card_rel_other:536420", "question": "The pillow is south of the chair. What compass direction is the door from the chair?"}
+{"key": "i8v2:h8r-test-030:card_facing:549167", "question": "Assume the TV faces northeast (its front points northeast). In which compass direction is the door from the window?"}
+{"key": "i9v3:h9-test-013:unk_pronoun_anchor", "question": "Where is the door relative to it, as seen from image 1?"}
+{"key": "i8v2:h8r-test-030:card_camera:761145", "question": "Image 1 was taken with the camera facing east. In which compass direction is the door from the window?"}
+{"key": "i8c:h8-test-033:uns_between", "question": "Is the TV located between the table and the chair?"}
+{"key": "i8v2:h8r-test-013:uns_clock", "question": "From the chair, the pillow sits at 12 o'clock. At what clock position is the door from the chair?"}
+{"key": "i9v3:h9-test-023:obs_compass:457975", "question": "Assume the toilet is east of the window. If someone stands at the window facing west, where is the sink relative to them: in front or behind, and left or right?"}
+{"key": "i8v2:h8r-test-008:card_facing:142372", "question": "Suppose the couch faces north, its front pointing north. In which compass direction is the table from the desk?"}
+{"key": "i8c:h8-calib-020:card_facing:341818", "question": "Given that the table faces west (its front points west), in which compass direction is the TV from the bookshelf?"}
+{"key": "i8c:h8-calib-001:unk_no_image", "question": "From the camera's perspective, does the cabinet sit to the left or the right of the table?"}
+{"key": "i8c:h8-calib-011:unk_no_premise", "question": "In which compass direction is the door from the bookshelf?"}
+{"key": "i8v2:h8r-test-008:unk_no_standing", "question": "A person faces the couch; where they stand isn't said. Is the table to their left or right?"}
+{"key": "i9b:h9b-test-013:obs_toward_turn90:991951", "question": "You stand at the TV facing the chair and then rotate 90\u00b0 clockwise. Is the fireplace now in front of or behind you, and on your left or right?"}
+{"key": "i9v3:h9-test-023:card_facing:549167", "question": "Assume the toilet faces northeast, with its front pointing northeast. What compass direction is the sink from the window?"}
+{"key": "i9v3:h9-test-024:card_rel_query_from_premise:548996", "question": "Given that the cabinet lies northwest of the window, in which compass direction is the sofa from the cabinet?"}
+{"key": "i8c:h8-test-046:uns_vertical", "question": "Is the door higher up than the lamp?"}
+{"key": "i9b:h9b-test-003:obs_compass:953551", "question": "The fireplace is south of the chair. Picture yourself at the chair facing west: where is the table relative to you, in front or behind, left or right?"}
+{"key": "i9v3:h9-test-006:uns_clock", "question": "From the table, the picture is at 12 o'clock. Which clock position is the window from the table?"}
+{"key": "i8c:h8-calib-009:card_rel_query_from_premise:080714", "question": "Suppose the table is southeast of the cabinet. In which compass direction is the picture from the table?"}
+{"key": "i8c:h8-test-028:card_rel_reversed:452322", "question": "Assuming the chair is east of the TV, in which compass direction is the window from the chair?"}
+{"key": "i8c:h8-test-043:obs_object_facing:342378", "question": "Someone stands at the picture, facing the same way the sofa faces. Is the table in front of or behind them, and on their left or right?"}
+{"key": "i8v2:h8r-test-014:obs_compass:256817", "question": "The pillow lies east of the desk. A person stands at the desk facing north; is the door in front of or behind them, and on their left or right?"}
+{"key": "i8v2:h8r-test-007:unk_no_premise", "question": "What compass direction is the table from the bookshelf?"}
+{"key": "i8v2:h8r-test-010:obs_toward_turn270:103416", "question": "Imagine standing at the window facing the television, then turning left by 90 degrees. Where is the door relative to you, front or back, left or right?"}
+{"key": "i8c:h8-calib-018:obs_object_facing:342378", "question": "A person stands at the cabinet, facing the same direction the bookshelf faces. Where is the window relative to them: in front or behind, and left or right?"}
+{"key": "i8v2:h8r-test-025:unk_no_image", "question": "From the camera's perspective, is the bathtub to the left or right of the toilet?"}
+{"key": "i8v2:h8r-test-014:uns_distance", "question": "Which is closer to the desk: the door or the pillow?"}
+{"key": "i8c:h8-calib-020:obs_at_premise:036704", "question": "Picture yourself at the table, facing the bookshelf. Is the TV in front of you or behind you, and is it on your left or right?"}
+{"key": "i8c:h8-calib-018:uns_clock", "question": "From the cabinet, the bookshelf is at 12 o'clock. At which clock position can the window be found from the cabinet?"}
+{"key": "i8c:h8-calib-018:obs_compass:925937", "question": "The bookshelf is east of the cabinet. Someone stands at the cabinet facing east; where is the window relative to them, front or back and left or right?"}
+{"key": "i9v3:h9-test-009:card_rel_north:723958", "question": "If the couch is north of the window, in which compass direction is the television from the window?"}
+{"key": "i8c:h8-test-047:uns_clock", "question": "From the door, the window is at 12 o'clock. At what clock position is the picture from the door?"}
+{"key": "i8v2:h8r-test-013:uns_distance", "question": "Which is closer to the chair, the door or the pillow?"}
+{"key": "i8c:h8-test-022:obs_object_facing:342378", "question": "Imagine standing at the toilet, facing the same way the bathtub faces. Are the shelves in front of you or behind you, and on your left or right?"}
+{"key": "i8c:h8-test-030:unk_no_premise", "question": "In which compass direction is the couch from the television?"}
+{"key": "i9b:h9b-test-014:obs_toward_turn270:103416", "question": "A person stands at the chair facing the fireplace, then turns 90 degrees counterclockwise. Where is the shelf relative to them now: ahead or behind, left or right?"}
+{"key": "i8v2:h8r-test-010:unk_pronoun_anchor", "question": "As seen from image 1, where is the door located relative to it?"}
+{"key": "i9b:h9b-test-014:card_rel_north:723958", "question": "Suppose the fireplace is north of the chair. In which compass direction is the shelf from the chair?"}
+{"key": "i9b:h9b-test-004:unk_no_premise", "question": "What compass direction is the TV from the table?"}
+{"key": "i8c:h8-test-029:uns_two_premises", "question": "The window is east of the chair, and a person at the chair faces the window. In which compass direction is the cabinet from the chair, and is it on that person's left or right?"}
+{"key": "i8v2:h8r-test-010:obs_camera:054075", "question": "Someone stands at the window, facing the same direction the camera of image 2 was pointing. Is the door in front of or behind them, and to their left or right?"}
+{"key": "i8c:h8-test-047:obs_toward_turn270:103416", "question": "Imagine standing at the door looking at the window, then turning 90 degrees to your left. Where is the picture relative to you: in front or behind, and on the left or right?"}
+{"key": "i8c:h8-test-022:card_rel_other:477838", "question": "Given that the bathtub is southeast of the toilet, in which compass direction are the shelves from the toilet?"}
+{"key": "i9v3:h9-test-019:card_camera:601700", "question": "Suppose the second photo was taken with the camera facing southeast. What compass direction is the counter from the bookshelf?"}
+{"key": "i8c:h8-test-035:obs_camera:640453", "question": "A person stands at the door, facing the way the camera of the first photo was pointing. Where is the window relative to them, front or back and left or right?"}
+{"key": "i9v3:h9-test-008:ego:373719", "question": "From the viewpoint of the camera that took image 1, is the chair to the left or right of the window, and is it closer to or farther from that camera than the window?"}
+{"key": "i8c:h8-calib-011:obs_at_premise:036704", "question": "Picture yourself standing at the picture, facing the bookshelf. Is the door in front of you or behind you, and on your left or right?"}
+{"key": "i8c:h8-test-043:obs_toward_turn0:047298", "question": "Someone is at the picture, facing the couch. Where is the table relative to them: in front or behind, and to the left or right?"}
+{"key": "i8v2:h8r-test-028:obs_toward_turn270:103416", "question": "Imagine you stand at the television facing the chair, and then you turn 90 degrees to your left. Is the table in front of or behind you, and on your left or right?"}
+{"key": "i9v3:h9-test-010:unk_no_facing", "question": "A person is at the lamp, but which way they face isn't said. Is the table on their left or right?"}
+{"key": "i9v3:h9-test-021:obs_camera:640453", "question": "Picture someone standing at the TV, facing the same way the camera of image 1 was pointing. Where is the lamp relative to them: in front or behind, and left or right?"}
+{"key": "i8c:h8-calib-009:obs_toward_turn270:103416", "question": "A person stands at the cabinet facing the table, then turns 90 degrees to their left. Where is the picture relative to them, in front or behind, and on the left or right?"}
+{"key": "i8v2:h8r-test-012:ego:373719", "question": "From the viewpoint of the camera that took image 1, is the TV left or right of the fridge, and nearer to or farther from that camera than the fridge?"}
+{"key": "i8c:h8-test-045:obs_object_facing:342378", "question": "Imagine standing at the picture, facing the same direction the window faces. Is the door in front of or behind you, and to your left or right?"}
+{"key": "i8v2:h8r-test-025:obs_toward_turn180:000948", "question": "Someone at the toilet faces the shelves and then turns around. Is the bathtub now in front of or behind them, and on their left or right?"}
+{"key": "i8c:h8-calib-018:obs_toward_turn270:103416", "question": "Picture yourself at the cabinet facing the bookshelf; then turn 90 degrees to your left. Where is the window relative to you, front or back, left or right?"}
+{"key": "i9b:h9b-test-005:obs_camera:640453", "question": "A person stands at the fireplace, facing the same direction the camera of picture 1 was pointing. Is the TV in front of or behind them, and on their left or right?"}
+{"key": "i8v2:h8r-test-014:obs_toward_turn0:047298", "question": "Imagine standing at the desk, facing the pillow. Where is the door relative to you: in front or behind, and left or right?"}
+{"key": "i8v2:h8r-test-024:card_rel_query_from_premise:201493", "question": "Assume the couch is west of the television. In which compass direction is the table from the couch?"}
+{"key": "i9v3:h9-test-023:obs_object_facing:342378", "question": "Someone stands at the window, facing the same way the toilet faces. Is the sink in front of or behind them, and to their left or right?"}
+{"key": "i8v2:h8r-test-009:unk_no_premise", "question": "In which compass direction is the window from the lamp?"}
+{"key": "i9b:h9b-test-015:obs_toward_turn180:000948", "question": "Imagine you're at the table facing the chair, and then you do an about-face. Where is the cabinet relative to you now, front or back, left or right?"}
+{"key": "i9v3:h9-test-010:obs_object_facing:342378", "question": "A person stands at the lamp, facing the same way the couch faces. Is the table ahead of or behind them, and on their left or right?"}
+{"key": "i9v3:h9-test-002:uns_vertical", "question": "Is the pillow higher up than the door?"}
+{"key": "i8c:h8-test-046:card_rel_other:051936", "question": "The picture is southwest of the lamp. Relative to the lamp, which compass direction is the door in?"}
+{"key": "i8c:h8-test-023:card_facing:549167", "question": "Suppose the chair faces northeast (its front points northeast). What compass direction is the TV from the table?"}
+{"key": "i9v3:h9-test-008:unk_pronoun_anchor", "question": "In image 1, where is the chair relative to it?"}
+{"key": "i8c:h8-calib-019:obs_object_facing:342378", "question": "Picture yourself standing at the cabinet, facing the same way the window faces. Where is the lamp relative to you: in front or behind, and on your left or right?"}
+{"key": "i8v2:h8r-test-026:obs_camera:054075", "question": "Someone stands at the table, facing whichever way the camera of image 2 was pointing. Is the window in front of or behind them, and on their left or right?"}
+{"key": "i8v2:h8r-test-014:card_rel_north:723958", "question": "Given that the pillow is north of the desk, in which compass direction is the door from the desk?"}
+{"key": "i9b:h9b-test-014:obs_toward_turn0:047298", "question": "A person stands at the chair, facing the fireplace. Where is the shelf relative to them: in front or behind, left or right?"}
+{"key": "i9b:h9b-test-004:card_rel_north:723958", "question": "If the cabinet is due north of the table, in which compass direction is the TV from the table?"}
+{"key": "i8c:h8-test-030:uns_vertical", "question": "Is the couch higher up than the TV?"}
+{"key": "i9v3:h9-test-010:card_rel_query_from_premise:765944", "question": "Assume the sofa is northeast of the lamp. In which compass direction is the table from the sofa?"}
+{"key": "i8v2:h8r-test-001:obs_toward_turn180:000948", "question": "Imagine standing at the chair facing the dresser, then turning around. Is the couch now in front of or behind you, and to your left or right?"}
+{"key": "i8v2:h8r-test-023:obs_toward_turn0:047298", "question": "Someone stands at the refrigerator, facing the shelves. Is the sink in front of or behind them, and on their left or right?"}
+{"key": "i8v2:h8r-test-011:obs_at_premise:036704", "question": "Imagine standing at the picture and facing the television. Where is the door relative to you, ahead or behind, and left or right?"}
+{"key": "i8c:h8-test-022:card_rel_north:723958", "question": "The bathtub lies north of the toilet. In which compass direction are the shelves from the toilet?"}
+{"key": "i9b:h9b-test-000:obs_object_facing:342378", "question": "A person stands at the cabinet, facing the same way the sink faces. Where is the toilet relative to them: in front or behind, and left or right?"}
+{"key": "i8c:h8-calib-018:card_rel_reversed:295089", "question": "Suppose the cabinet is northwest of the bookshelf. Seen from the cabinet, in what compass direction does the window lie?"}
+{"key": "i9v3:h9-test-012:unk_no_premise", "question": "In which compass direction is the sofa from the fridge?"}
+{"key": "i9v3:h9-test-022:obs_object_facing:342378", "question": "Picture yourself at the sofa, facing the same way the table faces. Is the desk in front of you or behind you, and on your left or right?"}
+{"key": "i8c:h8-test-023:obs_toward_turn270:103416", "question": "A person at the table faces the chair and then turns 90 degrees to their left. Where is the TV relative to them, front or back and left or right?"}
+{"key": "i8c:h8-calib-010:uns_vertical", "question": "Is the picture higher up than the bookshelf?"}
+{"key": "i8v2:h8r-test-017:ego:373719", "question": "From the viewpoint of the camera that took image 1, is the lamp to the left or right of the shelves, and is it nearer to or farther from that camera than the shelves?"}
+{"key": "i9v3:h9-test-009:card_camera:455715", "question": "The second photo was taken with the camera facing south. In which compass direction is the television from the window?"}
+{"key": "i8v2:h8r-test-030:obs_compass:177513", "question": "Assume the TV is northeast of the window. A person stands at the window facing south; is the door in front of or behind them, and on their left or right?"}
+{"key": "i8c:h8-test-040:ego:388770", "question": "From the point of view of the camera that took image 2, is the bookshelf left or right of the chair, and nearer to or farther from that camera than the chair?"}
+{"key": "i8v2:h8r-test-002:obs_object_facing:342378", "question": "Imagine standing at the television, facing the same way the window faces. Is the sofa in front of you or behind you, and on your left or right?"}
+{"key": "i8c:h8-test-030:card_rel_other:536420", "question": "If the table is south of the television, in which compass direction is the sofa from the television?"}
+{"key": "i8c:h8-test-024:uns_distance", "question": "Which is closer to the chair: the desk or the door?"}
+{"key": "i8c:h8-test-031:unk_no_premise", "question": "What compass direction is the television from the picture?"}
+{"key": "i9b:h9b-test-005:card_rel_reversed:933181", "question": "Given that the fireplace is north of the cabinet, in which compass direction is the TV from the fireplace?"}
+{"key": "i8c:h8-test-024:card_rel_reversed:961475", "question": "Assume the chair sits to the southeast of the door. Which compass direction is the desk from the chair?"}
+{"key": "i8v2:h8r-test-014:card_rel_reversed:933181", "question": "If the desk lies due north of the pillow, in what compass direction would you find the door from the desk?"}
+{"key": "i8v2:h8r-test-008:card_rel_north:723958", "question": "In which compass direction is the table from the desk, given that the couch is north of the desk?"}
+{"key": "i9v3:h9-test-022:card_rel_query_from_premise:080714", "question": "The table is situated southeast of the sofa. From the table, in which compass direction does the desk lie?"}
+{"key": "i8c:h8-test-045:uns_vertical", "question": "Is the door positioned higher up than the painting?"}
+{"key": "i8c:h8-calib-000:obs_object_facing:342378", "question": "Imagine standing at the cabinet, facing the same direction the chair is facing. Is the bookshelf in front of you or behind you, and is it on your left or your right?"}
+{"key": "i9v3:h9-test-013:card_rel_reversed:295089", "question": "Suppose the window is northwest of the TV. In which compass direction does the door lie from the window?"}
+{"key": "i8c:h8-calib-007:card_rel_north:723958", "question": "Taking the sofa to be due north of the chair, what is the compass direction of the dresser from the chair?"}
+{"key": "i9v3:h9-test-023:obs_camera:640453", "question": "A person stands by the window, facing the same way the camera was pointing when image 1 was taken. Relative to them, is the sink in front or behind, and to the left or right?"}
+{"key": "i8v2:h8r-test-006:card_facing:549167", "question": "The fridge faces northeast, meaning its front points northeast. In which compass direction is the table from the couch?"}
+{"key": "i8c:h8-calib-005:card_rel_other:162114", "question": "Which compass direction is the window from the bed, if the cabinet can be found northwest of the bed?"}
+{"key": "i9v3:h9-test-012:obs_at_premise:036704", "question": "Picture yourself standing at the television and facing the refrigerator. Where is the sofa relative to you: in front or behind, on the left or the right?"}
+{"key": "i9v3:h9-test-011:obs_toward_turn180:000948", "question": "Someone stands at the shelves facing the door, then does an about-face. Where is the table relative to them now: in front of or behind them, and on their left or right?"}
+{"key": "i8v2:h8r-test-023:obs_compass:602622", "question": "The shelves are east of the refrigerator. If you stand at the refrigerator facing south, is the sink in front of you or behind you, and is it to your left or right?"}
+{"key": "i9b:h9b-test-012:card_facing:241495", "question": "Given that the table faces south (its front points south), which way on the compass does the chair lie from the cabinet?"}
+{"key": "i8c:h8-test-027:obs_camera:054075", "question": "Imagine standing at the bookcase, facing the direction the camera was pointing in the second photo. Is the sofa ahead of you or behind you, and to your left or right?"}
+{"key": "i9v3:h9-test-023:obs_toward_turn180:000948", "question": "A person at the window faces the toilet and then turns around. Where is the sink relative to the person now, front or back, left or right?"}
+{"key": "i8v2:h8r-test-011:obs_toward_turn270:103416", "question": "You are at the television, facing the picture. After you turn 90 degrees to your left, is the door in front of you or behind you, and to your left or right?"}
+{"key": "i8c:h8-test-035:ego:388770", "question": "From the viewpoint of the camera that took the second shot, is the window to the left or right of the door, and is it nearer to or farther from that camera than the door is?"}
+{"key": "i8c:h8-test-029:obs_toward_turn90:991951", "question": "Standing at the chair and facing the window, someone rotates 90\u00b0 clockwise. Is the cabinet now in front of or behind them, and on their left or right?"}
+{"key": "i9v3:h9-test-013:card_rel_query_from_premise:973753", "question": "With the TV located south of the window, what compass direction is the door from the TV?"}
+{"key": "i9b:h9b-test-013:obs_toward_turn180:000948", "question": "Imagine you stand at the TV facing the chair, then turn around. Where is the fireplace relative to you: front or back, left or right?"}
+{"key": "i8v2:h8r-test-000:card_rel_reversed:412282", "question": "If the television sits west of the door, what direction on the compass would you head to go from the television to the table?"}
+{"key": "i8c:h8-calib-018:obs_toward_turn0:047298", "question": "A person is standing at the cabinet, facing the bookshelf. Is the window in front of or behind this person, and to their left or right?"}
+{"key": "i8v2:h8r-test-024:obs_toward_turn0:047298", "question": "Suppose you stand at the TV and face the couch. Is the table in front of you or behind you, and on your left or your right?"}
+{"key": "i9v3:h9-test-023:obs_toward_turn90:991951", "question": "Someone stands at the window, facing the toilet, and then turns 90 degrees to the right. Where does the sink lie relative to them, in terms of front/back and left/right?"}
+{"key": "i9v3:h9-test-011:obs_toward_turn0:047298", "question": "Where is the table relative to a person who stands at the shelving facing the door? Is it in front or behind, to the left or right?"}
+{"key": "i8c:h8-test-044:uns_two_premises", "question": "The cabinet is east of the bed, and a person at the bed is facing the cabinet. In which compass direction is the desk from the bed, and is it on the person's left or right?"}
+{"key": "i8c:h8-calib-008:obs_toward_turn0:047298", "question": "Picture yourself at the cabinet, facing the bed. Is the window in front of you or behind you, and to your left or right?"}
+{"key": "i9v3:h9-test-012:obs_object_facing:342378", "question": "Stand at the fridge, facing the same direction that the TV faces. Is the couch in front of you or behind you, and on your left or right?"}
+{"key": "i8c:h8-test-028:obs_compass:209360", "question": "The television is northwest of the chair. A person stands at the chair facing north. Is the window in front of or behind them, and to their left or right?"}
+{"key": "i8v2:h8r-test-014:obs_toward_turn270:103416", "question": "Imagine someone at the desk, facing the cushion. They rotate 90\u00b0 counterclockwise. Where is the door now relative to them (front/back, left/right)?"}
+{"key": "i9b:h9b-test-015:unk_pronoun_anchor", "question": "As seen in image 1, where is the cabinet relative to it?"}
+{"key": "i8c:h8-calib-009:obs_toward_turn90:991951", "question": "Someone stands at the cabinet facing the table, then makes a quarter turn to the right. Is the picture in front of or behind them, and on their left or right?"}
+{"key": "i8v2:h8r-test-017:card_camera:529271", "question": "The second photo was taken with the camera pointed west. In which compass direction is the lamp from the shelves?"}
+{"key": "i8c:h8-test-042:obs_toward_turn180:000948", "question": "After standing at the television facing the sofa and then turning around, where would the door be relative to you: in front or behind, left or right?"}
+{"key": "i8c:h8-calib-007:card_facing:913521", "question": "Assume the couch faces southeast, i.e., its front points southeast. Which compass direction is the dresser from the chair?"}
+{"key": "i8c:h8-calib-021:ego:373719", "question": "Looking from where the camera of image 1 stood, is the cabinet left or right of the bookshelf, and is it closer to or farther from that camera than the bookshelf?"}
+{"key": "i8v2:h8r-test-023:obs_toward_turn270:103416", "question": "A person stands at the refrigerator facing the shelves, then turns 90\u00b0 to their left. Where is the sink relative to the person, front/back and left/right?"}
+{"key": "i9v3:h9-test-009:obs_at_premise:036704", "question": "Picture yourself sitting on the sofa, facing the window. Is the television in front of you or behind you, and to your left or right?"}
+{"key": "i8c:h8-calib-009:card_facing:241495", "question": "The table faces south, with its front pointing south. From the cabinet, in which compass direction is the picture?"}
+{"key": "i9v3:h9-test-008:uns_vertical", "question": "Is the chair higher up than the window?"}
+{"key": "i9v3:h9-test-000:obs_object_facing:342378", "question": "Someone is at the window, facing the same direction as the sofa faces. Where is the TV relative to them: in front or behind, and left or right?"}
+{"key": "i8v2:h8r-test-023:obs_at_premise:036704", "question": "Stand at the shelves and face the fridge. Is the sink in front of you or behind you, and on your left or right side?"}
+{"key": "i8c:h8-calib-020:card_rel_other:536420", "question": "Given that the table lies south of the bookshelf, where on the compass does the television fall relative to the bookshelf?"}
+{"key": "i8c:h8-test-033:card_facing:142372", "question": "The chair faces north (its front points north). What compass direction is the TV from the table?"}
+{"key": "i8c:h8-test-022:obs_toward_turn90:991951", "question": "Imagine standing at the toilet facing the tub, then rotating 90\u00b0 clockwise. Where are the shelves relative to you: front or back, left or right?"}
+{"key": "i8c:h8-calib-020:obs_toward_turn0:047298", "question": "A person stands at the bookshelf and faces the table. Is the television in front of or behind that person, and on their left or right?"}
+{"key": "i9v3:h9-test-002:card_rel_north:723958", "question": "Suppose the TV is due north of the door. Which compass direction is the pillow from the door?"}
+{"key": "i8c:h8-calib-005:obs_object_facing:342378", "question": "Someone stands at the bed, facing the same way the cabinet faces. Relative to this person, is the window in front or behind, and to the left or right?"}
+{"key": "i8v2:h8r-test-011:uns_two_premises", "question": "A person at the television faces the painting, which is east of the television. In which compass direction is the door from the television, and is it on the person's left or right?"}
+{"key": "i8c:h8-calib-000:obs_at_premise:036704", "question": "Where is the bookcase relative to someone who stands at the chair facing the cabinet? Is it in front or behind, to the left or right?"}
+{"key": "i8v2:h8r-test-007:card_camera:592991", "question": "If the camera was facing northwest when the 2nd view was taken, what compass direction is the table from the bookshelf?"}
+{"key": "i9b:h9b-test-000:obs_compass:626847", "question": "The sink is southeast of the cabinet. Standing at the cabinet and facing north, is the toilet in front of you or behind you, and to your left or right?"}
+{"key": "i9b:h9b-test-005:card_facing:142372", "question": "With the cabinet facing north (its front pointing north), in which compass direction is the TV from the fireplace?"}
+{"key": "i8v2:h8r-test-023:card_rel_other:463814", "question": "The shelves are to the west of the refrigerator. In what compass direction is the sink from the refrigerator?"}
+{"key": "i9v3:h9-test-011:obs_compass:912949", "question": "Assume the door is west of the shelving unit. If someone stands at the shelving unit facing north, where is the table relative to them: in front or behind, left or right?"}
+{"key": "i8c:h8-calib-008:card_rel_north:723958", "question": "Which compass direction is the window from the cabinet, given that the bed is north of the cabinet?"}
+{"key": "i8c:h8-calib-001:card_rel_reversed:920007", "question": "The table sits south of the television. In which compass direction can the cabinet be found from the table?"}
+{"key": "i8v2:h8r-test-011:ego:373719", "question": "From the viewpoint of the camera that took image 1, is the door to the left or the right of the TV, and is it nearer to or farther from that camera than the TV?"}
+{"key": "i8c:h8-calib-015:card_camera:464956", "question": "Image 1 was shot with the camera facing northeast. In which compass direction is the window from the toilet?"}
+{"key": "i8c:h8-calib-018:obs_camera:054075", "question": "Imagine a person at the cabinet looking in the same direction the camera of the second image was pointing. Is the window in front of or behind them, and on their left or right?"}
+{"key": "i8v2:h8r-test-001:obs_toward_turn0:047298", "question": "You stand at the chair, facing the chest of drawers. Where is the sofa relative to you: ahead or behind, left or right?"}
+{"key": "i8v2:h8r-test-006:uns_two_premises", "question": "Assume the refrigerator is east of the couch and someone at the couch is facing the refrigerator. In what compass direction is the table from the couch, and is it on that person's left or right?"}
+{"key": "i9b:h9b-test-014:card_camera:592991", "question": "Given that image 2 was taken with the camera facing northwest, which compass direction is the shelf from the chair?"}
+{"key": "i8c:h8-test-023:obs_toward_turn0:047298", "question": "Someone stands at the table and faces the chair. Where is the TV relative to them: front or back, left or right?"}
+{"key": "i9v3:h9-test-010:card_rel_reversed:382253", "question": "If the lamp is northeast of the sofa, which compass bearing leads from the lamp to the table?"}
+{"key": "i8c:h8-calib-021:obs_compass:252986", "question": "The table is to the southeast of the bookshelf. A person standing at the bookshelf faces east. Is the cabinet in front of or behind them, and on their left or right?"}
+{"key": "i8v2:h8r-test-008:card_rel_other:477838", "question": "Taking the couch to lie southeast of the desk, what compass direction is the table from the desk?"}
+{"key": "i9b:h9b-test-015:card_rel_north:723958", "question": "The chair is due north of the table. Looking from the table, which compass direction is the cabinet in?"}
+{"key": "i8c:h8-test-029:obs_object_facing:342378", "question": "Picture yourself at the chair, facing the same direction the window faces. Is the cabinet in front of you or behind you, and on your left or right?"}
+{"key": "i8v2:h8r-test-006:card_rel_query_from_premise:496337", "question": "Suppose the fridge sits east of the sofa. In which compass direction is the table from the fridge?"}
+{"key": "i8v2:h8r-test-021:card_camera:601714", "question": "The camera for the second photo was pointing north. What compass direction is the bookshelf from the television?"}
+{"key": "i8c:h8-test-031:unk_no_image", "question": "From the camera's perspective, is the television to the left or right of the picture?"}
+{"key": "i8v2:h8r-test-026:unk_no_standing", "question": "A person is facing the counter. Is the window to their left or right?"}
+{"key": "i9v3:h9-test-002:obs_toward_turn270:103416", "question": "Someone stands at the door facing the TV, then turns 90 degrees to the left. Is the pillow now in front of or behind them, and on their left or right?"}
+{"key": "i9v3:h9-test-010:obs_compass:252986", "question": "The sofa is southeast of the lamp. Imagine standing at the lamp facing east: is the table in front of you or behind you, and to your left or right?"}
+{"key": "i8v2:h8r-test-013:obs_at_premise:036704", "question": "A person stands at the pillow and faces the chair. Where is the door relative to this person (front or back, left or right)?"}
+{"key": "i8c:h8-test-022:obs_at_premise:036704", "question": "Imagine standing at the bathtub, facing the toilet. Are the shelves in front of you or behind you, and are they on your left or your right?"}
+{"key": "i9b:h9b-test-005:uns_two_premises", "question": "Say the cabinet is east of the fireplace and a person at the fireplace faces the cabinet. Which compass direction is the TV from the fireplace, and is the TV on the person's left or right?"}
+{"key": "i8c:h8-calib-000:obs_compass:912949", "question": "The chair is to the west of the cabinet. For a person standing at the cabinet and facing north, where is the bookshelf: in front or behind, to the left or right?"}
+{"key": "i8c:h8-test-023:obs_camera:054075", "question": "Someone stands at the table, facing the same direction the camera pointed in image 2. Where is the television relative to them: front or back, left or right?"}
+{"key": "i8v2:h8r-test-024:obs_toward_turn270:103416", "question": "Imagine you're at the TV facing the couch and you turn 90 degrees to your left. Is the table in front of or behind you now, and is it on your left or right?"}
+{"key": "i8v2:h8r-test-019:ego:373719", "question": "Seen from the camera that captured the first photo, is the lamp to the left or the right of the bookshelf, and is it nearer to or farther from that camera than the bookshelf?"}
+{"key": "i8v2:h8r-test-013:card_facing:241495", "question": "The pillow faces south (its front points south). In which compass direction is the door from the chair?"}
+{"key": "i8v2:h8r-test-026:card_facing:142372", "question": "Given that the countertop faces north, with its front pointing north, what compass direction is the window from the table?"}
+{"key": "i8v2:h8r-test-007:uns_distance", "question": "Which is closer to the bookshelf, the table or the picture?"}
+{"key": "i8c:h8-test-044:obs_toward_turn270:103416", "question": "A person standing at the bed faces the cabinet and then turns 90\u00b0 left. Where is the desk relative to them, front/back and left/right?"}
+{"key": "i9b:h9b-test-003:obs_toward_turn90:991951", "question": "You're at the chair, facing the fireplace, and you turn 90 degrees to the right. Is the table now in front of or behind you, and on your left or right?"}
+{"key": "i8v2:h8r-test-006:obs_camera:640453", "question": "Imagine sitting on the couch, facing the way the camera in image 1 was pointing. Where is the table relative to you, front or back and left or right?"}
+{"key": "i8c:h8-test-042:obs_toward_turn0:047298", "question": "From a spot at the television, facing the sofa, is the door in front of you or behind you, and is it to your left or right?"}
+{"key": "i8v2:h8r-test-027:unk_no_image", "question": "Is the door to the left or the right of the television from the camera's perspective?"}
+{"key": "i8c:h8-test-024:unk_pronoun_anchor", "question": "Where is the desk relative to it, as seen from image 1?"}
+{"key": "i9b:h9b-test-004:obs_object_facing:342378", "question": "Someone stands at the table, facing the same way the cabinet faces. Where is the TV relative to them: in front or behind, and left or right?"}
+{"key": "i9v3:h9-test-024:obs_toward_turn0:047298", "question": "Imagine standing at the window and facing the cupboard. Is the couch in front of you or behind you, and to your left or right?"}
+{"key": "i8c:h8-test-047:uns_vertical", "question": "Is the painting higher up than the door?"}
+{"key": "i8v2:h8r-test-009:card_rel_north:723958", "question": "Given the chair sits due north of the lamp, the window lies in which compass direction from the lamp?"}
+{"key": "i8v2:h8r-test-012:uns_distance", "question": "Which is closer to the refrigerator: the TV or the sofa?"}
+{"key": "i8c:h8-calib-019:uns_between", "question": "Is the lamp located between the cabinet and the window?"}
+{"key": "i8v2:h8r-test-026:uns_between", "question": "Does the window sit between the table and the counter?"}
+{"key": "i8v2:h8r-test-025:obs_toward_turn90:991951", "question": "Someone stands at the toilet facing the shelves, then turns 90 degrees to their right. Where is the bathtub relative to them, in front or behind and to the left or right?"}
+{"key": "i9v3:h9-test-002:ego:388770", "question": "From the viewpoint of the camera that took the second photo, is the pillow to the left or right of the door, and is it closer to or farther from that camera than the door?"}
+{"key": "i8c:h8-calib-009:obs_toward_turn0:047298", "question": "A person is at the cabinet, facing the table. Where is the picture relative to them: in front or behind, to the left or right?"}
+{"key": "i8v2:h8r-test-002:obs_toward_turn0:047298", "question": "Suppose you stand at the TV and face the window. Is the sofa in front of or behind you, and is it on your left or right?"}
+{"key": "i8c:h8-calib-021:card_rel_north:723958", "question": "The table is located north of the bookshelf. Going from the bookshelf to the cabinet, which compass direction would you travel?"}
+{"key": "i8v2:h8r-test-023:uns_clock", "question": "From the refrigerator, the shelves are at 12 o'clock. At what clock position is the sink from the refrigerator?"}
+{"key": "i9b:h9b-test-012:card_rel_other:536420", "question": "If the table is to the south of the cabinet, what is the compass direction from the cabinet to the chair?"}
+{"key": "i8v2:h8r-test-025:obs_camera:054075", "question": "Imagine standing at the toilet, facing the direction the camera was pointing in the second shot. Is the tub in front of you or behind you, and to your left or right?"}
+{"key": "i8c:h8-calib-004:obs_at_premise:036704", "question": "A person stands at the sofa facing the television. Where is the table relative to them: in front or behind, left or right?"}
+{"key": "i9b:h9b-test-000:card_rel_other:502430", "question": "The sink can be found northeast of the cabinet. What is the compass direction of the toilet from the cabinet?"}
+{"key": "i8c:h8-test-047:unk_no_standing", "question": "Someone faces the window. Is the picture on their left or their right?"}
+{"key": "i8v2:h8r-test-030:unk_no_image", "question": "From the camera's perspective, is the door left or right of the window?"}
+{"key": "i8v2:h8r-test-002:card_rel_reversed:412282", "question": "Assume the television is to the west of the window. Which way, by the compass, is the sofa from the television?"}
+{"key": "i8v2:h8r-test-023:card_camera:298319", "question": "If the second photo was taken with the camera facing northeast, in what compass direction is the sink from the fridge?"}
+{"key": "i8v2:h8r-test-025:obs_toward_turn270:103416", "question": "You're at the toilet, facing the shelves. Rotate 90\u00b0 counterclockwise. Where is the bathtub now relative to you: front or back, left or right?"}
+{"key": "i8v2:h8r-test-028:unk_no_facing", "question": "A person stands at the television. Is the table on their left or right?"}
+{"key": "i8c:h8-test-043:card_camera:909325", "question": "Photo 1 was taken with the camera facing north. Which compass direction is the table from the picture?"}
+{"key": "i8c:h8-test-023:uns_distance", "question": "Which one is closer to the table: the television or the chair?"}
+{"key": "i8c:h8-calib-007:card_rel_other:477838", "question": "Assume the sofa is southeast of the chair. From the chair, the dresser is in which compass direction?"}
+{"key": "i9v3:h9-test-018:card_camera:769115", "question": "In which compass direction is the TV from the chair, given that the first photo was taken with the camera facing northwest?"}
+{"key": "i9v3:h9-test-000:uns_between", "question": "Is the television located between the window and the couch?"}
+{"key": "i9v3:h9-test-002:unk_no_facing", "question": "Someone is standing at the door. Is the pillow on their left or right?"}
+{"key": "i9v3:h9-test-023:uns_between", "question": "Is the sink located between the window and the toilet?"}
+{"key": "i9b:h9b-test-004:uns_vertical", "question": "Is the TV higher up than the table?"}
+{"key": "i8c:h8-test-023:card_rel_query_from_premise:765944", "question": "With the chair positioned northeast of the table, which compass direction is the television from the chair?"}
+{"key": "i9v3:h9-test-007:unk_pronoun_anchor", "question": "In image 1, where is the sofa relative to it?"}
+{"key": "i8c:h8-calib-004:obs_compass:456120", "question": "The sofa is north of the TV. If a person stands at the TV facing north, is the table in front of or behind them, and on their left or right?"}
+{"key": "i9b:h9b-test-014:obs_toward_turn180:000948", "question": "Imagine standing at the chair facing the fireplace, then turning around. Where is the shelf relative to you: front or back, left or right?"}
+{"key": "i8c:h8-calib-021:obs_toward_turn180:000948", "question": "A person at the bookshelf faces the table and then turns to face the opposite way. Is the cabinet now in front of or behind them, and to their left or right?"}
+{"key": "i9b:h9b-test-014:card_facing:241495", "question": "Given that the fireplace faces south (its front points south), in which compass direction is the shelf from the chair?"}
+{"key": "i8c:h8-test-030:card_rel_query_from_premise:496337", "question": "The table is east of the television. Heading from the table, in which compass direction is the sofa?"}
+{"key": "i9v3:h9-test-006:ego:388770", "question": "From the viewpoint of the camera that took image 2, is the window on the left or right of the table, and is it nearer to or farther from that camera than the table?"}
+{"key": "i9b:h9b-test-003:obs_toward_turn180:000948", "question": "Someone stands at the chair facing the fireplace and does an about-face. Where is the table relative to them now: in front or behind, left or right?"}
+{"key": "i9b:h9b-test-013:obs_compass:741019", "question": "The chair is west of the TV. Standing at the TV and facing south, would the fireplace be in front of you or behind you, and to your left or right?"}
+{"key": "i8v2:h8r-test-010:card_rel_reversed:295089", "question": "Given that the window is to the northwest of the television, what compass direction is the door from the window?"}
+{"key": "i9v3:h9-test-024:unk_pronoun_anchor", "question": "As seen from image 1, where is the couch relative to it?"}
+{"key": "i8v2:h8r-test-024:unk_no_standing", "question": "A person is facing the sofa. Is the table to their left or to their right?"}
+{"key": "i9v3:h9-test-006:uns_between", "question": "Is the window located between the table and the picture?"}
+{"key": "i9v3:h9-test-007:obs_toward_turn90:991951", "question": "Picture yourself at the bookcase, facing the TV, then turning 90 degrees to your right. Is the sofa in front of you or behind you, and is it on your left or right?"}
+{"key": "i8v2:h8r-test-002:card_facing:549167", "question": "The window faces northeast (its front points northeast). Which compass direction is the sofa from the television?"}
+{"key": "i8v2:h8r-test-030:card_rel_reversed:961475", "question": "Suppose the window lies southeast of the TV. From the window, in which compass direction is the door?"}
+{"key": "i8v2:h8r-test-011:obs_object_facing:342378", "question": "A person stands at the television, facing the same direction the picture faces. Is the door in front of or behind them, and on their left or right?"}
+{"key": "i8v2:h8r-test-028:card_rel_other:162114", "question": "If the chair is northwest of the television, which way on the compass is the table from the television?"}
+{"key": "i9b:h9b-test-010:ego:373719", "question": "From the viewpoint of the camera that took photo 1, is the shelf to the left or right of the oven, and is it nearer to or farther from that camera than the oven?"}
+{"key": "i8c:h8-test-043:obs_camera:054075", "question": "Imagine standing at the painting, facing the same way the camera of image 2 was pointing. Is the table in front of you or behind you, and to your left or right?"}
+{"key": "i8c:h8-test-032:unk_no_standing", "question": "Someone faces the TV. Is the cabinet on their left or right?"}
+{"key": "i8c:h8-calib-006:uns_distance", "question": "Which is closer to the counter, the door or the shelves?"}
+{"key": "i8c:h8-calib-021:obs_toward_turn0:047298", "question": "Standing at the bookshelf and facing the table, is the cabinet in front of you or behind you, and is it to your left or right?"}
+{"key": "i9b:h9b-test-003:card_rel_query_from_premise:683471", "question": "Assume the fireplace is due north of the chair. In which compass direction is the table from the fireplace?"}
+{"key": "i9v3:h9-test-000:card_facing:913521", "question": "The couch faces southeast, so its front points southeast. What is the compass direction of the TV from the window?"}
+{"key": "i9b:h9b-test-000:uns_clock", "question": "Looking from the cabinet, the sink is at 12 o'clock. At which clock position is the toilet from the cabinet?"}
+{"key": "i9b:h9b-test-015:card_rel_reversed:933181", "question": "The table is north of the chair. Relative to the table, what compass direction does the cabinet lie in?"}
+{"key": "i9v3:h9-test-010:card_camera:298319", "question": "The camera was facing northeast when image 2 was taken. Which compass direction is the table from the lamp?"}
+{"key": "i8v2:h8r-test-001:unk_no_facing", "question": "A person is standing at the chair. Is the couch on their left or right?"}
+{"key": "i8v2:h8r-test-021:ego:388770", "question": "Seen from the camera that took the 2nd view, is the bookshelf to the left or right of the television, and is it nearer to or farther from that camera than the television?"}
+{"key": "i8c:h8-test-044:unk_no_image", "question": "From the camera's perspective, is the desk to the left or right of the bed?"}
+{"key": "i9v3:h9-test-009:unk_no_image", "question": "From the camera's perspective, is the TV left or right of the window?"}
+{"key": "i9v3:h9-test-010:ego:388770", "question": "From the viewpoint of the camera that took picture 2, is the table to the left or right of the lamp, and is it nearer to or farther from that camera than the lamp?"}
+{"key": "i8c:h8-test-042:card_facing:464654", "question": "Suppose the sofa faces east (its front points east). Which compass direction is the door from the TV?"}
+{"key": "i8c:h8-test-046:obs_object_facing:342378", "question": "Someone stands at the lamp, facing the same way the picture faces. Where is the door relative to this person: in front or behind, on the left or right?"}
+{"key": "i8c:h8-test-024:card_rel_query_from_premise:765944", "question": "If the door is situated northeast of the chair, in which compass direction is the desk from the door?"}
+{"key": "i8c:h8-calib-002:card_camera:793758", "question": "Image 2 was taken with the camera aimed east. From the lamp, in which compass direction is the window?"}
+{"key": "i9v3:h9-test-011:card_rel_north:723958", "question": "With the door to the north of the shelves, what compass direction is the table from the shelves?"}
+{"key": "i8v2:h8r-test-002:obs_toward_turn180:000948", "question": "You stand at the television facing the window, then turn around. Is the sofa in front of you or behind you now, and on your left or right?"}
+{"key": "i9v3:h9-test-013:card_camera:769115", "question": "Given that the camera faced northwest when image 1 was taken, in which compass direction is the door from the window?"}
+{"key": "i8v2:h8r-test-027:unk_no_facing", "question": "Someone stands at the TV. Is the door on their left or their right?"}
+{"key": "i8v2:h8r-test-008:ego:388770", "question": "From the viewpoint of the camera that took image 2, is the table to the left or right of the desk, and is it closer to or farther from that camera than the desk?"}
+{"key": "i8v2:h8r-test-007:obs_toward_turn0:047298", "question": "A person stands at the bookshelf, facing the picture. Where is the table relative to them: front or back, and left or right?"}
+{"key": "i8c:h8-calib-018:obs_toward_turn90:991951", "question": "Imagine standing at the cabinet facing the bookcase and then turning 90\u00b0 to the right. Is the window in front of you or behind you, and on your left or right?"}
+{"key": "i8v2:h8r-test-024:ego:388770", "question": "Looking from the camera that took the second shot, is the table to the left or right of the TV, and is it nearer to or farther from that camera than the TV?"}
+{"key": "i8v2:h8r-test-007:uns_between", "question": "Is the table located between the bookshelf and the picture?"}
+{"key": "i8v2:h8r-test-009:unk_no_image", "question": "Is the window left or right of the lamp from the camera's perspective?"}
+{"key": "i8c:h8-test-032:card_rel_north:723958", "question": "The television can be found to the north of the picture. Where, in compass terms, is the cabinet from the picture?"}
+{"key": "i8c:h8-calib-011:unk_no_standing", "question": "A person is facing the picture. Is the door to their left or right?"}
+{"key": "i8v2:h8r-test-008:card_rel_query_from_premise:080714", "question": "Assume the sofa lies southeast of the desk. From the sofa, which compass direction leads to the table?"}
+{"key": "i9b:h9b-test-014:obs_camera:640453", "question": "Someone stands at the chair, facing the same way the camera of image 1 was pointing. Is the shelf in front of them or behind them, and to their left or right?"}
+{"key": "i8v2:h8r-test-000:obs_toward_turn180:000948", "question": "Imagine you are at the television facing the door, and you turn around. Where is the table relative to you, front or back, left or right?"}
+{"key": "i9b:h9b-test-013:card_rel_reversed:382253", "question": "If the TV is northeast of the chair, in which compass direction is the fireplace from the TV?"}
+{"key": "i8c:h8-calib-018:obs_toward_turn180:000948", "question": "A person at the cabinet faces the bookshelf, then turns around. Is the window now in front of or behind them, and on their left or right?"}
+{"key": "i8c:h8-calib-007:unk_no_facing", "question": "Someone stands at the chair. Is the dresser on their left or right?"}
+{"key": "i8v2:h8r-test-025:unk_pronoun_anchor", "question": "Where is the bathtub relative to it, as seen in the first photo?"}
+{"key": "i8c:h8-test-047:obs_at_premise:036704", "question": "Imagine standing at the window, facing the door. Is the picture in front of you or behind you, and to your left or right?"}
+{"key": "i9v3:h9-test-007:uns_two_premises", "question": "The television is east of the bookshelf, and a person at the bookshelf faces the television. Which compass direction is the sofa from the bookshelf, and is it on the person's left or right?"}
+{"key": "i8c:h8-calib-021:obs_object_facing:342378", "question": "A person stands at the bookshelf, facing the same direction as the table faces. Is the cabinet in front of or behind them, and on their left or right?"}
+{"key": "i8v2:h8r-test-007:obs_object_facing:342378", "question": "Imagine standing at the bookcase, facing the same way the painting faces. Where is the table relative to you: front or back, left or right?"}
+{"key": "i9v3:h9-test-023:obs_toward_turn270:103416", "question": "A person stands at the window facing the toilet and then turns 90 degrees to the left. Is the sink in front of or behind them, and to their left or right?"}
+{"key": "i8v2:h8r-test-010:uns_distance", "question": "Which is closer to the window: the door or the TV?"}
+{"key": "i9b:h9b-test-006:ego:373719", "question": "From the viewpoint of the camera that took the first shot, is the cabinet to the left or right of the table, and is it nearer to or farther from that camera than the table?"}
+{"key": "i9v3:h9-test-024:obs_toward_turn270:103416", "question": "Someone stands at the window facing the cabinet, then rotates 90\u00b0 counterclockwise. Where is the sofa relative to them: in front or behind, and left or right?"}
+{"key": "i8c:h8-test-033:obs_camera:640453", "question": "Picture yourself at the table, facing the same way the camera of image 1 was pointing. Is the television ahead of you or behind you, and to your left or right?"}
+{"key": "i8c:h8-calib-007:uns_between", "question": "Is the dresser located between the chair and the sofa?"}
+{"key": "i8c:h8-test-032:obs_camera:640453", "question": "A person stands at the picture, facing the same direction the camera of image 1 was pointing. Where is the cabinet relative to them (front or back, left or right)?"}
+{"key": "i8c:h8-calib-009:card_rel_north:723958", "question": "The table lies north of the cabinet. In what compass direction is the picture from the cabinet?"}
+{"key": "i8c:h8-test-044:obs_toward_turn180:000948", "question": "Imagine standing at the bed facing the cabinet, then doing an about-face. Is the desk in front of you or behind you, and on your left or right?"}
+{"key": "i8c:h8-calib-006:card_rel_north:723958", "question": "With the shelves lying northward of the counter, in which compass direction does the door lie from the counter?"}
+{"key": "i9v3:h9-test-012:card_rel_query_from_premise:973753", "question": "Given that the television is south of the refrigerator, in which compass direction is the sofa from the television?"}
+{"key": "i9v3:h9-test-008:uns_clock", "question": "From the window, the cabinet is at 12 o'clock. At which clock position is the chair from the window?"}
+{"key": "i8v2:h8r-test-026:card_rel_reversed:920007", "question": "Assume the table is south of the counter. Which compass direction does the window lie in, starting from the table?"}
+{"key": "i8v2:h8r-test-001:unk_no_premise", "question": "In which compass direction is the sofa from the chair?"}
+{"key": "i8v2:h8r-test-023:card_rel_query_from_premise:434932", "question": "If the shelves are southwest of the refrigerator, which direction on the compass is the sink from the shelves?"}
+{"key": "i8c:h8-test-024:obs_toward_turn180:000948", "question": "Someone stands at the chair facing the door and then turns around. Is the desk in front of or behind them now, and to their left or right?"}
+{"key": "i8v2:h8r-test-023:obs_toward_turn180:000948", "question": "You stand at the fridge, facing the shelves, and then turn around. Where is the sink relative to you: in front or behind, left or right?"}
+{"key": "i8c:h8-calib-004:uns_vertical", "question": "Is the table higher up than the television?"}
+{"key": "i9b:h9b-test-000:uns_between", "question": "Is the toilet located between the cabinet and the sink?"}
+{"key": "i9b:h9b-test-003:uns_distance", "question": "Which is closer to the chair, the table or the fireplace?"}
+{"key": "i8v2:h8r-test-011:obs_toward_turn0:047298", "question": "Standing at the television and facing the picture, is the door in front of you or behind you, and on your left or right?"}
+{"key": "i9v3:h9-test-009:card_rel_query_from_premise:683471", "question": "Suppose the sofa is north of the window. Which compass bearing points from the sofa to the television?"}
+{"key": "i8c:h8-calib-010:ego:373719", "question": "Looking from the position of the camera behind image 1, is the picture to the left or right of the bookshelf, and is it nearer to or farther from that camera than the bookshelf?"}
+{"key": "i8c:h8-test-025:obs_camera:640453", "question": "Imagine standing at the bathtub, facing the way the camera of the first photo was pointing. Is the toilet in front of you or behind you, and to your left or right?"}
+{"key": "i8c:h8-test-045:card_rel_query_from_premise:973753", "question": "The window is to the south of the picture. From the window, where on the compass is the door?"}
+{"key": "i9v3:h9-test-002:card_rel_query_from_premise:434932", "question": "Given that the TV is southwest of the door, which compass direction is the pillow from the TV?"}
+{"key": "i9v3:h9-test-003:card_camera:769115", "question": "The first shot was taken with the camera facing northwest. In which compass direction is the sofa from the door?"}
+{"key": "i8v2:h8r-test-007:obs_toward_turn180:000948", "question": "A person at the bookshelf faces the picture and then turns around. Where is the table relative to them: front or back, left or right?"}
+{"key": "i9v3:h9-test-022:unk_no_premise", "question": "Which compass direction is the desk from the sofa?"}
+{"key": "i8c:h8-calib-001:card_rel_other:536420", "question": "If the television is south of the table, the cabinet lies in which compass direction from the table?"}
+{"key": "i8v2:h8r-test-013:obs_compass:279041", "question": "The pillow is northeast of the chair. A person stands at the chair, facing east. Is the door in front of or behind them, and on their left or right?"}
+{"key": "i9v3:h9-test-008:obs_at_premise:036704", "question": "Where is the chair, front or back and left or right, for someone standing at the cabinet and facing the window?"}
+{"key": "i8c:h8-calib-019:uns_clock", "question": "Viewed from the cabinet, the window is at 12 o'clock. At which clock position is the lamp from the cabinet?"}
+{"key": "i9b:h9b-test-014:obs_at_premise:036704", "question": "Stand at the fireplace and face the chair. Where does the shelf end up relative to you: in front or behind, left or right?"}
+{"key": "i9b:h9b-test-003:card_rel_reversed:775328", "question": "The chair is southwest of the fireplace. Which compass direction is the table from the chair?"}
+{"key": "i9v3:h9-test-022:obs_camera:640453", "question": "Someone sits on the sofa, facing the way the camera of the first photo was pointing. Where is the desk relative to them: front or back, left or right?"}
+{"key": "i8c:h8-calib-009:obs_object_facing:342378", "question": "A person stands at the cabinet, facing the same direction the table faces. Is the picture in front of or behind them, and to their left or right?"}
+{"key": "i8v2:h8r-test-028:obs_object_facing:342378", "question": "Imagine standing at the TV, facing the same way the chair faces. Where is the table relative to you: in front or behind, left or right?"}
+{"key": "i9v3:h9-test-000:card_rel_other:463814", "question": "With the couch located west of the window, which compass direction is the TV from the window?"}
+{"key": "i8c:h8-test-024:obs_toward_turn270:103416", "question": "Someone at the chair faces the door, then turns 90 degrees to their left. Where is the desk relative to them, in front or behind, and on the left or right?"}
+{"key": "i8c:h8-calib-014:obs_camera:054075", "question": "Imagine standing at the chair with your face turned the way the camera of picture 2 was pointing. Is the pillow in front of you or behind you, and to your left or right?"}
+{"key": "i8c:h8-test-023:card_rel_reversed:382253", "question": "The table is northeast of the chair. Which way is the television from the table, in compass terms?"}
+{"key": "i8v2:h8r-test-007:obs_toward_turn90:991951", "question": "A person stands at the bookshelf facing the picture, then turns 90 degrees to their right. Is the table in front of or behind them, and on their left or right?"}
+{"key": "i9v3:h9-test-014:obs_camera:640453", "question": "Someone stands at the shelves, facing the same way the camera of the first shot was pointing. Where is the fridge relative to them: front or back, left or right?"}
+{"key": "i8v2:h8r-test-010:uns_two_premises", "question": "The television is east of the window, and a person at the window is facing the television. In which compass direction is the door from the window, and is it on the person's left or right?"}
+{"key": "i8c:h8-calib-008:obs_toward_turn90:991951", "question": "You stand at the cabinet facing the bed, then turn 90\u00b0 to your right. Is the window in front of you or behind you, and on your left or right?"}
+{"key": "i8c:h8-test-029:obs_toward_turn270:103416", "question": "A person at the chair faces the window and then makes a quarter turn to the left. Where is the cabinet relative to them now: in front or behind, left or right?"}
+{"key": "i8c:h8-test-030:obs_compass:395752", "question": "The table is southwest of the television. If someone stands at the television facing west, is the sofa in front of or behind them, and to their left or right?"}
+{"key": "i8c:h8-test-042:uns_between", "question": "Is the door located between the television and the sofa?"}
+{"key": "i8v2:h8r-test-009:obs_compass:177513", "question": "The chair is northeast of the lamp. Imagine standing at the lamp facing south: is the window in front of you or behind you, and on your left or right?"}
+{"key": "i8c:h8-calib-004:card_rel_query_from_premise:973753", "question": "Suppose the sofa is south of the TV. Going from the sofa toward the table, which compass direction are you heading?"}
+{"key": "i8v2:h8r-test-028:obs_toward_turn90:991951", "question": "Someone stands at the television facing the chair, then makes a quarter turn clockwise. Where is the table relative to them now: front or back, left or right?"}
+{"key": "i8c:h8-test-046:unk_no_image", "question": "From the camera's perspective, is the door to the left or right of the lamp?"}
+{"key": "i9v3:h9-test-007:card_rel_reversed:412282", "question": "Given that the bookshelf is west of the television, which compass direction is the sofa from the bookshelf?"}
+{"key": "i8v2:h8r-test-019:card_camera:769115", "question": "If image 1 was taken with the camera facing northwest, in which compass direction is the lamp from the bookshelf?"}
+{"key": "i8c:h8-test-045:card_facing:786311", "question": "The window faces northwest (its front points northwest). In which compass direction is the door from the picture?"}
+{"key": "i8v2:h8r-test-012:uns_clock", "question": "From the refrigerator, the sofa is at 12 o'clock. At which clock position is the television from the refrigerator?"}
+{"key": "i8c:h8-test-029:obs_toward_turn180:000948", "question": "Imagine standing at the chair, facing the window, then turning around. Is the cabinet in front of you or behind you, and to your left or right?"}
+{"key": "i9b:h9b-test-015:obs_object_facing:342378", "question": "Standing at the table, a person faces in the same direction as the chair. Where is the cabinet relative to them: in front or behind, left or right?"}
+{"key": "i8c:h8-test-032:unk_no_facing", "question": "Someone stands at the picture. Is the cabinet on their left or right?"}
+{"key": "i9b:h9b-test-011:card_camera:909325", "question": "Assume the camera pointed north when the 1st view was captured. Which way on the compass is the stove from the dishwasher?"}
+{"key": "i8v2:h8r-test-018:ego:388770", "question": "Taking the viewpoint of the camera that shot image 2, are the shelves to the left or right of the door, and are they nearer to or farther from that camera than the door?"}
+{"key": "i8c:h8-calib-011:obs_toward_turn0:047298", "question": "If you stand at the bookshelf with the picture straight ahead of you, is the door in front of you or behind you, and to your left or right?"}
+{"key": "i8v2:h8r-test-029:obs_object_facing:342378", "question": "Facing the same way the door faces, someone stands at the window. Is the television ahead of them or behind them, and on their left or right?"}
+{"key": "i8v2:h8r-test-009:unk_pronoun_anchor", "question": "Where is the window relative to it, as seen from image 1?"}
+{"key": "i9v3:h9-test-000:obs_toward_turn270:103416", "question": "Imagine standing at the window facing the sofa, then turning 90 degrees to your left. Is the television in front of you or behind you, and on your left or right?"}
+{"key": "i8c:h8-test-024:obs_toward_turn90:991951", "question": "A person at the chair faces the door, then turns 90\u00b0 to the right. Where is the desk relative to them: front or back, left or right?"}
+{"key": "i9v3:h9-test-006:unk_no_standing", "question": "Someone is facing the picture. Is the window on their left or right?"}
+{"key": "i8c:h8-calib-020:obs_compass:256817", "question": "The table is east of the bookshelf. Picture someone at the bookshelf facing due north: is the television in front of or behind them, and on their left or right?"}
+{"key": "i8c:h8-test-029:card_rel_query_from_premise:765944", "question": "Assume the window lies northeast of the chair. From the window, what compass direction is the cabinet?"}
+{"key": "i8c:h8-test-044:uns_between", "question": "Is the desk located between the bed and the cabinet?"}
+{"key": "i8v2:h8r-test-014:obs_at_premise:036704", "question": "Where is the door relative to a person standing at the pillow and facing the desk? Say whether it is in front or behind, and left or right."}

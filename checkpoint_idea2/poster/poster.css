@@ -1,0 +1,59 @@
+@page { size: 40in 30in; margin: 0; }
+:root {
+  --ink: #182a31;
+  --muted: #455b62;
+  --teal: #0d6b63;
+  --rule: #cedbd7;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); font: 26pt/1.28 Arial, sans-serif; background: #eaf0ee; }
+.poster {
+  width: 40in;
+  height: 30in;
+  background: white;
+  padding: .85in 1.02in .7in;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+header { border-bottom: .075in solid var(--teal); padding: .02in 0 .48in; }
+header p { margin: 0; }
+.course { color: var(--teal); font-size: 21pt; font-weight: 700; letter-spacing: .085em; }
+h1 { margin: .10in 0 .17in; font-size: 77pt; line-height: 1.05; letter-spacing: -.028em; }
+.authors { font-size: 29pt; color: var(--muted); }
+main {
+  display: grid;
+  grid-template-columns: 9.45in minmax(0, 1fr) 12.65in;
+  gap: .61in;
+  flex: 1 1 auto;
+  padding-top: .63in;
+}
+section + section { border-left: .022in solid var(--rule); padding-left: .59in; }
+h2 { color: var(--teal); font-size: 40pt; line-height: 1.03; margin: 0 0 .3in; }
+h3 { font-size: 31pt; line-height: 1.08; margin: .44in 0 .20in; }
+p { margin: 0 0 .3in; }
+figure { margin: .35in 0; }
+figure img { width: 100%; display: block; }
+figcaption { color: var(--muted); font-size: 23pt; margin-top: .1in; }
+.pair { margin: .50in 0 .24in; }
+.reference-answers { margin: .34in 0 .35in; border-top: .026in solid var(--rule); }
+.reference-answers p { display: flex; justify-content: space-between; margin: 0; padding: .14in .03in; border-bottom: .026in solid var(--rule); }
+.reference-answers strong { color: var(--teal); letter-spacing: .045em; }
+.callout { padding: .20in .26in; margin-top: .45in; border-left: .055in solid var(--teal); background: #edf6f2; }
+.pipeline { margin: .30in 0 .49in; }
+.results figure { margin: .35in 0 .45in; }
+.results figure + figure { border-top: .02in solid var(--rule); padding-top: .26in; }
+.results figure h3 { margin: 0 0 .15in; }
+footer {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  border-top: .025in solid var(--rule);
+  padding-top: .22in;
+  font-size: 21pt;
+  margin-top: .24in;
+}
+@media print {
+  html, body { width: 40in; height: 30in; margin: 0; background: white; }
+  .poster { margin: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

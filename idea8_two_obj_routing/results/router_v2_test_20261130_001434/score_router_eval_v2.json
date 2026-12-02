@@ -1,0 +1,122 @@
+{
+ "llm": {
+  "tuple": "95/96",
+  "tuple_wilson": [
+   0.943,
+   0.998
+  ],
+  "frame": "95/96",
+  "under_flagged": "20/24",
+  "tuple_rate": 0.99,
+  "frame_rate": 0.99,
+  "under_rate": 0.833
+ },
+ "rule": {
+  "tuple": "22/96",
+  "tuple_wilson": [
+   0.156,
+   0.323
+  ],
+  "frame": "43/96",
+  "under_flagged": "23/24",
+  "tuple_rate": 0.229,
+  "frame_rate": 0.448,
+  "under_rate": 0.958
+ },
+ "G1_pass": true,
+ "failure_slots": {
+  "frame_type+ego_view": 1,
+  "frame_type+ego_view+target+anchor": 1,
+  "frame_type+target+anchor+premise": 3
+ },
+ "failures": [
+  [
+   "h8-calib-017#2",
+   [
+    "frame_type",
+    "ego_view"
+   ],
+   "Standing where the first photo was taken, how would you describe the location of the doorway with respect to the painting?",
+   {
+    "frame_type": "unknown",
+    "ego_view": null,
+    "target": "doorway",
+    "anchor": "painting",
+    "premise": null,
+    "guard": "missing_premise"
+   }
+  ],
+  [
+   "under-2#1",
+   [
+    "frame_type",
+    "ego_view",
+    "target",
+    "anchor"
+   ],
+   "Seen from where the photo was taken, where's the TV relative to the couch?",
+   {
+    "frame_type": "ego",
+    "ego_view": 1,
+    "target": "tv",
+    "anchor": "couch",
+    "premise": null,
+    "guard": null
+   }
+  ],
+  [
+   "under-14#1",
+   [
+    "frame_type",
+    "target",
+    "anchor",
+    "premise"
+   ],
+   "Taking north to be straight ahead, which direction is the door from the bed?",
+   {
+    "frame_type": "cardinal",
+    "ego_view": null,
+    "target": "door",
+    "anchor": "bed",
+    "premise": "north",
+    "guard": null
+   }
+  ],
+  [
+   "under-17#1",
+   [
+    "frame_type",
+    "target",
+    "anchor",
+    "premise"
+   ],
+   "If I stand between the sofa and the TV, where is the table relative to me?",
+   {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "table",
+    "anchor": "sofa",
+    "premise": "tv",
+    "guard": null
+   }
+  ],
+  [
+   "under-18#1",
+   [
+    "frame_type",
+    "target",
+    "anchor",
+    "premise"
+   ],
+   "Someone stands at the desk and faces north. Where is the door relative to them?",
+   {
+    "frame_type": "observer",
+    "ego_view": null,
+    "target": "door",
+    "anchor": "desk",
+    "premise": "north",
+    "guard": null
+   }
+  ]
+ ]
+}

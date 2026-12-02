@@ -1,0 +1,360 @@
+{
+  "models": {
+    "facebook/VGGT-1B": {
+      "ok": true,
+      "gated": false,
+      "sha": "860abec7937da0a4c03c41d3c269c366e82abdf9"
+    },
+    "google/siglip2-so400m-patch14-384": {
+      "ok": true,
+      "gated": false,
+      "sha": "e8e487298228002f3d8a82e0cd5c8ea9c567f57f"
+    },
+    "google/siglip-so400m-patch14-384": {
+      "ok": true,
+      "gated": false,
+      "sha": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3"
+    },
+    "Qwen/Qwen3-VL-8B-Instruct": {
+      "ok": true,
+      "gated": false,
+      "sha": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b"
+    },
+    "Qwen/Qwen2.5-VL-7B-Instruct": {
+      "ok": true,
+      "gated": false,
+      "sha": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+    }
+  },
+  "sat": {
+    "splits": [
+      "train",
+      "static",
+      "val",
+      "test"
+    ],
+    "files": [
+      {
+        "path": ".gitattributes",
+        "size_mb": 0.0
+      },
+      {
+        "path": "README.md",
+        "size_mb": 0.0
+      },
+      {
+        "path": "SAT_static.parquet",
+        "size_mb": 2633.07
+      },
+      {
+        "path": "SAT_test.parquet",
+        "size_mb": 88.17
+      },
+      {
+        "path": "SAT_train.parquet",
+        "size_mb": 4558.51
+      },
+      {
+        "path": "SAT_val.parquet",
+        "size_mb": 283.47
+      }
+    ],
+    "val": {
+      "error": "An error occurred while generating the dataset"
+    },
+    "test": {
+      "error": "An error occurred while generating the dataset"
+    },
+    "train": {
+      "error": "Nested data conversions not implemented for chunked array outputs"
+    }
+  },
+  "blink": {
+    "Multi-view_Reasoning": {
+      "val_rows": 133,
+      "columns": [
+        "idx",
+        "question",
+        "sub_task",
+        "image_1",
+        "image_2",
+        "image_3",
+        "image_4",
+        "choices",
+        "answer",
+        "prompt",
+        "explanation"
+      ],
+      "n_images": {
+        "2": 133
+      },
+      "answers": {
+        "(B)": 74,
+        "(A)": 59
+      },
+      "examples": [
+        {
+          "idx": "val_Multi-view_Reasoning_1",
+          "question": "The images are frames from a video. The first image is from the beginning of the video and the second image is from the end. Is the camera moving left or right when shooting the video? Select between A and B.",
+          "choices": [
+            "left",
+            "right"
+          ],
+          "answer": "(B)",
+          "prompt_head": "The images are frames from a video. The video is shooting a static scene. The camera is either moving clockwise (left) or counter-clockwise (right) around the object. The first image is from the beginning of the video and the second image is from the end. Is t",
+          "n_images": 2
+        },
+        {
+          "idx": "val_Multi-view_Reasoning_2",
+          "question": "The images are frames from a video. The first image is from the beginning of the video and the second image is from the end. Is the camera moving left or right when shooting the video? Select between A and B.",
+          "choices": [
+            "left",
+            "right"
+          ],
+          "answer": "(A)",
+          "prompt_head": "The images are frames from a video. The video is shooting a static scene. The camera is either moving clockwise (left) or counter-clockwise (right) around the object. The first image is from the beginning of the video and the second image is from the end. Is t",
+          "n_images": 2
+        },
+        {
+          "idx": "val_Multi-view_Reasoning_3",
+          "question": "The images are frames from a video. The first image is from the beginning of the video and the second image is from the end. Is the camera moving left or right when shooting the video? Select between A and B.",
+          "choices": [
+            "left",
+            "right"
+          ],
+          "answer": "(A)",
+          "prompt_head": "The images are frames from a video. The video is shooting a static scene. The camera is either moving clockwise (left) or counter-clockwise (right) around the object. The first image is from the beginning of the video and the second image is from the end. Is t",
+          "n_images": 2
+        },
+        {
+          "idx": "val_Multi-view_Reasoning_4",
+          "question": "The images are frames from a video. The first image is from the beginning of the video and the second image is from the end. Is the camera moving left or right when shooting the video? Select between A and B.",
+          "choices": [
+            "left",
+            "right"
+          ],
+          "answer": "(A)",
+          "prompt_head": "The images are frames from a video. The video is shooting a static scene. The camera is either moving clockwise (left) or counter-clockwise (right) around the object. The first image is from the beginning of the video and the second image is from the end. Is t",
+          "n_images": 2
+        }
+      ]
+    },
+    "Spatial_Relation": {
+      "val_rows": 143,
+      "columns": [
+        "idx",
+        "question",
+        "sub_task",
+        "image_1",
+        "image_2",
+        "image_3",
+        "image_4",
+        "choices",
+        "answer",
+        "prompt",
+        "explanation"
+      ],
+      "n_images": {
+        "1": 143
+      },
+      "answers": {
+        "(A)": 77,
+        "(B)": 66
+      },
+      "examples": [
+        {
+          "idx": "val_Spatial_Relation_1",
+          "question": "Is the car beneath the cat?",
+          "choices": [
+            "yes",
+            "no"
+          ],
+          "answer": "(B)",
+          "prompt_head": "Is the car beneath the cat?\nSelect from the following choices.\n(A) yes\n(B) no",
+          "n_images": 1
+        },
+        {
+          "idx": "val_Spatial_Relation_2",
+          "question": "Is the car under the cat?",
+          "choices": [
+            "yes",
+            "no"
+          ],
+          "answer": "(A)",
+          "prompt_head": "Is the car under the cat?\nSelect from the following choices.\n(A) yes\n(B) no",
+          "n_images": 1
+        },
+        {
+          "idx": "val_Spatial_Relation_3",
+          "question": "Is the bed at the right side of the dining table?",
+          "choices": [
+            "yes",
+            "no"
+          ],
+          "answer": "(A)",
+          "prompt_head": "Is the bed at the right side of the dining table?\nSelect from the following choices.\n(A) yes\n(B) no",
+          "n_images": 1
+        },
+        {
+          "idx": "val_Spatial_Relation_4",
+          "question": "Is the bowl in front of the apple?",
+          "choices": [
+            "yes",
+            "no"
+          ],
+          "answer": "(A)",
+          "prompt_head": "Is the bowl in front of the apple?\nSelect from the following choices.\n(A) yes\n(B) no",
+          "n_images": 1
+        }
+      ]
+    },
+    "Relative_Depth": {
+      "val_rows": 124,
+      "columns": [
+        "idx",
+        "question",
+        "sub_task",
+        "image_1",
+        "image_2",
+        "image_3",
+        "image_4",
+        "choices",
+        "answer",
+        "prompt",
+        "explanation"
+      ],
+      "n_images": {
+        "1": 124
+      },
+      "answers": {
+        "(A)": 64,
+        "(B)": 60
+      },
+      "examples": [
+        {
+          "idx": "val_Relative_Depth_1",
+          "question": "Which point is closer to the camera?",
+          "choices": [
+            "A is closer",
+            "B is closer"
+          ],
+          "answer": "(B)",
+          "prompt_head": "Two points are circled on the image, labeled by A and B beside each circle. Which point is closer to the camera?\nSelect from the following choices.\n(A) A is closer\n(B) B is closer",
+          "n_images": 1
+        },
+        {
+          "idx": "val_Relative_Depth_2",
+          "question": "Which point is closer to the camera?",
+          "choices": [
+            "A is closer",
+            "B is closer"
+          ],
+          "answer": "(B)",
+          "prompt_head": "Two points are circled on the image, labeled by A and B beside each circle. Which point is closer to the camera?\nSelect from the following choices.\n(A) A is closer\n(B) B is closer",
+          "n_images": 1
+        },
+        {
+          "idx": "val_Relative_Depth_3",
+          "question": "Which point is closer to the camera?",
+          "choices": [
+            "A is closer",
+            "B is closer"
+          ],
+          "answer": "(B)",
+          "prompt_head": "Two points are circled on the image, labeled by A and B beside each circle. Which point is closer to the camera?\nSelect from the following choices.\n(A) A is closer\n(B) B is closer",
+          "n_images": 1
+        },
+        {
+          "idx": "val_Relative_Depth_4",
+          "question": "Which point is closer to the camera?",
+          "choices": [
+            "A is closer",
+            "B is closer"
+          ],
+          "answer": "(A)",
+          "prompt_head": "Two points are circled on the image, labeled by A and B beside each circle. Which point is closer to the camera?\nSelect from the following choices.\n(A) A is closer\n(B) B is closer",
+          "n_images": 1
+        }
+      ]
+    },
+    "Visual_Correspondence": {
+      "val_rows": 172,
+      "columns": [
+        "idx",
+        "question",
+        "sub_task",
+        "image_1",
+        "image_2",
+        "image_3",
+        "image_4",
+        "choices",
+        "answer",
+        "prompt",
+        "explanation"
+      ],
+      "n_images": {
+        "2": 172
+      },
+      "answers": {
+        "(A)": 51,
+        "(C)": 44,
+        "(D)": 44,
+        "(B)": 33
+      },
+      "examples": [
+        {
+          "idx": "val_Visual_Correspondence_1",
+          "question": "Which point is corresponding to the reference point?",
+          "choices": [
+            "Point A",
+            "Point B",
+            "Point C",
+            "Point D"
+          ],
+          "answer": "(C)",
+          "prompt_head": "A point is circled on the first image, labeled with REF. We change the camera position or lighting and shoot the second image. You are given multiple red-circled points on the second image, choices of \"A, B, C, D\" are drawn beside each circle. Which point on t",
+          "n_images": 2
+        },
+        {
+          "idx": "val_Visual_Correspondence_2",
+          "question": "Which point is corresponding to the reference point?",
+          "choices": [
+            "Point A",
+            "Point B",
+            "Point C",
+            "Point D"
+          ],
+          "answer": "(D)",
+          "prompt_head": "A point is circled on the first image, labeled with REF. We change the camera position or lighting and shoot the second image. You are given multiple red-circled points on the second image, choices of \"A, B, C, D\" are drawn beside each circle. Which point on t",
+          "n_images": 2
+        },
+        {
+          "idx": "val_Visual_Correspondence_3",
+          "question": "Which point is corresponding to the reference point?",
+          "choices": [
+            "Point A",
+            "Point B",
+            "Point C",
+            "Point D"
+          ],
+          "answer": "(D)",
+          "prompt_head": "A point is circled on the first image, labeled with REF. We change the camera position or lighting and shoot the second image. You are given multiple red-circled points on the second image, choices of \"A, B, C, D\" are drawn beside each circle. Which point on t",
+          "n_images": 2
+        },
+        {
+          "idx": "val_Visual_Correspondence_4",
+          "question": "Which point is corresponding to the reference point?",
+          "choices": [
+            "Point A",
+            "Point B",
+            "Point C",
+            "Point D"
+          ],
+          "answer": "(D)",
+          "prompt_head": "A point is circled on the first image, labeled with REF. We change the camera position or lighting and shoot the second image. You are given multiple red-circled points on the second image, choices of \"A, B, C, D\" are drawn beside each circle. Which point on t",
+          "n_images": 2
+        }
+      ]
+    }
+  }
+}

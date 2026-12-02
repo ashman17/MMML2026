@@ -1,0 +1,55 @@
+{
+ "hand_check": "all 420 test items read against their specs; option texts also checked mechanically (tools/check_options.py), 34 flags all synonyms",
+ "edits": [
+  {
+   "wid": "p0-test-0155",
+   "reason": "stem identical or near-identical (ratio>0.9) to a dev stem; reworded by a fresh blind writer subagent from the same spec",
+   "old": "In the frame of reference of the camera for Image 2, where is the bed relative to the table?",
+   "new": "Picture yourself standing exactly where the photo for Image 2 was shot, looking the same way the lens pointed. From that spot, how is the bed placed compared with the table?"
+  },
+  {
+   "wid": "p0-test-0069",
+   "reason": "stem identical or near-identical (ratio>0.9) to a dev stem; reworded by a fresh blind writer subagent from the same spec",
+   "old": "Using the viewpoint of the camera behind Image 4, where is the stool relative to the cabinet?",
+   "new": "Take the perspective of whoever shot picture 4, facing wherever that lens faced. Describe the stool's position with respect to the cabinet."
+  },
+  {
+   "wid": "p0-test-0166",
+   "reason": "stem identical or near-identical (ratio>0.9) to a dev stem; reworded by a fresh blind writer subagent from the same spec",
+   "old": "When Image 2 was captured, which of these four objects was nearest to the camera?",
+   "new": "Consider the instant photo 2 was snapped. Out of the bathtub, toilet, sink and cabinet, which one did the camera have the shortest distance to at that time?"
+  },
+  {
+   "wid": "p0-test-0171",
+   "reason": "stem identical or near-identical (ratio>0.9) to a dev stem; reworded by a fresh blind writer subagent from the same spec",
+   "old": "Of the four objects named below, which one was closest to the camera when Image 1 was taken?",
+   "new": "Picture 1 was shot from one particular spot in the room. At that moment, which of the four objects listed lay nearest the lens?"
+  },
+  {
+   "wid": "p0-test-0332",
+   "reason": "stem identical or near-identical (ratio>0.9) to a dev stem; reworded by a fresh blind writer subagent from the same spec",
+   "old": "Where is the chair relative to the photographer's position and facing direction for Image 1?",
+   "new": "Using camera 1's location and the way it was aimed as the reference, which quadrant around that camera contains the chair?"
+  },
+  {
+   "wid": "p0-test-0339",
+   "reason": "stem identical or near-identical (ratio>0.9) to a dev stem; reworded by a fresh blind writer subagent from the same spec",
+   "old": "Between Image 1 and Image 2, how did the camera's horizontal heading change?",
+   "new": "The photographer took image 1 and then image 2. Ignoring any tilt up or down, by how much and in which direction did the camera's facing direction rotate?"
+  },
+  {
+   "wid": "p0-test-0344",
+   "reason": "stem identical or near-identical (ratio>0.9) to a dev stem; reworded by a fresh blind writer subagent from the same spec",
+   "old": "Which best describes the change in the camera's heading (its horizontal facing direction) between the first and second images?",
+   "new": "Compare the direction the lens faces in photo 1 with the direction it faces in photo 2, looking only at left-right rotation. What happened to the camera's heading?"
+  },
+  {
+   "wid": "p0-test-0388",
+   "reason": "stem identical or near-identical (ratio>0.9) to a dev stem; reworded by a fresh blind writer subagent from the same spec",
+   "old": "Where was the camera of the second image placed relative to the camera of the first image, given the first camera's position and heading?",
+   "new": "Treat camera 1 as the origin, with the way it was pointing counted as forward. In which region around it was the camera for image 2 standing?"
+  }
+ ],
+ "drop": [],
+ "ext_hand_check": "all 54 A4 extension items read against their specs; no errors"
+}

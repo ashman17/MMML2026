@@ -1,0 +1,78 @@
+{
+ "created": "2026-12-01 12:36:42",
+ "task": "idea10 P2 learned router",
+ "comparator": "F1",
+ "comparator_rule": "frozen arm (F0/F1) with higher dev exact-parse; F1 127/140 vs F0 78/140",
+ "f1_prompt": "revision 2 (prompts.FEWSHOT_PROMPT), chosen by the tie rule in PLAN.md D3",
+ "arms": {
+  "F0": [
+   "8b",
+   "router_v2"
+  ],
+  "F1": [
+   "8b",
+   "fewshot rev2"
+  ],
+  "L8": [
+   "8b",
+   "lora8_s42"
+  ],
+  "L2": [
+   "2b",
+   "lora2_s42"
+  ]
+ },
+ "models": {
+  "8b": "Qwen/Qwen3-VL-8B-Instruct@0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+  "2b": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203"
+ },
+ "gates": {
+  "G1_exact_margin_pp": 10.0,
+  "G1_p": 0.05,
+  "G2_fa_le_comparator": true,
+  "G2_false_abstain_slack_pp": 5.0,
+  "G3_conv_margin_pp": 10.0,
+  "G3_p": 0.05,
+  "G4_p": 0.05,
+  "G5_canonical_slack_pp": 5.0
+ },
+ "test": {
+  "n": 280,
+  "answerable": 210,
+  "abstain": 70,
+  "abstain_uncontested": 52,
+  "strata": {
+   "canonical": 60,
+   "convention": 100,
+   "paraphrase": 50,
+   "abstain": 70
+  }
+ },
+ "held_out_runs_once": [
+  "test",
+  "legacy_r"
+ ],
+ "files": {
+  "idea10_learned_router/PLAN.md": "37da1aec7781194e738a028207ab2a9281e984d55ea7ebaabf5cba3ad32d5d4d",
+  "idea10_learned_router/schema.py": "ad5f6aa8bfea12e30d9eb061d19605e12e431bdb03a0c7e70bd445f05a3ebf7a",
+  "idea10_learned_router/prompts.py": "9c7427b54134045547e25b5b9dc19f6ae8bdc95e29d14ec7c14a9c944bc3c39f",
+  "idea10_learned_router/score.py": "35d3db65205c057ffbdc2ad05896ca2c719473f28412626fc91885ff19bf438e",
+  "idea10_learned_router/modal_router.py": "a48554b5156396ae027399854453e4a2e8a9cedfab5060669998f7df3ecc3cdb",
+  "idea10_learned_router/build_data.py": "7702ae952074614245b70da2bc0974a0df9f3f592547170d7bc3e68751a14c95",
+  "idea10_learned_router/build_specs.py": "686a054671c044745190bf82b5954b71001468376a3aa90d77532dc606de4630",
+  "idea10_learned_router/build_train_specs.py": "cf166c504c5526711ce6ed39b476dd5ea4495839b7a1401c1cb866aed49df501",
+  "idea10_learned_router/data/test.jsonl": "9a724bffc5179a546447d00e41dbaa85a46e19ea5f5bf6eb0d1249cd3d35f8af",
+  "idea10_learned_router/data/legacy_r.jsonl": "96e336897b985a7c838d601ae602cf0c1a1120603928f4ea7b3221a94b4994bc",
+  "idea10_learned_router/data/train.jsonl": "a3dd84930dfc05477c7cab9907525faf525ee4d9aa31fca9923970101117c629",
+  "idea10_learned_router/data/dev.jsonl": "463b2bf64d1909a41df2901a9107ddc1728ea7b0a30e11565e24c074a5f981ba",
+  "idea10_learned_router/specs/test_specs.jsonl": "ace6940ecbae71a99b9622318b9a35abc8dc5b4ad8894c2307a1bdbd3e0cf760",
+  "idea10_learned_router/specs/scene_split.json": "f62aa080b2672946f7c6951fa1b374856e89df9fdfbb972d374a8713a3d424a5",
+  "idea10_learned_router/wordings/test_blind.jsonl": "6ef86ae0df07182a05cf772267af884109a7770939e1c3a2b373d206a863ea27",
+  "idea10_learned_router/wordings/test_briefs.txt": "89b8013be2ed6061982a24cf429da221338353cdfedfc0e81492206a3bb126ff",
+  "idea10_learned_router/wordings/test_review.json": "78b596741c9688b512d46010e7fe477ac3fb2a55986163e2a0ab3c56af645bbf",
+  "idea10_learned_router/results/train_lora8_s42.json": "74fc931c8e2f7121ab3a05f8ac150365ee99fcd4f431cbb50d0ef7e4ad32d2a8",
+  "idea10_learned_router/results/train_lora2_s42.json": "e1a60aef64f5888d7a1126bfb5e189ad75e4ce4655694972d0a5155d62940955",
+  "idea8_two_obj_routing/router_v2.py": "a013c3aac17be3f55dcd535045c106d53cd9709c48b143cfa7fa2b6caf868607",
+  "idea8_two_obj_routing/router.py": "a6c986bf9cf0a81f0322ecd4c37f673cfb43574f082e19c40bb2c2bbd68a959f"
+ }
+}

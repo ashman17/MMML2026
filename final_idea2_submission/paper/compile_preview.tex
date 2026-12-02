@@ -1,0 +1,102 @@
+% Standalone preview of the Idea 2 contribution in ICML-2026-style two-column layout.
+% If the official icml2026.sty / icml2026.bst are copied into this folder, they are used
+% automatically. Otherwise an emulation with the ICML page geometry is used:
+% letter paper, 6.75in x 9.0in text block, 0.25in column gap, 10/11pt Times,
+% no paragraph indent (5.5pt paragraph skip), 9pt captions.
+%
+% Build:  latexmk -pdf -jobname=idea2_preview compile_preview.tex
+% Page budget:  python ../scripts/measure_pages.py   (reads idea2_preview.aux)
+\documentclass[10pt,letterpaper]{article}
+\newif\ificmlstyle
+\IfFileExists{icml2026.sty}{\icmlstyletrue}{\icmlstylefalse}
+\ificmlstyle
+  \usepackage[accepted]{icml2026}
+\else
+  \usepackage[letterpaper,textwidth=6.75in,textheight=9.0in,top=1.0in,left=0.875in,
+              columnsep=0.25in,headheight=0pt,headsep=0pt,footskip=0.4in]{geometry}
+  \usepackage{times}
+  \usepackage[round,authoryear]{natbib}
+  \makeatletter
+  \renewcommand\normalsize{\@setfontsize\normalsize\@xpt\@xipt
+    \abovedisplayskip 7pt plus2pt minus5pt\belowdisplayskip\abovedisplayskip
+    \abovedisplayshortskip 0pt plus3pt\belowdisplayshortskip 4pt plus3pt minus3pt}
+  \normalsize
+  \renewcommand\section{\@startsection{section}{1}{\z@}{-0.09in}{0.02in}{\large\bfseries\raggedright}}
+  \renewcommand\subsection{\@startsection{subsection}{2}{\z@}{-0.07in}{0.01in}{\normalsize\bfseries\raggedright}}
+  \renewcommand\paragraph{\@startsection{paragraph}{4}{\z@}{1.5ex plus 0.5ex minus .2ex}{-1em}{\normalsize\bfseries}}
+  \makeatother
+  \setlength{\parindent}{0pt}
+  \setlength{\parskip}{5.5pt plus 1pt minus 1pt}
+  \usepackage[font=small,labelfont=bf,skip=4pt]{caption}
+  \DeclareCaptionFont{nine}{\fontsize{9}{10}\selectfont}
+  \captionsetup{font=nine}
+\fi
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,graphicx,microtype,xcolor}
+\usepackage[savepos,abspage]{zref}
+\usepackage{placeins}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black}
+\graphicspath{{../figures/}}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\emergencystretch}{1.5em}
+
+\makeatletter
+\newcommand{\markpos}[1]{\zsavepos{#1}\zref@labelbyprops{#1-page}{abspage}}
+\makeatother
+
+\begin{document}
+\makeatletter
+\immediate\write\@auxout{\string\gdef\string\idtwolayout{\the\paperheight,\the\topmargin,\the\headheight,\the\headsep,\the\oddsidemargin,\the\textheight,\the\textwidth,\the\columnsep,\the\voffset,\the\hoffset}}
+\makeatother
+\ificmlstyle
+  \twocolumn[
+  \icmltitle{Multimodal Spatial QA: Idea 2 Preview}
+  \begin{icmlauthorlist}
+  \icmlauthor{Ashman Mehra}{cmu}\icmlauthor{Wen-Chi Tsai}{cmu}
+  \icmlauthor{Zhengfei Li}{cmu}\icmlauthor{Mike Pupat}{cmu}
+  \end{icmlauthorlist}
+  \icmlaffiliation{cmu}{Carnegie Mellon University}
+  \vskip .2in]
+  \printAffiliationsAndNotice{11-777 Final Report preview, Fall 2026.}
+\else
+  \twocolumn[{\centering{\Large\bfseries Multimodal Spatial QA: Idea 2 Preview\par}\vskip 6pt
+    {\normalsize Ashman Mehra \quad Wen-Chi Tsai \quad Zhengfei Li \quad Mike Pupat\\
+     \small Carnegie Mellon University \textbar{} 11-777 Final Report (Idea 2 slice; ICML-2026 page geometry emulated)\par}
+    \vskip 14pt}]
+\fi
+\input{idea2_shared_snippets}
+
+\textbf{Preview page.} This page carries the Idea~2 contributions to the shared sections so their typeset length can be checked; the team paper places them in its own Abstract, Introduction, Related Work, Problem Statement, Methodology and Conclusion. The Idea~2 section proper begins on the next page, so that its length can be measured exactly.
+
+\section*{Abstract (Idea 2 sentences)}\IdeaTwoAbstract
+\section*{Introduction (Idea 2 paragraph)}\IdeaTwoIntro
+\section*{Related Work (Idea 2 groups)}\IdeaTwoRelated
+\section*{Problem Statement (Idea 2)}\IdeaTwoProblem
+\section*{Experimental Methodology (Idea 2)}\IdeaTwoMethodology
+\section*{Conclusion (Idea 2)}\IdeaTwoConclusion
+
+\clearpage
+\markpos{idea2-start}
+\input{idea2_main}
+\markpos{idea2-end}
+\FloatBarrier
+\markpos{idea2-floats-end}
+
+\clearpage
+\ificmlstyle
+  \IfFileExists{icml2026.bst}{\bibliographystyle{icml2026}}{\bibliographystyle{plainnat}}
+\else
+  \bibliographystyle{plainnat}
+\fi
+{\small\bibliography{references}}
+
+\clearpage
+\appendix
+\markpos{app-start}
+\input{idea2_appendix}
+\FloatBarrier
+\noindent\mbox{}\markpos{app-end}
+\end{document}

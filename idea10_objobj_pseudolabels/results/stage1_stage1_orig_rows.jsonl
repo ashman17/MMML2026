@@ -1,0 +1,111 @@
+{"pair_id": "hy-ai_005_008-50-70", "view": 1, "target": "stainless steel sink", "anchor": "stainless steel chair", "label": "northeast", "scene": "ai_005_008", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_005_008-50-70", "view": 1, "target": "stainless steel sink", "anchor": "stainless steel fridge", "label": "southwest", "scene": "ai_005_008", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_005_008-50-70", "view": 1, "target": "stainless steel chair", "anchor": "stainless steel fridge", "label": "southwest", "scene": "ai_005_008", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_008_006-31-71", "view": 2, "target": "sofa", "anchor": "table", "label": "northeast", "scene": "ai_008_006", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_008_006-31-71", "view": 2, "target": "sofa", "anchor": "door", "label": "southwest", "scene": "ai_008_006", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_008_006-31-71", "view": 2, "target": "table", "anchor": "door", "label": "southwest", "scene": "ai_008_006", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_006_003-25-50", "view": 2, "target": "grand piano", "anchor": "yellow armchair", "label": "northeast", "scene": "ai_006_003", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_006_003-25-50", "view": 2, "target": "yellow armchair", "anchor": "chandelier", "label": "southeast", "scene": "ai_006_003", "outcome": "ambiguous_name", "inst_correct": false}
+{"pair_id": "hy-ai_018_009-40-50", "view": 1, "target": "dining table", "anchor": "plant", "label": "southwest", "scene": "ai_018_009", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_018_009-40-50", "view": 1, "target": "chair", "anchor": "plant", "label": "southwest", "scene": "ai_018_009", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_030_009-35-95", "view": 2, "target": "wooden table", "anchor": "wooden chair", "label": "southwest", "scene": "ai_030_009", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_030_009-35-95", "view": 2, "target": "wooden table", "anchor": "door", "label": "southeast", "scene": "ai_030_009", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_030_009-35-95", "view": 2, "target": "wooden chair", "anchor": "door", "label": "southeast", "scene": "ai_030_009", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_010_001-5-75", "view": 2, "target": "bed", "anchor": "table", "label": "southwest", "scene": "ai_010_001", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_010_001-5-75", "view": 2, "target": "chair", "anchor": "table", "label": "southwest", "scene": "ai_010_001", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_005_010-45-75", "view": 1, "target": "red chairs", "anchor": "sofa", "label": "southwest", "scene": "ai_005_010", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_005_010-45-75", "view": 1, "target": "glass table", "anchor": "sofa", "label": "southwest", "scene": "ai_005_010", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_002_003-55-75", "view": 1, "target": "glass cabinet", "anchor": "wall art", "label": "southeast", "scene": "ai_002_003", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_002_003-55-75", "view": 2, "target": "sofa", "anchor": "plant", "label": "southeast", "scene": "ai_002_003", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_055_008-60-75", "view": 1, "target": "pink sofa", "anchor": "lamp", "label": "southeast", "scene": "ai_055_008", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_003_008-0-35", "view": 1, "target": "chair", "anchor": "table", "label": "southwest", "scene": "ai_003_008", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_003_008-0-35", "view": 1, "target": "chair", "anchor": "sofa", "label": "southwest", "scene": "ai_003_008", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_003_009-45-50", "view": 1, "target": "sofa", "anchor": "plant", "label": "northwest", "scene": "ai_003_009", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_003_009-45-50", "view": 1, "target": "chair", "anchor": "plant", "label": "northwest", "scene": "ai_003_009", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_003_009-45-50", "view": 2, "target": "sofa", "anchor": "plant", "label": "southwest", "scene": "ai_003_009", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_028_009-25-85", "view": 2, "target": "flower bouquet", "anchor": "wicker chair", "label": "southeast", "scene": "ai_028_009", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_028_009-25-85", "view": 2, "target": "flower bouquet", "anchor": "ceiling lamp", "label": "southeast", "scene": "ai_028_009", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_009_003-55-90", "view": 2, "target": "desk", "anchor": "chair", "label": "northeast", "scene": "ai_009_003", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_009_003-55-90", "view": 2, "target": "desk", "anchor": "lamp", "label": "southeast", "scene": "ai_009_003", "outcome": "ambiguous_name", "inst_correct": false}
+{"pair_id": "hy-ai_009_003-55-90", "view": 2, "target": "chair", "anchor": "lamp", "label": "southeast", "scene": "ai_009_003", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_030_009-30-70", "view": 1, "target": "lamp", "anchor": "table", "label": "northwest", "scene": "ai_030_009", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_029_002-0-51", "view": 1, "target": "black kitchen island", "anchor": "black bar stools", "label": "southwest", "scene": "ai_029_002", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_029_002-0-51", "view": 2, "target": "pink roses", "anchor": "cabinet", "label": "northeast", "scene": "ai_029_002", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_012_001-30-55", "view": 2, "target": "kitchen sink", "anchor": "cabinet", "label": "southeast", "scene": "ai_012_001", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_012_001-30-55", "view": 2, "target": "kitchen sink", "anchor": "fridge", "label": "southwest", "scene": "ai_012_001", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_008_004-0-30", "view": 1, "target": "dining table", "anchor": "lamp", "label": "southwest", "scene": "ai_008_004", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_008_004-0-30", "view": 1, "target": "chair", "anchor": "lamp", "label": "southwest", "scene": "ai_008_004", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_008_004-0-30", "view": 2, "target": "dining table", "anchor": "chair", "label": "northeast", "scene": "ai_008_004", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_047_004-55-80", "view": 1, "target": "conference table", "anchor": "black chair", "label": "northwest", "scene": "ai_047_004", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_053_016-5-55", "view": 1, "target": "conference table", "anchor": "chair", "label": "northeast", "scene": "ai_053_016", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_053_016-5-55", "view": 1, "target": "conference table", "anchor": "tv", "label": "southwest", "scene": "ai_053_016", "outcome": "correct", "inst_correct": true}
+{"pair_id": "hy-ai_053_016-5-55", "view": 1, "target": "chair", "anchor": "tv", "label": "southwest", "scene": "ai_053_016", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_053_016-5-55", "view": 2, "target": "conference table", "anchor": "tv", "label": "southwest", "scene": "ai_053_016", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_053_016-5-55", "view": 2, "target": "office chair", "anchor": "tv", "label": "southwest", "scene": "ai_053_016", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_001_005-65-85", "view": 2, "target": "red kitchen island", "anchor": "white cabinet", "label": "southwest", "scene": "ai_001_005", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_001_005-65-85", "view": 2, "target": "stainless steel hood", "anchor": "white cabinet", "label": "southwest", "scene": "ai_001_005", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_011_006-30-90", "view": 1, "target": "bar stools", "anchor": "wooden cabinet", "label": "southwest", "scene": "ai_011_006", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_011_006-30-90", "view": 1, "target": "wooden cabinet", "anchor": "wooden floor", "label": "northeast", "scene": "ai_011_006", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_011_006-30-90", "view": 2, "target": "wooden chair", "anchor": "wooden floor", "label": "northeast", "scene": "ai_011_006", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_008_007-35-55", "view": 1, "target": "white office chair", "anchor": "clocks", "label": "northeast", "scene": "ai_008_007", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_008_007-35-55", "view": 1, "target": "desk", "anchor": "clocks", "label": "southeast", "scene": "ai_008_007", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_008_007-35-55", "view": 2, "target": "white office chair", "anchor": "desk", "label": "northwest", "scene": "ai_008_007", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_008_007-35-55", "view": 2, "target": "white office chair", "anchor": "cabinet", "label": "southeast", "scene": "ai_008_007", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_008_007-35-55", "view": 2, "target": "desk", "anchor": "cabinet", "label": "southeast", "scene": "ai_008_007", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_002_001-60-70", "view": 1, "target": "sofa", "anchor": "door", "label": "southwest", "scene": "ai_002_001", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_002_001-60-70", "view": 2, "target": "sofa", "anchor": "tv", "label": "southwest", "scene": "ai_002_001", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_002_001-60-70", "view": 2, "target": "sofa", "anchor": "plant", "label": "southwest", "scene": "ai_002_001", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_002_001-60-70", "view": 2, "target": "tv", "anchor": "plant", "label": "northwest", "scene": "ai_002_001", "outcome": "ambiguous_name", "inst_correct": false}
+{"pair_id": "hy-ai_047_006-30-85", "view": 1, "target": "black chair", "anchor": "glass table", "label": "southwest", "scene": "ai_047_006", "outcome": "ambiguous_name", "inst_correct": false}
+{"pair_id": "hy-ai_006_003-65-70", "view": 1, "target": "armchair", "anchor": "lamp", "label": "southeast", "scene": "ai_006_003", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_014_006-35-70", "view": 1, "target": "bed", "anchor": "sofa", "label": "southwest", "scene": "ai_014_006", "outcome": "correct", "inst_correct": true}
+{"pair_id": "hy-ai_014_006-35-70", "view": 1, "target": "sofa", "anchor": "plant", "label": "southeast", "scene": "ai_014_006", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_023_005-5-95", "view": 1, "target": "chair", "anchor": "table", "label": "northwest", "scene": "ai_023_005", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_010_002-5-95", "view": 1, "target": "bed", "anchor": "pillow", "label": "southeast", "scene": "ai_010_002", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_010_002-5-95", "view": 1, "target": "bed", "anchor": "lamp", "label": "southwest", "scene": "ai_010_002", "outcome": "correct", "inst_correct": true}
+{"pair_id": "hy-ai_010_002-5-95", "view": 1, "target": "pillow", "anchor": "lamp", "label": "southwest", "scene": "ai_010_002", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_010_002-5-95", "view": 2, "target": "bed", "anchor": "dress", "label": "northeast", "scene": "ai_010_002", "outcome": "correct", "inst_correct": true}
+{"pair_id": "hy-ai_008_007-45-95", "view": 1, "target": "white office chair", "anchor": "desk with computer", "label": "southwest", "scene": "ai_008_007", "outcome": "ambiguous_name", "inst_correct": false}
+{"pair_id": "hy-ai_008_007-45-95", "view": 1, "target": "white office chair", "anchor": "wooden shelf cabinet", "label": "northeast", "scene": "ai_008_007", "outcome": "correct", "inst_correct": true}
+{"pair_id": "hy-ai_008_007-45-95", "view": 1, "target": "desk with computer", "anchor": "wooden shelf cabinet", "label": "northeast", "scene": "ai_008_007", "outcome": "ambiguous_name", "inst_correct": false}
+{"pair_id": "hy-ai_008_007-45-95", "view": 2, "target": "office chair", "anchor": "desk", "label": "northwest", "scene": "ai_008_007", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_008_007-45-95", "view": 2, "target": "office chair", "anchor": "cabinet", "label": "northwest", "scene": "ai_008_007", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_001_005-30-90", "view": 1, "target": "sink", "anchor": "cabinet", "label": "southeast", "scene": "ai_001_005", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_001_005-30-90", "view": 2, "target": "red kitchen island", "anchor": "white shelves", "label": "northwest", "scene": "ai_001_005", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_003_005-5-63", "view": 1, "target": "pool", "anchor": "table", "label": "southeast", "scene": "ai_003_005", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_003_005-5-63", "view": 2, "target": "sun lounger", "anchor": "plant", "label": "southeast", "scene": "ai_003_005", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_010_002-70-90", "view": 2, "target": "bed", "anchor": "chair", "label": "southeast", "scene": "ai_010_002", "outcome": "correct", "inst_correct": true}
+{"pair_id": "hy-ai_010_005-25-65", "view": 1, "target": "bed", "anchor": "cabinet", "label": "southeast", "scene": "ai_010_005", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_010_005-25-65", "view": 1, "target": "bed", "anchor": "lamp", "label": "southwest", "scene": "ai_010_005", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_022_006-50-60", "view": 1, "target": "vertical slat divider", "anchor": "circular mirror", "label": "southwest", "scene": "ai_022_006", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_022_006-50-60", "view": 2, "target": "table", "anchor": "lamp", "label": "southeast", "scene": "ai_022_006", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_002_006-15-30", "view": 1, "target": "cabinet", "anchor": "microwave", "label": "southwest", "scene": "ai_002_006", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_002_006-15-30", "view": 2, "target": "cabinet", "anchor": "door", "label": "northeast", "scene": "ai_002_006", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_003_005-10-53", "view": 1, "target": "potted plant", "anchor": "swimming pool", "label": "northwest", "scene": "ai_003_005", "outcome": "ambiguous_name", "inst_correct": false}
+{"pair_id": "hy-ai_003_005-10-53", "view": 1, "target": "potted plant", "anchor": "window blind", "label": "southwest", "scene": "ai_003_005", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_003_005-10-53", "view": 2, "target": "chairs", "anchor": "table", "label": "southwest", "scene": "ai_003_005", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_003_005-10-53", "view": 2, "target": "chairs", "anchor": "plant", "label": "southwest", "scene": "ai_003_005", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_003_005-10-53", "view": 2, "target": "table", "anchor": "plant", "label": "southwest", "scene": "ai_003_005", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_008_005-5-90", "view": 1, "target": "wooden chair", "anchor": "stone wall", "label": "southwest", "scene": "ai_008_005", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_008_005-5-90", "view": 1, "target": "wooden table", "anchor": "stone wall", "label": "southwest", "scene": "ai_008_005", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_008_005-5-90", "view": 2, "target": "wooden chair", "anchor": "wooden table", "label": "northwest", "scene": "ai_008_005", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_052_010-15-65", "view": 1, "target": "large window", "anchor": "table", "label": "northeast", "scene": "ai_052_010", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_052_010-15-65", "view": 1, "target": "large window", "anchor": "chair", "label": "northeast", "scene": "ai_052_010", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_009_008-60-90", "view": 2, "target": "glass table", "anchor": "door", "label": "northwest", "scene": "ai_009_008", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_037_006-15-61", "view": 1, "target": "pillow", "anchor": "plant", "label": "southeast", "scene": "ai_037_006", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_037_006-15-61", "view": 1, "target": "pillow", "anchor": "cabinet", "label": "southeast", "scene": "ai_037_006", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_037_006-15-61", "view": 2, "target": "pillow", "anchor": "plant", "label": "southeast", "scene": "ai_037_006", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_005_005-10-80", "view": 1, "target": "mirror", "anchor": "towel", "label": "northeast", "scene": "ai_005_005", "outcome": "ambiguous_name", "inst_correct": false}
+{"pair_id": "hy-ai_005_005-10-80", "view": 2, "target": "ceiling lights", "anchor": "mirror", "label": "northeast", "scene": "ai_005_005", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_005_010-50-65", "view": 1, "target": "red chairs", "anchor": "glass table", "label": "southeast", "scene": "ai_005_010", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_005_010-50-65", "view": 1, "target": "red chairs", "anchor": "abstract painting", "label": "southwest", "scene": "ai_005_010", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_005_010-50-65", "view": 1, "target": "glass table", "anchor": "abstract painting", "label": "southwest", "scene": "ai_005_010", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_008_006-21-96", "view": 2, "target": "glass table", "anchor": "plant", "label": "southeast", "scene": "ai_008_006", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_023_005-10-90", "view": 1, "target": "round table", "anchor": "chair", "label": "southwest", "scene": "ai_023_005", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_002_010-60-95", "view": 1, "target": "toilet", "anchor": "cabinet", "label": "northwest", "scene": "ai_002_010", "outcome": "ambiguous_name", "inst_correct": true}
+{"pair_id": "hy-ai_001_001-10-67", "view": 1, "target": "bathtub", "anchor": "sink", "label": "northwest", "scene": "ai_001_001", "outcome": "correct", "inst_correct": true}
+{"pair_id": "hy-ai_001_001-10-67", "view": 1, "target": "sink", "anchor": "window", "label": "southwest", "scene": "ai_001_001", "outcome": "correct", "inst_correct": true}
+{"pair_id": "hy-ai_001_001-10-67", "view": 2, "target": "sink", "anchor": "toilet", "label": "northeast", "scene": "ai_001_001", "outcome": "correct", "inst_correct": true}
+{"pair_id": "hy-ai_001_001-10-67", "view": 2, "target": "toilet", "anchor": "cabinet", "label": "southwest", "scene": "ai_001_001", "outcome": "correct", "inst_correct": true}
+{"pair_id": "hy-ai_008_005-65-85", "view": 2, "target": "wooden chair", "anchor": "stone wall", "label": "southwest", "scene": "ai_008_005", "outcome": "wrong_identity", "inst_correct": null}
+{"pair_id": "hy-ai_008_005-65-85", "view": 2, "target": "wooden table", "anchor": "stone wall", "label": "southwest", "scene": "ai_008_005", "outcome": "wrong_identity", "inst_correct": null}

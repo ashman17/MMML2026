@@ -1,0 +1,1433 @@
+id: tr-0005
+style: question-first
+kind: person in the room
+person stands at: "coffee table"
+orientation fact: "sink" is at the person's FRONT
+state the fact as: any
+locate: "chest of drawers" relative to the person (front/back + left/right)
+
+id: tr-0013
+style: plain
+kind: compass
+locate: compass direction of "counter" from "TV"
+compass fact: "standing fan" lies WEST of "TV"
+state the fact as: inverted
+
+id: tr-0021
+style: wordy
+kind: person in the room
+person stands at: "table"
+orientation fact: "fireplace" is at the person's LEFT
+state the fact as: on-left
+locate: "chest of drawers" relative to the person (front/back + left/right)
+also mention (irrelevant): "whiteboard"
+
+id: tr-0029
+style: chatty
+kind: person in the room
+person stands at: "computer monitor"
+orientation fact: "dishwasher" is at the person's FRONT
+state the fact as: looking toward
+locate: "chandelier" relative to the person (front/back + left/right)
+
+id: tr-0037
+style: lowercase-with-small-typos
+kind: person in the room
+person stands at: "bench"
+orientation fact: "guitar" is at the person's FRONT
+state the fact as: looking toward
+locate: "picture frame" relative to the person (front/back + left/right)
+
+id: tr-0045
+style: wordy
+kind: compass
+locate: compass direction of "cello" from "entertainment center"
+compass fact: "crib" lies NORTH of "cello"
+state the fact as: heading
+also mention (irrelevant): "refrigerator"
+
+id: tr-0053
+style: chatty
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "coat rack" from photo 2's camera, with no antecedent
+
+id: tr-0061
+style: formal
+kind: compass
+locate: compass direction of "speaker" from "printer"
+compass fact: "bookshelf unit" lies SOUTHEAST of "printer"
+state the fact as: inverted
+
+id: tr-0069
+style: coreference
+kind: compass
+locate: compass direction of "buffet" from "end table"
+compass fact: "bookshelf unit" lies NORTHEAST of "end table"
+state the fact as: inverted
+also mention (irrelevant): "vacuum cleaner"
+
+id: tr-0077
+style: question-first
+kind: camera viewpoint
+locate: "recliner" relative to "picture frame"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0085
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "side table" from photo 1's camera, with no antecedent
+
+id: tr-0093
+style: formal
+kind: compass
+locate: compass direction of "end table" from "recliner"
+compass fact: "door" lies SOUTHWEST of "recliner"
+state the fact as: inverted
+
+id: tr-0101
+style: chatty
+kind: compass
+locate: compass direction of "chandelier" from "stove"
+compass fact: "stool" lies NORTH of "stove"
+state the fact as: any
+
+id: tr-0109
+style: formal
+kind: camera viewpoint
+locate: "toilet" relative to "bunk bed"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0117
+style: mini-scenario
+kind: person in the room
+person stands at: "pantry door"
+orientation fact: "microwave" is at the person's LEFT
+state the fact as: on-left
+locate: "wall clock" relative to the person (front/back + left/right)
+
+id: tr-0125
+style: coreference
+kind: person in the room
+person stands at: "ironing board"
+orientation fact: "sofa" is at the person's FRONT
+state the fact as: facing
+locate: "dishwasher" relative to the person (front/back + left/right)
+
+id: tr-0133
+style: lowercase-with-small-typos
+kind: camera viewpoint
+locate: "filing cabinet" relative to "nightstand"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0141
+style: coreference
+kind: person in the room
+person stands at: "heater"
+orientation fact: "storage bin" is at the person's FRONT
+state the fact as: any
+locate: "bed" relative to the person (front/back + left/right)
+
+id: tr-0149
+style: formal
+kind: compass
+locate: compass direction of "vacuum cleaner" from "chest of drawers"
+compass fact: "laundry basket" lies NORTHEAST of "chest of drawers"
+state the fact as: treat-as
+
+id: tr-0157
+style: wordy
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks which of "toilet" / "door" is bigger, or how many "toilet"s there are
+
+id: tr-0165
+style: formal
+kind: compass
+locate: compass direction of "bookshelf unit" from "television"
+compass fact: "ironing board" lies NORTHEAST of "television"
+state the fact as: as-is
+
+id: tr-0173
+style: chatty
+kind: person in the room
+person stands at: "cupboard"
+orientation fact: "desk lamp" is at the person's LEFT
+state the fact as: on-left
+locate: "file box" relative to the person (front/back + left/right)
+
+id: tr-0181
+style: mini-scenario
+kind: compass
+locate: compass direction of "oven" from "air conditioner"
+compass fact: "sofa table" lies EAST of "air conditioner"
+state the fact as: treat-as
+
+id: tr-0189
+style: coreference
+kind: compass
+locate: compass direction of "vacuum cleaner" from "floor lamp"
+compass fact: "dishwasher" lies SOUTHWEST of "floor lamp"
+state the fact as: any
+
+id: tr-0197
+style: plain
+kind: compass
+locate: compass direction of "desk lamp" from "armchair"
+compass fact: "radiator" lies NORTHWEST of "armchair"
+state the fact as: as-is
+
+id: tr-0205
+style: coreference
+kind: compass
+locate: compass direction of "storage bin" from "guitar"
+compass fact: "armchair" lies NORTHWEST of "guitar"
+state the fact as: inverted
+
+id: tr-0213
+style: plain
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "laundry basket" from photo 1's camera, with no antecedent
+
+id: tr-0221
+style: chatty
+kind: compass
+locate: compass direction of "toilet" from "mirror"
+compass fact: "sink" lies SOUTH of "mirror"
+state the fact as: treat-as
+
+id: tr-0229
+style: mini-scenario
+kind: camera viewpoint
+locate: "refrigerator" relative to "shelf"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0237
+style: mini-scenario
+kind: camera viewpoint
+locate: "chair" relative to "entertainment center"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0245
+style: irrelevant-detail
+kind: person in the room
+person stands at: "fridge"
+orientation fact: "desk lamp" is at the person's FRONT
+state the fact as: looking toward
+locate: "counter" relative to the person (front/back + left/right)
+also mention (irrelevant): "ceiling fan"
+
+id: tr-0253
+style: wordy
+kind: person in the room
+person stands at: "hutch"
+orientation fact: "coffee table" is at the person's FRONT
+state the fact as: any
+locate: "wine rack" relative to the person (front/back + left/right)
+also mention (irrelevant): "sculpture"
+
+id: tr-0261
+style: plain
+kind: person in the room
+person stands at: "end table"
+orientation fact: "crib" is at the person's LEFT
+state the fact as: any
+locate: "door" relative to the person (front/back + left/right)
+
+id: tr-0269
+style: coreference
+kind: compass
+locate: compass direction of "bean bag" from "fish tank"
+compass fact: "changing table" lies SOUTHWEST of "bean bag"
+state the fact as: inverted
+
+id: tr-0277
+style: chatty
+kind: person in the room
+person stands at: "storage bin"
+orientation fact: "floor lamp" is at the person's BACK
+state the fact as: any
+locate: "ottoman" relative to the person (front/back + left/right)
+
+id: tr-0285
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "skylight lamp" from "air conditioner"
+compass fact: "cupboard" lies NORTH of "air conditioner"
+state the fact as: heading
+
+id: tr-0293
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "floor lamp" from photo 2's camera, with no antecedent
+
+id: tr-0301
+style: wordy
+kind: compass
+locate: compass direction of "wine rack" from "rug"
+compass fact: "door" lies NORTH of "rug"
+state the fact as: inverted
+also mention (irrelevant): "radiator"
+
+id: tr-0309
+style: formal
+kind: person in the room
+person stands at: "console table"
+orientation fact: "toilet" is at the person's RIGHT
+state the fact as: clock-position
+locate: "table" relative to the person (front/back + left/right)
+
+id: tr-0317
+style: wordy
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks which of "standing fan" / "water heater" is bigger, or how many "standing fan"s there are
+
+id: tr-0325
+style: plain
+kind: camera viewpoint
+locate: "kitchen island" relative to "coffee table"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "desk"
+
+id: tr-0333
+style: wordy
+kind: compass
+locate: compass direction of "back door" from "door"
+compass fact: "bean bag" lies SOUTHEAST of "door"
+state the fact as: as-is
+also mention (irrelevant): "refrigerator"
+
+id: tr-0341
+style: coreference
+kind: compass
+locate: compass direction of "piano" from "futon"
+compass fact: "sink" lies WEST of "futon"
+state the fact as: heading
+
+id: tr-0349
+style: mini-scenario
+kind: camera viewpoint
+locate: "chandelier" relative to "sideboard"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0357
+style: chatty
+kind: person in the room
+person stands at: "entertainment center"
+orientation fact: "desk lamp" is at the person's FRONT
+state the fact as: any
+locate: "aquarium" relative to the person (front/back + left/right)
+
+id: tr-0365
+style: coreference
+kind: camera viewpoint
+locate: "easel" relative to "treadmill"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0373
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "fridge" from "sofa"
+compass fact: "air conditioner" lies NORTH of "sofa"
+state the fact as: treat-as
+
+id: tr-0381
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "bean bag" from "mailbox"
+compass fact: "back door" lies NORTHWEST of "mailbox"
+state the fact as: as-is
+
+id: tr-0389
+style: irrelevant-detail
+kind: person in the room
+person stands at: "treadmill"
+orientation fact: "globe" is at the person's LEFT
+state the fact as: any
+locate: "ironing board" relative to the person (front/back + left/right)
+also mention (irrelevant): "bay window"
+
+id: tr-0397
+style: wordy
+kind: person in the room
+person stands at: "piano"
+orientation fact: "changing table" is at the person's BACK
+state the fact as: back-to
+locate: "file box" relative to the person (front/back + left/right)
+also mention (irrelevant): "ironing board"
+
+id: tr-0405
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "hutch" from photo 1's camera, with no antecedent
+
+id: tr-0413
+style: wordy
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks which of "window" / "bay window" is bigger, or how many "window"s there are
+
+id: tr-0421
+style: minimal
+kind: person in the room
+person stands at: "microwave"
+orientation fact: "bookshelf" is at the person's FRONT
+state the fact as: facing
+locate: "sink" relative to the person (front/back + left/right)
+also mention (irrelevant): "skylight lamp"
+
+id: tr-0429
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "dishwasher" from "treadmill"
+compass fact: "counter" lies NORTHWEST of "treadmill"
+state the fact as: heading
+also mention (irrelevant): "side table"
+
+id: tr-0437
+style: mini-scenario
+kind: camera viewpoint
+locate: "pillow" relative to "radiator"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0445
+style: coreference
+kind: person in the room
+person stands at: "computer monitor"
+orientation fact: "oven" is at the person's BACK
+state the fact as: back-to
+locate: "office chair" relative to the person (front/back + left/right)
+
+id: tr-0453
+style: minimal
+kind: camera viewpoint
+locate: "washing machine" relative to "computer monitor"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0461
+style: minimal
+kind: compass
+locate: compass direction of "bay window" from "towel rack"
+compass fact: "plant" lies NORTH of "bay window"
+state the fact as: heading
+
+id: tr-0469
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "coat rack" from photo 2's camera, with no antecedent
+
+id: tr-0477
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks which of "cello" / "pantry door" is bigger, or how many "cello"s there are
+
+id: tr-0485
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "speaker" from photo 2's camera, with no antecedent
+
+id: tr-0493
+style: plain
+kind: compass
+locate: compass direction of "refrigerator" from "speaker"
+compass fact: "umbrella stand" lies SOUTH of "speaker"
+state the fact as: inverted
+
+id: tr-0501
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "dresser" from photo 1's camera, with no antecedent
+
+id: tr-0509
+style: formal
+kind: camera viewpoint
+locate: "heater" relative to "bunk bed"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0517
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "bunk bed" from photo 2's camera, with no antecedent
+
+id: tr-0525
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "shoe rack" from "desk"
+compass fact: "window" lies NORTH of "shoe rack"
+state the fact as: treat-as
+also mention (irrelevant): "fridge"
+
+id: tr-0533
+style: chatty
+kind: camera viewpoint
+locate: "hutch" relative to "desk"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0541
+style: formal
+kind: person in the room
+person stands at: "office chair"
+orientation fact: "easel" is at the person's FRONT
+state the fact as: looking toward
+locate: "printer" relative to the person (front/back + left/right)
+
+id: tr-0549
+style: mini-scenario
+kind: compass
+locate: compass direction of "laundry basket" from "chair"
+compass fact: "dresser" lies NORTHEAST of "chair"
+state the fact as: inverted
+also mention (irrelevant): "end table"
+
+id: tr-0557
+style: wordy
+kind: compass
+locate: compass direction of "wardrobe" from "back door"
+compass fact: "mailbox" lies SOUTHWEST of "back door"
+state the fact as: treat-as
+also mention (irrelevant): "dining table"
+
+id: tr-0565
+style: irrelevant-detail
+kind: person in the room
+person stands at: "filing cabinet"
+orientation fact: "treadmill" is at the person's LEFT
+state the fact as: on-left
+locate: "chest of drawers" relative to the person (front/back + left/right)
+also mention (irrelevant): "speaker"
+
+id: tr-0573
+style: coreference
+kind: compass
+locate: compass direction of "picture frame" from "bed"
+compass fact: "shoe rack" lies WEST of "picture frame"
+state the fact as: as-is
+
+id: tr-0581
+style: minimal
+kind: person in the room
+person stands at: "stool"
+orientation fact: "sculpture" is at the person's LEFT
+state the fact as: any
+locate: "sofa table" relative to the person (front/back + left/right)
+also mention (irrelevant): "pillow"
+
+id: tr-0589
+style: mini-scenario
+kind: compass
+locate: compass direction of "pillow" from "buffet"
+compass fact: "futon" lies SOUTH of "pillow"
+state the fact as: any
+
+id: tr-0597
+style: plain
+kind: camera viewpoint
+locate: "cat tree" relative to "stove"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0605
+style: mini-scenario
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks which of "rocking chair" / "bookshelf unit" is bigger, or how many "rocking chair"s there are
+
+id: tr-0613
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "toolbox" from photo 1's camera, with no antecedent
+
+id: tr-0621
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "vacuum cleaner" from "bookshelf unit"
+compass fact: "cello" lies SOUTHWEST of "vacuum cleaner"
+state the fact as: inverted
+also mention (irrelevant): "changing table"
+
+id: tr-0629
+style: coreference
+kind: compass
+locate: compass direction of "water heater" from "toilet"
+compass fact: "sculpture" lies NORTHWEST of "toilet"
+state the fact as: as-is
+
+id: tr-0637
+style: question-first
+kind: person in the room
+person stands at: "window"
+orientation fact: "bar stool" is at the person's FRONT
+state the fact as: facing
+locate: "cello" relative to the person (front/back + left/right)
+
+id: tr-0645
+style: mini-scenario
+kind: person in the room
+person stands at: "skylight lamp"
+orientation fact: "dog bed" is at the person's FRONT
+state the fact as: any
+locate: "filing cabinet" relative to the person (front/back + left/right)
+also mention (irrelevant): "dishwasher"
+
+id: tr-0653
+style: minimal
+kind: person in the room
+person stands at: "bookshelf"
+orientation fact: "whiteboard" is at the person's BACK
+state the fact as: back-to
+locate: "toilet" relative to the person (front/back + left/right)
+
+id: tr-0661
+style: mini-scenario
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "table" from photo 1's camera, with no antecedent
+
+id: tr-0669
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "bookshelf unit" from "cat tree"
+compass fact: "sofa" lies NORTH of "cat tree"
+state the fact as: inverted
+also mention (irrelevant): "desk"
+
+id: tr-0677
+style: wordy
+kind: person in the room
+person stands at: "washing machine"
+orientation fact: "ironing board" is at the person's FRONT
+state the fact as: any
+locate: "pillow" relative to the person (front/back + left/right)
+also mention (irrelevant): "crib"
+
+id: tr-0685
+style: formal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks which of "computer monitor" / "printer" is bigger, or how many "computer monitor"s there are
+
+id: tr-0693
+style: mini-scenario
+kind: camera viewpoint
+locate: "filing cabinet" relative to "sofa table"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "pantry door"
+
+id: tr-0701
+style: coreference
+kind: compass
+locate: compass direction of "back door" from "sink"
+compass fact: "stool" lies NORTH of "back door"
+state the fact as: any
+
+id: tr-0709
+style: mini-scenario
+kind: person in the room
+person stands at: "coat rack"
+orientation fact: "bar stool" is at the person's LEFT
+state the fact as: any
+locate: "chair" relative to the person (front/back + left/right)
+also mention (irrelevant): "fish tank"
+
+id: tr-0717
+style: lowercase-with-small-typos
+kind: camera viewpoint
+locate: "nightstand" relative to "bed"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0725
+style: wordy
+kind: person in the room
+person stands at: "changing table"
+orientation fact: "pillow" is at the person's BACK
+state the fact as: back-to
+locate: "speaker" relative to the person (front/back + left/right)
+also mention (irrelevant): "laundry basket"
+
+id: tr-0733
+style: coreference
+kind: camera viewpoint
+locate: "printer" relative to "filing cabinet"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "coat rack"
+
+id: tr-0741
+style: formal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "easel" from photo 1's camera, with no antecedent
+
+id: tr-0749
+style: formal
+kind: person in the room
+person stands at: "ironing board"
+orientation fact: "wall clock" is at the person's BACK
+state the fact as: back-to
+locate: "dishwasher" relative to the person (front/back + left/right)
+
+id: tr-0757
+style: formal
+kind: compass
+locate: compass direction of "crib" from "nightstand"
+compass fact: "sideboard" lies NORTH of "nightstand"
+state the fact as: heading
+
+id: tr-0765
+style: minimal
+kind: person in the room
+person stands at: "television"
+orientation fact: "window" is at the person's FRONT
+state the fact as: any
+locate: "office chair" relative to the person (front/back + left/right)
+also mention (irrelevant): "aquarium"
+
+id: tr-0773
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "coat rack" from "cat tree"
+compass fact: "armchair" lies NORTH of "cat tree"
+state the fact as: any
+also mention (irrelevant): "dining table"
+
+id: tr-0781
+style: plain
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks which of "picture frame" / "china cabinet" is bigger, or how many "picture frame"s there are
+
+id: tr-0789
+style: wordy
+kind: compass
+locate: compass direction of "vacuum cleaner" from "stove"
+compass fact: "sofa table" lies NORTH of "stove"
+state the fact as: heading
+also mention (irrelevant): "bunk bed"
+
+id: tr-0797
+style: lowercase-with-small-typos
+kind: person in the room
+person stands at: "cello"
+orientation fact: "skylight lamp" is at the person's FRONT
+state the fact as: facing
+locate: "fireplace" relative to the person (front/back + left/right)
+also mention (irrelevant): "air conditioner"
+
+id: tr-0805
+style: mini-scenario
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "hutch" from photo 2's camera, with no antecedent
+
+id: tr-0813
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks which of "bookshelf unit" / "sculpture" is bigger, or how many "bookshelf unit"s there are
+
+id: tr-0821
+style: mini-scenario
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "speaker" from photo 1's camera, with no antecedent
+
+id: tr-0829
+style: wordy
+kind: compass
+locate: compass direction of "cello" from "plant"
+compass fact: "nightstand" lies EAST of "cello"
+state the fact as: inverted
+also mention (irrelevant): "wine rack"
+
+id: tr-0837
+style: formal
+kind: compass
+locate: compass direction of "shower" from "trash can"
+compass fact: "cello" lies NORTHWEST of "trash can"
+state the fact as: heading
+
+id: tr-0845
+style: formal
+kind: camera viewpoint
+locate: "speaker" relative to "vase"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0853
+style: question-first
+kind: person in the room
+person stands at: "globe"
+orientation fact: "bookshelf" is at the person's FRONT
+state the fact as: facing
+locate: "fish tank" relative to the person (front/back + left/right)
+
+id: tr-0861
+style: formal
+kind: person in the room
+person stands at: "lamp"
+orientation fact: "end table" is at the person's FRONT
+state the fact as: any
+locate: "dishwasher" relative to the person (front/back + left/right)
+
+id: tr-0869
+style: coreference
+kind: compass
+locate: compass direction of "wardrobe" from "hall tree"
+compass fact: "aquarium" lies WEST of "hall tree"
+state the fact as: any
+
+id: tr-0877
+style: question-first
+kind: camera viewpoint
+locate: "cabinet" relative to "kitchen island"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0885
+style: question-first
+kind: person in the room
+person stands at: "nightstand"
+orientation fact: "lamp" is at the person's RIGHT
+state the fact as: on-right
+locate: "bookshelf unit" relative to the person (front/back + left/right)
+
+id: tr-0893
+style: minimal
+kind: compass
+locate: compass direction of "shoe rack" from "back door"
+compass fact: "toilet" lies NORTHWEST of "back door"
+state the fact as: heading
+
+id: tr-0901
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "laptop" from "treadmill"
+compass fact: "shelf" lies SOUTHEAST of "laptop"
+state the fact as: inverted
+
+id: tr-0909
+style: wordy
+kind: person in the room
+person stands at: "hutch"
+orientation fact: "television" is at the person's FRONT
+state the fact as: looking toward
+locate: "storage bin" relative to the person (front/back + left/right)
+also mention (irrelevant): "bookshelf unit"
+
+id: tr-0917
+style: lowercase-with-small-typos
+kind: person in the room
+person stands at: "sofa table"
+orientation fact: "window" is at the person's FRONT
+state the fact as: looking toward
+locate: "microwave" relative to the person (front/back + left/right)
+
+id: tr-0925
+style: question-first
+kind: compass
+locate: compass direction of "bay window" from "treadmill"
+compass fact: "potted plant" lies WEST of "bay window"
+state the fact as: as-is
+also mention (irrelevant): "radiator"
+
+id: tr-0933
+style: minimal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "dog bed" from photo 2's camera, with no antecedent
+
+id: tr-0941
+style: mini-scenario
+kind: person in the room
+person stands at: "console table"
+orientation fact: "bathtub" is at the person's LEFT
+state the fact as: on-left
+locate: "stool" relative to the person (front/back + left/right)
+
+id: tr-0949
+style: minimal
+kind: compass
+locate: compass direction of "changing table" from "bench"
+compass fact: "microwave" lies WEST of "bench"
+state the fact as: inverted
+
+id: tr-0957
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks which of "shoe rack" / "bunk bed" is bigger, or how many "shoe rack"s there are
+
+id: tr-0965
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "plant" from photo 2's camera, with no antecedent
+
+id: tr-0973
+style: minimal
+kind: compass
+locate: compass direction of "sofa table" from "refrigerator"
+compass fact: "mirror" lies WEST of "sofa table"
+state the fact as: inverted
+
+id: tr-0981
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "cabinet" from "washing machine"
+compass fact: "end table" lies NORTH of "washing machine"
+state the fact as: as-is
+also mention (irrelevant): "drum kit"
+
+id: tr-0989
+style: coreference
+kind: camera viewpoint
+locate: "water heater" relative to "entertainment center"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-0997
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "bar stool" from photo 2's camera, with no antecedent
+
+id: tr-1005
+style: formal
+kind: person in the room
+person stands at: "cabinet"
+orientation fact: "end table" is at the person's LEFT
+state the fact as: on-left
+locate: "umbrella stand" relative to the person (front/back + left/right)
+
+id: tr-1013
+style: mini-scenario
+kind: person in the room
+person stands at: "washing machine"
+orientation fact: "laundry basket" is at the person's LEFT
+state the fact as: any
+locate: "microwave" relative to the person (front/back + left/right)
+
+id: tr-1021
+style: question-first
+kind: person in the room
+person stands at: "table"
+orientation fact: "ironing board" is at the person's RIGHT
+state the fact as: clock-position
+locate: "high chair" relative to the person (front/back + left/right)
+
+id: tr-1029
+style: coreference
+kind: camera viewpoint
+locate: "sofa table" relative to "armchair"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1037
+style: formal
+kind: compass
+locate: compass direction of "cello" from "console table"
+compass fact: "dining table" lies SOUTHEAST of "console table"
+state the fact as: any
+
+id: tr-1045
+style: plain
+kind: person in the room
+person stands at: "bar cart"
+orientation fact: "buffet" is at the person's BACK
+state the fact as: any
+locate: "water heater" relative to the person (front/back + left/right)
+also mention (irrelevant): "shelf"
+
+id: tr-1053
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks which of "futon" / "china cabinet" is bigger, or how many "futon"s there are
+
+id: tr-1061
+style: chatty
+kind: person in the room
+person stands at: "television"
+orientation fact: "bar stool" is at the person's BACK
+state the fact as: back-to
+locate: "stool" relative to the person (front/back + left/right)
+
+id: tr-1069
+style: coreference
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks which of "bench" / "laptop" is bigger, or how many "bench"s there are
+
+id: tr-1077
+style: formal
+kind: person in the room
+person stands at: "dog bed"
+orientation fact: "printer" is at the person's RIGHT
+state the fact as: any
+locate: "door" relative to the person (front/back + left/right)
+
+id: tr-1085
+style: question-first
+kind: person in the room
+person stands at: "door"
+orientation fact: "painting" is at the person's RIGHT
+state the fact as: on-right
+locate: "tv stand" relative to the person (front/back + left/right)
+
+id: tr-1093
+style: coreference
+kind: compass
+locate: compass direction of "bed" from "side table"
+compass fact: "umbrella stand" lies SOUTH of "side table"
+state the fact as: any
+
+id: tr-1101
+style: formal
+kind: compass
+locate: compass direction of "pillow" from "heater"
+compass fact: "cupboard" lies SOUTHWEST of "heater"
+state the fact as: any
+
+id: tr-1109
+style: wordy
+kind: person in the room
+person stands at: "tv stand"
+orientation fact: "towel rack" is at the person's BACK
+state the fact as: back-to
+locate: "skylight lamp" relative to the person (front/back + left/right)
+also mention (irrelevant): "wine rack"
+
+id: tr-1117
+style: question-first
+kind: compass
+locate: compass direction of "sculpture" from "heater"
+compass fact: "bar stool" lies NORTH of "heater"
+state the fact as: as-is
+
+id: tr-1125
+style: formal
+kind: compass
+locate: compass direction of "ironing board" from "tv stand"
+compass fact: "bookshelf unit" lies NORTHEAST of "tv stand"
+state the fact as: as-is
+
+id: tr-1133
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks which of "wall clock" / "nightstand" is bigger, or how many "wall clock"s there are
+
+id: tr-1141
+style: chatty
+kind: camera viewpoint
+locate: "globe" relative to "air conditioner"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1149
+style: lowercase-with-small-typos
+kind: compass
+locate: compass direction of "nightstand" from "water heater"
+compass fact: "washing machine" lies SOUTHEAST of "water heater"
+state the fact as: any
+
+id: tr-1157
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "fish tank" from "armchair"
+compass fact: "vase" lies NORTH of "fish tank"
+state the fact as: inverted
+also mention (irrelevant): "dresser"
+
+id: tr-1165
+style: irrelevant-detail
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks which of "potted plant" / "futon" is bigger, or how many "potted plant"s there are
+
+id: tr-1173
+style: coreference
+kind: compass
+locate: compass direction of "dog bed" from "floor lamp"
+compass fact: "mirror" lies NORTHWEST of "floor lamp"
+state the fact as: as-is
+
+id: tr-1181
+style: question-first
+kind: person in the room
+person stands at: "desk"
+orientation fact: "vase" is at the person's FRONT
+state the fact as: any
+locate: "window" relative to the person (front/back + left/right)
+
+id: tr-1189
+style: wordy
+kind: compass
+locate: compass direction of "umbrella stand" from "dog bed"
+compass fact: "coffee table" lies NORTH of "dog bed"
+state the fact as: heading
+also mention (irrelevant): "cupboard"
+
+id: tr-1197
+style: coreference
+kind: compass
+locate: compass direction of "easel" from "console table"
+compass fact: "refrigerator" lies EAST of "console table"
+state the fact as: as-is
+
+id: tr-1205
+style: question-first
+kind: compass
+locate: compass direction of "toilet" from "TV"
+compass fact: "floor lamp" lies NORTHEAST of "TV"
+state the fact as: as-is
+
+id: tr-1213
+style: minimal
+kind: compass
+locate: compass direction of "chandelier" from "washing machine"
+compass fact: "cupboard" lies SOUTHWEST of "washing machine"
+state the fact as: treat-as
+
+id: tr-1221
+style: coreference
+kind: person in the room
+person stands at: "sofa"
+orientation fact: "mirror" is at the person's BACK
+state the fact as: any
+locate: "armchair" relative to the person (front/back + left/right)
+
+id: tr-1229
+style: minimal
+kind: person in the room
+person stands at: "bay window"
+orientation fact: "bed" is at the person's FRONT
+state the fact as: looking toward
+locate: "skylight lamp" relative to the person (front/back + left/right)
+also mention (irrelevant): "wall clock"
+
+id: tr-1237
+style: irrelevant-detail
+kind: person in the room
+person stands at: "nightstand"
+orientation fact: "desk" is at the person's FRONT
+state the fact as: facing
+locate: "china cabinet" relative to the person (front/back + left/right)
+also mention (irrelevant): "sofa"
+
+id: tr-1245
+style: minimal
+kind: compass
+locate: compass direction of "piano" from "table"
+compass fact: "loveseat" lies EAST of "piano"
+state the fact as: any
+
+id: tr-1253
+style: minimal
+kind: camera viewpoint
+locate: "ottoman" relative to "bay window"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1261
+style: formal
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks which of "crib" / "nightstand" is bigger, or how many "crib"s there are
+
+id: tr-1269
+style: minimal
+kind: camera viewpoint
+locate: "ottoman" relative to "laundry basket"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1277
+style: minimal
+kind: person in the room
+person stands at: "bed"
+orientation fact: "crib" is at the person's LEFT
+state the fact as: clock-position
+locate: "rocking chair" relative to the person (front/back + left/right)
+
+id: tr-1285
+style: irrelevant-detail
+kind: camera viewpoint
+locate: "shower" relative to "sofa table"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "water heater"
+
+id: tr-1293
+style: coreference
+kind: compass
+locate: compass direction of "television" from "crib"
+compass fact: "radiator" lies WEST of "crib"
+state the fact as: any
+
+id: tr-1301
+style: minimal
+kind: camera viewpoint
+locate: "ottoman" relative to "plant"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1309
+style: chatty
+kind: person in the room
+person stands at: "back door"
+orientation fact: "towel rack" is at the person's LEFT
+state the fact as: on-left
+locate: "cabinet" relative to the person (front/back + left/right)
+
+id: tr-1317
+style: formal
+kind: camera viewpoint
+locate: "bar cart" relative to "ironing board"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1325
+style: minimal
+kind: compass
+locate: compass direction of "table" from "cupboard"
+compass fact: "sink" lies NORTH of "cupboard"
+state the fact as: inverted
+
+id: tr-1333
+style: mini-scenario
+kind: compass
+locate: compass direction of "painting" from "oven"
+compass fact: "dresser" lies SOUTHEAST of "oven"
+state the fact as: any
+
+id: tr-1341
+style: chatty
+kind: person in the room
+person stands at: "vase"
+orientation fact: "standing fan" is at the person's LEFT
+state the fact as: clock-position
+locate: "rocking chair" relative to the person (front/back + left/right)
+
+id: tr-1349
+style: formal
+kind: person in the room
+person stands at: "workbench"
+orientation fact: "pantry door" is at the person's FRONT
+state the fact as: any
+locate: "china cabinet" relative to the person (front/back + left/right)
+
+id: tr-1357
+style: question-first
+kind: person in the room
+person stands at: "bay window"
+orientation fact: "cupboard" is at the person's BACK
+state the fact as: back-to
+locate: "dishwasher" relative to the person (front/back + left/right)
+
+id: tr-1365
+style: coreference
+kind: camera viewpoint
+locate: "fish tank" relative to "desk"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "drum kit"
+
+id: tr-1373
+style: irrelevant-detail
+kind: compass
+locate: compass direction of "speaker" from "pantry door"
+compass fact: "changing table" lies EAST of "pantry door"
+state the fact as: as-is
+also mention (irrelevant): "cello"
+
+id: tr-1381
+style: question-first
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "bean bag" from photo 1's camera, with no antecedent
+
+id: tr-1389
+style: chatty
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks which of "washing machine" / "bookshelf" is bigger, or how many "washing machine"s there are
+
+id: tr-1397
+style: wordy
+kind: person in the room
+person stands at: "dog bed"
+orientation fact: "cabinet" is at the person's LEFT
+state the fact as: clock-position
+locate: "water heater" relative to the person (front/back + left/right)
+also mention (irrelevant): "stove"
+
+id: tr-1405
+style: coreference
+kind: compass
+locate: compass direction of "cat tree" from "painting"
+compass fact: "futon" lies NORTH of "painting"
+state the fact as: as-is
+
+id: tr-1413
+style: plain
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "standing fan" from photo 1's camera, with no antecedent
+
+id: tr-1421
+style: question-first
+kind: compass
+locate: compass direction of "easel" from "china cabinet"
+compass fact: "mailbox" lies NORTHWEST of "easel"
+state the fact as: inverted
+
+id: tr-1429
+style: coreference
+kind: person in the room
+person stands at: "cupboard"
+orientation fact: "cabinet" is at the person's LEFT
+state the fact as: on-left
+locate: "office chair" relative to the person (front/back + left/right)
+also mention (irrelevant): "hutch"
+
+id: tr-1437
+style: wordy
+kind: camera viewpoint
+locate: "buffet" relative to "standing fan"
+viewpoint: camera of photo 2 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "vase"
+
+id: tr-1445
+style: coreference
+kind: camera viewpoint
+locate: "drum kit" relative to "tv stand"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1453
+style: minimal
+kind: compass
+locate: compass direction of "whiteboard" from "loveseat"
+compass fact: "rug" lies NORTH of "whiteboard"
+state the fact as: any
+
+id: tr-1461
+style: minimal
+kind: compass
+locate: compass direction of "recliner" from "umbrella stand"
+compass fact: "aquarium" lies NORTH of "umbrella stand"
+state the fact as: any
+
+id: tr-1469
+style: lowercase-with-small-typos
+kind: person in the room
+person stands at: "couch"
+orientation fact: "vacuum cleaner" is at the person's FRONT
+state the fact as: any
+locate: "table" relative to the person (front/back + left/right)
+
+id: tr-1477
+style: chatty
+kind: person in the room
+person stands at: "kitchen island"
+orientation fact: "recliner" is at the person's LEFT
+state the fact as: on-left
+locate: "pillow" relative to the person (front/back + left/right)
+
+id: tr-1485
+style: irrelevant-detail
+kind: camera viewpoint
+locate: "office chair" relative to "ceiling fan"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "bar stool"
+
+id: tr-1493
+style: lowercase-with-small-typos
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "skylight lamp" from photo 2's camera, with no antecedent
+
+id: tr-1501
+style: irrelevant-detail
+kind: person in the room
+person stands at: "end table"
+orientation fact: "kitchen island" is at the person's BACK
+state the fact as: back-to
+locate: "sofa" relative to the person (front/back + left/right)
+also mention (irrelevant): "sofa table"
+
+id: tr-1509
+style: mini-scenario
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "chair" from photo 1's camera, with no antecedent
+
+id: tr-1517
+style: wordy
+kind: camera viewpoint
+locate: "lamp" relative to "bench"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+also mention (irrelevant): "skylight lamp"
+
+id: tr-1525
+style: coreference
+kind: compass
+locate: compass direction of "washing machine" from "armchair"
+compass fact: "microwave" lies NORTH of "armchair"
+state the fact as: as-is
+
+id: tr-1533
+style: plain
+kind: compass
+locate: compass direction of "hutch" from "futon"
+compass fact: "china cabinet" lies NORTH of "hutch"
+state the fact as: inverted
+
+id: tr-1541
+style: wordy
+kind: person in the room
+person stands at: "cat tree"
+orientation fact: "end table" is at the person's FRONT
+state the fact as: looking toward
+locate: "cabinet" relative to the person (front/back + left/right)
+also mention (irrelevant): "table"
+
+id: tr-1549
+style: formal
+kind: compass
+locate: compass direction of "ceiling fan" from "end table"
+compass fact: "armchair" lies SOUTHWEST of "end table"
+state the fact as: as-is
+
+id: tr-1557
+style: plain
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "stove" from photo 1's camera, with no antecedent
+
+id: tr-1565
+style: plain
+kind: compass
+locate: compass direction of "treadmill" from "back door"
+compass fact: "wall clock" lies NORTHEAST of "back door"
+state the fact as: treat-as
+
+id: tr-1573
+style: coreference
+kind: person in the room
+person stands at: "toolbox"
+orientation fact: "mailbox" is at the person's BACK
+state the fact as: behind-you
+locate: "bunk bed" relative to the person (front/back + left/right)
+
+id: tr-1581
+style: coreference
+kind: camera viewpoint
+locate: "cabinet" relative to "nightstand"
+viewpoint: camera of photo 1 (of two photos)
+answer space: left/right + nearer/farther
+
+id: tr-1589
+style: wordy
+kind: NOT ANSWERABLE AS STATED
+write a question that: asks about 'it' / 'that thing' / 'the other one' relative to "sofa" from photo 1's camera, with no antecedent
+
+id: tr-1597
+style: mini-scenario
+kind: person in the room
+person stands at: "back door"
+orientation fact: "bunk bed" is at the person's FRONT
+state the fact as: facing
+locate: "fish tank" relative to the person (front/back + left/right)

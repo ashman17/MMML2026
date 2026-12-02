@@ -1,0 +1,101 @@
+{
+  "mindcube_readme": "---\nlanguage:\n- en\nlicense: mit\nsize_categories:\n- 10K<n<100K\ntask_categories:\n- question-answering\n- image-text-to-text\npretty_name: MindCube\ntags:\n- spatial-reasoning\n- visual-reasoning\n- multimodal\n- vision-language-model\n- benchmark\n---\n\n# MindCube: Spatial Mental Modeling from Limited Views\n\nMindCube is a novel benchmark designed to evaluate how well Vision Language Models (VLMs) can form robust spatial mental models from limited visual views. It comprises 21,154 questions across 3,268 images, assessing capabilities such as cognitive mapping (representing positions), perspective-taking (orientations), and mental simulation (dynamics for \"what-if\" movements). The dataset aims to expose critical gaps in existing VLMs' spatial understanding and facilitate research into improving their performance through structured spatial representations.\n\n*   **Paper:** [Spatial Mental Modeling from Limited Views](https://huggingface.co/papers/2506.21458)\n*   **Project Page:** [https://mll-lab-nu.github.io/mind-cube](https://mll-lab-nu.github.io/mind-cube)\n*   **GitHub Repository:** [https://github.com/mll-lab-nu/MindCube](https://github.com/mll-lab-nu/MindCube)\n\nWe release our MindCube dataset at this repo in the zip file `data.zip`. To use it, please follow the instructions in our [github repo](https://github.com/mll-lab-nu/MindCube).\n\n## Sample Usage\n\nTo download the MindCube dataset:\n\n```bash\nbash scripts/bash_scripts/download_data.bash\n```\n\nRefer to the [GitHub repository](https://github.com/mll-lab-nu/MindCube) for further instructions on data generation, model inference, and evaluation.\n\n## The File Structure of `data.zip`\n```\ndata/\n\u251c\u2500\u2500 other_all_image/\n\u2502   \u251c\u2500\u2500 around/\n\u2502   \u2502   \u2514\u2500\u2500 <image_group_id>/\n\u2502   \u2502       \u251c\u2500\u2500 image1.png\n\u2502   \u2502       \u251c\u2500\u2500 image2.jpg\n\u2502   \u2502       \u2514\u2500\u2500 ...\n\u2502   \u251c\u2500\u2500 among/\n\u2502   \u2502   \u2514\u2500\u2500 <image_group_id>/\n\u2502   \u2502       \u251c\u2500\u2500 image1.png\n\u2502   \u2502       \u251c\u2500\u2500 image2.jpg\n\u2502   \u2502       \u2514\u2500\u2500 ...\n\u2502   \u251c\u2500\u2500 rotation/\n\u2502   \u2502   \u2514\u2500\u2500 <image_group_id>/\n\u2502   \u2502       \u251c\u2500\u2500 image1.png\n\u2502   \u2502       \u251c\u2500\u2500 image2.jpg\n\u2502   \u2502       \u2514\u2500\u2500 ...\n\u2502   \u2514\u2500\u2500 translation/\n\u2502       \u2514\u2500\u2500 <image_group_id>/\n\u2502           \u251c\u2500\u2500 image1.png\n\u2502           \u251c\u2500\u2500 image2.jpg\n\u2502           \u2514\u2500\u2500 ...\n\u2514\u2500\u2500 raw/\n    \u251c\u2500\u2500 MindCube.jsonl\n    \u251c\u2500\u2500 MindCube_train.jsonl\n    \u2514\u2500\u2500 MindCube_tinybench.jsonl\n\n```",
+  "re10k_abs_cam": [
+    {
+      "zip": "0000cc6d8b108390.zip",
+      "n_files": 219,
+      "n_imgs": 0,
+      "sample_names": [
+        "camera/",
+        "camera/52553000.json",
+        "camera/52586000.json",
+        "camera/52619000.json",
+        "camera/52653000.json",
+        "camera/52686000.json",
+        "camera/52719000.json",
+        "camera/52753000.json"
+      ],
+      "img_size": null,
+      "sample_txt": "{\"roll\": -0.0064, \"pitch\": -0.0664, \"vfov\": 0.9666, \"k1\": 0.0, \"parse_ok\": true}"
+    },
+    {
+      "zip": "00028da87cc5a4c4.zip",
+      "n_files": 143,
+      "n_imgs": 0,
+      "sample_names": [
+        "camera/",
+        "camera/101601000.json",
+        "camera/101634000.json",
+        "camera/101668000.json",
+        "camera/101701000.json",
+        "camera/101734000.json",
+        "camera/101768000.json",
+        "camera/101801000.json"
+      ],
+      "img_size": null,
+      "sample_txt": "{\"roll\": -0.0268, \"pitch\": 0.0246, \"vfov\": 1.016, \"k1\": 0.0, \"parse_ok\": true}"
+    },
+    {
+      "zip": "0002b126b0a8a685.zip",
+      "n_files": 141,
+      "n_imgs": 0,
+      "sample_names": [
+        "camera/",
+        "camera/46800000.json",
+        "camera/46833333.json",
+        "camera/46866667.json",
+        "camera/46900000.json",
+        "camera/46933333.json",
+        "camera/46966667.json",
+        "camera/47000000.json"
+      ],
+      "img_size": null,
+      "sample_txt": "{\"roll\": 0.0068, \"pitch\": -0.0056, \"vfov\": 0.8664, \"k1\": 0.0, \"parse_ok\": true}"
+    }
+  ],
+  "weiweihaiyong/RealEstate10K_video": {
+    "n_files": 80,
+    "sample": [
+      ".gitattributes",
+      "README.md",
+      "RealEstate10K.tar.gz",
+      "RealEstate10K_video.tar.gz.00.part",
+      "RealEstate10K_video.tar.gz.01.part",
+      "RealEstate10K_video.tar.gz.02.part",
+      "RealEstate10K_video.tar.gz.03.part",
+      "RealEstate10K_video.tar.gz.04.part",
+      "RealEstate10K_video.tar.gz.05.part",
+      "RealEstate10K_video.tar.gz.06.part"
+    ]
+  },
+  "Hualingchu/RealEstate10K_test": {
+    "n_files": 545,
+    "sample": [
+      ".gitattributes",
+      "test/000000.torch",
+      "test/000001.torch",
+      "test/000002.torch",
+      "test/000003.torch",
+      "test/000004.torch",
+      "test/000005.torch",
+      "test/000006.torch",
+      "test/000007.torch",
+      "test/000008.torch"
+    ]
+  },
+  "VLyb/MindCube-TinyBench": {
+    "n_files": 4328,
+    "sample": [
+      ".gitattributes",
+      "README.md",
+      "data/other_all_image/among/011ee9e638b75b983746252c02622e56d5477cbc8f1ae7e1a27410cbce89b282/back_168.png",
+      "data/other_all_image/among/011ee9e638b75b983746252c02622e56d5477cbc8f1ae7e1a27410cbce89b282/captions.txt",
+      "data/other_all_image/among/011ee9e638b75b983746252c02622e56d5477cbc8f1ae7e1a27410cbce89b282/front_126.png",
+      "data/other_all_image/among/011ee9e638b75b983746252c02622e56d5477cbc8f1ae7e1a27410cbce89b282/left_151.png",
+      "data/other_all_image/among/011ee9e638b75b983746252c02622e56d5477cbc8f1ae7e1a27410cbce89b282/right_198.png",
+      "data/other_all_image/among/011ee9e638b75b983746252c02622e56d5477cbc8f1ae7e1a27410cbce89b282/spatial.json",
+      "data/other_all_image/among/011ee9e638b75b983746252c02622e56d5477cbc8f1ae7e1a27410cbce89b282/transforms.json",
+      "data/other_all_image/among/07a60a723ebf3a478a81f413345b5d6da80aebd75c67e5e4e40836c09831b338/back_051.png"
+    ]
+  }
+}

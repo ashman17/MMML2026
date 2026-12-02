@@ -1,0 +1,234 @@
+{
+ "router": {
+  "v2": {
+   "i9v3:h9-test-002:obs_at_premise:036704": {
+    "raw": "{\"target\": \"pillow\", \"anchor\": \"TV\", \"premise\": \"door\", \"frame_type\": \"observer\", \"ego_view\": null}",
+    "parsed": {
+     "target": "pillow",
+     "anchor": "tv",
+     "premise": "door",
+     "frame_type": "observer",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "i8v2:h8r-test-003:obs_camera:640453": {
+    "raw": "{\"target\": \"chair\", \"anchor\": \"table\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+    "parsed": {
+     "target": "chair",
+     "anchor": "table",
+     "premise": null,
+     "frame_type": "ego",
+     "ego_view": 1,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "i8v2:h8r-test-012:obs_compass:395752": {
+    "raw": "{\"target\": \"TV\", \"anchor\": \"fridge\", \"premise\": \"couch\", \"frame_type\": \"observer\", \"ego_view\": null}",
+    "parsed": {
+     "target": "tv",
+     "anchor": "fridge",
+     "premise": "couch",
+     "frame_type": "observer",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "i8c:h8-test-025:ego:373719": {
+    "raw": "{\"target\": \"toilet\", \"anchor\": \"bathtub\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+    "parsed": {
+     "target": "toilet",
+     "anchor": "bathtub",
+     "premise": null,
+     "frame_type": "ego",
+     "ego_view": 1,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "i8c:h8-test-042:card_rel_north:723958": {
+    "raw": "{\"target\": \"door\", \"anchor\": \"television\", \"premise\": \"sofa\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "door",
+     "anchor": "television",
+     "premise": "sofa",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   }
+  },
+  "v3": {
+   "i9v3:h9-test-002:obs_at_premise:036704": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"pillow\", \"anchor\": null, \"stand_at\": \"TV\", \"facing_kind\": \"toward\", \"facing_object\": \"door\", \"turn\": \"none\"}",
+    "parsed": {
+     "frame": "observer",
+     "target": "pillow",
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": "tv",
+     "facing_kind": "toward",
+     "facing_object": "door",
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "observer",
+      "target": "pillow",
+      "anchor": null,
+      "north": null,
+      "observer": {
+       "at": "tv",
+       "facing": {
+        "kind": "toward",
+        "object": "door"
+       },
+       "turn": 0
+      }
+     }
+    }
+   },
+   "i8v2:h8r-test-003:obs_camera:640453": {
+    "raw": "{\n  \"frame\": \"observer\",\n  \"target\": \"chair\",\n  \"anchor\": null,\n  \"stand_at\": \"table\",\n  \"facing_kind\": \"camera\",\n  \"facing_view\": 1,\n  \"turn\": \"none\"\n}",
+    "parsed": {
+     "frame": "observer",
+     "target": "chair",
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": "table",
+     "facing_kind": "camera",
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": 1,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "observer",
+      "target": "chair",
+      "anchor": null,
+      "north": null,
+      "observer": {
+       "at": "table",
+       "facing": {
+        "kind": "camera",
+        "view": 1
+       },
+       "turn": 0
+      }
+     }
+    }
+   },
+   "i8v2:h8r-test-012:obs_compass:395752": {
+    "raw": "{\n  \"frame\": \"observer\",\n  \"target\": \"TV\",\n  \"anchor\": null,\n  \"stand_at\": \"fridge\",\n  \"facing_kind\": \"compass\",\n  \"facing_dir\": \"west\",\n  \"turn\": \"none\"\n}",
+    "parsed": {
+     "frame": "unknown",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": "missing_premise",
+     "llm_frame": "observer",
+     "spec": null
+    }
+   },
+   "i8c:h8-test-025:ego:373719": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"toilet\", \"anchor\": \"bathtub\", \"ego_view\": 1}",
+    "parsed": {
+     "frame": "ego",
+     "target": "toilet",
+     "anchor": "bathtub",
+     "ego_view": 1,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "ego",
+      "target": "toilet",
+      "anchor": "bathtub",
+      "ego_view": 1
+     }
+    }
+   },
+   "i8c:h8-test-042:card_rel_north:723958": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"door\", \"anchor\": \"television\", \"north_kind\": \"relation\", \"north_subject\": \"sofa\", \"north_ref\": \"television\", \"north_dir\": \"north\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "door",
+     "anchor": "television",
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "sofa",
+     "north_ref": "television",
+     "north_dir": "north",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "door",
+      "anchor": "television",
+      "north": {
+       "kind": "relation",
+       "subject": "sofa",
+       "reference": "television",
+       "direction": "north"
+      }
+     }
+    }
+   }
+  }
+ },
+ "seconds": 6.082817130999999,
+ "meta": {
+  "job": "route",
+  "qfile": "dev/questions.jsonl",
+  "qfile_sha256": "4cab8e71dab87397b294f38fbbd231cf879ef780fcd921616e1f80bafec674a1",
+  "n": 5,
+  "router_v3_sha256": "8bf3a9a0f9ffe8825753e9ebec83284e63c1e42546731e14108ccd146a68ec55",
+  "router_v2_sha256": "a013c3aac17be3f55dcd535045c106d53cd9709c48b143cfa7fa2b6caf868607"
+ }
+}

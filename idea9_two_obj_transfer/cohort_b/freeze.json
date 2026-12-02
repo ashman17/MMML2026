@@ -1,0 +1,7 @@
+{
+ "created": "2026-11-30T12:01:45",
+ "items_jsonl_sha256": "d28a507eb0092fa939ea4d53af22595b55a828b25b41d72ea27532feeb526fa6",
+ "qa_exclusions_b_sha256": "374a92f4534f1fbd79f89d13c5eaf51182c22643d6d49f1106a09418f5fad830",
+ "n_items": 16,
+ "note": "cohort_b frozen before any model inference; questions are the canonical templates."
+}

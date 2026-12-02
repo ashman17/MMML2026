@@ -1,0 +1,13 @@
+{
+ "n_items": 16,
+ "unfilled": {
+  "cross/cardinal/div": 3,
+  "cross/cardinal/nondiv": 1
+ },
+ "rejections": {
+  "object_too_small": 38
+ },
+ "scenes": 12,
+ "unaudited_objects": 0,
+ "unaudited": []
+}

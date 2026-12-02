@@ -1,0 +1,47 @@
+{
+ "n_items": 48,
+ "filled": {
+  "calib/covis/cardinal": 2,
+  "calib/covis/ego": 2,
+  "calib/covis/observer": 2,
+  "calib/cross/cardinal/div": 3,
+  "calib/cross/cardinal/nondiv": 3,
+  "calib/cross/ego/div": 3,
+  "calib/cross/ego/nondiv": 3,
+  "calib/cross/observer/div": 1,
+  "calib/cross/observer/nondiv": 3,
+  "test/covis/cardinal": 3,
+  "test/covis/ego": 3,
+  "test/covis/observer": 2,
+  "test/cross/cardinal/div": 2,
+  "test/cross/cardinal/nondiv": 2,
+  "test/cross/ego/div": 4,
+  "test/cross/ego/nondiv": 4,
+  "test/cross/observer/div": 4,
+  "test/cross/observer/nondiv": 2
+ },
+ "quota_short": {
+  "calib/cross/observer/div": 2,
+  "test/cross/cardinal/div": 2,
+  "test/cross/cardinal/nondiv": 2,
+  "test/cross/observer/nondiv": 2
+ },
+ "rejections": {
+  "object_too_small": 463,
+  "qa_excluded_object": 428,
+  "low_overlap": 1999,
+  "dup_pair": 198,
+  "shortcut_flip_under_centroid": 10,
+  "centroid_vs_bbox_disagree": 36
+ },
+ "scenes": {
+  "calib": 15,
+  "test": 17
+ },
+ "unfilled_slots": {
+  "test/cross/cardinal/div": 2,
+  "test/cross/cardinal/nondiv": 2,
+  "test/cross/observer/nondiv": 2,
+  "calib/cross/observer/div": 2
+ }
+}

@@ -1,0 +1,23 @@
+{
+  "condition": "lora_plus_pose_text",
+  "seed": 42,
+  "n_train": 2400,
+  "train_seconds": 1022.9,
+  "geo_scale_final": null,
+  "sat_test_real_4opt": {
+    "cam_acc": 1.0,
+    "obj_acc": 0.3478
+  },
+  "blink_mv_real": {
+    "acc": 0.9925,
+    "n": 133
+  },
+  "mmsi_eval_seconds": {
+    "direct": 156.6,
+    "cot": 995.0
+  },
+  "mmsi_mean_completion_tokens": {
+    "direct": 4.0,
+    "cot": 40.2
+  }
+}

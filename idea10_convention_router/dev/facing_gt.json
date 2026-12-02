@@ -1,0 +1,341 @@
+{
+ "i8c:h8-calib-000": {
+  "object": "chair",
+  "label": "3",
+  "facing_cv1": [
+   -0.16289446022298829,
+   -0.05849025193470248,
+   -0.9849082623560819
+  ]
+ },
+ "i8c:h8-calib-005": {
+  "object": "cabinet",
+  "label": "4",
+  "facing_cv1": [
+   0.9329814514535066,
+   -0.15158035013998486,
+   0.32644909051052307
+  ]
+ },
+ "i8c:h8-calib-006": {
+  "object": "shelves",
+  "label": "3",
+  "facing_cv1": [
+   0.9331154227256774,
+   0.04101993143558502,
+   -0.35722878575325007
+  ]
+ },
+ "i8c:h8-calib-007": {
+  "object": "sofa",
+  "label": "4",
+  "facing_cv1": [
+   -0.17984802335811909,
+   0.1260409556546027,
+   -0.975586165334386
+  ]
+ },
+ "i8c:h8-calib-009": {
+  "object": "table",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i8c:h8-calib-018": {
+  "object": "bookshelf",
+  "label": "3",
+  "facing_cv1": [
+   0.183780329467899,
+   -0.037883618540233206,
+   -0.9822370497731029
+  ]
+ },
+ "i8c:h8-calib-019": {
+  "object": "window",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i8c:h8-calib-020": {
+  "object": "table",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i8c:h8-calib-021": {
+  "object": "table",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i8c:h8-test-022": {
+  "object": "bathtub",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i8c:h8-test-023": {
+  "object": "chair",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i8c:h8-test-028": {
+  "object": "television",
+  "label": "3",
+  "facing_cv1": [
+   -0.9983655076002547,
+   0.04105002846859089,
+   0.039764411184045945
+  ]
+ },
+ "i8c:h8-test-029": {
+  "object": "window",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i8c:h8-test-033": {
+  "object": "chair",
+  "label": "2",
+  "facing_cv1": [
+   -0.050237080488057334,
+   -0.01335201210663512,
+   -0.9986480841990014
+  ]
+ },
+ "i8c:h8-test-042": {
+  "object": "sofa",
+  "label": "4",
+  "facing_cv1": [
+   -0.8251548254136891,
+   0.0,
+   0.5649066519709136
+  ]
+ },
+ "i8c:h8-test-043": {
+  "object": "sofa",
+  "label": "4",
+  "facing_cv1": [
+   -0.31537014404878816,
+   0.06372726744461765,
+   -0.946826545691812
+  ]
+ },
+ "i8c:h8-test-045": {
+  "object": "window",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i8c:h8-test-046": {
+  "object": "picture",
+  "label": "4",
+  "facing_cv1": [
+   0.046292826517346106,
+   0.050509685239613765,
+   -0.9976501119681339
+  ]
+ },
+ "i8c:h8-test-047": {
+  "object": "window",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i8v2:h8r-test-001": {
+  "object": "dresser",
+  "label": "3",
+  "facing_cv1": [
+   -0.4340584123114529,
+   0.16217548626494807,
+   -0.8861672564230685
+  ]
+ },
+ "i8v2:h8r-test-002": {
+  "object": "window",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i8v2:h8r-test-006": {
+  "object": "refrigerator",
+  "label": "3",
+  "facing_cv1": [
+   0.21442638448372445,
+   0.3464158174538903,
+   -0.9132455349220117
+  ]
+ },
+ "i8v2:h8r-test-007": {
+  "object": "picture",
+  "label": "4",
+  "facing_cv1": [
+   -0.8538381414146232,
+   0.027606163128405064,
+   -0.5198060484670702
+  ]
+ },
+ "i8v2:h8r-test-008": {
+  "object": "sofa",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i8v2:h8r-test-011": {
+  "object": "picture",
+  "label": "3",
+  "facing_cv1": [
+   -0.034287766253188634,
+   0.1903504418227194,
+   -0.9811172500691557
+  ]
+ },
+ "i8v2:h8r-test-012": {
+  "object": "sofa",
+  "label": "4",
+  "facing_cv1": [
+   -0.4104674334886954,
+   0.04486979832489655,
+   0.9107706556776447
+  ]
+ },
+ "i8v2:h8r-test-013": {
+  "object": "pillow",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i8v2:h8r-test-023": {
+  "object": "shelves",
+  "label": "4",
+  "facing_cv1": [
+   -0.9063600542713249,
+   -0.04781925368913422,
+   -0.4197913422140753
+  ]
+ },
+ "i8v2:h8r-test-025": {
+  "object": "shelves",
+  "label": "3",
+  "facing_cv1": [
+   0.9953311990432867,
+   0.07711415385939184,
+   -0.0580449092134989
+  ]
+ },
+ "i8v2:h8r-test-026": {
+  "object": "counter",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i8v2:h8r-test-028": {
+  "object": "chair",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i8v2:h8r-test-029": {
+  "object": "door",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i8v2:h8r-test-030": {
+  "object": "television",
+  "label": "3",
+  "facing_cv1": [
+   0.9707695865578769,
+   -0.15865714207419035,
+   -0.18009531110803165
+  ]
+ },
+ "i9b:h9b-test-000": {
+  "object": "sink",
+  "label": "1",
+  "facing_cv1": [
+   -0.9807872648500945,
+   0.13796527871664968,
+   -0.1379199875888482
+  ]
+ },
+ "i9b:h9b-test-004": {
+  "object": "cabinet",
+  "label": "1",
+  "facing_cv1": [
+   -0.7473158670741309,
+   0.2623801201052391,
+   -0.6104716761593454
+  ]
+ },
+ "i9b:h9b-test-005": {
+  "object": "cabinet",
+  "label": "1",
+  "facing_cv1": [
+   -0.7533407536134814,
+   0.21990640901435324,
+   -0.6197732490350679
+  ]
+ },
+ "i9b:h9b-test-012": {
+  "object": "table",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i9b:h9b-test-014": {
+  "object": "fireplace",
+  "label": "1",
+  "facing_cv1": [
+   0.2537368599046504,
+   0.3417204948133816,
+   -0.9049003864239563
+  ]
+ },
+ "i9b:h9b-test-015": {
+  "object": "chair",
+  "label": "1",
+  "facing_cv1": [
+   0.7823538313286673,
+   0.10574578844189644,
+   -0.6137917487488384
+  ]
+ },
+ "i9v3:h9-test-000": {
+  "object": "sofa",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i9v3:h9-test-002": {
+  "object": "television",
+  "label": "3",
+  "facing_cv1": [
+   -0.9296663483797798,
+   -0.2680588202204222,
+   -0.2527151550505862
+  ]
+ },
+ "i9v3:h9-test-010": {
+  "object": "sofa",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i9v3:h9-test-011": {
+  "object": "door",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i9v3:h9-test-012": {
+  "object": "television",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i9v3:h9-test-022": {
+  "object": "table",
+  "label": "none",
+  "facing_cv1": null
+ },
+ "i9v3:h9-test-023": {
+  "object": "toilet",
+  "label": "4",
+  "facing_cv1": [
+   -0.3649588837766445,
+   0.05975434349459949,
+   -0.929104101587134
+  ]
+ },
+ "i9v3:h9-test-024": {
+  "object": "cabinet",
+  "label": "4",
+  "facing_cv1": [
+   -0.14817761340983054,
+   0.1653173057441872,
+   0.9750454262780015
+  ]
+ }
+}

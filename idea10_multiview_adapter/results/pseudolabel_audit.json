@@ -1,0 +1,52 @@
+{
+ "sets_used": 765,
+ "available_train": {
+  "rotation": 1301,
+  "translation": 1380,
+  "cam_obj": 1390,
+  "obj_obj": 1302,
+  "aggregate": 680
+ },
+ "train_n": 3600,
+ "train_family": {
+  "translation": 700,
+  "cam_obj": 900,
+  "obj_obj": 700,
+  "nearest": 331,
+  "extreme_turn": 269,
+  "rotation": 700
+ },
+ "train_n_views": {
+  "3": 993,
+  "5": 787,
+  "4": 1046,
+  "6": 774
+ },
+ "dev_n": 517,
+ "dev_family": {
+  "rotation": 109,
+  "translation": 118,
+  "cam_obj": 120,
+  "obj_obj": 112,
+  "nearest": 32,
+  "extreme_turn": 26
+ },
+ "train_scenes": 240,
+ "dev_scenes": 20,
+ "audit_vggt_vs_arkit_gt": {
+  "dev/extreme_turn": "26/26",
+  "dev/nearest": "30/32",
+  "dev/rotation": "109/109",
+  "dev/translation": "108/118",
+  "train/extreme_turn": "305/310",
+  "train/nearest": "331/370",
+  "train/rotation": "1297/1301",
+  "train/translation": "1299/1380"
+ },
+ "train_gold_letter": {
+  "A": 971,
+  "C": 865,
+  "B": 957,
+  "D": 807
+ }
+}

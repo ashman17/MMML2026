@@ -1,0 +1,2668 @@
+{
+ "plan_sha256": "eef098a8285cb8da247949ef9da0d08114ac4f7d291665b1a1db33fb0f348e38",
+ "res": {
+  "128": {
+   "worker_seconds": 530.1277935850001,
+   "request_seconds": 756.2165658749873,
+   "app_ids": [
+    "ap-x4Jl0ukYiXnmE1XLFEfBHN"
+   ],
+   "fx_ratio_median": 1.9300374034749035,
+   "fx_ratio_iqr": [
+    1.7613167596007997,
+    2.0537041505791507
+   ],
+   "arms": {
+    "P": {
+     "all": {
+      "n": 96,
+      "scene": 62,
+      "false_still": 21,
+      "movers": 72,
+      "still_right": 14,
+      "stills": 24,
+      "wrong_sign": 9,
+      "new_wrong_sign": [
+       "movi-e-232",
+       "movi-e-3",
+       "movi-e-35",
+       "movi-e-496"
+      ],
+      "wins": 17,
+      "losses": 10
+     },
+     "static": {
+      "n": 32,
+      "scene": 23,
+      "false_still": 6,
+      "movers": 24,
+      "still_right": 5,
+      "stills": 8,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 6,
+      "losses": 2
+     },
+     "moving": {
+      "n": 64,
+      "scene": 39,
+      "false_still": 15,
+      "movers": 48,
+      "still_right": 9,
+      "stills": 16,
+      "wrong_sign": 9,
+      "new_wrong_sign": [
+       "movi-e-232",
+       "movi-e-3",
+       "movi-e-35",
+       "movi-e-496"
+      ],
+      "wins": 11,
+      "losses": 8
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 21,
+      "false_still": 18,
+      "movers": 36,
+      "still_right": 4,
+      "stills": 12,
+      "wrong_sign": 5,
+      "new_wrong_sign": [
+       "movi-e-232",
+       "movi-e-3",
+       "movi-e-35"
+      ],
+      "wins": 11,
+      "losses": 8
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 41,
+      "false_still": 3,
+      "movers": 36,
+      "still_right": 10,
+      "stills": 12,
+      "wrong_sign": 4,
+      "new_wrong_sign": [
+       "movi-e-496"
+      ],
+      "wins": 6,
+      "losses": 2
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 14,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 14,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 7
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 19,
+      "false_still": 18,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 7,
+      "new_wrong_sign": [
+       "movi-e-232",
+       "movi-e-3",
+       "movi-e-35",
+       "movi-e-496"
+      ],
+      "wins": 14,
+      "losses": 2
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 7,
+      "false_still": 3,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 1
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 22,
+      "false_still": 0,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 0
+     }
+    },
+    "S1": {
+     "all": {
+      "n": 96,
+      "scene": 57,
+      "false_still": 19,
+      "movers": 72,
+      "still_right": 11,
+      "stills": 24,
+      "wrong_sign": 10,
+      "new_wrong_sign": [
+       "movi-e-3",
+       "movi-e-600",
+       "movi-e-776"
+      ],
+      "wins": 13,
+      "losses": 11
+     },
+     "static": {
+      "n": 32,
+      "scene": 25,
+      "false_still": 5,
+      "movers": 24,
+      "still_right": 6,
+      "stills": 8,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 7,
+      "losses": 1
+     },
+     "moving": {
+      "n": 64,
+      "scene": 32,
+      "false_still": 14,
+      "movers": 48,
+      "still_right": 5,
+      "stills": 16,
+      "wrong_sign": 9,
+      "new_wrong_sign": [
+       "movi-e-3",
+       "movi-e-600",
+       "movi-e-776"
+      ],
+      "wins": 6,
+      "losses": 10
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 19,
+      "false_still": 14,
+      "movers": 36,
+      "still_right": 2,
+      "stills": 12,
+      "wrong_sign": 7,
+      "new_wrong_sign": [
+       "movi-e-3",
+       "movi-e-600",
+       "movi-e-776"
+      ],
+      "wins": 11,
+      "losses": 10
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 38,
+      "false_still": 5,
+      "movers": 36,
+      "still_right": 9,
+      "stills": 12,
+      "wrong_sign": 3,
+      "new_wrong_sign": [],
+      "wins": 2,
+      "losses": 1
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 11,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 11,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 10
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 19,
+      "false_still": 15,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 7,
+      "new_wrong_sign": [
+       "movi-e-3",
+       "movi-e-776"
+      ],
+      "wins": 12,
+      "losses": 0
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 7,
+      "false_still": 3,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 20,
+      "false_still": 1,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 2,
+      "new_wrong_sign": [
+       "movi-e-600"
+      ],
+      "wins": 0,
+      "losses": 1
+     }
+    },
+    "S2": {
+     "all": {
+      "n": 96,
+      "scene": 59,
+      "false_still": 19,
+      "movers": 72,
+      "still_right": 10,
+      "stills": 24,
+      "wrong_sign": 8,
+      "new_wrong_sign": [
+       "movi-e-3"
+      ],
+      "wins": 14,
+      "losses": 10
+     },
+     "static": {
+      "n": 32,
+      "scene": 25,
+      "false_still": 4,
+      "movers": 24,
+      "still_right": 5,
+      "stills": 8,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 7,
+      "losses": 1
+     },
+     "moving": {
+      "n": 64,
+      "scene": 34,
+      "false_still": 15,
+      "movers": 48,
+      "still_right": 5,
+      "stills": 16,
+      "wrong_sign": 7,
+      "new_wrong_sign": [
+       "movi-e-3"
+      ],
+      "wins": 7,
+      "losses": 9
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 21,
+      "false_still": 14,
+      "movers": 36,
+      "still_right": 1,
+      "stills": 12,
+      "wrong_sign": 5,
+      "new_wrong_sign": [
+       "movi-e-3"
+      ],
+      "wins": 12,
+      "losses": 9
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 38,
+      "false_still": 5,
+      "movers": 36,
+      "still_right": 9,
+      "stills": 12,
+      "wrong_sign": 3,
+      "new_wrong_sign": [],
+      "wins": 2,
+      "losses": 1
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 10,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 10,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 10
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 21,
+      "false_still": 15,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 6,
+      "new_wrong_sign": [
+       "movi-e-3"
+      ],
+      "wins": 14,
+      "losses": 0
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 7,
+      "false_still": 3,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 21,
+      "false_still": 1,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "S3": {
+     "all": {
+      "n": 96,
+      "scene": 54,
+      "false_still": 33,
+      "movers": 72,
+      "still_right": 18,
+      "stills": 24,
+      "wrong_sign": 10,
+      "new_wrong_sign": [
+       "movi-e-232",
+       "movi-e-35",
+       "movi-e-496",
+       "movi-e-710"
+      ],
+      "wins": 6,
+      "losses": 7
+     },
+     "static": {
+      "n": 32,
+      "scene": 19,
+      "false_still": 11,
+      "movers": 24,
+      "still_right": 6,
+      "stills": 8,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 2,
+      "losses": 2
+     },
+     "moving": {
+      "n": 64,
+      "scene": 35,
+      "false_still": 22,
+      "movers": 48,
+      "still_right": 12,
+      "stills": 16,
+      "wrong_sign": 9,
+      "new_wrong_sign": [
+       "movi-e-232",
+       "movi-e-35",
+       "movi-e-496",
+       "movi-e-710"
+      ],
+      "wins": 4,
+      "losses": 5
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 15,
+      "false_still": 28,
+      "movers": 36,
+      "still_right": 8,
+      "stills": 12,
+      "wrong_sign": 5,
+      "new_wrong_sign": [
+       "movi-e-232",
+       "movi-e-35"
+      ],
+      "wins": 2,
+      "losses": 5
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 39,
+      "false_still": 5,
+      "movers": 36,
+      "still_right": 10,
+      "stills": 12,
+      "wrong_sign": 5,
+      "new_wrong_sign": [
+       "movi-e-496",
+       "movi-e-710"
+      ],
+      "wins": 4,
+      "losses": 2
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 18,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 18,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 2,
+      "losses": 4
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 7,
+      "false_still": 30,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 8,
+      "new_wrong_sign": [
+       "movi-e-232",
+       "movi-e-35",
+       "movi-e-496",
+       "movi-e-710"
+      ],
+      "wins": 2,
+      "losses": 2
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 8,
+      "false_still": 2,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 0
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 21,
+      "false_still": 1,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 1
+     }
+    },
+    "B": {
+     "all": {
+      "n": 96,
+      "scene": 55,
+      "false_still": 35,
+      "movers": 72,
+      "still_right": 20,
+      "stills": 24,
+      "wrong_sign": 11,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "static": {
+      "n": 32,
+      "scene": 19,
+      "false_still": 11,
+      "movers": 24,
+      "still_right": 6,
+      "stills": 8,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "n": 64,
+      "scene": 36,
+      "false_still": 24,
+      "movers": 48,
+      "still_right": 14,
+      "stills": 16,
+      "wrong_sign": 10,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 18,
+      "false_still": 28,
+      "movers": 36,
+      "still_right": 10,
+      "stills": 12,
+      "wrong_sign": 6,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 37,
+      "false_still": 7,
+      "movers": 36,
+      "still_right": 10,
+      "stills": 12,
+      "wrong_sign": 5,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 20,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 20,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 7,
+      "false_still": 31,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 8,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 7,
+      "false_still": 3,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 2,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 21,
+      "false_still": 1,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "full_pred": {
+     "all": {
+      "n": 96,
+      "scene": 56,
+      "false_still": 34,
+      "movers": 72,
+      "still_right": 20,
+      "stills": 24,
+      "wrong_sign": 9,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 0
+     },
+     "static": {
+      "n": 32,
+      "scene": 20,
+      "false_still": 10,
+      "movers": 24,
+      "still_right": 6,
+      "stills": 8,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 0
+     },
+     "moving": {
+      "n": 64,
+      "scene": 36,
+      "false_still": 24,
+      "movers": 48,
+      "still_right": 14,
+      "stills": 16,
+      "wrong_sign": 8,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 19,
+      "false_still": 27,
+      "movers": 36,
+      "still_right": 10,
+      "stills": 12,
+      "wrong_sign": 4,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 0
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 37,
+      "false_still": 7,
+      "movers": 36,
+      "still_right": 10,
+      "stills": 12,
+      "wrong_sign": 5,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 20,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 20,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 8,
+      "false_still": 30,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 6,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 0
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 7,
+      "false_still": 3,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 2,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 21,
+      "false_still": 1,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "fixzbar_pred": {
+     "all": {
+      "n": 96,
+      "scene": 56,
+      "false_still": 32,
+      "movers": 72,
+      "still_right": 21,
+      "stills": 24,
+      "wrong_sign": 11,
+      "new_wrong_sign": [
+       "movi-e-600",
+       "movi-e-776"
+      ],
+      "wins": 3,
+      "losses": 2
+     },
+     "static": {
+      "n": 32,
+      "scene": 21,
+      "false_still": 10,
+      "movers": 24,
+      "still_right": 7,
+      "stills": 8,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 3,
+      "losses": 1
+     },
+     "moving": {
+      "n": 64,
+      "scene": 35,
+      "false_still": 22,
+      "movers": 48,
+      "still_right": 14,
+      "stills": 16,
+      "wrong_sign": 10,
+      "new_wrong_sign": [
+       "movi-e-600",
+       "movi-e-776"
+      ],
+      "wins": 0,
+      "losses": 1
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 19,
+      "false_still": 25,
+      "movers": 36,
+      "still_right": 11,
+      "stills": 12,
+      "wrong_sign": 7,
+      "new_wrong_sign": [
+       "movi-e-600",
+       "movi-e-776"
+      ],
+      "wins": 3,
+      "losses": 2
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 37,
+      "false_still": 7,
+      "movers": 36,
+      "still_right": 10,
+      "stills": 12,
+      "wrong_sign": 4,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 21,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 21,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 2,
+      "losses": 1
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 8,
+      "false_still": 28,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 8,
+      "new_wrong_sign": [
+       "movi-e-776"
+      ],
+      "wins": 1,
+      "losses": 0
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 7,
+      "false_still": 3,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 20,
+      "false_still": 1,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 2,
+      "new_wrong_sign": [
+       "movi-e-600"
+      ],
+      "wins": 0,
+      "losses": 1
+     }
+    },
+    "fixzbar_trueK": {
+     "all": {
+      "n": 96,
+      "scene": 60,
+      "false_still": 18,
+      "movers": 72,
+      "still_right": 13,
+      "stills": 24,
+      "wrong_sign": 11,
+      "new_wrong_sign": [
+       "movi-e-3",
+       "movi-e-600",
+       "movi-e-776",
+       "movi-e-848"
+      ],
+      "wins": 14,
+      "losses": 9
+     },
+     "static": {
+      "n": 32,
+      "scene": 24,
+      "false_still": 6,
+      "movers": 24,
+      "still_right": 6,
+      "stills": 8,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 6,
+      "losses": 1
+     },
+     "moving": {
+      "n": 64,
+      "scene": 36,
+      "false_still": 12,
+      "movers": 48,
+      "still_right": 7,
+      "stills": 16,
+      "wrong_sign": 10,
+      "new_wrong_sign": [
+       "movi-e-3",
+       "movi-e-600",
+       "movi-e-776",
+       "movi-e-848"
+      ],
+      "wins": 8,
+      "losses": 8
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 20,
+      "false_still": 14,
+      "movers": 36,
+      "still_right": 3,
+      "stills": 12,
+      "wrong_sign": 8,
+      "new_wrong_sign": [
+       "movi-e-3",
+       "movi-e-600",
+       "movi-e-776",
+       "movi-e-848"
+      ],
+      "wins": 11,
+      "losses": 9
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 40,
+      "false_still": 4,
+      "movers": 36,
+      "still_right": 10,
+      "stills": 12,
+      "wrong_sign": 3,
+      "new_wrong_sign": [],
+      "wins": 3,
+      "losses": 0
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 13,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 13,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 8
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 19,
+      "false_still": 15,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 8,
+      "new_wrong_sign": [
+       "movi-e-3",
+       "movi-e-776",
+       "movi-e-848"
+      ],
+      "wins": 12,
+      "losses": 0
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 8,
+      "false_still": 2,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 0
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 20,
+      "false_still": 1,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 2,
+      "new_wrong_sign": [
+       "movi-e-600"
+      ],
+      "wins": 0,
+      "losses": 1
+     }
+    },
+    "cent_fixzbar_trueK": {
+     "all": {
+      "n": 96,
+      "scene": 65,
+      "false_still": 18,
+      "movers": 72,
+      "still_right": 15,
+      "stills": 24,
+      "wrong_sign": 7,
+      "new_wrong_sign": [
+       "movi-e-496",
+       "movi-e-848"
+      ],
+      "wins": 19,
+      "losses": 9
+     },
+     "static": {
+      "n": 32,
+      "scene": 24,
+      "false_still": 5,
+      "movers": 24,
+      "still_right": 5,
+      "stills": 8,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 7,
+      "losses": 2
+     },
+     "moving": {
+      "n": 64,
+      "scene": 41,
+      "false_still": 13,
+      "movers": 48,
+      "still_right": 10,
+      "stills": 16,
+      "wrong_sign": 7,
+      "new_wrong_sign": [
+       "movi-e-496",
+       "movi-e-848"
+      ],
+      "wins": 12,
+      "losses": 7
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 24,
+      "false_still": 15,
+      "movers": 36,
+      "still_right": 5,
+      "stills": 12,
+      "wrong_sign": 3,
+      "new_wrong_sign": [
+       "movi-e-848"
+      ],
+      "wins": 13,
+      "losses": 7
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 41,
+      "false_still": 3,
+      "movers": 36,
+      "still_right": 10,
+      "stills": 12,
+      "wrong_sign": 4,
+      "new_wrong_sign": [
+       "movi-e-496"
+      ],
+      "wins": 6,
+      "losses": 2
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 15,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 15,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 6
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 21,
+      "false_still": 15,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 5,
+      "new_wrong_sign": [
+       "movi-e-496",
+       "movi-e-848"
+      ],
+      "wins": 16,
+      "losses": 2
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 7,
+      "false_still": 3,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 1
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 22,
+      "false_still": 0,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 0
+     }
+    },
+    "C": {
+     "all": {
+      "n": 96,
+      "scene": 43,
+      "false_still": 37,
+      "movers": 72,
+      "still_right": 11,
+      "stills": 24,
+      "wrong_sign": 10,
+      "new_wrong_sign": [
+       "movi-e-3",
+       "movi-e-35",
+       "movi-e-4",
+       "movi-e-553",
+       "movi-e-600",
+       "movi-e-660",
+       "movi-e-958"
+      ],
+      "wins": 6,
+      "losses": 18
+     },
+     "static": {
+      "n": 32,
+      "scene": 17,
+      "false_still": 12,
+      "movers": 24,
+      "still_right": 5,
+      "stills": 8,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 3
+     },
+     "moving": {
+      "n": 64,
+      "scene": 26,
+      "false_still": 25,
+      "movers": 48,
+      "still_right": 6,
+      "stills": 16,
+      "wrong_sign": 10,
+      "new_wrong_sign": [
+       "movi-e-3",
+       "movi-e-35",
+       "movi-e-4",
+       "movi-e-553",
+       "movi-e-600",
+       "movi-e-660",
+       "movi-e-958"
+      ],
+      "wins": 5,
+      "losses": 15
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 1,
+      "false_still": 34,
+      "movers": 36,
+      "still_right": 1,
+      "stills": 12,
+      "wrong_sign": 8,
+      "new_wrong_sign": [
+       "movi-e-3",
+       "movi-e-35",
+       "movi-e-4",
+       "movi-e-553",
+       "movi-e-600",
+       "movi-e-660",
+       "movi-e-958"
+      ],
+      "wins": 0,
+      "losses": 17
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 42,
+      "false_still": 3,
+      "movers": 36,
+      "still_right": 10,
+      "stills": 12,
+      "wrong_sign": 2,
+      "new_wrong_sign": [],
+      "wins": 6,
+      "losses": 1
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 11,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 11,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 10
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 6,
+      "false_still": 31,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 6,
+      "new_wrong_sign": [
+       "movi-e-3",
+       "movi-e-35",
+       "movi-e-4",
+       "movi-e-553",
+       "movi-e-660"
+      ],
+      "wins": 3,
+      "losses": 4
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 5,
+      "false_still": 5,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 2,
+      "new_wrong_sign": [
+       "movi-e-958"
+      ],
+      "wins": 1,
+      "losses": 3
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 21,
+      "false_still": 1,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 2,
+      "new_wrong_sign": [
+       "movi-e-600"
+      ],
+      "wins": 1,
+      "losses": 1
+     }
+    }
+   },
+   "gates": {
+    "P_vs_B": {
+     "G1": {
+      "delta": 7,
+      "wins": 17,
+      "losses": 10,
+      "mcnemar_p": 0.24778856337070465,
+      "pass_": false
+     },
+     "G2": {
+      "new_wrong": 4,
+      "wrong": 9,
+      "base_wrong": 11,
+      "pass_": false
+     },
+     "G3": {
+      "still": 14,
+      "base_still": 20,
+      "pass_": false
+     },
+     "G4": {
+      "n": 48,
+      "arm": 0.4375,
+      "base": 0.375,
+      "C": 0.020833333333333332,
+      "pass_": true
+     },
+     "all_pass": false
+    },
+    "S3_vs_B": {
+     "G1": {
+      "delta": -1,
+      "wins": 6,
+      "losses": 7,
+      "mcnemar_p": 1.0,
+      "pass_": false
+     },
+     "G2": {
+      "new_wrong": 4,
+      "wrong": 10,
+      "base_wrong": 11,
+      "pass_": false
+     },
+     "G3": {
+      "still": 18,
+      "base_still": 20,
+      "pass_": false
+     },
+     "G4": {
+      "n": 48,
+      "arm": 0.3125,
+      "base": 0.375,
+      "C": 0.020833333333333332,
+      "pass_": false
+     },
+     "all_pass": false
+    }
+   }
+  },
+  "256": {
+   "worker_seconds": 500.7689778680001,
+   "request_seconds": 532.8699769169325,
+   "app_ids": [
+    "ap-x4Jl0ukYiXnmE1XLFEfBHN"
+   ],
+   "fx_ratio_median": 0.9753474795746001,
+   "fx_ratio_iqr": [
+    0.9316966709614589,
+    1.060257165049297
+   ],
+   "arms": {
+    "P": {
+     "all": {
+      "n": 96,
+      "scene": 72,
+      "false_still": 7,
+      "movers": 72,
+      "still_right": 12,
+      "stills": 24,
+      "wrong_sign": 9,
+      "new_wrong_sign": [
+       "movi-d-534",
+       "movi-e-232",
+       "movi-e-3",
+       "movi-e-35",
+       "movi-e-496",
+       "movi-e-776"
+      ],
+      "wins": 16,
+      "losses": 12
+     },
+     "static": {
+      "n": 32,
+      "scene": 28,
+      "false_still": 0,
+      "movers": 24,
+      "still_right": 5,
+      "stills": 8,
+      "wrong_sign": 1,
+      "new_wrong_sign": [
+       "movi-d-534"
+      ],
+      "wins": 3,
+      "losses": 1
+     },
+     "moving": {
+      "n": 64,
+      "scene": 44,
+      "false_still": 7,
+      "movers": 48,
+      "still_right": 7,
+      "stills": 16,
+      "wrong_sign": 8,
+      "new_wrong_sign": [
+       "movi-e-232",
+       "movi-e-3",
+       "movi-e-35",
+       "movi-e-496",
+       "movi-e-776"
+      ],
+      "wins": 13,
+      "losses": 11
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 32,
+      "false_still": 5,
+      "movers": 36,
+      "still_right": 3,
+      "stills": 12,
+      "wrong_sign": 5,
+      "new_wrong_sign": [
+       "movi-e-232",
+       "movi-e-3",
+       "movi-e-35",
+       "movi-e-776"
+      ],
+      "wins": 13,
+      "losses": 8
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 40,
+      "false_still": 2,
+      "movers": 36,
+      "still_right": 9,
+      "stills": 12,
+      "wrong_sign": 4,
+      "new_wrong_sign": [
+       "movi-d-534",
+       "movi-e-496"
+      ],
+      "wins": 3,
+      "losses": 4
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 12,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 12,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 8
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 30,
+      "false_still": 5,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 8,
+      "new_wrong_sign": [
+       "movi-d-534",
+       "movi-e-232",
+       "movi-e-3",
+       "movi-e-35",
+       "movi-e-496",
+       "movi-e-776"
+      ],
+      "wins": 15,
+      "losses": 3
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 8,
+      "false_still": 2,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 1
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 22,
+      "false_still": 0,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "S1": {
+     "all": {
+      "n": 96,
+      "scene": 71,
+      "false_still": 5,
+      "movers": 72,
+      "still_right": 11,
+      "stills": 24,
+      "wrong_sign": 9,
+      "new_wrong_sign": [
+       "movi-e-3",
+       "movi-e-776"
+      ],
+      "wins": 15,
+      "losses": 12
+     },
+     "static": {
+      "n": 32,
+      "scene": 31,
+      "false_still": 0,
+      "movers": 24,
+      "still_right": 7,
+      "stills": 8,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 5,
+      "losses": 0
+     },
+     "moving": {
+      "n": 64,
+      "scene": 40,
+      "false_still": 5,
+      "movers": 48,
+      "still_right": 4,
+      "stills": 16,
+      "wrong_sign": 9,
+      "new_wrong_sign": [
+       "movi-e-3",
+       "movi-e-776"
+      ],
+      "wins": 10,
+      "losses": 12
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 30,
+      "false_still": 4,
+      "movers": 36,
+      "still_right": 3,
+      "stills": 12,
+      "wrong_sign": 6,
+      "new_wrong_sign": [
+       "movi-e-3",
+       "movi-e-776"
+      ],
+      "wins": 12,
+      "losses": 9
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 41,
+      "false_still": 1,
+      "movers": 36,
+      "still_right": 8,
+      "stills": 12,
+      "wrong_sign": 3,
+      "new_wrong_sign": [],
+      "wins": 3,
+      "losses": 3
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 11,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 11,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 2,
+      "losses": 11
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 29,
+      "false_still": 4,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 7,
+      "new_wrong_sign": [
+       "movi-e-3",
+       "movi-e-776"
+      ],
+      "wins": 12,
+      "losses": 1
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 9,
+      "false_still": 1,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 0
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 22,
+      "false_still": 0,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "S2": {
+     "all": {
+      "n": 96,
+      "scene": 69,
+      "false_still": 7,
+      "movers": 72,
+      "still_right": 9,
+      "stills": 24,
+      "wrong_sign": 7,
+      "new_wrong_sign": [
+       "movi-e-3"
+      ],
+      "wins": 12,
+      "losses": 11
+     },
+     "static": {
+      "n": 32,
+      "scene": 29,
+      "false_still": 0,
+      "movers": 24,
+      "still_right": 5,
+      "stills": 8,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 3,
+      "losses": 0
+     },
+     "moving": {
+      "n": 64,
+      "scene": 40,
+      "false_still": 7,
+      "movers": 48,
+      "still_right": 4,
+      "stills": 16,
+      "wrong_sign": 7,
+      "new_wrong_sign": [
+       "movi-e-3"
+      ],
+      "wins": 9,
+      "losses": 11
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 28,
+      "false_still": 6,
+      "movers": 36,
+      "still_right": 1,
+      "stills": 12,
+      "wrong_sign": 4,
+      "new_wrong_sign": [
+       "movi-e-3"
+      ],
+      "wins": 9,
+      "losses": 8
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 41,
+      "false_still": 1,
+      "movers": 36,
+      "still_right": 8,
+      "stills": 12,
+      "wrong_sign": 3,
+      "new_wrong_sign": [],
+      "wins": 3,
+      "losses": 3
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 9,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 9,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 11
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 29,
+      "false_still": 6,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 5,
+      "new_wrong_sign": [
+       "movi-e-3"
+      ],
+      "wins": 11,
+      "losses": 0
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 9,
+      "false_still": 1,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 0
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 22,
+      "false_still": 0,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "S3": {
+     "all": {
+      "n": 96,
+      "scene": 66,
+      "false_still": 15,
+      "movers": 72,
+      "still_right": 15,
+      "stills": 24,
+      "wrong_sign": 9,
+      "new_wrong_sign": [
+       "movi-d-534",
+       "movi-e-113",
+       "movi-e-232",
+       "movi-e-35",
+       "movi-e-496",
+       "movi-e-710"
+      ],
+      "wins": 10,
+      "losses": 12
+     },
+     "static": {
+      "n": 32,
+      "scene": 23,
+      "false_still": 5,
+      "movers": 24,
+      "still_right": 5,
+      "stills": 8,
+      "wrong_sign": 1,
+      "new_wrong_sign": [
+       "movi-d-534"
+      ],
+      "wins": 2,
+      "losses": 5
+     },
+     "moving": {
+      "n": 64,
+      "scene": 43,
+      "false_still": 10,
+      "movers": 48,
+      "still_right": 10,
+      "stills": 16,
+      "wrong_sign": 8,
+      "new_wrong_sign": [
+       "movi-e-113",
+       "movi-e-232",
+       "movi-e-35",
+       "movi-e-496",
+       "movi-e-710"
+      ],
+      "wins": 8,
+      "losses": 7
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 25,
+      "false_still": 13,
+      "movers": 36,
+      "still_right": 4,
+      "stills": 12,
+      "wrong_sign": 4,
+      "new_wrong_sign": [
+       "movi-e-113",
+       "movi-e-232",
+       "movi-e-35"
+      ],
+      "wins": 7,
+      "losses": 9
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 41,
+      "false_still": 2,
+      "movers": 36,
+      "still_right": 11,
+      "stills": 12,
+      "wrong_sign": 5,
+      "new_wrong_sign": [
+       "movi-d-534",
+       "movi-e-496",
+       "movi-e-710"
+      ],
+      "wins": 3,
+      "losses": 3
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 15,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 15,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 6
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 20,
+      "false_still": 14,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 8,
+      "new_wrong_sign": [
+       "movi-d-534",
+       "movi-e-113",
+       "movi-e-232",
+       "movi-e-35",
+       "movi-e-496",
+       "movi-e-710"
+      ],
+      "wins": 8,
+      "losses": 6
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 9,
+      "false_still": 1,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 0
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 22,
+      "false_still": 0,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "B": {
+     "all": {
+      "n": 96,
+      "scene": 68,
+      "false_still": 22,
+      "movers": 72,
+      "still_right": 20,
+      "stills": 24,
+      "wrong_sign": 7,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "static": {
+      "n": 32,
+      "scene": 26,
+      "false_still": 3,
+      "movers": 24,
+      "still_right": 5,
+      "stills": 8,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "moving": {
+      "n": 64,
+      "scene": 42,
+      "false_still": 19,
+      "movers": 48,
+      "still_right": 15,
+      "stills": 16,
+      "wrong_sign": 7,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 27,
+      "false_still": 18,
+      "movers": 36,
+      "still_right": 9,
+      "stills": 12,
+      "wrong_sign": 4,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 41,
+      "false_still": 4,
+      "movers": 36,
+      "still_right": 11,
+      "stills": 12,
+      "wrong_sign": 3,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 20,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 20,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 18,
+      "false_still": 20,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 5,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 8,
+      "false_still": 2,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 22,
+      "false_still": 0,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "full_pred": {
+     "all": {
+      "n": 96,
+      "scene": 66,
+      "false_still": 23,
+      "movers": 72,
+      "still_right": 19,
+      "stills": 24,
+      "wrong_sign": 7,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 3
+     },
+     "static": {
+      "n": 32,
+      "scene": 24,
+      "false_still": 5,
+      "movers": 24,
+      "still_right": 5,
+      "stills": 8,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 2
+     },
+     "moving": {
+      "n": 64,
+      "scene": 42,
+      "false_still": 18,
+      "movers": 48,
+      "still_right": 14,
+      "stills": 16,
+      "wrong_sign": 7,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 1
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 25,
+      "false_still": 19,
+      "movers": 36,
+      "still_right": 8,
+      "stills": 12,
+      "wrong_sign": 4,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 3
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 41,
+      "false_still": 4,
+      "movers": 36,
+      "still_right": 11,
+      "stills": 12,
+      "wrong_sign": 3,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 19,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 19,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 1
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 17,
+      "false_still": 21,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 5,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 2
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 8,
+      "false_still": 2,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 22,
+      "false_still": 0,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "fixzbar_pred": {
+     "all": {
+      "n": 96,
+      "scene": 67,
+      "false_still": 21,
+      "movers": 72,
+      "still_right": 21,
+      "stills": 24,
+      "wrong_sign": 7,
+      "new_wrong_sign": [
+       "movi-e-113"
+      ],
+      "wins": 4,
+      "losses": 5
+     },
+     "static": {
+      "n": 32,
+      "scene": 27,
+      "false_still": 4,
+      "movers": 24,
+      "still_right": 7,
+      "stills": 8,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 3,
+      "losses": 2
+     },
+     "moving": {
+      "n": 64,
+      "scene": 40,
+      "false_still": 17,
+      "movers": 48,
+      "still_right": 14,
+      "stills": 16,
+      "wrong_sign": 7,
+      "new_wrong_sign": [
+       "movi-e-113"
+      ],
+      "wins": 1,
+      "losses": 3
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 26,
+      "false_still": 17,
+      "movers": 36,
+      "still_right": 10,
+      "stills": 12,
+      "wrong_sign": 4,
+      "new_wrong_sign": [
+       "movi-e-113"
+      ],
+      "wins": 3,
+      "losses": 4
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 41,
+      "false_still": 4,
+      "movers": 36,
+      "still_right": 11,
+      "stills": 12,
+      "wrong_sign": 3,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 1
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 21,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 21,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 2,
+      "losses": 1
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 16,
+      "false_still": 19,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 5,
+      "new_wrong_sign": [
+       "movi-e-113"
+      ],
+      "wins": 1,
+      "losses": 3
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 8,
+      "false_still": 2,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 1
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 22,
+      "false_still": 0,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "fixzbar_trueK": {
+     "all": {
+      "n": 96,
+      "scene": 70,
+      "false_still": 19,
+      "movers": 72,
+      "still_right": 21,
+      "stills": 24,
+      "wrong_sign": 7,
+      "new_wrong_sign": [
+       "movi-e-113"
+      ],
+      "wins": 6,
+      "losses": 4
+     },
+     "static": {
+      "n": 32,
+      "scene": 28,
+      "false_still": 3,
+      "movers": 24,
+      "still_right": 7,
+      "stills": 8,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 3,
+      "losses": 1
+     },
+     "moving": {
+      "n": 64,
+      "scene": 42,
+      "false_still": 16,
+      "movers": 48,
+      "still_right": 14,
+      "stills": 16,
+      "wrong_sign": 7,
+      "new_wrong_sign": [
+       "movi-e-113"
+      ],
+      "wins": 3,
+      "losses": 3
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 28,
+      "false_still": 16,
+      "movers": 36,
+      "still_right": 10,
+      "stills": 12,
+      "wrong_sign": 4,
+      "new_wrong_sign": [
+       "movi-e-113"
+      ],
+      "wins": 4,
+      "losses": 3
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 42,
+      "false_still": 3,
+      "movers": 36,
+      "still_right": 11,
+      "stills": 12,
+      "wrong_sign": 3,
+      "new_wrong_sign": [],
+      "wins": 2,
+      "losses": 1
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 21,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 21,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 2,
+      "losses": 1
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 19,
+      "false_still": 17,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 5,
+      "new_wrong_sign": [
+       "movi-e-113"
+      ],
+      "wins": 3,
+      "losses": 2
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 8,
+      "false_still": 2,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 1
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 22,
+      "false_still": 0,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 0
+     }
+    },
+    "cent_fixzbar_trueK": {
+     "all": {
+      "n": 96,
+      "scene": 64,
+      "false_still": 15,
+      "movers": 72,
+      "still_right": 14,
+      "stills": 24,
+      "wrong_sign": 8,
+      "new_wrong_sign": [
+       "movi-d-534",
+       "movi-e-113",
+       "movi-e-232",
+       "movi-e-35",
+       "movi-e-496"
+      ],
+      "wins": 9,
+      "losses": 13
+     },
+     "static": {
+      "n": 32,
+      "scene": 24,
+      "false_still": 4,
+      "movers": 24,
+      "still_right": 5,
+      "stills": 8,
+      "wrong_sign": 1,
+      "new_wrong_sign": [
+       "movi-d-534"
+      ],
+      "wins": 2,
+      "losses": 4
+     },
+     "moving": {
+      "n": 64,
+      "scene": 40,
+      "false_still": 11,
+      "movers": 48,
+      "still_right": 9,
+      "stills": 16,
+      "wrong_sign": 7,
+      "new_wrong_sign": [
+       "movi-e-113",
+       "movi-e-232",
+       "movi-e-35",
+       "movi-e-496"
+      ],
+      "wins": 7,
+      "losses": 9
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 23,
+      "false_still": 13,
+      "movers": 36,
+      "still_right": 3,
+      "stills": 12,
+      "wrong_sign": 4,
+      "new_wrong_sign": [
+       "movi-e-113",
+       "movi-e-232",
+       "movi-e-35"
+      ],
+      "wins": 6,
+      "losses": 10
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 41,
+      "false_still": 2,
+      "movers": 36,
+      "still_right": 11,
+      "stills": 12,
+      "wrong_sign": 4,
+      "new_wrong_sign": [
+       "movi-d-534",
+       "movi-e-496"
+      ],
+      "wins": 3,
+      "losses": 3
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 14,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 14,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 7
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 20,
+      "false_still": 13,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 7,
+      "new_wrong_sign": [
+       "movi-d-534",
+       "movi-e-113",
+       "movi-e-232",
+       "movi-e-35",
+       "movi-e-496"
+      ],
+      "wins": 7,
+      "losses": 5
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 9,
+      "false_still": 1,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 0
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 21,
+      "false_still": 1,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [],
+      "wins": 0,
+      "losses": 1
+     }
+    },
+    "C": {
+     "all": {
+      "n": 96,
+      "scene": 43,
+      "false_still": 36,
+      "movers": 72,
+      "still_right": 11,
+      "stills": 24,
+      "wrong_sign": 11,
+      "new_wrong_sign": [
+       "movi-d-534",
+       "movi-e-3",
+       "movi-e-35",
+       "movi-e-4",
+       "movi-e-553",
+       "movi-e-600",
+       "movi-e-660",
+       "movi-e-776",
+       "movi-e-958"
+      ],
+      "wins": 4,
+      "losses": 29
+     },
+     "static": {
+      "n": 32,
+      "scene": 16,
+      "false_still": 12,
+      "movers": 24,
+      "still_right": 5,
+      "stills": 8,
+      "wrong_sign": 1,
+      "new_wrong_sign": [
+       "movi-d-534"
+      ],
+      "wins": 0,
+      "losses": 10
+     },
+     "moving": {
+      "n": 64,
+      "scene": 27,
+      "false_still": 24,
+      "movers": 48,
+      "still_right": 6,
+      "stills": 16,
+      "wrong_sign": 10,
+      "new_wrong_sign": [
+       "movi-e-3",
+       "movi-e-35",
+       "movi-e-4",
+       "movi-e-553",
+       "movi-e-600",
+       "movi-e-660",
+       "movi-e-776",
+       "movi-e-958"
+      ],
+      "wins": 4,
+      "losses": 19
+     },
+     "divergent": {
+      "n": 48,
+      "scene": 1,
+      "false_still": 34,
+      "movers": 36,
+      "still_right": 1,
+      "stills": 12,
+      "wrong_sign": 9,
+      "new_wrong_sign": [
+       "movi-e-3",
+       "movi-e-35",
+       "movi-e-4",
+       "movi-e-553",
+       "movi-e-600",
+       "movi-e-660",
+       "movi-e-776",
+       "movi-e-958"
+      ],
+      "wins": 0,
+      "losses": 26
+     },
+     "non_divergent": {
+      "n": 48,
+      "scene": 42,
+      "false_still": 2,
+      "movers": 36,
+      "still_right": 10,
+      "stills": 12,
+      "wrong_sign": 2,
+      "new_wrong_sign": [
+       "movi-d-534"
+      ],
+      "wins": 4,
+      "losses": 3
+     },
+     "band_still": {
+      "n": 24,
+      "scene": 11,
+      "false_still": 0,
+      "movers": 0,
+      "still_right": 11,
+      "stills": 24,
+      "wrong_sign": 0,
+      "new_wrong_sign": [],
+      "wins": 1,
+      "losses": 10
+     },
+     "band_small": {
+      "n": 39,
+      "scene": 5,
+      "false_still": 31,
+      "movers": 39,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 8,
+      "new_wrong_sign": [
+       "movi-d-534",
+       "movi-e-3",
+       "movi-e-35",
+       "movi-e-4",
+       "movi-e-553",
+       "movi-e-660",
+       "movi-e-776"
+      ],
+      "wins": 2,
+      "losses": 15
+     },
+     "band_moderate": {
+      "n": 10,
+      "scene": 6,
+      "false_still": 4,
+      "movers": 10,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 1,
+      "new_wrong_sign": [
+       "movi-e-958"
+      ],
+      "wins": 1,
+      "losses": 3
+     },
+     "band_large": {
+      "n": 23,
+      "scene": 21,
+      "false_still": 1,
+      "movers": 23,
+      "still_right": 0,
+      "stills": 0,
+      "wrong_sign": 2,
+      "new_wrong_sign": [
+       "movi-e-600"
+      ],
+      "wins": 0,
+      "losses": 1
+     }
+    }
+   },
+   "gates": {
+    "P_vs_B": {
+     "G1": {
+      "delta": 4,
+      "wins": 16,
+      "losses": 12,
+      "mcnemar_p": 0.5715881884098053,
+      "pass_": false
+     },
+     "G2": {
+      "new_wrong": 6,
+      "wrong": 9,
+      "base_wrong": 7,
+      "pass_": false
+     },
+     "G3": {
+      "still": 12,
+      "base_still": 20,
+      "pass_": false
+     },
+     "G4": {
+      "n": 48,
+      "arm": 0.6666666666666666,
+      "base": 0.5625,
+      "C": 0.020833333333333332,
+      "pass_": true
+     },
+     "all_pass": false
+    },
+    "S3_vs_B": {
+     "G1": {
+      "delta": -2,
+      "wins": 10,
+      "losses": 12,
+      "mcnemar_p": 0.8318119049072266,
+      "pass_": false
+     },
+     "G2": {
+      "new_wrong": 6,
+      "wrong": 9,
+      "base_wrong": 7,
+      "pass_": false
+     },
+     "G3": {
+      "still": 15,
+      "base_still": 20,
+      "pass_": false
+     },
+     "G4": {
+      "n": 48,
+      "arm": 0.5208333333333334,
+      "base": 0.5625,
+      "C": 0.020833333333333332,
+      "pass_": false
+     },
+     "all_pass": false
+    }
+   }
+  }
+ },
+ "prediction_S3at256_within4_of_Pat128": {
+  "P128": 62,
+  "S3_256": 66,
+  "holds": true
+ }
+}

@@ -1,0 +1,134 @@
+{
+  "geometry": {
+    "all": {
+      "n": 24,
+      "paired": 24,
+      "image": 24,
+      "scene": 24,
+      "same_answer": 12,
+      "invalid": 0,
+      "paired_accuracy": 1.0,
+      "wilson95": [
+        0.862,
+        1.0
+      ]
+    },
+    "disagreement": {
+      "n": 12,
+      "paired": 12,
+      "image": 12,
+      "scene": 12,
+      "same_answer": 0,
+      "invalid": 0,
+      "paired_accuracy": 1.0,
+      "wilson95": [
+        0.7575,
+        1
+      ]
+    },
+    "both": {
+      "n": 8,
+      "paired": 8,
+      "image": 8,
+      "scene": 8,
+      "same_answer": 4,
+      "invalid": 0,
+      "paired_accuracy": 1.0,
+      "wilson95": [
+        0.6756,
+        1
+      ]
+    },
+    "both/disagreement": {
+      "n": 4,
+      "paired": 4,
+      "image": 4,
+      "scene": 4,
+      "same_answer": 0,
+      "invalid": 0,
+      "paired_accuracy": 1.0,
+      "wilson95": [
+        0.5101,
+        1.0
+      ]
+    },
+    "agreement": {
+      "n": 12,
+      "paired": 12,
+      "image": 12,
+      "scene": 12,
+      "same_answer": 12,
+      "invalid": 0,
+      "paired_accuracy": 1.0,
+      "wilson95": [
+        0.7575,
+        1
+      ]
+    },
+    "object_only": {
+      "n": 8,
+      "paired": 8,
+      "image": 8,
+      "scene": 8,
+      "same_answer": 8,
+      "invalid": 0,
+      "paired_accuracy": 1.0,
+      "wilson95": [
+        0.6756,
+        1
+      ]
+    },
+    "object_only/agreement": {
+      "n": 8,
+      "paired": 8,
+      "image": 8,
+      "scene": 8,
+      "same_answer": 8,
+      "invalid": 0,
+      "paired_accuracy": 1.0,
+      "wilson95": [
+        0.6756,
+        1
+      ]
+    },
+    "both/agreement": {
+      "n": 4,
+      "paired": 4,
+      "image": 4,
+      "scene": 4,
+      "same_answer": 4,
+      "invalid": 0,
+      "paired_accuracy": 1.0,
+      "wilson95": [
+        0.5101,
+        1.0
+      ]
+    },
+    "camera_only": {
+      "n": 8,
+      "paired": 8,
+      "image": 8,
+      "scene": 8,
+      "same_answer": 0,
+      "invalid": 0,
+      "paired_accuracy": 1.0,
+      "wilson95": [
+        0.6756,
+        1
+      ]
+    },
+    "camera_only/disagreement": {
+      "n": 8,
+      "paired": 8,
+      "image": 8,
+      "scene": 8,
+      "same_answer": 0,
+      "invalid": 0,
+      "paired_accuracy": 1.0,
+      "wilson95": [
+        0.6756,
+        1
+      ]
+    }
+  }
+}

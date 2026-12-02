@@ -1,0 +1,23 @@
+{
+  "condition": "lora_plus_vggt",
+  "pilot": true,
+  "n_train": 24,
+  "train_seconds": 12.4,
+  "geo_scale_final": 0.1001,
+  "loss_log": [
+    3.3478,
+    0.4309,
+    0.6343
+  ],
+  "sat_test_real_4opt": {
+    "cam_acc": 0.6667,
+    "cam_n": 6,
+    "obj_acc": 0.0,
+    "obj_n": 2
+  },
+  "blink_mv_real": {
+    "acc": 0.375,
+    "n": 8
+  },
+  "mmsi_eval_seconds": 3.1
+}

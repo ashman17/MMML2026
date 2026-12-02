@@ -1,0 +1,18 @@
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{128 px input} & \multicolumn{4}{c}{256 px input} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Lift / focal & scene & div. & stills & sign$\times$ & scene & div. & stills & sign$\times$ \\
+ & /96 & /48 & /24 & & /96 & /48 & /24 & \\
+\midrule
+deployed lift & 55 & 18 & 20 & 11 & 68 & 27 & 20 & 7 \\
+full lift, own $K$ & 56 & 19 & 20 & 9 & 66 & 25 & 19 & 7 \\
+fixed depth, own $K$ & 56 & 19 & 21 & 11 & 67 & 26 & 21 & 7 \\
+centroid ray, own $K$ & 54 & 15 & 18 & 10 & 66 & 25 & 15 & 9 \\
+full lift, $f_x{\times}c$ & 59 & 21 & 10 & 8 & 69 & 28 & 9 & 7 \\
+fixed depth, $f_x{\times}c$ & 57 & 19 & 11 & 10 & 71 & 30 & 11 & 9 \\
+centroid ray, $f_x{\times}c$ & 62 & 21 & 14 & 9 & 72 & 32 & 12 & 9 \\
+centroid ray, true $K$ & 65 & 24 & 15 & 7 & 64 & 23 & 14 & 8 \\
+2D image shift & 43 & 1 & 11 & 10 & 43 & 1 & 11 & 11 \\
+\bottomrule
+\end{tabular}

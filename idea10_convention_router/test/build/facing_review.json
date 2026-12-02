@@ -1,0 +1,59 @@
+{
+ "ai_042_002:51": {
+  "verdict": "none",
+  "note": "sofa front cannot be verified"
+ },
+ "ai_048_001:3": {
+  "verdict": "none",
+  "note": "proposed front points sideways; screen seems to face camera; unsure"
+ },
+ "ai_054_001:42": {
+  "verdict": "none",
+  "note": "sofa likely seen from behind (console in front); unsure"
+ },
+ "ai_004_010:7": {
+  "verdict": "none",
+  "note": "chair front unclear"
+ },
+ "ai_027_001:66": {
+  "verdict": "ok"
+ },
+ "ai_027_001:165": {
+  "verdict": "ok"
+ },
+ "ai_051_001:9": {
+  "verdict": "ok"
+ },
+ "ai_018_001:14": {
+  "verdict": "ok"
+ },
+ "ai_052_002:197": {
+  "verdict": "ok"
+ },
+ "ai_035_007:2": {
+  "verdict": "ok"
+ },
+ "ai_048_002:8": {
+  "verdict": "none",
+  "note": "sofa front unclear (round 2)"
+ },
+ "ai_051_001:161": {
+  "verdict": "ok"
+ },
+ "ai_035_002:34": {
+  "verdict": "ok"
+ },
+ "ai_021_001:1": {
+  "verdict": "ok"
+ },
+ "ai_054_009:57": {
+  "verdict": "ok"
+ },
+ "ai_027_001:6": {
+  "verdict": "ok"
+ },
+ "ai_007_005:8": {
+  "verdict": "none",
+  "note": "round pedestal sink has no defined front"
+ }
+}

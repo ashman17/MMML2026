@@ -1,0 +1,38 @@
+{
+  "condition": "proj_only_vggt",
+  "pilot": false,
+  "n_train": 2400,
+  "train_seconds": 573.1,
+  "geo_scale_final": 0.1072,
+  "loss_log": [
+    1.009,
+    0.3315,
+    0.2879,
+    0.3789,
+    0.235,
+    0.4126,
+    0.3901,
+    0.0153,
+    0.3062,
+    0.2908,
+    0.1294,
+    0.1396
+  ],
+  "sat_val_4opt_100": {
+    "cam_acc": 0.68,
+    "cam_n": 50,
+    "obj_acc": 0.64,
+    "obj_n": 50
+  },
+  "sat_test_real_4opt": {
+    "cam_acc": 0.3913,
+    "cam_n": 23,
+    "obj_acc": 0.3913,
+    "obj_n": 23
+  },
+  "blink_mv_real": {
+    "acc": 0.2632,
+    "n": 133
+  },
+  "mmsi_eval_seconds": 73.0
+}

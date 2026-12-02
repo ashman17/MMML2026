@@ -1,0 +1,659 @@
+{
+  "conditions": {
+    "aligned_proj_plus_lora": {
+      "overall_correct": 99,
+      "n": 329,
+      "overall_acc": 0.3009,
+      "parsed_rate": 1.0,
+      "supervised_3cat_acc": 0.2757,
+      "cam_pos_2cat_acc": 0.324,
+      "midterm_hurt_3cat_acc": 0.3176,
+      "by_category": {
+        "Motion (Cam.)": {
+          "correct": 18,
+          "n": 74,
+          "acc": 0.2432
+        },
+        "Motion (Obj.)": {
+          "correct": 23,
+          "n": 76,
+          "acc": 0.3026
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "correct": 26,
+          "n": 93,
+          "acc": 0.2796
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "correct": 32,
+          "n": 86,
+          "acc": 0.3721
+        }
+      }
+    },
+    "aligned_proj_zero_qa": {
+      "overall_correct": 78,
+      "n": 329,
+      "overall_acc": 0.2371,
+      "parsed_rate": 1.0,
+      "supervised_3cat_acc": 0.2099,
+      "cam_pos_2cat_acc": 0.2737,
+      "midterm_hurt_3cat_acc": 0.2549,
+      "by_category": {
+        "Motion (Cam.)": {
+          "correct": 13,
+          "n": 74,
+          "acc": 0.1757
+        },
+        "Motion (Obj.)": {
+          "correct": 16,
+          "n": 76,
+          "acc": 0.2105
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "correct": 22,
+          "n": 93,
+          "acc": 0.2366
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "correct": 27,
+          "n": 86,
+          "acc": 0.314
+        }
+      }
+    },
+    "geoground_vggt": {
+      "overall_correct": 76,
+      "n": 329,
+      "overall_acc": 0.231,
+      "parsed_rate": 1.0,
+      "supervised_3cat_acc": 0.2222,
+      "cam_pos_2cat_acc": 0.2458,
+      "midterm_hurt_3cat_acc": 0.2471,
+      "by_category": {
+        "Motion (Cam.)": {
+          "correct": 13,
+          "n": 74,
+          "acc": 0.1757
+        },
+        "Motion (Obj.)": {
+          "correct": 19,
+          "n": 76,
+          "acc": 0.25
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "correct": 22,
+          "n": 93,
+          "acc": 0.2366
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "correct": 22,
+          "n": 86,
+          "acc": 0.2558
+        }
+      }
+    },
+    "lora_no_vggt": {
+      "overall_correct": 95,
+      "n": 329,
+      "overall_acc": 0.2888,
+      "parsed_rate": 1.0,
+      "supervised_3cat_acc": 0.2881,
+      "cam_pos_2cat_acc": 0.3073,
+      "midterm_hurt_3cat_acc": 0.2863,
+      "by_category": {
+        "Motion (Cam.)": {
+          "correct": 22,
+          "n": 74,
+          "acc": 0.2973
+        },
+        "Motion (Obj.)": {
+          "correct": 18,
+          "n": 76,
+          "acc": 0.2368
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "correct": 30,
+          "n": 93,
+          "acc": 0.3226
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "correct": 25,
+          "n": 86,
+          "acc": 0.2907
+        }
+      }
+    },
+    "lora_plus_vggt": {
+      "overall_correct": 100,
+      "n": 329,
+      "overall_acc": 0.304,
+      "parsed_rate": 1.0,
+      "supervised_3cat_acc": 0.3004,
+      "cam_pos_2cat_acc": 0.3128,
+      "midterm_hurt_3cat_acc": 0.3059,
+      "by_category": {
+        "Motion (Cam.)": {
+          "correct": 22,
+          "n": 74,
+          "acc": 0.2973
+        },
+        "Motion (Obj.)": {
+          "correct": 22,
+          "n": 76,
+          "acc": 0.2895
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "correct": 29,
+          "n": 93,
+          "acc": 0.3118
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "correct": 27,
+          "n": 86,
+          "acc": 0.314
+        }
+      }
+    },
+    "no_vggt": {
+      "overall_correct": 92,
+      "n": 329,
+      "overall_acc": 0.2796,
+      "parsed_rate": 1.0,
+      "supervised_3cat_acc": 0.2963,
+      "cam_pos_2cat_acc": 0.257,
+      "midterm_hurt_3cat_acc": 0.2588,
+      "by_category": {
+        "Motion (Cam.)": {
+          "correct": 26,
+          "n": 74,
+          "acc": 0.3514
+        },
+        "Motion (Obj.)": {
+          "correct": 20,
+          "n": 76,
+          "acc": 0.2632
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "correct": 26,
+          "n": 93,
+          "acc": 0.2796
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "correct": 20,
+          "n": 86,
+          "acc": 0.2326
+        }
+      }
+    },
+    "proj_only_vggt": {
+      "overall_correct": 97,
+      "n": 329,
+      "overall_acc": 0.2948,
+      "parsed_rate": 1.0,
+      "supervised_3cat_acc": 0.2963,
+      "cam_pos_2cat_acc": 0.2793,
+      "midterm_hurt_3cat_acc": 0.2863,
+      "by_category": {
+        "Motion (Cam.)": {
+          "correct": 24,
+          "n": 74,
+          "acc": 0.3243
+        },
+        "Motion (Obj.)": {
+          "correct": 23,
+          "n": 76,
+          "acc": 0.3026
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "correct": 25,
+          "n": 93,
+          "acc": 0.2688
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "correct": 25,
+          "n": 86,
+          "acc": 0.2907
+        }
+      }
+    },
+    "raw": {
+      "overall_correct": 87,
+      "n": 329,
+      "overall_acc": 0.2644,
+      "parsed_rate": 1.0,
+      "supervised_3cat_acc": 0.2634,
+      "cam_pos_2cat_acc": 0.2626,
+      "midterm_hurt_3cat_acc": 0.2745,
+      "by_category": {
+        "Motion (Cam.)": {
+          "correct": 17,
+          "n": 74,
+          "acc": 0.2297
+        },
+        "Motion (Obj.)": {
+          "correct": 23,
+          "n": 76,
+          "acc": 0.3026
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "correct": 24,
+          "n": 93,
+          "acc": 0.2581
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "correct": 23,
+          "n": 86,
+          "acc": 0.2674
+        }
+      }
+    },
+    "shuffled": {
+      "overall_correct": 68,
+      "n": 329,
+      "overall_acc": 0.2067,
+      "parsed_rate": 1.0,
+      "supervised_3cat_acc": 0.2016,
+      "cam_pos_2cat_acc": 0.2067,
+      "midterm_hurt_3cat_acc": 0.2157,
+      "by_category": {
+        "Motion (Cam.)": {
+          "correct": 13,
+          "n": 74,
+          "acc": 0.1757
+        },
+        "Motion (Obj.)": {
+          "correct": 18,
+          "n": 76,
+          "acc": 0.2368
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "correct": 18,
+          "n": 93,
+          "acc": 0.1935
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "correct": 19,
+          "n": 86,
+          "acc": 0.2209
+        }
+      }
+    },
+    "vggt_heuristic": {
+      "overall_correct": 110,
+      "n": 329,
+      "overall_acc": 0.3343,
+      "parsed_rate": 0.997,
+      "supervised_3cat_acc": 0.3786,
+      "cam_pos_2cat_acc": 0.2793,
+      "midterm_hurt_3cat_acc": 0.2745,
+      "by_category": {
+        "Motion (Cam.)": {
+          "correct": 40,
+          "n": 74,
+          "acc": 0.5405
+        },
+        "Motion (Obj.)": {
+          "correct": 20,
+          "n": 76,
+          "acc": 0.2632
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "correct": 32,
+          "n": 93,
+          "acc": 0.3441
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "correct": 18,
+          "n": 86,
+          "acc": 0.2093
+        }
+      }
+    }
+  },
+  "paired_comparisons": {
+    "geoground_vggt_minus_raw": {
+      "overall": {
+        "n": 329,
+        "mean_diff": -0.0334,
+        "ci95_low": -0.0821,
+        "ci95_high": 0.0152,
+        "corrected": 27,
+        "introduced": 38,
+        "mcnemar_p": 0.21454
+      },
+      "by_category": {
+        "Motion (Cam.)": {
+          "n": 74,
+          "mean_diff": -0.0541,
+          "ci95_low": -0.1622,
+          "ci95_high": 0.0541,
+          "corrected": 7,
+          "introduced": 11,
+          "mcnemar_p": 0.48068
+        },
+        "Motion (Obj.)": {
+          "n": 76,
+          "mean_diff": -0.0526,
+          "ci95_low": -0.1447,
+          "ci95_high": 0.0263,
+          "corrected": 4,
+          "introduced": 8,
+          "mcnemar_p": 0.3877
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "n": 93,
+          "mean_diff": -0.0215,
+          "ci95_low": -0.1183,
+          "ci95_high": 0.0753,
+          "corrected": 9,
+          "introduced": 11,
+          "mcnemar_p": 0.8238
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "n": 86,
+          "mean_diff": -0.0116,
+          "ci95_low": -0.093,
+          "ci95_high": 0.0814,
+          "corrected": 7,
+          "introduced": 8,
+          "mcnemar_p": 1.0
+        }
+      }
+    },
+    "geoground_vggt_minus_vggt_heuristic": {
+      "overall": {
+        "n": 329,
+        "mean_diff": -0.1033,
+        "ci95_low": -0.152,
+        "ci95_high": -0.0547,
+        "corrected": 22,
+        "introduced": 56,
+        "mcnemar_p": 0.00015
+      },
+      "by_category": {
+        "Motion (Cam.)": {
+          "n": 74,
+          "mean_diff": -0.3649,
+          "ci95_low": -0.473,
+          "ci95_high": -0.2432,
+          "corrected": 1,
+          "introduced": 28,
+          "mcnemar_p": 0.0
+        },
+        "Motion (Obj.)": {
+          "n": 76,
+          "mean_diff": -0.0132,
+          "ci95_low": -0.1184,
+          "ci95_high": 0.0921,
+          "corrected": 8,
+          "introduced": 9,
+          "mcnemar_p": 1.0
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "n": 93,
+          "mean_diff": -0.1075,
+          "ci95_low": -0.2043,
+          "ci95_high": -0.0215,
+          "corrected": 5,
+          "introduced": 15,
+          "mcnemar_p": 0.04139
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "n": 86,
+          "mean_diff": 0.0465,
+          "ci95_low": -0.0233,
+          "ci95_high": 0.1279,
+          "corrected": 8,
+          "introduced": 4,
+          "mcnemar_p": 0.3877
+        }
+      }
+    },
+    "geoground_vggt_minus_no_vggt": {
+      "overall": {
+        "n": 329,
+        "mean_diff": -0.0486,
+        "ci95_low": -0.0973,
+        "ci95_high": 0.0,
+        "corrected": 28,
+        "introduced": 44,
+        "mcnemar_p": 0.07637
+      },
+      "by_category": {
+        "Motion (Cam.)": {
+          "n": 74,
+          "mean_diff": -0.1757,
+          "ci95_low": -0.2973,
+          "ci95_high": -0.0676,
+          "corrected": 4,
+          "introduced": 17,
+          "mcnemar_p": 0.0072
+        },
+        "Motion (Obj.)": {
+          "n": 76,
+          "mean_diff": -0.0132,
+          "ci95_low": -0.1184,
+          "ci95_high": 0.0789,
+          "corrected": 7,
+          "introduced": 8,
+          "mcnemar_p": 1.0
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "n": 93,
+          "mean_diff": -0.043,
+          "ci95_low": -0.1505,
+          "ci95_high": 0.0538,
+          "corrected": 10,
+          "introduced": 14,
+          "mcnemar_p": 0.54126
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "n": 86,
+          "mean_diff": 0.0233,
+          "ci95_low": -0.0581,
+          "ci95_high": 0.1047,
+          "corrected": 7,
+          "introduced": 5,
+          "mcnemar_p": 0.77441
+        }
+      }
+    },
+    "geoground_vggt_minus_shuffled": {
+      "overall": {
+        "n": 329,
+        "mean_diff": 0.0243,
+        "ci95_low": -0.0152,
+        "ci95_high": 0.0638,
+        "corrected": 26,
+        "introduced": 18,
+        "mcnemar_p": 0.29122
+      },
+      "by_category": {
+        "Motion (Cam.)": {
+          "n": 74,
+          "mean_diff": 0.0,
+          "ci95_low": -0.0946,
+          "ci95_high": 0.0949,
+          "corrected": 7,
+          "introduced": 7,
+          "mcnemar_p": 1.0
+        },
+        "Motion (Obj.)": {
+          "n": 76,
+          "mean_diff": 0.0132,
+          "ci95_low": -0.0658,
+          "ci95_high": 0.0921,
+          "corrected": 5,
+          "introduced": 4,
+          "mcnemar_p": 1.0
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "n": 93,
+          "mean_diff": 0.043,
+          "ci95_low": -0.0323,
+          "ci95_high": 0.1183,
+          "corrected": 9,
+          "introduced": 5,
+          "mcnemar_p": 0.42395
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "n": 86,
+          "mean_diff": 0.0349,
+          "ci95_low": -0.0233,
+          "ci95_high": 0.093,
+          "corrected": 5,
+          "introduced": 2,
+          "mcnemar_p": 0.45312
+        }
+      }
+    },
+    "vggt_heuristic_minus_raw": {
+      "overall": {
+        "n": 329,
+        "mean_diff": 0.0699,
+        "ci95_low": 0.0213,
+        "ci95_high": 0.1155,
+        "corrected": 47,
+        "introduced": 24,
+        "mcnemar_p": 0.00855
+      },
+      "by_category": {
+        "Motion (Cam.)": {
+          "n": 74,
+          "mean_diff": 0.3108,
+          "ci95_low": 0.1757,
+          "ci95_high": 0.4459,
+          "corrected": 27,
+          "introduced": 4,
+          "mcnemar_p": 3e-05
+        },
+        "Motion (Obj.)": {
+          "n": 76,
+          "mean_diff": -0.0395,
+          "ci95_low": -0.1053,
+          "ci95_high": 0.0263,
+          "corrected": 2,
+          "introduced": 5,
+          "mcnemar_p": 0.45312
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "n": 93,
+          "mean_diff": 0.086,
+          "ci95_low": -0.0108,
+          "ci95_high": 0.1828,
+          "corrected": 15,
+          "introduced": 7,
+          "mcnemar_p": 0.1338
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "n": 86,
+          "mean_diff": -0.0581,
+          "ci95_low": -0.1395,
+          "ci95_high": 0.0116,
+          "corrected": 3,
+          "introduced": 8,
+          "mcnemar_p": 0.22656
+        }
+      }
+    },
+    "no_vggt_minus_raw": {
+      "overall": {
+        "n": 329,
+        "mean_diff": 0.0152,
+        "ci95_low": -0.0335,
+        "ci95_high": 0.0638,
+        "corrected": 39,
+        "introduced": 34,
+        "mcnemar_p": 0.63997
+      },
+      "by_category": {
+        "Motion (Cam.)": {
+          "n": 74,
+          "mean_diff": 0.1216,
+          "ci95_low": 0.0135,
+          "ci95_high": 0.2297,
+          "corrected": 14,
+          "introduced": 5,
+          "mcnemar_p": 0.06357
+        },
+        "Motion (Obj.)": {
+          "n": 76,
+          "mean_diff": -0.0395,
+          "ci95_low": -0.1316,
+          "ci95_high": 0.0526,
+          "corrected": 5,
+          "introduced": 8,
+          "mcnemar_p": 0.58105
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "n": 93,
+          "mean_diff": 0.0215,
+          "ci95_low": -0.0753,
+          "ci95_high": 0.1183,
+          "corrected": 12,
+          "introduced": 10,
+          "mcnemar_p": 0.83181
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "n": 86,
+          "mean_diff": -0.0349,
+          "ci95_low": -0.1279,
+          "ci95_high": 0.0698,
+          "corrected": 8,
+          "introduced": 11,
+          "mcnemar_p": 0.64761
+        }
+      }
+    },
+    "shuffled_minus_raw": {
+      "overall": {
+        "n": 329,
+        "mean_diff": -0.0578,
+        "ci95_low": -0.1033,
+        "ci95_high": -0.0151,
+        "corrected": 20,
+        "introduced": 39,
+        "mcnemar_p": 0.01834
+      },
+      "by_category": {
+        "Motion (Cam.)": {
+          "n": 74,
+          "mean_diff": -0.0541,
+          "ci95_low": -0.1622,
+          "ci95_high": 0.0541,
+          "corrected": 7,
+          "introduced": 11,
+          "mcnemar_p": 0.48068
+        },
+        "Motion (Obj.)": {
+          "n": 76,
+          "mean_diff": -0.0658,
+          "ci95_low": -0.1447,
+          "ci95_high": 0.0,
+          "corrected": 1,
+          "introduced": 6,
+          "mcnemar_p": 0.125
+        },
+        "Positional Relationship (Cam.\u2013Cam.)": {
+          "n": 93,
+          "mean_diff": -0.0645,
+          "ci95_low": -0.1505,
+          "ci95_high": 0.0215,
+          "corrected": 5,
+          "introduced": 11,
+          "mcnemar_p": 0.21011
+        },
+        "Positional Relationship (Cam.\u2013Obj.)": {
+          "n": 86,
+          "mean_diff": -0.0465,
+          "ci95_low": -0.1395,
+          "ci95_high": 0.0465,
+          "corrected": 7,
+          "introduced": 11,
+          "mcnemar_p": 0.48068
+        }
+      }
+    }
+  }
+}

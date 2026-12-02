@@ -1,0 +1,875 @@
+[
+ {
+  "qid": "p0-dev-0000",
+  "subtype": "mv_facing",
+  "gold": "east",
+  "answerer": "east",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0002",
+  "subtype": "facing",
+  "gold": "east",
+  "answerer": "east",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0006",
+  "subtype": "facing",
+  "gold": "northwest",
+  "answerer": "northwest",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0008",
+  "subtype": "facing",
+  "gold": "north",
+  "answerer": "north",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0009",
+  "subtype": "facing",
+  "gold": "east",
+  "answerer": "east",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0010",
+  "subtype": "facing",
+  "gold": "south",
+  "answerer": "south",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0012",
+  "subtype": "mv_premise_dir",
+  "gold": "east",
+  "answerer": "east",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0014",
+  "subtype": "mv_premise_dir",
+  "gold": "north",
+  "answerer": "north",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0015",
+  "subtype": "mv_premise_dir",
+  "gold": "north",
+  "answerer": "north",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0016",
+  "subtype": "mv_premise_dir",
+  "gold": "southeast",
+  "answerer": "southeast",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0017",
+  "subtype": "mv_observer",
+  "gold": "back-left",
+  "answerer": "back-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0019",
+  "subtype": "mv_observer",
+  "gold": "back-right",
+  "answerer": "back-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0020",
+  "subtype": "mv_ego",
+  "gold": "left and farther",
+  "answerer": "left and farther",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0023",
+  "subtype": "mv_ego",
+  "gold": "right and farther",
+  "answerer": "right and farther",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0026",
+  "subtype": "premise_dir",
+  "gold": "east",
+  "answerer": "east",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0027",
+  "subtype": "premise_dir",
+  "gold": "north",
+  "answerer": "north",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0028",
+  "subtype": "premise_dir",
+  "gold": "northeast",
+  "answerer": "northeast",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0032",
+  "subtype": "premise_dir",
+  "gold": "southwest",
+  "answerer": "southwest",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0033",
+  "subtype": "premise_dir",
+  "gold": "east",
+  "answerer": "east",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0038",
+  "subtype": "observer",
+  "gold": "back-left",
+  "answerer": "back-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0039",
+  "subtype": "observer",
+  "gold": "front-left",
+  "answerer": "front-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0041",
+  "subtype": "observer",
+  "gold": "front-left",
+  "answerer": "front-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0042",
+  "subtype": "observer",
+  "gold": "back-left",
+  "answerer": "back-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0046",
+  "subtype": "ego",
+  "gold": "left and farther",
+  "answerer": "left and farther",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0048",
+  "subtype": "ego",
+  "gold": "left and nearer",
+  "answerer": "left and nearer",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0050",
+  "subtype": "ego",
+  "gold": "right and farther",
+  "answerer": "right and farther",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0052",
+  "subtype": "ego",
+  "gold": "right and farther",
+  "answerer": "right and farther",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0056",
+  "subtype": "ego",
+  "gold": "left and nearer",
+  "answerer": "left and nearer",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0057",
+  "subtype": "ego",
+  "gold": "left and nearer",
+  "answerer": "left and nearer",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0065",
+  "subtype": "closest_obj",
+  "gold": "table",
+  "answerer": "table",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0068",
+  "subtype": "mv_closest_cam",
+  "gold": "image 3",
+  "answerer": "image 3",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0070",
+  "subtype": "mv_closest_cam",
+  "gold": "image 4",
+  "answerer": "image 4",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0071",
+  "subtype": "mv_closest_cam",
+  "gold": "image 2",
+  "answerer": "image 2",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0072",
+  "subtype": "mv_closest_cam",
+  "gold": "image 5",
+  "answerer": "image 5",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0073",
+  "subtype": "mv_traj",
+  "gold": "back-left",
+  "answerer": "back-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0074",
+  "subtype": "mv_traj",
+  "gold": "back-left",
+  "answerer": "back-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0075",
+  "subtype": "mv_traj",
+  "gold": "back-right",
+  "answerer": "back-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0076",
+  "subtype": "mv_traj",
+  "gold": "back-right",
+  "answerer": "back-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0077",
+  "subtype": "mv_traj",
+  "gold": "front-left",
+  "answerer": "front-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0078",
+  "subtype": "mv_traj",
+  "gold": "front-left",
+  "answerer": "front-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0079",
+  "subtype": "mv_traj",
+  "gold": "front-right",
+  "answerer": "front-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0080",
+  "subtype": "obj_in_cam_quad",
+  "gold": "back-left",
+  "answerer": "back-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0081",
+  "subtype": "obj_in_cam_quad",
+  "gold": "back-left",
+  "answerer": "back-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0082",
+  "subtype": "obj_in_cam_quad",
+  "gold": "back-right",
+  "answerer": "back-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0083",
+  "subtype": "obj_in_cam_quad",
+  "gold": "back-right",
+  "answerer": "back-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0087",
+  "subtype": "obj_in_cam_quad",
+  "gold": "front-left",
+  "answerer": "front-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0089",
+  "subtype": "obj_in_cam_quad",
+  "gold": "back-right",
+  "answerer": "back-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0090",
+  "subtype": "obj_in_cam_quad",
+  "gold": "front-left",
+  "answerer": "front-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0091",
+  "subtype": "obj_in_cam_quad",
+  "gold": "front-right",
+  "answerer": "front-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0093",
+  "subtype": "obj_in_cam_quad",
+  "gold": "back-left",
+  "answerer": "back-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0094",
+  "subtype": "obj_in_cam_quad",
+  "gold": "back-right",
+  "answerer": "back-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0095",
+  "subtype": "obj_in_cam_quad",
+  "gold": "back-right",
+  "answerer": "back-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0096",
+  "subtype": "obj_in_cam_quad",
+  "gold": "front-left",
+  "answerer": "front-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0097",
+  "subtype": "obj_in_cam_quad",
+  "gold": "front-left",
+  "answerer": "front-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0098",
+  "subtype": "obj_in_cam_quad",
+  "gold": "front-right",
+  "answerer": "front-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0100",
+  "subtype": "obj_in_cam_quad",
+  "gold": "front-left",
+  "answerer": "front-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0102",
+  "subtype": "obj_in_cam_quad",
+  "gold": "front-left",
+  "answerer": "front-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0103",
+  "subtype": "obj_in_cam_quad",
+  "gold": "front-left",
+  "answerer": "front-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0104",
+  "subtype": "obj_in_cam_quad",
+  "gold": "front-right",
+  "answerer": "front-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0105",
+  "subtype": "obj_in_cam_quad",
+  "gold": "front-left",
+  "answerer": "front-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0106",
+  "subtype": "obj_in_cam_quad",
+  "gold": "front-right",
+  "answerer": "front-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0107",
+  "subtype": "mv_objcam",
+  "gold": "back-left",
+  "answerer": "back-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0108",
+  "subtype": "mv_objcam",
+  "gold": "back-left",
+  "answerer": "back-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0109",
+  "subtype": "mv_objcam",
+  "gold": "back-right",
+  "answerer": "back-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0111",
+  "subtype": "mv_objcam",
+  "gold": "front-left",
+  "answerer": "front-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0113",
+  "subtype": "mv_objcam",
+  "gold": "front-right",
+  "answerer": "front-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0114",
+  "subtype": "mv_objcam",
+  "gold": "front-right",
+  "answerer": "front-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0115",
+  "subtype": "mv_objcam",
+  "gold": "back-left",
+  "answerer": "back-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0116",
+  "subtype": "cam_turn",
+  "gold": "about the same direction",
+  "answerer": "about the same direction",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0117",
+  "subtype": "cam_turn",
+  "gold": "about the same direction",
+  "answerer": "about the same direction",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0118",
+  "subtype": "cam_turn",
+  "gold": "turned around",
+  "answerer": "turned around",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0119",
+  "subtype": "cam_turn",
+  "gold": "turned around",
+  "answerer": "turned around",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0120",
+  "subtype": "cam_turn",
+  "gold": "turned left",
+  "answerer": "turned left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0121",
+  "subtype": "cam_turn",
+  "gold": "turned left",
+  "answerer": "turned left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0122",
+  "subtype": "cam_turn",
+  "gold": "turned right",
+  "answerer": "turned right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0123",
+  "subtype": "cam_turn",
+  "gold": "turned right",
+  "answerer": "turned right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0124",
+  "subtype": "cam_turn",
+  "gold": "about the same direction",
+  "answerer": "about the same direction",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0125",
+  "subtype": "cam_pos_quad",
+  "gold": "back-left",
+  "answerer": "back-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0126",
+  "subtype": "cam_pos_quad",
+  "gold": "back-left",
+  "answerer": "back-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0127",
+  "subtype": "cam_pos_quad",
+  "gold": "back-right",
+  "answerer": "back-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0128",
+  "subtype": "cam_pos_quad",
+  "gold": "back-right",
+  "answerer": "back-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0129",
+  "subtype": "cam_pos_quad",
+  "gold": "front-left",
+  "answerer": "front-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0130",
+  "subtype": "cam_pos_quad",
+  "gold": "front-left",
+  "answerer": "front-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0131",
+  "subtype": "cam_pos_quad",
+  "gold": "front-right",
+  "answerer": "front-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0132",
+  "subtype": "cam_pos_quad",
+  "gold": "back-left",
+  "answerer": "back-left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0133",
+  "subtype": "cam_pos_quad",
+  "gold": "front-right",
+  "answerer": "front-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0134",
+  "subtype": "cam_pos_quad",
+  "gold": "back-right",
+  "answerer": "back-right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0135",
+  "subtype": "cam_pos_card",
+  "gold": "backward",
+  "answerer": "backward",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0136",
+  "subtype": "cam_pos_card",
+  "gold": "backward",
+  "answerer": "backward",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0137",
+  "subtype": "cam_pos_card",
+  "gold": "forward",
+  "answerer": "forward",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0138",
+  "subtype": "cam_pos_card",
+  "gold": "forward",
+  "answerer": "forward",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0139",
+  "subtype": "cam_pos_card",
+  "gold": "left",
+  "answerer": "left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0140",
+  "subtype": "cam_pos_card",
+  "gold": "right",
+  "answerer": "right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0141",
+  "subtype": "cam_pos_card",
+  "gold": "left",
+  "answerer": "left",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0142",
+  "subtype": "cam_pos_card",
+  "gold": "backward",
+  "answerer": "backward",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0143",
+  "subtype": "cam_pos_card",
+  "gold": "right",
+  "answerer": "right",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ },
+ {
+  "qid": "p0-dev-0144",
+  "subtype": "cam_pos_card",
+  "gold": "forward",
+  "answerer": "forward",
+  "agree": true,
+  "ambiguous": false,
+  "note": ""
+ }
+]

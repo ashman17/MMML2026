@@ -1,0 +1,4508 @@
+{
+  "version": 1,
+  "status": "selection_frozen_screening_pending",
+  "seed": 0,
+  "dataset_sha256": "72a9c94699ca88f3eba79f330ab28965ee537bccd7cbf563265982a6ff8b74b4",
+  "source_split_sha256": "1e4aecc2c03367965a1fd132f828fac4921ebe1a94735c3e836ac9d4861682f1",
+  "screening_rules": {
+    "vertical_or_axis_rotation": "\\b(?:up|down|upward|downward|above|below|pitch|roll|vertical|axis|axes|coordinate system)\\b",
+    "metric_or_comparison": "\\b(?:degrees?|meters?|metres?|distance|farthest|closest|nearest|farther|further|larger|smaller|size|length)\\b",
+    "route_planning": "\\b(?:route|navigate|navigation|reach|walk|walking)\\b|what should I do|go forward|turn.*(?:then|go)",
+    "dynamic_scene": "\\b(?:driving|traffic|vehicle|running|moving object|moving car)\\b"
+  },
+  "candidate_counts": {
+    "Cam-Obj": 70,
+    "Cam-Cam": 56,
+    "Cam-Reg": 74
+  },
+  "targets": {
+    "dev_per_category": 4,
+    "eval_per_category": 16
+  },
+  "items": [
+    {
+      "id": 172,
+      "category": "Cam-Cam",
+      "stem": "First-person continuous shooting, from which direction relative to the shooting position of the first photo was the second photo taken? Use the direction faced when taking the first photo as the front.",
+      "question_sha256": "6e2627fb58fb0245084e78943c89c01f8176b31eb8dfc886a36ee57c24dca69e",
+      "image_hashes": [
+        "e2dcffd19d3d67fe8f04283fd083ae3b208cdbefc53ea6cbb54cc9d68f153806",
+        "bcc5d64675dcbfc78ccdd2a627d6b81a93a2875ea22f278262c07e2e88d8e829"
+      ],
+      "partition": "dev",
+      "image_group": "172"
+    },
+    {
+      "id": 585,
+      "category": "Cam-Cam",
+      "stem": "In which direction from the location where the second photo was taken is the location where the first photo was taken?",
+      "question_sha256": "2c3784baedbdc74a0ffdc2bce7f5cd934ca57ac9233f6fe490436f5a64f4a515",
+      "image_hashes": [
+        "2530f4d792617749f6d26a5f2e97458d06d821275bfefaf4eaa62f5b88fdc819",
+        "0fd40aa6862e47d6ec124466de56b5fae4e7d1838d0f7c3025994c6502499c07"
+      ],
+      "partition": "dev",
+      "image_group": "507"
+    },
+    {
+      "id": 813,
+      "category": "Cam-Cam",
+      "stem": "What is the position of the second photo relative to the position where the first photo was taken?",
+      "question_sha256": "ee3a58895d1fe9b62ce1034d042c2f5735575674153be6246e32df337952bbf1",
+      "image_hashes": [
+        "760cda93905c5784ed14cd2fe9633a391d0ee2bcb58c3ec7f2741583feb7a25b",
+        "86c53c120bf77521cd476a31f1e0363c1d938fb506673a3437c6077aff6063a8"
+      ],
+      "partition": "dev",
+      "image_group": "813"
+    },
+    {
+      "id": 916,
+      "category": "Cam-Cam",
+      "stem": "Two consecutive first-person photos are taken. Taking the direction in which Photo 1 was taken as the front, from which direction relative to the position of Photo 1 was Photo 2 taken?",
+      "question_sha256": "d8eb334d72d98be08a903f033a93b722e3ce48851088331e555015d4fab3e765",
+      "image_hashes": [
+        "c47dd2b3fe7e439f9b10dd92371128b1e3e21e128ef8d0d040335df09233e5fd",
+        "0f72b96d0b49a98ea9bd76ad69ef9b7a59f549435cbc164cbb42a9074d0b857a"
+      ],
+      "partition": "dev",
+      "image_group": "916"
+    },
+    {
+      "id": 54,
+      "category": "Cam-Obj",
+      "stem": "When you took photo 1, where was the black small sofa in relation to you?",
+      "question_sha256": "91f4303f1427b231005c76c22e1977cf89e9897fdf28804f2bdc625a441941d1",
+      "image_hashes": [
+        "d040766cb4cf62f90d50756bd5aa28d51ee504bae0da3b8c660abc545bbf4088",
+        "6360a6b86b7866e12846f31f2c8bbaec3ccdbb1505ee9a5f95242b2283b149d4"
+      ],
+      "partition": "dev",
+      "image_group": "54"
+    },
+    {
+      "id": 499,
+      "category": "Cam-Obj",
+      "stem": "The pictures are taken continuously from a first-person perspective. At the moment of the last picture, in which direction is the sofa relative to you?",
+      "question_sha256": "93067b63dd749370b4271f7146d29a5cd9747e5c7daddda1912b30c4a069e4f7",
+      "image_hashes": [
+        "ae12677734052e774430e2a1c0aac42dfd6115de0a28e008c7a8ee8e460e6a99",
+        "9c4bd346e1b45d8cbf5e46c15ded7f1f02dc3b3b063519d89b5a70c3acd1706c"
+      ],
+      "partition": "dev",
+      "image_group": "499"
+    },
+    {
+      "id": 501,
+      "category": "Cam-Obj",
+      "stem": "The images are taken continuously from a first-person perspective. At the moment of the last image, in which direction is the backpack relative to you?",
+      "question_sha256": "326ff2407a16513a4167d45b140b465c2fe6e21071a405763afd505bd508f91b",
+      "image_hashes": [
+        "b7b7194fb1e26a77182b59c2fa683e7c3df5736e7bced5bbdba0ea09edac336a",
+        "ad11b2551bd2f946e1dd1016321e2f0e1f41a6fa71cf4c1b260ab69bdb285a32"
+      ],
+      "partition": "dev",
+      "image_group": "501"
+    },
+    {
+      "id": 704,
+      "category": "Cam-Obj",
+      "stem": "When you take the photo in Image 2, where is the green chair from Image 1 located relative to you?",
+      "question_sha256": "79b712adf78c154c8ac83d6f1179c141394bdeb4141642672f79f4ec38238529",
+      "image_hashes": [
+        "2ab1879e2aa1aec9c5d9cd5a5b6d4cebbf31fb5eb6798daec2ac67e162efadaf",
+        "012956745fb296d85b2ec82ceb43ec8f1b3ee42517d1fae9c0fd4e68f125887a"
+      ],
+      "partition": "dev",
+      "image_group": "704"
+    },
+    {
+      "id": 397,
+      "category": "Cam-Reg",
+      "stem": "In a continuous shooting scene, at the moment I took photo 2, in which direction was the resting area located relative to me?",
+      "question_sha256": "c491b8c0628c96a08e92f1a7035e3053cafa5be72ab7754b6ff85bd7a7ec52f8",
+      "image_hashes": [
+        "09af1f98a45a3416918c7ac54f6215f4a06f1ba2db0248c836611c3dad396280",
+        "dd1f69345060f366f1c32151cac2a719c1c535fefdcbf9eb70332fe8c70ba9bd"
+      ],
+      "partition": "dev",
+      "image_group": "397"
+    },
+    {
+      "id": 402,
+      "category": "Cam-Reg",
+      "stem": "When I took the second photo, in which direction was the sleeping area located relative to me?",
+      "question_sha256": "ee3ed54f1ec9b88a3955df0d323449a1a9ab61bfd925ad64be174b6c3eefda0f",
+      "image_hashes": [
+        "b4e3bc4109a607fec203e0e38fd750820569b08cda70f3c30c17753442bdc748",
+        "35b48575f40c0e72b6a796a285c9449751ccac8a771b61e057247d885a9a2cd5"
+      ],
+      "partition": "dev",
+      "image_group": "402"
+    },
+    {
+      "id": 407,
+      "category": "Cam-Reg",
+      "stem": "You took these two photos in the room one after another. It is known that the two photos overlap. When you took the second photo, where was the clothes drying area relative to you?",
+      "question_sha256": "f61947ceadcb89f99b1720cf825316aa515676c6e43ea0fbcd13a5142bfe5e6f",
+      "image_hashes": [
+        "7a373e6e1a2017b65fce872529efdef170b5ca58bf05af9aee5303951cf04c9c",
+        "b192c6cc04b2b473bd7f7e19ba247ba1cc70f26700747b63f659c76c67774817"
+      ],
+      "partition": "dev",
+      "image_group": "407"
+    },
+    {
+      "id": 496,
+      "category": "Cam-Reg",
+      "stem": "The images are taken continuously from a first-person perspective. At the moment of the last image, in which direction is the file printing area relative to you?",
+      "question_sha256": "f9ce9f1ad626ecb1f482afb70ec049cc6a5cba3530b833bec2e0d484b64b5b02",
+      "image_hashes": [
+        "87040ec9628f7477c8014b5d9c5d08040a7fe7aa10c73e3c6d55c583ab4521d8",
+        "ed78eb3c0bf242816f331fc1251c67d849152dbd342d79b6838f200235bc027e"
+      ],
+      "partition": "dev",
+      "image_group": "496"
+    },
+    {
+      "id": 15,
+      "category": "Cam-Cam",
+      "stem": "Assuming I am taking the first photo, where is the camera positioned relative to me when taking the second photo?",
+      "question_sha256": "6f29486fc981c95b7552267929b0d6cb232879541da3a2afb466cd1b841c18b9",
+      "image_hashes": [
+        "3472f9d372634dec980a016dcc7b415b2f757fa3f8af0ad440181ca87f995cfd",
+        "b4db5bda804442d84d851f6ca0051671f833791a1fc26a674cbecd53a68f3150"
+      ],
+      "partition": "eval",
+      "image_group": "15"
+    },
+    {
+      "id": 254,
+      "category": "Cam-Cam",
+      "stem": "In which direction from the location where the second photo was taken was the first photo taken?",
+      "question_sha256": "1974f49d566c23393b7a1c491699a9175d372ff5bd230eebb7004fad0735e73d",
+      "image_hashes": [
+        "867d7295976aaad9ee9fb771c8afcaec213ce0032e2fbfac589b0901da7ec0bd",
+        "5914909131be7873ef516dc6a9e9da888fdd2f4a65065615c65aed959c860e92"
+      ],
+      "partition": "eval",
+      "image_group": "254"
+    },
+    {
+      "id": 255,
+      "category": "Cam-Cam",
+      "stem": "In which direction from the shooting location of the first photo is the shooting location of the second photo?",
+      "question_sha256": "721ff6e531cf88ae1600dfb4e1f14f75a07de1e6129d0ca0db1065b5815efc6d",
+      "image_hashes": [
+        "d1c2e10b3f957fab29ab90b49d70f89edbbfd552edfc86d72f4f31a2196dfff0",
+        "39c4ab4914bd82994100de840c5e338a50397e8d82d08e1822f18a7f312f4fb7"
+      ],
+      "partition": "eval",
+      "image_group": "255"
+    },
+    {
+      "id": 323,
+      "category": "Cam-Cam",
+      "stem": "Continuous shooting from a first-person perspective, with the direction of the first photo as the front, from which direction relative to the first photo's position was the second photo taken?",
+      "question_sha256": "a1c70e22f92977d15a30ededeb5d6876268427e99406e863917785b3d7ebc0fe",
+      "image_hashes": [
+        "7d19a9b9f09772e616a4510a8a457f2becf5ef4b65ac62aa2a9e7230f299e406",
+        "b689ff7292743db1d024d160530fb6db917520c703f4ffe9c63f610d47a8bb0a"
+      ],
+      "partition": "eval",
+      "image_group": "323"
+    },
+    {
+      "id": 349,
+      "category": "Cam-Cam",
+      "stem": "Assuming I am taking the first picture, where is the camera likely positioned relative to me when taking the second picture?",
+      "question_sha256": "e954ebe2d2d1ab075afad2b45b1b097c9518c34b96780208f400c3921fe1d0b7",
+      "image_hashes": [
+        "d20c461edaf47ea2b9f9fcac5bb5b58b524a28a551ac57b0ffe770d51242c0e4",
+        "8f3c418b14b783eeb5daf4161b1c2c37ac9a4a657782bfa97a53803319281bdd"
+      ],
+      "partition": "eval",
+      "image_group": "349"
+    },
+    {
+      "id": 350,
+      "category": "Cam-Cam",
+      "stem": "Assuming I am taking the first picture, where is the camera likely positioned relative to me when taking the second picture?",
+      "question_sha256": "a7020e23bd012ebdb89daecd4a2d4bdfc5a2f0b9aeae11e00c1467919dd84f3d",
+      "image_hashes": [
+        "e95e10d652d0b8ed95b8e0a7eee10111ddba7ba76bebca7dddecb3cc4c3db0d8",
+        "93ce905f57517829a8704f764e0cdf6acf403ec69048e7dfba762d852d8c5df5"
+      ],
+      "partition": "eval",
+      "image_group": "350"
+    },
+    {
+      "id": 426,
+      "category": "Cam-Cam",
+      "stem": "What is the position of the first photo relative to the position where the second photo was taken?",
+      "question_sha256": "7b39b0e168bf350cc82252ce05623041a12f864e5d8c3aef96d4f220f4452efa",
+      "image_hashes": [
+        "0a8dc080e2f81c9d1383a570c35d3796930d620060e8dead5095ce3ac14508ab",
+        "087a331040244e927a71f76db7256e7f3cf4633c03b008a81ba648f88ae5fed3"
+      ],
+      "partition": "eval",
+      "image_group": "256"
+    },
+    {
+      "id": 493,
+      "category": "Cam-Cam",
+      "stem": "First-person continuous shooting: In which direction is the shooting position of the first photo relative to the shooting position of the second photo? Use the direction faced when taking the second photo as the front.",
+      "question_sha256": "566460b8cdc1155ddfa1b899d45c0ba0516bbd609df98611277e0d584f5fa766",
+      "image_hashes": [
+        "d7b1532b1f9a772c066b011d8f70210c51724ab0c39198b698f0774e3286b6a4",
+        "8500d569ec73a2b09d8ac9cef80d49f81786919429f9e54eb0fdc34b515d156e"
+      ],
+      "partition": "eval",
+      "image_group": "493"
+    },
+    {
+      "id": 530,
+      "category": "Cam-Cam",
+      "stem": "Assuming the direction faced in the first photo is southwest, what is the direction faced when the second photo was taken?",
+      "question_sha256": "28a78064572bae7134d1b0e54a06ebaf827fe49c39c4f3f454db944c6481b244",
+      "image_hashes": [
+        "1c21da5fc9f4d0f17f5c385452365e20dfcbeb9d4c1e97fb4235387c734d0145",
+        "0f882389a9fd725c162f6a8bd8f8de84973ce7e974c6dc77debc359c70802536"
+      ],
+      "partition": "eval",
+      "image_group": "530"
+    },
+    {
+      "id": 675,
+      "category": "Cam-Cam",
+      "stem": "In which direction from the location where the second photo was taken is the location where the first photo was taken?",
+      "question_sha256": "de8cbd91aa1ded3ec4136d50bb601b39c2730d14326844c33da2844d5d6bf1a3",
+      "image_hashes": [
+        "16b87f203b86bf0c40b5b5f17a5468954d0e0cfa04615a0e2ad0f8415e49590a",
+        "d939a519ab72fc768f0868a8906712857ff1e1b96a241a7c8f4db4d6f6bcd9e9"
+      ],
+      "partition": "eval",
+      "image_group": "675"
+    },
+    {
+      "id": 681,
+      "category": "Cam-Cam",
+      "stem": "Continuous shooting from a first-person perspective, with the direction faced when taking the second photo considered as the front, from which direction relative to the second photo's shooting position was the first photo taken?",
+      "question_sha256": "8975999a8106cd56c695575e0050a9079c33a1ab7386eee291ebcd8bfc04deaf",
+      "image_hashes": [
+        "01d87466643d1c77628e28754f0ca2a39678bcaa801b23625261987a8431def4",
+        "220fd5e8dac8a0861a3fb6963ede8660d7d9ac2c2f910afed0e528087e404098"
+      ],
+      "partition": "eval",
+      "image_group": "681"
+    },
+    {
+      "id": 805,
+      "category": "Cam-Cam",
+      "stem": "What kind of angle is likely formed by the projections on the ground of the forward directions of the camera when taking the first and second pictures?",
+      "question_sha256": "7ef34ab86213fa9466a3085693f3469358c545b3d9218ac74abf86b9547b51b3",
+      "image_hashes": [
+        "7c13772d8b4c2debb1af237fb3e37813256470b1489a70f7b5422d4266a4547f",
+        "b75dd119f2ce2fe2a653e581bbf2247e65b7d06d79ba62711ef3de0dcccc75ca"
+      ],
+      "partition": "eval",
+      "image_group": "805"
+    },
+    {
+      "id": 811,
+      "category": "Cam-Cam",
+      "stem": "What is the direction of the shooting location of the second photo relative to the shooting location of the first photo?",
+      "question_sha256": "53bac8cd13668ac69f29d4facbeee4ed5a2f62e2251bb1a85a86820d2cfccd43",
+      "image_hashes": [
+        "a262fa61a497d56b13b9a46cce207c04a760e69a8b62c1a4381f3181a5347b72",
+        "e5e24b76a07e5e19a2e11c76e4846b2c6113026d86100380694e6ecdf1527cf6"
+      ],
+      "partition": "eval",
+      "image_group": "811"
+    },
+    {
+      "id": 812,
+      "category": "Cam-Cam",
+      "stem": "What is the position of the second photo relative to the position where the first photo was taken?",
+      "question_sha256": "8093f793f29b0e3949174232a4180e34b206d17dd5296b2dfd123bf609648edf",
+      "image_hashes": [
+        "f8a64841ccc21849ceacb93fc3e5c2bfdd678fa062dc1f7def2f0df7a5f67bd4",
+        "e0ccfc36c25f5485d385285529e0aeaf66b2558b56ed5a3b7ca989e7fcae6427"
+      ],
+      "partition": "eval",
+      "image_group": "812"
+    },
+    {
+      "id": 847,
+      "category": "Cam-Cam",
+      "stem": "From which direction relative to the shooting location of the first photo was the second photo taken?",
+      "question_sha256": "f09cb21cde13f2d3fc8e3ad0e2c562842ad00401307921a1d23dd0da77cd4af7",
+      "image_hashes": [
+        "13da254ce7371302fb1e4a92b8e7a576a49ece19963707379631cd9339cf7c12",
+        "ae57ccf39ea80e8512af773e6c4d87c6004d3be599d06b2eeb08e439d64229c7"
+      ],
+      "partition": "eval",
+      "image_group": "847"
+    },
+    {
+      "id": 925,
+      "category": "Cam-Cam",
+      "stem": "From which direction relative to the shooting location of the second photo was the first photo taken?",
+      "question_sha256": "bb2361a980b1603d8e2e554483bd4363971ebda68997d6329bd94a907d5a4cf6",
+      "image_hashes": [
+        "288634dad04b93f26b3ba37b9dc2ebd452816e1d50b26fc09969d7f20bddcc35",
+        "524206a4a6c0473ab2f41a954c3dc84aa491755435ad1300f6ccf02fdb9ba14d"
+      ],
+      "partition": "eval",
+      "image_group": "181"
+    },
+    {
+      "id": 42,
+      "category": "Cam-Obj",
+      "stem": "When you took the photo in Figure 1, where was the iron refrigerator located relative to you?",
+      "question_sha256": "cf77de486f20d9c68404be4bf76625bb0dae47aef4f20f10626ce3757b4b63c4",
+      "image_hashes": [
+        "00744c99011ee8cb524ba3c79f0957ff146a5bec61875ce5094d35fd25f6e89b",
+        "703fa9eef313ee25bc8e1a720dceec947f712f98c19dc6b0bffba18aa6a1918d"
+      ],
+      "partition": "eval",
+      "image_group": "42"
+    },
+    {
+      "id": 43,
+      "category": "Cam-Obj",
+      "stem": "When you took the photo in image 2, where was the toilet located relative to you (this cabinet has only two columns of drawers)?",
+      "question_sha256": "4c5433bb2b664d83807d9d64f80a4b798718f3d820d18425f63409cdecbdd73f",
+      "image_hashes": [
+        "648d4ce0eab9176d53115a2f116e46f08c6a54e01108d3809d28621e118c5be7",
+        "42256bb05b6628f7f33ffd984ade3365d40eae13a9118eccb5dd0417eece7dcb"
+      ],
+      "partition": "eval",
+      "image_group": "43"
+    },
+    {
+      "id": 45,
+      "category": "Cam-Obj",
+      "stem": "When you took photo 1, where was the toy car in relation to you?",
+      "question_sha256": "2b35800e0534b694619a74d40e7154f5453844396d2db59cf27588f9ff46e23d",
+      "image_hashes": [
+        "06a59174377df966a295c8956f1e5e7e009448a813f40c68828f6dbb3d8b18bd",
+        "579c9a4ea40541cf3674975bb181a13df3f87ec554d544e6d112a7cbcf907287"
+      ],
+      "partition": "eval",
+      "image_group": "45"
+    },
+    {
+      "id": 47,
+      "category": "Cam-Obj",
+      "stem": "When you took the photo in Image 2, where was the clock located relative to you?",
+      "question_sha256": "1a432247828f289445854eb027b8af1c23856f0da6a5e11e95f9f1d6c97dd5ef",
+      "image_hashes": [
+        "8019a110e19af727cba8e95630dec54681ce5ef0d1293533e31b889393ce5b0b",
+        "ae08bfed77297ba5b57b72a1b0553be9385ab3cfa42afb61950476e7f0349bc1"
+      ],
+      "partition": "eval",
+      "image_group": "47"
+    },
+    {
+      "id": 159,
+      "category": "Cam-Obj",
+      "stem": "The pictures are taken continuously from a first-person perspective, with two pictures overlapping at the frame. At the moment of the last picture, in which direction is the potted plant relative to you?",
+      "question_sha256": "d9748475222dd5332feed56939cece76e3561438a2f948effb0be647ec0eb416",
+      "image_hashes": [
+        "47d65cdf44cfb9c24f9de4e8a367d28f224f1f331909983009bc0fcb0b8bdd3d",
+        "50a981027c40b445a70ae81a1aabcfc684a5d67367843d05156f1b3e6013f20f"
+      ],
+      "partition": "eval",
+      "image_group": "159"
+    },
+    {
+      "id": 201,
+      "category": "Cam-Obj",
+      "stem": "The pictures are taken continuously from a first-person perspective. At the moment of the last picture, in which direction is the switch relative to you?",
+      "question_sha256": "2a97df8dfe8e7643eb66efa1401b707020619d7aa7230975c906049a39b90809",
+      "image_hashes": [
+        "d13b0991837adec48dc77f2537173b8199ef655fbb415d2cf6a59a766948224a",
+        "839621b59f60d1ed2846bf36b15e0ed14099661550fd9a241e1a177b82cf163b"
+      ],
+      "partition": "eval",
+      "image_group": "201"
+    },
+    {
+      "id": 442,
+      "category": "Cam-Obj",
+      "stem": "The two pictures were taken consecutively. When you were taking the second picture, in which direction was the sofa outside the room relative to you?",
+      "question_sha256": "135faa2f56002746e8e902856034927b3cd4ff11a90d93741b34f623d0b8ff65",
+      "image_hashes": [
+        "1cd5d07e185248413932cef3276d296088407a4fc635ac8106f2977043677bb1",
+        "00f739a04afd831bf87ea6abfea43f237a41f3eac219bc527222644a2f83cc99"
+      ],
+      "partition": "eval",
+      "image_group": "442"
+    },
+    {
+      "id": 443,
+      "category": "Cam-Obj",
+      "stem": "When you were taking the photo in image 2, where was the blackboard with the green border located relative to you?",
+      "question_sha256": "782596f128ba1b911642de8d78b463d64fd8224f54c45834065304fa71e3a5f8",
+      "image_hashes": [
+        "bca58ac3e2d64912f263b28dcd6c88ab03343002bcd38a4badb349603c1a72d9",
+        "5c578bd0a45434eef697946a1d032b83c4a5ec2a13b90f32808fa0f96a3642df"
+      ],
+      "partition": "eval",
+      "image_group": "443"
+    },
+    {
+      "id": 446,
+      "category": "Cam-Obj",
+      "stem": "The pictures are taken continuously from a first-person perspective. At the moment of the last picture, in which direction is the flower arrangement relative to you?",
+      "question_sha256": "13721001f3c4410af7373532cb68c59e5fb39ee3d57c0ffaba2f63d661b11776",
+      "image_hashes": [
+        "e885536e624b1bba4bb416e081dcfcb0366b3722b4c4ada079f424d228126168",
+        "a5d8058263d2313dbf3c1c064b0568a37cd8f5b5b50d16fed37ad946d18dcc35"
+      ],
+      "partition": "eval",
+      "image_group": "446"
+    },
+    {
+      "id": 506,
+      "category": "Cam-Obj",
+      "stem": "Two consecutive images taken from a first-person perspective. At the moment of the last image, in which direction is the floor lamp relative to you?",
+      "question_sha256": "0e6ab8fc2beee1c8ac99110b4095665fd13bf520157e689f80ec823570d0ec80",
+      "image_hashes": [
+        "3e686aced0e99218b56d2f42bc2f648bc96311ce89b6ce2c092caaa4cfb51b45",
+        "dda73898a8adf1696903209f9e9da487484ea2ddf6ba085403c81f34bf2176bb"
+      ],
+      "partition": "eval",
+      "image_group": "506"
+    },
+    {
+      "id": 616,
+      "category": "Cam-Obj",
+      "stem": "The images are taken continuously from a first-person perspective. At the moment of the last image, what object is directly to your left?",
+      "question_sha256": "a294e95165b5fb5d0c4b1b1aaf09546dfa3131400b0b7618103c1ccb954e7925",
+      "image_hashes": [
+        "194481d004aaa18cc427820642d4aad5e4c5a2be4b00b1e400d98514f30cc515",
+        "a74d6f10aa258784e9158ceabd852d7d770e961d1dcf9aa18aa1ead8e0203247"
+      ],
+      "partition": "eval",
+      "image_group": "616"
+    },
+    {
+      "id": 701,
+      "category": "Cam-Obj",
+      "stem": "When I was taking the second photo, in which direction was the white decoration relative to me?",
+      "question_sha256": "660f95096cc1c3a46fa9307e0fdce466ab1d5271312116154326f6e7c35bef42",
+      "image_hashes": [
+        "1835e3ed5f3e3438d51fb468e69e6cb094775207a0f50d9cc6405fb570694e7a",
+        "a7c8ed8a56e2da2bbf2c325f69c666d9566d4cb5a9ef4a625d91aaae826dff4e"
+      ],
+      "partition": "eval",
+      "image_group": "701"
+    },
+    {
+      "id": 703,
+      "category": "Cam-Obj",
+      "stem": "The decoration of this sofa is arranged in a symmetrical structure. When you take photo 1, where is the stove located in relation to you?",
+      "question_sha256": "ee408d279db9af81c63e24dbc1b5806264ea33b3af3ede00b3dbec9ad6a6a5af",
+      "image_hashes": [
+        "daa31bf12068664c526bdc67a829562c2ff5cba9ebcd651a6e6fc4fd35f2f6c1",
+        "83260b3d28585acd1bf637c5b9c4a9189e7eb64561a7a75628108b692fe19757"
+      ],
+      "partition": "eval",
+      "image_group": "703"
+    },
+    {
+      "id": 706,
+      "category": "Cam-Obj",
+      "stem": "When you take the photo in Image 2, in which direction is the artistic blue painting located relative to you?",
+      "question_sha256": "8adf329d595dd5d5c9e1243891efe702f233345664aacf5a0d15976611c02a0f",
+      "image_hashes": [
+        "af3b27be5c86753a3199aaa6ab3d72d254db53bead2e9722daaa814b029cc473",
+        "13363563ee8a3bfad0b82365796d9da19d933d5d25a1f3fd519ee65affd9c8ab"
+      ],
+      "partition": "eval",
+      "image_group": "706"
+    },
+    {
+      "id": 781,
+      "category": "Cam-Obj",
+      "stem": "When you were taking the photo in Image 2, in which direction was the bookshelf relative to you?",
+      "question_sha256": "e0d2fa871a1a5c9b51d2754587afcbd53e4031460fc27f098a9925c60aae10eb",
+      "image_hashes": [
+        "252a77a3b5989faee60f40696f2c90ded1e4b700694064dbf2a89cd4d8f3a667",
+        "f6f6e0ea5cf4109d3ebf3843a9520ce08179208d2570fa825f461dbcbe431499"
+      ],
+      "partition": "eval",
+      "image_group": "781"
+    },
+    {
+      "id": 950,
+      "category": "Cam-Obj",
+      "stem": "The images are taken continuously from a first-person perspective. At the moment of the last image, what object is on your right?",
+      "question_sha256": "8ecee9bd1f63b68c65e73527b84f3f6f65662a371c1a36ee4d2c829313dc73a1",
+      "image_hashes": [
+        "c6c1779eee51d6c9e6e515775c315e91b7c38eb69d6e46ac7396c4d7066df340",
+        "607bebd4ee23beb957e0d803d0c007f109c619c4920a89a30153d0eb9c63944d"
+      ],
+      "partition": "eval",
+      "image_group": "950"
+    },
+    {
+      "id": 175,
+      "category": "Cam-Reg",
+      "stem": "The pictures are taken continuously from a first-person perspective. At the moment of the last picture, in which direction is the restroom area relative to you?",
+      "question_sha256": "d6a0d09c20feac802990141ffa545c07653dd975f863a5c2d5663f641630db1f",
+      "image_hashes": [
+        "3aedacd90670914b4c058d63d619d34017cb07bad49b077ff594f8c5f6d11406",
+        "96875161b1bc9904cb03d9f2ec5b46457734489061682c76999cd371bfd52e17"
+      ],
+      "partition": "eval",
+      "image_group": "175"
+    },
+    {
+      "id": 183,
+      "category": "Cam-Reg",
+      "stem": "The pictures are taken continuously from a first-person perspective. At the moment of the last picture, in which direction is the restaurant relative to you?",
+      "question_sha256": "74a2f5236048c13058e2a030e6ac0a739d43e2866bcaf00a9102d837ac1c8ae7",
+      "image_hashes": [
+        "3c585d5b440069c1054f210138570ec4c6f8a957f09251b7f9a5a62425aea33a",
+        "d0ac4552000d1eb0a9c1fd049b297aa2d7f297bc59bd6e7fd5fd5d4c1f72208f"
+      ],
+      "partition": "eval",
+      "image_group": "183"
+    },
+    {
+      "id": 261,
+      "category": "Cam-Reg",
+      "stem": "The pictures are taken continuously from a first-person perspective. At the moment of the last picture, in which direction is the kitchen relative to you?",
+      "question_sha256": "60946c4c1e3543842c5390ed877bd5134ecd125ca21375662b0fbb04611d5e28",
+      "image_hashes": [
+        "6c77534df4fb4aa6a46778ee1e4dd8baac73fd670072cbeed50d6eee59253af0",
+        "48d6bcafe52f5abd80752abb8f6a3eed393e955faa49477f9708388499c0696a"
+      ],
+      "partition": "eval",
+      "image_group": "261"
+    },
+    {
+      "id": 263,
+      "category": "Cam-Reg",
+      "stem": "The images are taken continuously from a first-person perspective. At the moment of the last image, in which direction is the restroom area relative to you?",
+      "question_sha256": "316e5e3e14fc24ef2345729de1c93a1f956abc5d63618bd22d7a8a3fa9b16c87",
+      "image_hashes": [
+        "011f87b609405f6b720225af23d197438330261cd9af6a8756372c8c201c5bbc",
+        "911e20445cc7dfcdf4620f0ccbe25fae90da7eea132ba107bd6133ab7e920569"
+      ],
+      "partition": "eval",
+      "image_group": "263"
+    },
+    {
+      "id": 325,
+      "category": "Cam-Reg",
+      "stem": "The images are taken continuously from a first-person perspective. At the moment of the last image, what is the scene behind you?",
+      "question_sha256": "ceba014067585658e165e9590ae9f2a4a33142b2b12ed5afebe20a5f2c4ff58f",
+      "image_hashes": [
+        "f8b29157ef3d6c1d3b3c0d3df8905946b1e75c3cdd7595b6b0f5d0b17304dd22",
+        "4db5d8a966ddb63c74dcdf5a9e2a07690008db11414a9178facf92cd2b9851ed"
+      ],
+      "partition": "eval",
+      "image_group": "259"
+    },
+    {
+      "id": 398,
+      "category": "Cam-Reg",
+      "stem": "These are two consecutive photos. When I was taking the second photo, in which direction was the garbage area located relative to me?",
+      "question_sha256": "b4557862da1893270acc0296ec5624dd9cf960746fe43edb23f4228515febc20",
+      "image_hashes": [
+        "6b7a8034540495388a8de4ac6c58a5d1a3e7a03d293fb2b535f6e203db82ec2f",
+        "91c5372072381b442af7ad032c38be25d9610455568f604e2faf312f87a4a396"
+      ],
+      "partition": "eval",
+      "image_group": "398"
+    },
+    {
+      "id": 403,
+      "category": "Cam-Reg",
+      "stem": "You took two consecutive pictures in the kitchen. When you took the second picture, in which direction was the handwashing area from Picture 1 relative to you?",
+      "question_sha256": "7f8b874f11552524a04259a09e4315c2fabd6770d0dd2960f63804652c58716d",
+      "image_hashes": [
+        "ee8a5d5a6710d9dccadca9301419922cd2d58b700026ed7f53650cb9446c8855",
+        "62a56b0f8309c0d1a60a7ecff737655d3e66c5a32f0cefe0f67fc5b47dfbe7b3"
+      ],
+      "partition": "eval",
+      "image_group": "403"
+    },
+    {
+      "id": 408,
+      "category": "Cam-Reg",
+      "stem": "I am using a camera to document this classroom. When I take the second picture, in which direction is the student area relative to me?",
+      "question_sha256": "0d7e0ee192eb769697c5d4d6df9904de17c6e6acec0816dd35009b6d5af7b0c7",
+      "image_hashes": [
+        "861ebf94b129a05f592b5adcb959365727709599620bcc211dd4a06b3607190a",
+        "5d29b400601b53e81301d9eb662697a1fc9061eb2a2362ee080814fbaaa6d398"
+      ],
+      "partition": "eval",
+      "image_group": "408"
+    },
+    {
+      "id": 413,
+      "category": "Cam-Reg",
+      "stem": "In the continuous shooting scene, at the moment shown in image 2, in which direction is the office area relative to the photographer?",
+      "question_sha256": "2b1aaa2bace9e9f634274c6ff52550a6762a61acb3291487ecdfeb13ab05e4b7",
+      "image_hashes": [
+        "d9564d041c5f1c125a13ec2d4516218d0be921565d587d2266523afffcfd289f",
+        "b563d7945292f16093c3fc1f48815a87d708b99b55b273c86243feb01acd2f6c"
+      ],
+      "partition": "eval",
+      "image_group": "413"
+    },
+    {
+      "id": 415,
+      "category": "Cam-Reg",
+      "stem": "I took these two photos consecutively from the same spot in the kitchen, and it is known that the two photos overlap. At the moment of the second photo, in which direction is the cooking area relative to me?",
+      "question_sha256": "001e0a1dcdd5957787d84d70b19b2706c86084fdc65317398b33526fa127d634",
+      "image_hashes": [
+        "90bf39a300de307a1f749e07741066fe2b27b7ffdebb72dfdea2d15692cbd6cc",
+        "cb44ee9b93d932dbcbe0a88fa81390a08270a358a411b1d52304aca8f59dbfeb"
+      ],
+      "partition": "eval",
+      "image_group": "415"
+    },
+    {
+      "id": 518,
+      "category": "Cam-Reg",
+      "stem": "I am taking photos with a camera in an entertainment venue. When I take the second photo, where is the lounge area of this venue relative to my position?",
+      "question_sha256": "178e223449f0bd9ad831167c77a8981f32ee1a09f6a0f8d257f9b2994600a5e7",
+      "image_hashes": [
+        "3c3d634e0c4e76ce370e6b8814286298c560f8ff32a22d74f18f92a723df02b2",
+        "0d90f7bb67d1b8838a338e945fe7f00b92e54c4b58b771555740fde5e6b7fb50"
+      ],
+      "partition": "eval",
+      "image_group": "518"
+    },
+    {
+      "id": 520,
+      "category": "Cam-Reg",
+      "stem": "There is only one brown cabinet in this room. Here are two pictures I took inside the room. When I took the first picture, where was the lounge/relaxation area of the room in relation to my position?",
+      "question_sha256": "50dd59950591d3d3b7647f04e02be3522f97be70c7cc86363ce1c4922bf758ba",
+      "image_hashes": [
+        "1601f32d514d4ca9a19dce7c5552aeff430aad94a08de402f481e51038af25d2",
+        "7bd2b3001177a2ed40c6a5e12ab293825c435ecc0da14f60492f8ad09d57b209"
+      ],
+      "partition": "eval",
+      "image_group": "520"
+    },
+    {
+      "id": 522,
+      "category": "Cam-Reg",
+      "stem": "I took these two photos consecutively in the room. When I was taking the second photo, where was the light-transmitting area relative to me?",
+      "question_sha256": "0a89ff5fe08603183b949084f17e5e3cc715e5b2867fb55276cb998fc5f06134",
+      "image_hashes": [
+        "6193f76b089dad2db78eab2a05ed715582c3e48268ca39d001c634e32e3deea3",
+        "18a7eae2236b6e0e85fe465e9f3ae292c02deafd5287b5e2d04610d71778c8fe"
+      ],
+      "partition": "eval",
+      "image_group": "522"
+    },
+    {
+      "id": 591,
+      "category": "Cam-Reg",
+      "stem": "The images are taken continuously from a first-person perspective. At the moment of the last image, what is the scene in front of you to the right?",
+      "question_sha256": "292fd3f01a1e98bd29330951db8b89a39342c76c6ba304b71e4f97fd1de37b7e",
+      "image_hashes": [
+        "95e710080254525f7bd29fd8e148ed7e025ce6dc5603eed0bfc71fd72f5dc552",
+        "5f8412bab33235f00a449b8e379da4a6f86a426b3557759be3dd0ad68ec391bd"
+      ],
+      "partition": "eval",
+      "image_group": "591"
+    },
+    {
+      "id": 785,
+      "category": "Cam-Reg",
+      "stem": "When you were taking the photo in Image 2, where was the living room area in relation to you?",
+      "question_sha256": "1933654463d1984ecea9b275a1be8f888cfbfdac5572161dbf5cab4539087a1d",
+      "image_hashes": [
+        "9be087b5a3f4c326c75d318febf952d82cb7d858815bdeb7f8c45b7d15a338b8",
+        "536e7713b255337d2cefc67e70a805b234473c3f66bc5f4bac9be5508df528a2"
+      ],
+      "partition": "eval",
+      "image_group": "785"
+    },
+    {
+      "id": 934,
+      "category": "Cam-Reg",
+      "stem": "The images are taken continuously from a first-person perspective. At the moment of the last image, in which direction is the handwashing area relative to you?",
+      "question_sha256": "9520013890bb02d3574c2eff007d7e76d0646a23dcc33f3298585a951c7ecb60",
+      "image_hashes": [
+        "4d5997ee886ebe0f92d2274854b35a20bc7a7790a4e5af12cca462a8757e4029",
+        "d23e63d48b98277e921468bbb43957ad88ca2d0221637e296dce94bdda832f06"
+      ],
+      "partition": "eval",
+      "image_group": "934"
+    }
+  ],
+  "exclusions": [
+    {
+      "id": 0,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 1,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 2,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 6,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 7,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 8,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 9,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 10,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 11,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 12,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 13,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 14,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 16,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 17,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 18,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 20,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 21,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 22,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 23,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 24,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 25,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 26,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 27,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 28,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 29,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 30,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 31,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 32,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 33,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 34,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 35,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 36,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 37,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 41,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 52,
+      "reason": "metric_or_comparison"
+    },
+    {
+      "id": 55,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 56,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 57,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 58,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 59,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 60,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 61,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 62,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 63,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 64,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 65,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 66,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 67,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 68,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 69,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 70,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 71,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 72,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 73,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 74,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 75,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 76,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 77,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 78,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 79,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 80,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 81,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 82,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 83,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 84,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 85,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 86,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 88,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 89,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 90,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 91,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 92,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 93,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 94,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 95,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 96,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 97,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 98,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 99,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 100,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 101,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 102,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 103,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 104,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 105,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 106,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 107,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 108,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 109,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 110,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 111,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 112,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 113,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 114,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 115,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 116,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 117,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 118,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 119,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 120,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 121,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 122,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 123,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 124,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 125,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 126,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 127,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 128,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 129,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 130,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 131,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 132,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 133,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 134,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 135,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 136,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 137,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 138,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 139,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 140,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 141,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 142,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 143,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 144,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 145,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 146,
+      "reason": "not_two_images"
+    },
+    {
+      "id": 147,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 148,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 149,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 150,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 151,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 152,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 153,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 154,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 155,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 156,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 157,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 158,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 160,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 161,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 162,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 163,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 164,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 165,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 166,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 167,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 168,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 169,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 170,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 171,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 174,
+      "reason": "dynamic_scene"
+    },
+    {
+      "id": 176,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 177,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 178,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 179,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 180,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 182,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 185,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 186,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 187,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 188,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 189,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 190,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 191,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 192,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 193,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 194,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 195,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 196,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 197,
+      "reason": "metric_or_comparison"
+    },
+    {
+      "id": 199,
+      "reason": "metric_or_comparison"
+    },
+    {
+      "id": 200,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 203,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 204,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 205,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 206,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 207,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 208,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 209,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 210,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 211,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 212,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 213,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 214,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 215,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 216,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 217,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 218,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 219,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 220,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 221,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 222,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 223,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 224,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 225,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 226,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 227,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 228,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 229,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 230,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 231,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 232,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 233,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 234,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 235,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 236,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 237,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 238,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 239,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 240,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 241,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 242,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 243,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 244,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 245,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 249,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 250,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 251,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 252,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 253,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 257,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 258,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 264,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 265,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 266,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 267,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 268,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 269,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 270,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 271,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 272,
+      "reason": "metric_or_comparison"
+    },
+    {
+      "id": 277,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 278,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 279,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 280,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 281,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 282,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 283,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 284,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 285,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 286,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 287,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 288,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 289,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 290,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 291,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 292,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 293,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 294,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 295,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 296,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 297,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 298,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 299,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 300,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 301,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 302,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 303,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 304,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 305,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 306,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 307,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 308,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 309,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 310,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 311,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 312,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 313,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 314,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 315,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 316,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 317,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 318,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 319,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 320,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 321,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 324,
+      "reason": "dynamic_scene"
+    },
+    {
+      "id": 330,
+      "reason": "not_directional_question"
+    },
+    {
+      "id": 335,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 336,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 337,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 338,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 339,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 340,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 341,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 342,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 344,
+      "reason": "route_planning"
+    },
+    {
+      "id": 345,
+      "reason": "metric_or_comparison"
+    },
+    {
+      "id": 346,
+      "reason": "metric_or_comparison"
+    },
+    {
+      "id": 348,
+      "reason": "metric_or_comparison"
+    },
+    {
+      "id": 355,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 356,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 357,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 358,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 359,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 360,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 361,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 362,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 363,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 364,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 365,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 366,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 367,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 368,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 369,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 370,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 371,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 372,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 373,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 374,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 375,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 376,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 377,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 378,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 379,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 380,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 381,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 382,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 383,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 384,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 385,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 386,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 387,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 388,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 389,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 390,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 411,
+      "reason": "route_planning"
+    },
+    {
+      "id": 418,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 419,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 420,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 421,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 422,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 423,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 427,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 428,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 433,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 434,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 435,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 436,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 437,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 438,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 439,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 440,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 441,
+      "reason": "route_planning"
+    },
+    {
+      "id": 447,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 448,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 449,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 450,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 451,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 452,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 453,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 454,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 455,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 456,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 457,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 458,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 459,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 460,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 461,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 462,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 463,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 464,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 465,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 466,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 467,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 468,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 469,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 470,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 471,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 472,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 473,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 474,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 475,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 476,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 477,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 478,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 479,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 480,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 481,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 482,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 483,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 484,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 485,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 486,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 487,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 488,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 489,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 490,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 491,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 492,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 494,
+      "reason": "dynamic_scene"
+    },
+    {
+      "id": 505,
+      "reason": "not_directional_question"
+    },
+    {
+      "id": 508,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 509,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 510,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 511,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 512,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 513,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 514,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 515,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 516,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 517,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 521,
+      "reason": "route_planning"
+    },
+    {
+      "id": 524,
+      "reason": "metric_or_comparison"
+    },
+    {
+      "id": 527,
+      "reason": "metric_or_comparison"
+    },
+    {
+      "id": 529,
+      "reason": "not_directional_question"
+    },
+    {
+      "id": 533,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 534,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 535,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 536,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 537,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 538,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 539,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 540,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 541,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 542,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 543,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 544,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 545,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 546,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 547,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 548,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 549,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 550,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 551,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 552,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 553,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 554,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 555,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 556,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 557,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 558,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 559,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 560,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 561,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 562,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 563,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 564,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 565,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 566,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 567,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 568,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 569,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 570,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 571,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 572,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 573,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 574,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 575,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 576,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 577,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 578,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 579,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 580,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 581,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 582,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 583,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 586,
+      "reason": "not_directional_question"
+    },
+    {
+      "id": 587,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 588,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 592,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 596,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 597,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 598,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 599,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 600,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 601,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 602,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 603,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 604,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 605,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 606,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 607,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 608,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 609,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 610,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 612,
+      "reason": "metric_or_comparison"
+    },
+    {
+      "id": 613,
+      "reason": "metric_or_comparison"
+    },
+    {
+      "id": 618,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 619,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 620,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 621,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 622,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 623,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 624,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 625,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 626,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 627,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 628,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 629,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 630,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 631,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 632,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 633,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 634,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 635,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 636,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 637,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 638,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 639,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 640,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 641,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 642,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 643,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 644,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 645,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 646,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 647,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 648,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 649,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 650,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 651,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 652,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 653,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 654,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 655,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 656,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 657,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 658,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 659,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 660,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 661,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 662,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 663,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 664,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 665,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 666,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 667,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 668,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 669,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 670,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 671,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 672,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 673,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 677,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 678,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 679,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 682,
+      "reason": "dynamic_scene"
+    },
+    {
+      "id": 683,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 684,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 685,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 686,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 687,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 688,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 689,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 690,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 691,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 692,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 693,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 694,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 695,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 696,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 697,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 698,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 699,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 700,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 702,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 707,
+      "reason": "not_directional_question"
+    },
+    {
+      "id": 708,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 709,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 710,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 711,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 712,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 713,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 714,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 715,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 716,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 717,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 718,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 719,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 720,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 721,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 722,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 723,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 724,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 725,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 726,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 727,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 728,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 729,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 730,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 731,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 732,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 733,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 734,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 735,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 736,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 737,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 738,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 739,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 740,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 741,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 742,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 743,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 744,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 745,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 746,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 747,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 748,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 749,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 750,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 751,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 752,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 753,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 754,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 755,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 756,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 757,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 758,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 759,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 760,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 761,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 762,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 763,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 764,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 765,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 766,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 767,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 768,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 769,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 770,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 771,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 772,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 773,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 774,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 775,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 776,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 777,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 778,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 779,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 780,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 782,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 783,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 786,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 787,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 788,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 789,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 790,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 796,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 797,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 798,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 799,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 800,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 801,
+      "reason": "not_two_images"
+    },
+    {
+      "id": 802,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 806,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 807,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 808,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 809,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 810,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 817,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 818,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 819,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 820,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 821,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 822,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 823,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 824,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 825,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 826,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 827,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 828,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 831,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 832,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 834,
+      "reason": "metric_or_comparison"
+    },
+    {
+      "id": 835,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 838,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 839,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 840,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 841,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 842,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 843,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 846,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 853,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 854,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 855,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 856,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 857,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 858,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 859,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 860,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 861,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 862,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 863,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 864,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 865,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 866,
+      "reason": "metric_or_comparison"
+    },
+    {
+      "id": 870,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 871,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 872,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 873,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 874,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 875,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 876,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 877,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 878,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 879,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 880,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 881,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 882,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 883,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 884,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 885,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 886,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 887,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 888,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 889,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 890,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 891,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 892,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 893,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 894,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 895,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 896,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 897,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 898,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 899,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 900,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 901,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 902,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 903,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 904,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 905,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 906,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 907,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 908,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 909,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 910,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 911,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 912,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 913,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 914,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 915,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 918,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 919,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 920,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 921,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 922,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 923,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 927,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 928,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 929,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 935,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 936,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 937,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 938,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 939,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 940,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 941,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 942,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 943,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 944,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 945,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 948,
+      "reason": "vertical_or_axis_rotation"
+    },
+    {
+      "id": 951,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 952,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 953,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 954,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 955,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 956,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 957,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 958,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 959,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 960,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 961,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 962,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 963,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 964,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 965,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 966,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 967,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 968,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 969,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 970,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 971,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 972,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 973,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 974,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 975,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 976,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 977,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 978,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 979,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 980,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 981,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 982,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 983,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 984,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 985,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 986,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 987,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 988,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 989,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 990,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 991,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 992,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 993,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 994,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 995,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 996,
+      "reason": "out_of_category"
+    },
+    {
+      "id": 3,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 4,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 5,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 19,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 38,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 39,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 40,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 44,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 46,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 48,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 49,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 50,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 51,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 53,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 87,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 173,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 181,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 184,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 198,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 202,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 246,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 247,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 248,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 256,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 259,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 260,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 262,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 273,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 274,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 275,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 276,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 322,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 326,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 327,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 328,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 329,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 331,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 332,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 333,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 334,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 343,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 347,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 351,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 352,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 353,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 354,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 391,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 392,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 393,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 394,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 395,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 396,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 399,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 400,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 401,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 404,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 405,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 406,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 409,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 410,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 412,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 414,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 416,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 417,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 424,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 425,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 429,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 430,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 431,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 432,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 444,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 445,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 495,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 497,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 498,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 500,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 502,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 503,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 504,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 507,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 519,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 523,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 525,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 526,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 528,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 531,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 532,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 584,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 589,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 590,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 593,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 594,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 595,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 611,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 614,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 615,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 617,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 674,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 676,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 680,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 705,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 784,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 791,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 792,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 793,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 794,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 795,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 803,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 804,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 814,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 815,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 816,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 829,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 830,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 833,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 836,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 837,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 844,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 845,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 848,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 849,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 850,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 851,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 852,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 867,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 868,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 869,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 917,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 924,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 926,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 930,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 931,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 932,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 933,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 946,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 947,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 949,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 997,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 998,
+      "reason": "quota_or_shared_image_group"
+    },
+    {
+      "id": 999,
+      "reason": "quota_or_shared_image_group"
+    }
+  ],
+  "limits": "Public exploratory benchmark; exact-image groups are not verified scene IDs.",
+  "manifest_sha256": "c2c44bf5658b96c738bb9dd71a416d1a12500057721edaf1ca5ea89f710482c3"
+}

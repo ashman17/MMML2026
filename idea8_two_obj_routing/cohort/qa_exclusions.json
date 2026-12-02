@@ -1,0 +1,898 @@
+{
+ "criteria": [
+  "named object not recognizable as its category in the shown view",
+  "mask covers a different or multiple distinct objects",
+  "object seen only through glass or as a reflection",
+  "category name wrong for the object"
+ ],
+ "excluded_objects": [
+  {
+   "scene": "ai_002_005",
+   "instance_id": 120,
+   "name": "picture",
+   "reason": "mask covers multiple distinct objects (4 frames)",
+   "round": 1
+  },
+  {
+   "scene": "ai_003_004",
+   "instance_id": 3,
+   "name": "desk",
+   "reason": "mask covers desk panel plus a separate bin; unclear",
+   "round": 1
+  },
+  {
+   "scene": "ai_004_002",
+   "instance_id": 2,
+   "name": "picture",
+   "reason": "mask covers 3 separate panels",
+   "round": 1
+  },
+  {
+   "scene": "ai_004_002",
+   "instance_id": 23,
+   "name": "sofa",
+   "reason": "sofa mostly occluded by armchair; not recognizable",
+   "round": 1
+  },
+  {
+   "scene": "ai_004_003",
+   "instance_id": 12,
+   "name": "sink",
+   "reason": "category wrong (bidet labeled sink)",
+   "round": 1
+  },
+  {
+   "scene": "ai_005_007",
+   "instance_id": 23,
+   "name": "chair",
+   "reason": "flat white panel; not recognizable as chair",
+   "round": 1
+  },
+  {
+   "scene": "ai_005_010",
+   "instance_id": 16,
+   "name": "picture",
+   "reason": "painting partly seen through glass partition",
+   "round": 1
+  },
+  {
+   "scene": "ai_006_004",
+   "instance_id": 49,
+   "name": "chair",
+   "reason": "chair seen only through window glass",
+   "round": 1
+  },
+  {
+   "scene": "ai_006_007",
+   "instance_id": 2,
+   "name": "dresser",
+   "reason": "mask spans mirror stand and chair",
+   "round": 1
+  },
+  {
+   "scene": "ai_006_007",
+   "instance_id": 73,
+   "name": "cabinet",
+   "reason": "category wrong (bed headboard labeled cabinet)",
+   "round": 1
+  },
+  {
+   "scene": "ai_007_004",
+   "instance_id": 5,
+   "name": "door",
+   "reason": "thin glass shower-door edge; not recognizable",
+   "round": 1
+  },
+  {
+   "scene": "ai_010_002",
+   "instance_id": 31,
+   "name": "dresser",
+   "reason": "category wrong (hanging dress labeled dresser)",
+   "round": 1
+  },
+  {
+   "scene": "ai_010_007",
+   "instance_id": 12,
+   "name": "bed",
+   "reason": "category wrong (sofa labeled bed)",
+   "round": 1
+  },
+  {
+   "scene": "ai_017_006",
+   "instance_id": 1,
+   "name": "door",
+   "reason": "category ambiguous (window vs door)",
+   "round": 1
+  },
+  {
+   "scene": "ai_030_004",
+   "instance_id": 10,
+   "name": "sofa",
+   "reason": "mask spans sofa base and coffee table",
+   "round": 1
+  },
+  {
+   "scene": "ai_030_004",
+   "instance_id": 30,
+   "name": "cabinet",
+   "reason": "thin cabinet side sliver; not recognizable",
+   "round": 1
+  },
+  {
+   "scene": "ai_037_005",
+   "instance_id": 4,
+   "name": "pillow",
+   "reason": "cushion mostly occluded by flowers/chair",
+   "round": 1
+  },
+  {
+   "scene": "ai_037_007",
+   "instance_id": 3,
+   "name": "cabinet",
+   "reason": "cabinet outline unclear, mostly occluded",
+   "round": 1
+  },
+  {
+   "scene": "ai_037_007",
+   "instance_id": 4,
+   "name": "counter",
+   "reason": "counter mostly occluded by table/chair",
+   "round": 1
+  },
+  {
+   "scene": "ai_037_007",
+   "instance_id": 20,
+   "name": "door",
+   "reason": "thin door sliver",
+   "round": 1
+  },
+  {
+   "scene": "ai_037_007",
+   "instance_id": 41,
+   "name": "window",
+   "reason": "thin skylight sliver",
+   "round": 1
+  },
+  {
+   "scene": "ai_048_005",
+   "instance_id": 82,
+   "name": "pillow",
+   "reason": "mask covers two pillows",
+   "round": 1
+  },
+  {
+   "scene": "ai_048_010",
+   "instance_id": 2,
+   "name": "door",
+   "reason": "thin door-frame sliver",
+   "round": 1
+  },
+  {
+   "scene": "ai_054_004",
+   "instance_id": 94,
+   "name": "door",
+   "reason": "thin door sliver",
+   "round": 1
+  },
+  {
+   "scene": "ai_055_004",
+   "instance_id": 264,
+   "name": "refrigerator",
+   "reason": "dark panel; not recognizable as refrigerator",
+   "round": 1
+  },
+  {
+   "scene": "ai_001_007",
+   "instance_id": 21,
+   "name": "toilet",
+   "reason": "gray cylinder reads as a bin; not clearly a toilet",
+   "round": 2
+  },
+  {
+   "scene": "ai_010_008",
+   "instance_id": 19,
+   "name": "bookshelf",
+   "reason": "green ledge with clutter; not recognizable as bookshelf",
+   "round": 2
+  },
+  {
+   "scene": "ai_029_002",
+   "instance_id": 86,
+   "name": "refrigerator",
+   "reason": "thin dark refrigerator sliver",
+   "round": 2
+  },
+  {
+   "scene": "ai_029_002",
+   "instance_id": 106,
+   "name": "table",
+   "reason": "glass table, fragmented mask; not recognizable",
+   "round": 2
+  },
+  {
+   "scene": "ai_030_004",
+   "instance_id": 29,
+   "name": "television",
+   "reason": "category wrong (white structure labeled television)",
+   "round": 2
+  },
+  {
+   "scene": "ai_036_010",
+   "instance_id": 21,
+   "name": "window",
+   "reason": "orange panel occluded by lamp; unclear window",
+   "round": 2
+  },
+  {
+   "scene": "ai_037_007",
+   "instance_id": 17,
+   "name": "refrigerator",
+   "reason": "flush white panel; not recognizable as refrigerator",
+   "round": 2
+  },
+  {
+   "scene": "ai_048_010",
+   "instance_id": 27,
+   "name": "window",
+   "reason": "mask covers two separate windows",
+   "round": 2
+  },
+  {
+   "scene": "ai_053_017",
+   "instance_id": 3,
+   "name": "cabinet",
+   "reason": "mask covers upper cabinet plus fragments below counter",
+   "round": 2
+  },
+  {
+   "scene": "ai_050_002",
+   "instance_id": 48,
+   "name": "table",
+   "reason": "glass tabletop mostly occluded by blanket; not recognizable",
+   "round": 3
+  }
+ ],
+ "audited_objects": [
+  [
+   "ai_001_010",
+   45
+  ],
+  [
+   "ai_001_010",
+   149
+  ],
+  [
+   "ai_002_005",
+   117
+  ],
+  [
+   "ai_002_005",
+   120
+  ],
+  [
+   "ai_002_005",
+   121
+  ],
+  [
+   "ai_003_002",
+   4
+  ],
+  [
+   "ai_003_002",
+   10
+  ],
+  [
+   "ai_003_004",
+   1
+  ],
+  [
+   "ai_003_004",
+   3
+  ],
+  [
+   "ai_003_004",
+   18
+  ],
+  [
+   "ai_003_004",
+   60
+  ],
+  [
+   "ai_004_001",
+   10
+  ],
+  [
+   "ai_004_001",
+   12
+  ],
+  [
+   "ai_004_002",
+   1
+  ],
+  [
+   "ai_004_002",
+   2
+  ],
+  [
+   "ai_004_002",
+   13
+  ],
+  [
+   "ai_004_002",
+   14
+  ],
+  [
+   "ai_004_002",
+   23
+  ],
+  [
+   "ai_004_003",
+   11
+  ],
+  [
+   "ai_004_003",
+   12
+  ],
+  [
+   "ai_004_003",
+   15
+  ],
+  [
+   "ai_005_007",
+   6
+  ],
+  [
+   "ai_005_007",
+   17
+  ],
+  [
+   "ai_005_007",
+   23
+  ],
+  [
+   "ai_005_007",
+   50
+  ],
+  [
+   "ai_005_010",
+   10
+  ],
+  [
+   "ai_005_010",
+   16
+  ],
+  [
+   "ai_006_004",
+   3
+  ],
+  [
+   "ai_006_004",
+   10
+  ],
+  [
+   "ai_006_004",
+   49
+  ],
+  [
+   "ai_006_007",
+   1
+  ],
+  [
+   "ai_006_007",
+   2
+  ],
+  [
+   "ai_006_007",
+   7
+  ],
+  [
+   "ai_006_007",
+   73
+  ],
+  [
+   "ai_006_008",
+   2
+  ],
+  [
+   "ai_006_008",
+   19
+  ],
+  [
+   "ai_006_008",
+   40
+  ],
+  [
+   "ai_006_008",
+   105
+  ],
+  [
+   "ai_007_001",
+   1
+  ],
+  [
+   "ai_007_001",
+   5
+  ],
+  [
+   "ai_007_001",
+   12
+  ],
+  [
+   "ai_007_001",
+   20
+  ],
+  [
+   "ai_007_004",
+   4
+  ],
+  [
+   "ai_007_004",
+   5
+  ],
+  [
+   "ai_007_004",
+   8
+  ],
+  [
+   "ai_010_002",
+   2
+  ],
+  [
+   "ai_010_002",
+   10
+  ],
+  [
+   "ai_010_002",
+   13
+  ],
+  [
+   "ai_010_002",
+   31
+  ],
+  [
+   "ai_010_004",
+   6
+  ],
+  [
+   "ai_010_004",
+   7
+  ],
+  [
+   "ai_010_007",
+   12
+  ],
+  [
+   "ai_010_007",
+   14
+  ],
+  [
+   "ai_010_007",
+   17
+  ],
+  [
+   "ai_010_008",
+   1
+  ],
+  [
+   "ai_010_008",
+   4
+  ],
+  [
+   "ai_010_008",
+   6
+  ],
+  [
+   "ai_010_008",
+   10
+  ],
+  [
+   "ai_011_001",
+   8
+  ],
+  [
+   "ai_011_001",
+   27
+  ],
+  [
+   "ai_017_006",
+   1
+  ],
+  [
+   "ai_017_006",
+   17
+  ],
+  [
+   "ai_017_006",
+   29
+  ],
+  [
+   "ai_030_004",
+   10
+  ],
+  [
+   "ai_030_004",
+   19
+  ],
+  [
+   "ai_030_004",
+   30
+  ],
+  [
+   "ai_030_004",
+   234
+  ],
+  [
+   "ai_035_001",
+   5
+  ],
+  [
+   "ai_035_001",
+   8
+  ],
+  [
+   "ai_035_001",
+   15
+  ],
+  [
+   "ai_037_005",
+   4
+  ],
+  [
+   "ai_037_005",
+   7
+  ],
+  [
+   "ai_037_005",
+   16
+  ],
+  [
+   "ai_037_005",
+   17
+  ],
+  [
+   "ai_037_007",
+   3
+  ],
+  [
+   "ai_037_007",
+   4
+  ],
+  [
+   "ai_037_007",
+   20
+  ],
+  [
+   "ai_037_007",
+   32
+  ],
+  [
+   "ai_037_007",
+   34
+  ],
+  [
+   "ai_037_007",
+   37
+  ],
+  [
+   "ai_037_007",
+   41
+  ],
+  [
+   "ai_037_008",
+   24
+  ],
+  [
+   "ai_037_008",
+   26
+  ],
+  [
+   "ai_037_008",
+   27
+  ],
+  [
+   "ai_037_009",
+   2
+  ],
+  [
+   "ai_037_009",
+   3
+  ],
+  [
+   "ai_037_009",
+   6
+  ],
+  [
+   "ai_037_009",
+   46
+  ],
+  [
+   "ai_043_007",
+   33
+  ],
+  [
+   "ai_043_007",
+   40
+  ],
+  [
+   "ai_043_007",
+   100
+  ],
+  [
+   "ai_048_005",
+   66
+  ],
+  [
+   "ai_048_005",
+   81
+  ],
+  [
+   "ai_048_005",
+   82
+  ],
+  [
+   "ai_048_010",
+   2
+  ],
+  [
+   "ai_048_010",
+   21
+  ],
+  [
+   "ai_048_010",
+   44
+  ],
+  [
+   "ai_048_010",
+   46
+  ],
+  [
+   "ai_050_002",
+   29
+  ],
+  [
+   "ai_050_002",
+   42
+  ],
+  [
+   "ai_050_002",
+   44
+  ],
+  [
+   "ai_053_017",
+   6
+  ],
+  [
+   "ai_053_017",
+   7
+  ],
+  [
+   "ai_053_017",
+   110
+  ],
+  [
+   "ai_054_004",
+   35
+  ],
+  [
+   "ai_054_004",
+   94
+  ],
+  [
+   "ai_055_004",
+   121
+  ],
+  [
+   "ai_055_004",
+   190
+  ],
+  [
+   "ai_055_004",
+   244
+  ],
+  [
+   "ai_055_004",
+   264
+  ],
+  [
+   "ai_001_007",
+   20
+  ],
+  [
+   "ai_001_007",
+   21
+  ],
+  [
+   "ai_001_007",
+   55
+  ],
+  [
+   "ai_001_007",
+   58
+  ],
+  [
+   "ai_001_008",
+   3
+  ],
+  [
+   "ai_001_008",
+   6
+  ],
+  [
+   "ai_001_008",
+   16
+  ],
+  [
+   "ai_004_002",
+   24
+  ],
+  [
+   "ai_004_003",
+   5
+  ],
+  [
+   "ai_005_007",
+   1
+  ],
+  [
+   "ai_006_004",
+   42
+  ],
+  [
+   "ai_007_002",
+   10
+  ],
+  [
+   "ai_007_002",
+   27
+  ],
+  [
+   "ai_008_003",
+   3
+  ],
+  [
+   "ai_008_003",
+   10
+  ],
+  [
+   "ai_008_003",
+   11
+  ],
+  [
+   "ai_008_010",
+   7
+  ],
+  [
+   "ai_008_010",
+   8
+  ],
+  [
+   "ai_008_010",
+   21
+  ],
+  [
+   "ai_010_008",
+   5
+  ],
+  [
+   "ai_010_008",
+   7
+  ],
+  [
+   "ai_010_008",
+   19
+  ],
+  [
+   "ai_029_002",
+   35
+  ],
+  [
+   "ai_029_002",
+   86
+  ],
+  [
+   "ai_029_002",
+   106
+  ],
+  [
+   "ai_030_004",
+   18
+  ],
+  [
+   "ai_030_004",
+   29
+  ],
+  [
+   "ai_030_005",
+   12
+  ],
+  [
+   "ai_030_005",
+   27
+  ],
+  [
+   "ai_030_005",
+   41
+  ],
+  [
+   "ai_036_010",
+   12
+  ],
+  [
+   "ai_036_010",
+   13
+  ],
+  [
+   "ai_036_010",
+   20
+  ],
+  [
+   "ai_036_010",
+   21
+  ],
+  [
+   "ai_037_007",
+   17
+  ],
+  [
+   "ai_037_007",
+   30
+  ],
+  [
+   "ai_043_002",
+   3
+  ],
+  [
+   "ai_043_002",
+   74
+  ],
+  [
+   "ai_043_002",
+   85
+  ],
+  [
+   "ai_045_010",
+   113
+  ],
+  [
+   "ai_045_010",
+   119
+  ],
+  [
+   "ai_048_010",
+   27
+  ],
+  [
+   "ai_050_005",
+   12
+  ],
+  [
+   "ai_050_005",
+   24
+  ],
+  [
+   "ai_050_005",
+   32
+  ],
+  [
+   "ai_053_017",
+   3
+  ],
+  [
+   "ai_005_007",
+   21
+  ],
+  [
+   "ai_006_008",
+   81
+  ],
+  [
+   "ai_008_010",
+   24
+  ],
+  [
+   "ai_050_002",
+   48
+  ]
+ ],
+ "note": "Audit performed on GT-mask crops before any model inference; blind to all model outputs. Object-level: an excluded object is removed from every item."
+}

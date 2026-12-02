@@ -1,0 +1,114 @@
+[
+{
+"n": 0,
+"scene": "ai_001_010",
+"instance_id": 67,
+"name": "refrigerator",
+"item": "h8r-test-023"
+},
+{
+"n": 1,
+"scene": "ai_006_002",
+"instance_id": 124,
+"name": "door",
+"item": "h8r-test-015"
+},
+{
+"n": 2,
+"scene": "ai_006_002",
+"instance_id": 127,
+"name": "counter",
+"item": "h8r-test-015"
+},
+{
+"n": 3,
+"scene": "ai_006_010",
+"instance_id": 14,
+"name": "counter",
+"item": "h8r-test-026"
+},
+{
+"n": 4,
+"scene": "ai_006_010",
+"instance_id": 80,
+"name": "window",
+"item": "h8r-test-026"
+},
+{
+"n": 5,
+"scene": "ai_006_010",
+"instance_id": 101,
+"name": "table",
+"item": "h8r-test-026"
+},
+{
+"n": 6,
+"scene": "ai_023_007",
+"instance_id": 2,
+"name": "table",
+"item": "h8r-test-003"
+},
+{
+"n": 7,
+"scene": "ai_023_007",
+"instance_id": 8,
+"name": "chair",
+"item": "h8r-test-003"
+},
+{
+"n": 8,
+"scene": "ai_027_008",
+"instance_id": 67,
+"name": "door",
+"item": "h8r-test-018"
+},
+{
+"n": 9,
+"scene": "ai_029_005",
+"instance_id": 13,
+"name": "window",
+"item": "h8r-test-002"
+},
+{
+"n": 10,
+"scene": "ai_029_005",
+"instance_id": 593,
+"name": "television",
+"item": "h8r-test-002"
+},
+{
+"n": 11,
+"scene": "ai_045_010",
+"instance_id": 3,
+"name": "sofa",
+"item": "h8r-test-012"
+},
+{
+"n": 12,
+"scene": "ai_045_010",
+"instance_id": 69,
+"name": "table",
+"item": "h8r-test-006"
+},
+{
+"n": 13,
+"scene": "ai_050_002",
+"instance_id": 1,
+"name": "door",
+"item": "h8r-test-027"
+},
+{
+"n": 14,
+"scene": "ai_054_007",
+"instance_id": 5,
+"name": "window",
+"item": "h8r-test-030"
+},
+{
+"n": 15,
+"scene": "ai_054_007",
+"instance_id": 47,
+"name": "shelves",
+"item": "h8r-test-029"
+}
+]

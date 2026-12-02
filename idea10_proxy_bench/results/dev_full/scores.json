@@ -1,0 +1,622 @@
+{
+ "overall": {
+  "n": 100,
+  "raw": "28/100",
+  "raw_wilson": [
+   0.2014,
+   0.3749
+  ],
+  "adapter": "45/100",
+  "adapter_wilson": [
+   0.3561,
+   0.5476
+  ],
+  "diff_pp": 17.0,
+  "fixed_by_adapter": 26,
+  "broken_by_adapter": 9,
+  "mcnemar_p": 0.00599,
+  "scene_cluster_ci_diff": [
+   0.0566,
+   0.2885
+  ]
+ },
+ "by_type": {
+  "cam_cam": {
+   "n": 20,
+   "raw": "2/20",
+   "raw_wilson": [
+    0.0279,
+    0.301
+   ],
+   "adapter": "8/20",
+   "adapter_wilson": [
+    0.2188,
+    0.6134
+   ],
+   "diff_pp": 30.0,
+   "fixed_by_adapter": 7,
+   "broken_by_adapter": 1,
+   "mcnemar_p": 0.07031,
+   "scene_cluster_ci_diff": [
+    0.0,
+    0.619
+   ]
+  },
+  "cam_obj": {
+   "n": 25,
+   "raw": "7/25",
+   "raw_wilson": [
+    0.1428,
+    0.4758
+   ],
+   "adapter": "15/25",
+   "adapter_wilson": [
+    0.4074,
+    0.766
+   ],
+   "diff_pp": 32.0,
+   "fixed_by_adapter": 10,
+   "broken_by_adapter": 2,
+   "mcnemar_p": 0.03857,
+   "scene_cluster_ci_diff": [
+    0.1154,
+    0.5417
+   ]
+  },
+  "multi": {
+   "n": 25,
+   "raw": "8/25",
+   "raw_wilson": [
+    0.1721,
+    0.5159
+   ],
+   "adapter": "9/25",
+   "adapter_wilson": [
+    0.2025,
+    0.5548
+   ],
+   "diff_pp": 4.0,
+   "fixed_by_adapter": 3,
+   "broken_by_adapter": 2,
+   "mcnemar_p": 1.0,
+   "scene_cluster_ci_diff": [
+    -0.1667,
+    0.32
+   ]
+  },
+  "obj_obj": {
+   "n": 30,
+   "raw": "11/30",
+   "raw_wilson": [
+    0.2187,
+    0.5449
+   ],
+   "adapter": "13/30",
+   "adapter_wilson": [
+    0.2738,
+    0.608
+   ],
+   "diff_pp": 6.7,
+   "fixed_by_adapter": 6,
+   "broken_by_adapter": 4,
+   "mcnemar_p": 0.75391,
+   "scene_cluster_ci_diff": [
+    -0.1818,
+    0.225
+   ]
+  }
+ },
+ "by_subtype": {
+  "cam_pos_card": {
+   "n": 7,
+   "raw": "2/7",
+   "raw_wilson": [
+    0.0822,
+    0.6411
+   ],
+   "adapter": "4/7",
+   "adapter_wilson": [
+    0.2505,
+    0.8418
+   ],
+   "diff_pp": 28.6,
+   "fixed_by_adapter": 3,
+   "broken_by_adapter": 1,
+   "mcnemar_p": 0.625,
+   "scene_cluster_ci_diff": [
+    -0.2857,
+    0.7143
+   ]
+  },
+  "cam_pos_quad": {
+   "n": 7,
+   "raw": "0/7",
+   "raw_wilson": [
+    -0.0,
+    0.3543
+   ],
+   "adapter": "2/7",
+   "adapter_wilson": [
+    0.0822,
+    0.6411
+   ],
+   "diff_pp": 28.6,
+   "fixed_by_adapter": 2,
+   "broken_by_adapter": 0,
+   "mcnemar_p": 0.5,
+   "scene_cluster_ci_diff": [
+    0.0,
+    0.75
+   ]
+  },
+  "cam_turn": {
+   "n": 6,
+   "raw": "0/6",
+   "raw_wilson": [
+    0.0,
+    0.3903
+   ],
+   "adapter": "2/6",
+   "adapter_wilson": [
+    0.0968,
+    0.7
+   ],
+   "diff_pp": 33.3,
+   "fixed_by_adapter": 2,
+   "broken_by_adapter": 0,
+   "mcnemar_p": 0.5,
+   "scene_cluster_ci_diff": [
+    0.0,
+    0.6667
+   ]
+  },
+  "closest_obj": {
+   "n": 2,
+   "raw": "2/2",
+   "raw_wilson": [
+    0.3424,
+    1.0
+   ],
+   "adapter": "2/2",
+   "adapter_wilson": [
+    0.3424,
+    1.0
+   ],
+   "diff_pp": 0.0,
+   "fixed_by_adapter": 0,
+   "broken_by_adapter": 0,
+   "mcnemar_p": 1.0,
+   "scene_cluster_ci_diff": [
+    0.0,
+    0.0
+   ]
+  },
+  "ego": {
+   "n": 9,
+   "raw": "4/9",
+   "raw_wilson": [
+    0.1888,
+    0.7333
+   ],
+   "adapter": "3/9",
+   "adapter_wilson": [
+    0.1206,
+    0.6458
+   ],
+   "diff_pp": -11.1,
+   "fixed_by_adapter": 0,
+   "broken_by_adapter": 1,
+   "mcnemar_p": 1.0,
+   "scene_cluster_ci_diff": [
+    -0.375,
+    0.0
+   ]
+  },
+  "facing": {
+   "n": 8,
+   "raw": "4/8",
+   "raw_wilson": [
+    0.2152,
+    0.7848
+   ],
+   "adapter": "3/8",
+   "adapter_wilson": [
+    0.1368,
+    0.6943
+   ],
+   "diff_pp": -12.5,
+   "fixed_by_adapter": 1,
+   "broken_by_adapter": 2,
+   "mcnemar_p": 1.0,
+   "scene_cluster_ci_diff": [
+    -0.6667,
+    0.2222
+   ]
+  },
+  "mv_closest_cam": {
+   "n": 4,
+   "raw": "2/4",
+   "raw_wilson": [
+    0.15,
+    0.85
+   ],
+   "adapter": "2/4",
+   "adapter_wilson": [
+    0.15,
+    0.85
+   ],
+   "diff_pp": 0.0,
+   "fixed_by_adapter": 0,
+   "broken_by_adapter": 0,
+   "mcnemar_p": 1.0,
+   "scene_cluster_ci_diff": [
+    0.0,
+    0.0
+   ]
+  },
+  "mv_ego": {
+   "n": 2,
+   "raw": "2/2",
+   "raw_wilson": [
+    0.3424,
+    1.0
+   ],
+   "adapter": "1/2",
+   "adapter_wilson": [
+    0.0945,
+    0.9055
+   ],
+   "diff_pp": -50.0,
+   "fixed_by_adapter": 0,
+   "broken_by_adapter": 1,
+   "mcnemar_p": 1.0,
+   "scene_cluster_ci_diff": [
+    -1.0,
+    0.0
+   ]
+  },
+  "mv_facing": {
+   "n": 1,
+   "raw": "1/1",
+   "raw_wilson": [
+    0.2065,
+    1.0
+   ],
+   "adapter": "1/1",
+   "adapter_wilson": [
+    0.2065,
+    1.0
+   ],
+   "diff_pp": 0.0,
+   "fixed_by_adapter": 0,
+   "broken_by_adapter": 0,
+   "mcnemar_p": 1.0,
+   "scene_cluster_ci_diff": [
+    0.0,
+    0.0
+   ]
+  },
+  "mv_objcam": {
+   "n": 6,
+   "raw": "1/6",
+   "raw_wilson": [
+    0.0301,
+    0.5635
+   ],
+   "adapter": "1/6",
+   "adapter_wilson": [
+    0.0301,
+    0.5635
+   ],
+   "diff_pp": 0.0,
+   "fixed_by_adapter": 1,
+   "broken_by_adapter": 1,
+   "mcnemar_p": 1.0,
+   "scene_cluster_ci_diff": [
+    -0.5,
+    0.5
+   ]
+  },
+  "mv_observer": {
+   "n": 2,
+   "raw": "0/2",
+   "raw_wilson": [
+    0.0,
+    0.6576
+   ],
+   "adapter": "1/2",
+   "adapter_wilson": [
+    0.0945,
+    0.9055
+   ],
+   "diff_pp": 50.0,
+   "fixed_by_adapter": 1,
+   "broken_by_adapter": 0,
+   "mcnemar_p": 1.0,
+   "scene_cluster_ci_diff": [
+    0.0,
+    1.0
+   ]
+  },
+  "mv_premise_dir": {
+   "n": 4,
+   "raw": "1/4",
+   "raw_wilson": [
+    0.0456,
+    0.6994
+   ],
+   "adapter": "2/4",
+   "adapter_wilson": [
+    0.15,
+    0.85
+   ],
+   "diff_pp": 25.0,
+   "fixed_by_adapter": 1,
+   "broken_by_adapter": 0,
+   "mcnemar_p": 1.0,
+   "scene_cluster_ci_diff": [
+    0.0,
+    0.75
+   ]
+  },
+  "mv_traj": {
+   "n": 6,
+   "raw": "1/6",
+   "raw_wilson": [
+    0.0301,
+    0.5635
+   ],
+   "adapter": "1/6",
+   "adapter_wilson": [
+    0.0301,
+    0.5635
+   ],
+   "diff_pp": 0.0,
+   "fixed_by_adapter": 0,
+   "broken_by_adapter": 0,
+   "mcnemar_p": 1.0,
+   "scene_cluster_ci_diff": [
+    0.0,
+    0.0
+   ]
+  },
+  "obj_in_cam_quad": {
+   "n": 23,
+   "raw": "5/23",
+   "raw_wilson": [
+    0.0966,
+    0.419
+   ],
+   "adapter": "13/23",
+   "adapter_wilson": [
+    0.3681,
+    0.7437
+   ],
+   "diff_pp": 34.8,
+   "fixed_by_adapter": 10,
+   "broken_by_adapter": 2,
+   "mcnemar_p": 0.03857,
+   "scene_cluster_ci_diff": [
+    0.125,
+    0.5909
+   ]
+  },
+  "observer": {
+   "n": 5,
+   "raw": "2/5",
+   "raw_wilson": [
+    0.1176,
+    0.7693
+   ],
+   "adapter": "4/5",
+   "adapter_wilson": [
+    0.3755,
+    0.9638
+   ],
+   "diff_pp": 40.0,
+   "fixed_by_adapter": 3,
+   "broken_by_adapter": 1,
+   "mcnemar_p": 0.625,
+   "scene_cluster_ci_diff": [
+    0.0,
+    1.0
+   ]
+  },
+  "premise_dir": {
+   "n": 8,
+   "raw": "1/8",
+   "raw_wilson": [
+    0.0224,
+    0.4709
+   ],
+   "adapter": "3/8",
+   "adapter_wilson": [
+    0.1368,
+    0.6943
+   ],
+   "diff_pp": 25.0,
+   "fixed_by_adapter": 2,
+   "broken_by_adapter": 0,
+   "mcnemar_p": 0.5,
+   "scene_cluster_ci_diff": [
+    0.0,
+    0.4
+   ]
+  }
+ },
+ "by_source": {
+  "arkit": {
+   "n": 50,
+   "raw": "17/50",
+   "raw_wilson": [
+    0.2244,
+    0.4785
+   ],
+   "adapter": "25/50",
+   "adapter_wilson": [
+    0.3664,
+    0.6336
+   ],
+   "diff_pp": 16.0,
+   "fixed_by_adapter": 15,
+   "broken_by_adapter": 7,
+   "mcnemar_p": 0.1338,
+   "scene_cluster_ci_diff": [
+    -0.027,
+    0.3864
+   ]
+  },
+  "hypersim": {
+   "n": 50,
+   "raw": "11/50",
+   "raw_wilson": [
+    0.1275,
+    0.3524
+   ],
+   "adapter": "20/50",
+   "adapter_wilson": [
+    0.2761,
+    0.5382
+   ],
+   "diff_pp": 18.0,
+   "fixed_by_adapter": 11,
+   "broken_by_adapter": 2,
+   "mcnemar_p": 0.02246,
+   "scene_cluster_ci_diff": [
+    0.0667,
+    0.2821
+   ]
+  }
+ },
+ "by_stratum": {
+  "None": {
+   "n": 26,
+   "raw": "3/26",
+   "raw_wilson": [
+    0.04,
+    0.2898
+   ],
+   "adapter": "9/26",
+   "adapter_wilson": [
+    0.1941,
+    0.5378
+   ],
+   "diff_pp": 23.1,
+   "fixed_by_adapter": 7,
+   "broken_by_adapter": 1,
+   "mcnemar_p": 0.07031,
+   "scene_cluster_ci_diff": [
+    0.0,
+    0.4783
+   ]
+  },
+  "covis": {
+   "n": 18,
+   "raw": "7/18",
+   "raw_wilson": [
+    0.2031,
+    0.6138
+   ],
+   "adapter": "9/18",
+   "adapter_wilson": [
+    0.2903,
+    0.7097
+   ],
+   "diff_pp": 11.1,
+   "fixed_by_adapter": 6,
+   "broken_by_adapter": 4,
+   "mcnemar_p": 0.75391,
+   "scene_cluster_ci_diff": [
+    -0.2308,
+    0.3913
+   ]
+  },
+  "cross": {
+   "n": 56,
+   "raw": "18/56",
+   "raw_wilson": [
+    0.214,
+    0.4518
+   ],
+   "adapter": "27/56",
+   "adapter_wilson": [
+    0.3567,
+    0.6099
+   ],
+   "diff_pp": 16.1,
+   "fixed_by_adapter": 13,
+   "broken_by_adapter": 4,
+   "mcnemar_p": 0.04904,
+   "scene_cluster_ci_diff": [
+    -0.0182,
+    0.3438
+   ]
+  }
+ },
+ "object_items_cross_vs_covis": {
+  "cross": {
+   "n": 56,
+   "raw": "18/56",
+   "raw_wilson": [
+    0.214,
+    0.4518
+   ],
+   "adapter": "27/56",
+   "adapter_wilson": [
+    0.3567,
+    0.6099
+   ],
+   "diff_pp": 16.1,
+   "fixed_by_adapter": 13,
+   "broken_by_adapter": 4,
+   "mcnemar_p": 0.04904,
+   "scene_cluster_ci_diff": [
+    -0.0182,
+    0.3438
+   ]
+  },
+  "covis": {
+   "n": 18,
+   "raw": "7/18",
+   "raw_wilson": [
+    0.2031,
+    0.6138
+   ],
+   "adapter": "9/18",
+   "adapter_wilson": [
+    0.2903,
+    0.7097
+   ],
+   "diff_pp": 11.1,
+   "fixed_by_adapter": 6,
+   "broken_by_adapter": 4,
+   "mcnemar_p": 0.75391,
+   "scene_cluster_ci_diff": [
+    -0.2308,
+    0.3913
+   ]
+  }
+ },
+ "proxy_validity": {
+  "V1_cam_obj_adapter_minus_raw_gt_0": {
+   "diff_pp": 32.0,
+   "holds": true
+  },
+  "V2_obj_obj_adapter_minus_raw_lt_0": {
+   "diff_pp": 6.7,
+   "holds": false
+  },
+  "V3_multi_adapter_minus_raw_lt_0": {
+   "diff_pp": 4.0,
+   "holds": false
+  },
+  "reported_cam_cam": {
+   "diff_pp": 30.0
+  },
+  "unparsed": {
+   "raw": 0,
+   "boot_lora_pose_text_s42": 0
+  },
+  "all_hold": false
+ }
+}

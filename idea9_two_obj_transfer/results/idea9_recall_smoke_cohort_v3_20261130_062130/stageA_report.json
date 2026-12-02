@@ -1,0 +1,662 @@
+{
+ "n_items_scored": 1,
+ "recall_run": "results/idea9_recall_smoke_cohort_v3_20261130_062130",
+ "pilot_run": "results/idea9_pilot_smoke_cohort_v3_20261130_062130",
+ "locked_config": {
+  "sources": [
+   "qwen",
+   "qwen640",
+   "gdino2",
+   "qtile"
+  ],
+  "sam_masks": "all3",
+  "selector": "identity",
+  "d_rel": 0.15,
+  "occ_tol": 0.1,
+  "tau_lo": -2.0,
+  "gate": {
+   "rule": "stability (locked pilot gate)",
+   "t4": 0.8,
+   "t1": -2.0
+  },
+  "dev": {
+   "loc3d@0.10": "201/207",
+   "mask@0.3": "198/207",
+   "cross": "51/57",
+   "cross_F2": "26/57",
+   "gate_coverage": "76/79",
+   "gate_accepted": "67/76",
+   "random_p95": 0.868,
+   "configs_compared": 21
+  },
+  "dev_runs": [
+   "results/recall_dev_cohort_20261130_030145",
+   "results/recall_dev_cohort_v2_20261130_030145"
+  ],
+  "modal_recall_py_sha256": "24066f170b0868a11325bfdd896554d26f4daa26ddf76bd355a993b6dbf9f896",
+  "identity_py_sha256": "bb238aca262aacada83c4f7b7cb15469df97dd6f18f2b86c199cc859471b2333",
+  "analyze_py_sha256": "47f13364106fa461144792dfceb9c40d14a1fce762c1e6ad91fbfd4aa847d6ea",
+  "analyze_recall_py_sha256": "633ef0b376f0de975365eeadc95ef5e59afa415dabc50101a22ab6606615c7a1",
+  "locked_at": "2026-11-30T05:21:56"
+ },
+ "margin_signal": {
+  "name": "identity margin (min over roles; competitor lifted > 0.15*|X| from selected point and mate)",
+  "rule": "locked stability gate AND margin >= t",
+  "t": 1.0,
+  "dev": {
+   "signal": "margin",
+   "t": 1.0,
+   "coverage": 38,
+   "n": 79,
+   "accepted_correct": 35,
+   "acc": 0.9211,
+   "hybrid_f2": 57,
+   "pure_grounded": 68,
+   "random_p95": 0.9211
+  },
+  "dev_auroc": {
+   "s1": 0.5754560530679934,
+   "margin": 0.5804311774461028
+  },
+  "margin_dev_py_sha256": "621262121b40eeba747f1df92fb1cca66f01c59f47b2053d3f8259677c0f60bb"
+ },
+ "G1pp_router": {
+  "tuple": "2/2",
+  "tuple_wilson": [
+   0.342,
+   1.0
+  ],
+  "frame": "2/2",
+  "under_flagged": "1/1",
+  "fails": [],
+  "G1_pass": false
+ },
+ "k1_parse_identical_across_runs": "1/1",
+ "accuracy": {
+  "cross": {
+   "grounded": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "oracle_mask": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F1": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F1p": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F2": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "covis": {
+   "grounded": {
+    "k": 0,
+    "n": 1,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.793
+    ]
+   },
+   "oracle_mask": {
+    "k": 1,
+    "n": 1,
+    "acc": 1.0,
+    "wilson": [
+     0.207,
+     1.0
+    ]
+   },
+   "F1": {
+    "k": 0,
+    "n": 1,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.793
+    ]
+   },
+   "F1p": {
+    "k": 0,
+    "n": 1,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.793
+    ]
+   },
+   "F2": {
+    "k": 0,
+    "n": 1,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.793
+    ]
+   }
+  },
+  "all": {
+   "grounded": {
+    "k": 0,
+    "n": 1,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.793
+    ]
+   },
+   "oracle_mask": {
+    "k": 1,
+    "n": 1,
+    "acc": 1.0,
+    "wilson": [
+     0.207,
+     1.0
+    ]
+   },
+   "F1": {
+    "k": 0,
+    "n": 1,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.793
+    ]
+   },
+   "F1p": {
+    "k": 0,
+    "n": 1,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.793
+    ]
+   },
+   "F2": {
+    "k": 0,
+    "n": 1,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.793
+    ]
+   }
+  },
+  "cross_divergent": {
+   "grounded": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "oracle_mask": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F1": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F1p": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F2": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "cross_nondivergent": {
+   "grounded": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "oracle_mask": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F1": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F1p": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F2": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "cross_new_scenes": {
+   "grounded": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "oracle_mask": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F1": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F1p": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F2": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "cross_ego": {
+   "grounded": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "oracle_mask": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F1": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F1p": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F2": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "cross_cardinal": {
+   "grounded": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "oracle_mask": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F1": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F1p": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F2": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "cross_observer": {
+   "grounded": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "oracle_mask": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F1": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F1p": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   },
+   "F2": {
+    "k": 0,
+    "n": 0,
+    "acc": 0.0,
+    "wilson": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "G2": {
+  "best_fallback": "f2",
+  "grounded": {
+   "k": 0,
+   "n": 0,
+   "acc": 0.0,
+   "wilson": [
+    0.0,
+    0.0
+   ]
+  },
+  "fallback": {
+   "k": 0,
+   "n": 0,
+   "acc": 0.0,
+   "wilson": [
+    0.0,
+    0.0
+   ]
+  },
+  "diff": 0.0,
+  "ci95_scene_cluster": [
+   NaN,
+   NaN
+  ],
+  "mcnemar_p": 1.0,
+  "b_c": [
+   0,
+   0
+  ],
+  "vs_F2": {
+   "ci95": [
+    NaN,
+    NaN
+   ],
+   "mcnemar_p": 1.0,
+   "b_c": [
+    0,
+    0
+   ]
+  },
+  "G2_pass": false
+ },
+ "G3_locked": {
+  "coverage": "0/1",
+  "cov": 0.0,
+  "accepted": "0/0",
+  "accepted_acc": NaN,
+  "random_gate_p95": null,
+  "rejected_grounded_acc": 0.0,
+  "f1": {
+   "hybrid": "0/1",
+   "pure_grounded": "0/1",
+   "pure_fallback": "0/1",
+   "rejected_fallback_acc": 0.0,
+   "G3_pass": false
+  },
+  "f2": {
+   "hybrid": "0/1",
+   "pure_grounded": "0/1",
+   "pure_fallback": "0/1",
+   "rejected_fallback_acc": 0.0,
+   "G3_pass": false
+  },
+  "pass_either": false,
+  "selective_pass": false
+ },
+ "margin_secondary": {
+  "coverage": "0/1",
+  "cov": 0.0,
+  "accepted": "0/0",
+  "accepted_acc": NaN,
+  "random_gate_p95": null,
+  "rejected_grounded_acc": 0.0,
+  "f1": {
+   "hybrid": "0/1",
+   "pure_grounded": "0/1",
+   "pure_fallback": "0/1",
+   "rejected_fallback_acc": 0.0,
+   "G3_pass": false
+  },
+  "f2": {
+   "hybrid": "0/1",
+   "pure_grounded": "0/1",
+   "pure_fallback": "0/1",
+   "rejected_fallback_acc": 0.0,
+   "G3_pass": false
+  },
+  "pass_either": false,
+  "selective_pass": false,
+  "auroc_margin": null,
+  "auroc_s1": null
+ },
+ "pilot_fusion_reported": {
+  "cross": {
+   "k": 0,
+   "n": 0,
+   "acc": 0.0,
+   "wilson": [
+    0.0,
+    0.0
+   ]
+  },
+  "all": {
+   "k": 1,
+   "n": 1,
+   "acc": 1.0,
+   "wilson": [
+    0.207,
+    1.0
+   ]
+  },
+  "gate": {
+   "coverage": "1/1",
+   "cov": 1.0,
+   "accepted": "1/1",
+   "accepted_acc": 1.0,
+   "random_gate_p95": 1.0,
+   "rejected_grounded_acc": null,
+   "f1": {
+    "hybrid": "1/1",
+    "pure_grounded": "1/1",
+    "pure_fallback": "0/1",
+    "rejected_fallback_acc": null,
+    "G3_pass": false
+   },
+   "f2": {
+    "hybrid": "1/1",
+    "pure_grounded": "1/1",
+    "pure_fallback": "0/1",
+    "rejected_fallback_acc": null,
+    "G3_pass": false
+   },
+   "pass_either": false,
+   "selective_pass": false
+  }
+ },
+ "recall": {
+  "n_role_views": 3,
+  "mask@0.3": 3,
+  "loc3d@0.10": 3
+ },
+ "cross_miss_attribution": [],
+ "per_item": [
+  {
+   "id": "h9-test-000",
+   "scene": "ai_029_005",
+   "stratum": "covis",
+   "frame_type": "cardinal",
+   "divergent": true,
+   "gold": "D",
+   "pred": null,
+   "abstain": "no_B",
+   "s4": null,
+   "s1": null,
+   "margin": null,
+   "oracle": "D",
+   "f1": "C",
+   "f1p": "C",
+   "f2": "C"
+  }
+ ]
+}

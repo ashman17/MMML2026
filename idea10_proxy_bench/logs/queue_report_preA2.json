@@ -1,0 +1,109 @@
+{
+ "dev": {
+  "n": 138,
+  "shortfalls_vs_oversampled": {
+   "observer": "8/10",
+   "closest_obj": "7/11"
+  },
+  "by_subtype": {
+   "mv_facing": 2,
+   "facing": 9,
+   "mv_premise_dir": 5,
+   "mv_observer": 3,
+   "mv_ego": 5,
+   "premise_dir": 13,
+   "observer": 8,
+   "ego": 11,
+   "closest_obj": 7,
+   "mv_closest_cam": 7,
+   "mv_traj": 7,
+   "obj_in_cam_quad": 23,
+   "mv_objcam": 9,
+   "cam_turn": 9,
+   "cam_pos_quad": 10,
+   "cam_pos_card": 10
+  },
+  "by_source": {
+   "arkit": 68,
+   "hypersim": 70
+  },
+  "by_stratum": {
+   "cross": 78,
+   "covis": 24,
+   "None": 36
+  },
+  "scenes": 52,
+  "pool_by_subtype": {
+   "mv_facing": 19,
+   "facing": 259,
+   "mv_premise_dir": 71,
+   "mv_observer": 41,
+   "mv_ego": 244,
+   "premise_dir": 609,
+   "observer": 528,
+   "ego": 1236,
+   "closest_obj": 113,
+   "mv_closest_cam": 960,
+   "mv_traj": 1685,
+   "obj_in_cam_quad": 2790,
+   "mv_objcam": 2110,
+   "cam_turn": 3780,
+   "cam_pos_quad": 3574,
+   "cam_pos_card": 3596
+  }
+ },
+ "test": {
+  "n": 389,
+  "shortfalls_vs_oversampled": {
+   "premise_dir": "33/41",
+   "observer": "19/34",
+   "closest_obj": "8/33"
+  },
+  "by_subtype": {
+   "mv_facing": 6,
+   "facing": 27,
+   "mv_premise_dir": 11,
+   "mv_observer": 11,
+   "mv_ego": 14,
+   "premise_dir": 33,
+   "observer": 19,
+   "ego": 34,
+   "closest_obj": 8,
+   "mv_closest_cam": 21,
+   "mv_traj": 21,
+   "obj_in_cam_quad": 76,
+   "mv_objcam": 27,
+   "cam_turn": 27,
+   "cam_pos_quad": 27,
+   "cam_pos_card": 27
+  },
+  "by_source": {
+   "arkit": 193,
+   "hypersim": 196
+  },
+  "by_stratum": {
+   "cross": 209,
+   "covis": 78,
+   "None": 102
+  },
+  "scenes": 162,
+  "pool_by_subtype": {
+   "mv_facing": 103,
+   "facing": 778,
+   "mv_premise_dir": 172,
+   "mv_observer": 147,
+   "mv_ego": 840,
+   "premise_dir": 1308,
+   "observer": 1107,
+   "ego": 2884,
+   "closest_obj": 304,
+   "mv_closest_cam": 2465,
+   "mv_traj": 4293,
+   "obj_in_cam_quad": 7241,
+   "mv_objcam": 5838,
+   "cam_turn": 10034,
+   "cam_pos_quad": 9509,
+   "cam_pos_card": 9676
+  }
+ }
+}

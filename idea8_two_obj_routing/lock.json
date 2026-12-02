@@ -1,0 +1,59 @@
+{
+ "router_py_sha256": "a6c986bf9cf0a81f0322ecd4c37f673cfb43574f082e19c40bb2c2bbd68a959f",
+ "locked_at": "2026-11-29T22:38:39",
+ "note": "router frozen before any free-form paraphrase was written",
+ "variant": "dp",
+ "variant_calib_correct": {
+  "dp": 13,
+  "ph": 13
+ },
+ "gate": {
+  "t4": 0.8,
+  "t1": -2.0,
+  "calib_accepted_acc": 0.75,
+  "calib_coverage": 0.5454545454545454,
+  "n_calib": 22
+ },
+ "evidence_sha256": "6d0bd598dac272a4393ce1436c4da2ae0fe734e8490c893c0dca09332d6ae099",
+ "gate_locked_before_test_scoring": true,
+ "router_v2_py_sha256": "a013c3aac17be3f55dcd535045c106d53cd9709c48b143cfa7fa2b6caf868607",
+ "router_v2_locked_at": "2026-11-30T00:08:34",
+ "router_v2_note": "frozen after ONE dev pass on the v1 question set (95/96 tuple, 14/15 under); before router_eval_v2 questions were written",
+ "recall": {
+  "sources": [
+   "qwen",
+   "qwen640",
+   "gdino2",
+   "qtile"
+  ],
+  "sam_masks": "all3",
+  "selector": "identity",
+  "d_rel": 0.15,
+  "occ_tol": 0.1,
+  "tau_lo": -2.0,
+  "gate": {
+   "rule": "stability (locked pilot gate)",
+   "t4": 0.8,
+   "t1": -2.0
+  },
+  "dev": {
+   "loc3d@0.10": "201/207",
+   "mask@0.3": "198/207",
+   "cross": "51/57",
+   "cross_F2": "26/57",
+   "gate_coverage": "76/79",
+   "gate_accepted": "67/76",
+   "random_p95": 0.868,
+   "configs_compared": 21
+  },
+  "dev_runs": [
+   "results/recall_dev_cohort_20261130_030145",
+   "results/recall_dev_cohort_v2_20261130_030145"
+  ],
+  "modal_recall_py_sha256": "24066f170b0868a11325bfdd896554d26f4daa26ddf76bd355a993b6dbf9f896",
+  "identity_py_sha256": "bb238aca262aacada83c4f7b7cb15469df97dd6f18f2b86c199cc859471b2333",
+  "analyze_py_sha256": "47f13364106fa461144792dfceb9c40d14a1fce762c1e6ad91fbfd4aa847d6ea",
+  "analyze_recall_py_sha256": "633ef0b376f0de975365eeadc95ef5e59afa415dabc50101a22ab6606615c7a1",
+  "locked_at": "2026-11-30T05:21:56"
+ }
+}

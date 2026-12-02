@@ -1,0 +1,89 @@
+{
+  "stage1_steps": 1200,
+  "stage1_seconds": 274.5,
+  "stage1_losses": [
+    {
+      "step": 1,
+      "loss": 2.5679
+    },
+    {
+      "step": 150,
+      "loss": 0.394
+    },
+    {
+      "step": 300,
+      "loss": 0.3979
+    },
+    {
+      "step": 450,
+      "loss": 0.323
+    },
+    {
+      "step": 600,
+      "loss": 0.3221
+    },
+    {
+      "step": 750,
+      "loss": 0.4222
+    },
+    {
+      "step": 900,
+      "loss": 0.3869
+    },
+    {
+      "step": 1050,
+      "loss": 0.3179
+    },
+    {
+      "step": 1200,
+      "loss": 0.4266
+    }
+  ],
+  "stage1_zero_image_yaw_acc": 0.9565,
+  "stage1_sample_readouts": [
+    {
+      "gold": "Image 2 camera relative to Image 1: moved 0.01 left, 0.00 backward, 0.00 down; turned 27 deg left, tilted 4 deg down.",
+      "decoded": "Image 2 camera relative to Image 1: moved 0.00 right, 0.00 forward, 0.00 up; turned 0 deg left, tilted 0 deg up."
+    },
+    {
+      "gold": "Image 2 camera relative to Image 1: moved 0.02 right, 0.00 forward, 0.00 down; turned 19 deg right, tilted 1 deg down.",
+      "decoded": "Image 2 camera relative to Image 1: moved 0.00 right, 0.00 forward, 0.00 up; turned 0 deg right, tilted 0 deg down."
+    },
+    {
+      "gold": "Image 2 camera relative to Image 1: moved 0.00 right, 0.00 backward, 0.00 down; turned 21 deg left, tilted 0 deg up.",
+      "decoded": "Image 2 camera relative to Image 1: moved 0.00 right, 0.00 backward, 0.00 up; turned 0 deg left, tilted 0 deg down."
+    },
+    {
+      "gold": "Image 2 camera relative to Image 1: moved 0.00 left, 0.00 forward, 0.00 down; turned 13 deg right, tilted 0 deg down.",
+      "decoded": "Image 2 camera relative to Image 1: moved 0.00 left, 0.00 forward, 0.00 up; turned 0 deg right, tilted 0 deg down."
+    }
+  ],
+  "conditions": {
+    "aligned_proj_zero_qa": {
+      "condition": "aligned_proj_zero_qa",
+      "sat_test_real_4opt": {
+        "cam_acc": 0.3913,
+        "obj_acc": 0.3913
+      },
+      "blink_mv_real": {
+        "acc": 0.2331,
+        "n": 133
+      },
+      "mmsi_eval_seconds": 61.1
+    },
+    "aligned_proj_plus_lora": {
+      "condition": "aligned_proj_plus_lora",
+      "sat_test_real_4opt": {
+        "cam_acc": 0.7391,
+        "obj_acc": 0.4783
+      },
+      "blink_mv_real": {
+        "acc": 0.4737,
+        "n": 133
+      },
+      "mmsi_eval_seconds": 99.8,
+      "stage2_train_seconds": 973.4,
+      "geo_scale_final": 0.1752
+    }
+  }
+}

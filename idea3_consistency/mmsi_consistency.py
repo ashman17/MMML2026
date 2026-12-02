@@ -175,15 +175,17 @@ class MockBackend:
         return outs
 
 class VLLMBackend:
-    def __init__(self, model, max_imgs=10, max_len=32768, tp=1):
+    def __init__(self, model, max_imgs=10, max_len=32768, tp=1, max_tokens=64, revision=None):
         from vllm import LLM
+        self.max_tokens = max_tokens
         self.llm = LLM(model=model, limit_mm_per_prompt={"image": max_imgs},
                        max_model_len=max_len, tensor_parallel_size=tp,
+                       revision=revision, tokenizer_revision=revision,
                        gpu_memory_utilization=0.9, trust_remote_code=True)
-    def generate(self, convs, n=1, temperature=0.0):
+    def generate(self, convs, n=1, temperature=0.0, max_tokens=None):
         from vllm import SamplingParams
         sp = SamplingParams(n=n, temperature=temperature, top_p=1.0 if temperature == 0 else 0.95,
-                            max_tokens=64, seed=0)
+                            max_tokens=self.max_tokens if max_tokens is None else max_tokens, seed=0)
         res = self.llm.chat(convs, sp, use_tqdm=True)
         return [[o.text for o in r.outputs] for r in res]
 
@@ -277,7 +279,7 @@ def run(args):
         backend = OpenAIBackend(args.model, args.base_url, os.path.join(args.out, "api_cache.jsonl"),
                                 workers=args.workers, max_tokens=args.max_tokens)
     else:
-        backend = VLLMBackend(args.model, tp=args.tp)
+        backend = VLLMBackend(args.model, tp=args.tp, max_tokens=args.max_tokens)
 
     jobs = []  # (row_idx, variant)
     for i, r in enumerate(rows):
@@ -766,7 +768,7 @@ if __name__ == "__main__":
                     help="OpenAI-compatible endpoint for --backend openai (CMU LiteLLM gateway)")
     ap.add_argument("--workers", type=int, default=8, help="parallel API requests (openai backend)")
     ap.add_argument("--max_tokens", type=int, default=64,
-                    help="openai backend; raise (e.g. 2048) for reasoning models that think before answering")
+                    help="generation limit for vllm/openai; raise for models that reason before answering")
     ap.add_argument("--model", default="Qwen/Qwen2.5-VL-7B-Instruct")
     ap.add_argument("--tp", type=int, default=1)
     ap.add_argument("--max_side", type=int, default=768, help="resize long image side (0 = keep)")

@@ -1,0 +1,18 @@
+{
+  "primary": "extent",
+  "exploratory": true,
+  "triggered": {
+    "solo": false,
+    "extent": false,
+    "core": false
+  },
+  "h3_support_ids": [],
+  "diagnosis": "abf84eb9d1815a6e76ee96cd0e1802e8d05fb3a6888850d8da8d51ae63ee14e1",
+  "holdout": "7dc54cd09bb765d9c089a1f896edf11603eb9f791c0546c774688f92d9f11e44",
+  "features": "0a62cca5f52f98625a0d2f891d79fffa1c7de464063275ed69de523ee7902595",
+  "scorer": "f40c51e6cc51d59f16d1e734de884da6df36198fffdf9ffaf4952974b4438e08",
+  "focal_fit": "7de6929ec04b5105406ad1e45aa524e4f343f6c1e9a9209cc2b3e3d2520d41b9",
+  "focal_factor": 0.4585938811201825,
+  "still_deadband": 0.05,
+  "minimum_rescues": 3
+}

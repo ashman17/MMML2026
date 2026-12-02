@@ -1,0 +1,7 @@
+{
+ "created": "2026-11-30T06:20:02",
+ "items_jsonl_sha256": "21c34902abc33f73156b4492f5903fd319f6f7bcfb921ae49c165c265183e00e",
+ "qa_exclusions_v3_sha256": "a1e99e630b6d28bb58b0128d83b6246a97438dcfc3dce80436fea45c87b14020",
+ "n_items": 25,
+ "note": "cohort_v3 frozen before questions were written and before any model inference."
+}

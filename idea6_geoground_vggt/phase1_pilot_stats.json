@@ -1,0 +1,119 @@
+{
+  "pilot": true,
+  "splits": {
+    "pilot_sat_val": {
+      "split": "pilot_sat_val",
+      "n_samples": 16,
+      "seconds": 2.66,
+      "pairs_per_sec": 6.03,
+      "size_mb": 13.32,
+      "shapes": {
+        "vggt_patch": [
+          16,
+          2,
+          64,
+          2048
+        ],
+        "vggt_cam": [
+          16,
+          2,
+          2048
+        ],
+        "pts_cam1": [
+          16,
+          2,
+          64,
+          3
+        ],
+        "pts_cam2": [
+          16,
+          2,
+          64,
+          3
+        ],
+        "pts_conf": [
+          16,
+          2,
+          64,
+          1
+        ],
+        "R2": [
+          16,
+          3,
+          3
+        ],
+        "t2": [
+          16,
+          3
+        ],
+        "siglip_patch": [
+          16,
+          2,
+          64,
+          1152
+        ],
+        "query_emb": [
+          16,
+          1152
+        ]
+      }
+    },
+    "pilot_blink_mv": {
+      "split": "pilot_blink_mv",
+      "n_samples": 16,
+      "seconds": 1.85,
+      "pairs_per_sec": 8.64,
+      "size_mb": 13.31,
+      "shapes": {
+        "vggt_patch": [
+          16,
+          2,
+          64,
+          2048
+        ],
+        "vggt_cam": [
+          16,
+          2,
+          2048
+        ],
+        "pts_cam1": [
+          16,
+          2,
+          64,
+          3
+        ],
+        "pts_cam2": [
+          16,
+          2,
+          64,
+          3
+        ],
+        "pts_conf": [
+          16,
+          2,
+          64,
+          1
+        ],
+        "R2": [
+          16,
+          3,
+          3
+        ],
+        "t2": [
+          16,
+          3
+        ],
+        "siglip_patch": [
+          16,
+          2,
+          64,
+          1152
+        ],
+        "query_emb": [
+          16,
+          1152
+        ]
+      }
+    }
+  }
+}

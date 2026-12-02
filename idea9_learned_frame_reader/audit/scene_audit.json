@@ -1,0 +1,323 @@
+{
+ "cohorts": {
+  "idea7_pilot_discovery": {
+   "records": 24,
+   "unique_scenes": 24,
+   "movi_splits": [
+    "test"
+   ],
+   "resolutions": [
+    128
+   ]
+  },
+  "idea7_eval_24": {
+   "records": 24,
+   "unique_scenes": 24,
+   "movi_splits": [
+    "test"
+   ],
+   "resolutions": [
+    128
+   ]
+  },
+  "idea7_audit_fresh48": {
+   "records": 48,
+   "unique_scenes": 48,
+   "movi_splits": [
+    "test"
+   ],
+   "resolutions": [
+    128
+   ]
+  },
+  "idea8_vmb_holdout48": {
+   "records": 48,
+   "unique_scenes": 48,
+   "movi_splits": [
+    "test"
+   ],
+   "resolutions": [
+    128
+   ]
+  },
+  "idea9_phaseB96": {
+   "records": 96,
+   "unique_scenes": 96,
+   "movi_splits": [
+    "test"
+   ],
+   "resolutions": [
+    256
+   ]
+  },
+  "cache_idea8_vmb_source": {
+   "records": 78,
+   "unique_scenes": 78,
+   "movi_splits": [
+    "test"
+   ],
+   "resolutions": [
+    128
+   ]
+  },
+  "cache_idea9_phaseA_movi256": {
+   "records": 24,
+   "unique_scenes": 24,
+   "movi_splits": [
+    "test"
+   ],
+   "resolutions": [
+    256
+   ]
+  },
+  "cache_idea9_phaseB_source256": {
+   "records": 125,
+   "unique_scenes": 125,
+   "movi_splits": [
+    "test"
+   ],
+   "resolutions": [
+    256
+   ]
+  },
+  "idea8_hs_cohort_calib": {
+   "records": 22,
+   "unique_scenes": 15,
+   "movi_splits": [],
+   "resolutions": []
+  },
+  "idea8_hs_cohort_test": {
+   "records": 26,
+   "unique_scenes": 17,
+   "movi_splits": [],
+   "resolutions": []
+  },
+  "idea8_hs_cohort_v2": {
+   "records": 31,
+   "unique_scenes": 18,
+   "movi_splits": [],
+   "resolutions": []
+  },
+  "idea9_hs_cohort_v3": {
+   "records": 25,
+   "unique_scenes": 18,
+   "movi_splits": [],
+   "resolutions": []
+  },
+  "idea9_arkit_cohort_b": {
+   "records": 16,
+   "unique_scenes": 12,
+   "movi_splits": [],
+   "resolutions": []
+  }
+ },
+ "overlaps": [
+  {
+   "a": "idea7_pilot_discovery",
+   "b": "cache_idea9_phaseA_movi256",
+   "n": 10,
+   "keys": [
+    "movi_d-test-163",
+    "movi_d-test-307",
+    "movi_d-test-362",
+    "movi_d-test-510",
+    "movi_d-test-554",
+    "movi_d-test-709",
+    "movi_d-test-814",
+    "movi_e-test-131",
+    "movi_e-test-166",
+    "movi_e-test-592"
+   ]
+  },
+  {
+   "a": "idea8_vmb_holdout48",
+   "b": "cache_idea8_vmb_source",
+   "n": 18,
+   "keys": [
+    "movi_d-test-199",
+    "movi_d-test-207",
+    "movi_d-test-212",
+    "movi_d-test-234",
+    "movi_d-test-256",
+    "movi_d-test-267",
+    "movi_d-test-360",
+    "movi_d-test-426",
+    "movi_d-test-47",
+    "movi_d-test-555",
+    "movi_d-test-581",
+    "movi_d-test-659",
+    "movi_d-test-845",
+    "movi_d-test-852",
+    "movi_d-test-884",
+    "movi_d-test-931",
+    "movi_d-test-941",
+    "movi_d-test-947"
+   ]
+  },
+  {
+   "a": "idea9_phaseB96",
+   "b": "cache_idea9_phaseB_source256",
+   "n": 96,
+   "keys": [
+    "movi_d-test-125",
+    "movi_d-test-204",
+    "movi_d-test-232",
+    "movi_d-test-241",
+    "movi_d-test-258",
+    "movi_d-test-276",
+    "movi_d-test-283",
+    "movi_d-test-297",
+    "movi_d-test-3",
+    "movi_d-test-303",
+    "movi_d-test-314",
+    "movi_d-test-347",
+    "movi_d-test-35",
+    "movi_d-test-365",
+    "movi_d-test-385",
+    "movi_d-test-389",
+    "movi_d-test-410",
+    "movi_d-test-470",
+    "movi_d-test-512",
+    "movi_d-test-534",
+    "movi_d-test-546",
+    "movi_d-test-562",
+    "movi_d-test-617",
+    "movi_d-test-710",
+    "movi_d-test-718",
+    "movi_d-test-776",
+    "movi_d-test-850",
+    "movi_d-test-88",
+    "movi_d-test-880",
+    "movi_d-test-928",
+    "movi_d-test-94",
+    "movi_d-test-994",
+    "movi_e-test-107",
+    "movi_e-test-113",
+    "movi_e-test-114",
+    "movi_e-test-125",
+    "movi_e-test-133",
+    "movi_e-test-135",
+    "movi_e-test-191",
+    "movi_e-test-204",
+    "movi_e-test-227",
+    "movi_e-test-232",
+    "movi_e-test-241",
+    "movi_e-test-247",
+    "movi_e-test-258",
+    "movi_e-test-276",
+    "movi_e-test-283",
+    "movi_e-test-297",
+    "movi_e-test-298",
+    "movi_e-test-3",
+    "movi_e-test-303",
+    "movi_e-test-318",
+    "movi_e-test-35",
+    "movi_e-test-365",
+    "movi_e-test-374",
+    "movi_e-test-375",
+    "movi_e-test-385",
+    "movi_e-test-389",
+    "movi_e-test-4",
+    "movi_e-test-434",
+    "movi_e-test-448",
+    "movi_e-test-463",
+    "movi_e-test-470",
+    "movi_e-test-495",
+    "movi_e-test-496",
+    "movi_e-test-509",
+    "movi_e-test-534",
+    "movi_e-test-546",
+    "movi_e-test-547",
+    "movi_e-test-553",
+    "movi_e-test-562",
+    "movi_e-test-600",
+    "movi_e-test-617",
+    "movi_e-test-660",
+    "movi_e-test-710",
+    "movi_e-test-713",
+    "movi_e-test-718",
+    "movi_e-test-721",
+    "movi_e-test-758",
+    "movi_e-test-759",
+    "movi_e-test-766",
+    "movi_e-test-776",
+    "movi_e-test-848",
+    "movi_e-test-850",
+    "movi_e-test-863",
+    "movi_e-test-88",
+    "movi_e-test-880",
+    "movi_e-test-901",
+    "movi_e-test-91",
+    "movi_e-test-921",
+    "movi_e-test-928",
+    "movi_e-test-939",
+    "movi_e-test-94",
+    "movi_e-test-958",
+    "movi_e-test-994",
+    "movi_e-test-995"
+   ]
+  },
+  {
+   "a": "idea8_hs_cohort_calib",
+   "b": "idea8_hs_cohort_v2",
+   "n": 2,
+   "keys": [
+    "ai_003_002",
+    "ai_008_003"
+   ]
+  },
+  {
+   "a": "idea8_hs_cohort_calib",
+   "b": "idea9_hs_cohort_v3",
+   "n": 4,
+   "keys": [
+    "ai_003_002",
+    "ai_004_002",
+    "ai_007_004",
+    "ai_037_009"
+   ]
+  },
+  {
+   "a": "idea8_hs_cohort_test",
+   "b": "idea8_hs_cohort_v2",
+   "n": 5,
+   "keys": [
+    "ai_004_003",
+    "ai_045_010",
+    "ai_048_010",
+    "ai_050_002",
+    "ai_050_005"
+   ]
+  },
+  {
+   "a": "idea8_hs_cohort_test",
+   "b": "idea9_hs_cohort_v3",
+   "n": 4,
+   "keys": [
+    "ai_035_001",
+    "ai_045_010",
+    "ai_048_010",
+    "ai_050_005"
+   ]
+  },
+  {
+   "a": "idea8_hs_cohort_v2",
+   "b": "idea9_hs_cohort_v3",
+   "n": 12,
+   "keys": [
+    "ai_001_010",
+    "ai_003_002",
+    "ai_004_006",
+    "ai_006_009",
+    "ai_006_010",
+    "ai_027_008",
+    "ai_029_005",
+    "ai_045_010",
+    "ai_048_010",
+    "ai_050_005",
+    "ai_051_002",
+    "ai_054_004"
+   ]
+  }
+ ]
+}

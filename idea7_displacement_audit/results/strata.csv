@@ -1,0 +1,153 @@
+cohort,arm,field,level,n,pair,image,scene,true_still,called_still,still_tp,moving,false_still,correct_sign_moving,correct_sign_subthreshold,wrong_sign,near_zero
+pilot,v2,band,still,8,8,8,8,8,8,8,0,0,0,0,0,0
+pilot,v2,band,moderate,4,3,4,3,0,1,0,4,1,3,1,0,0
+pilot,v2,band,large,5,4,5,4,0,1,0,5,1,4,1,0,0
+pilot,v2,band,small,7,2,7,2,0,3,0,7,3,2,2,3,0
+pilot,v2,camera,moving,22,15,22,15,8,13,8,14,5,7,4,3,0
+pilot,v2,camera,static,2,2,2,2,0,0,0,2,0,2,0,0,0
+pilot,v2,rotation,<15 deg,9,8,9,8,8,9,8,1,1,0,1,0,0
+pilot,v2,rotation,>=15 deg,15,9,15,9,0,4,0,15,4,9,3,3,0
+pilot,v2,gold_scene,still,8,8,8,8,8,8,8,0,0,0,0,0,0
+pilot,v2,gold_scene,left,8,3,8,3,0,4,0,8,4,3,3,2,0
+pilot,v2,gold_scene,right,8,6,8,6,0,1,0,8,1,6,1,1,0
+pilot,v2,lift_type,flow,16,13,16,13,8,10,8,8,2,5,2,1,0
+pilot,v2,lift_type,unrecorded,8,4,8,4,0,3,0,8,3,4,2,2,0
+pilot,v2b,band,still,8,8,8,8,8,8,8,0,0,0,0,0,0
+pilot,v2b,band,moderate,4,3,4,3,0,1,0,4,1,3,1,0,0
+pilot,v2b,band,large,5,4,5,4,0,1,0,5,1,4,1,0,0
+pilot,v2b,band,small,7,3,7,3,0,3,0,7,3,3,2,2,0
+pilot,v2b,camera,moving,22,16,22,16,8,13,8,14,5,8,4,2,0
+pilot,v2b,camera,static,2,2,2,2,0,0,0,2,0,2,0,0,0
+pilot,v2b,rotation,<15 deg,9,8,9,8,8,9,8,1,1,0,1,0,0
+pilot,v2b,rotation,>=15 deg,15,10,15,10,0,4,0,15,4,10,3,2,0
+pilot,v2b,gold_scene,still,8,8,8,8,8,8,8,0,0,0,0,0,0
+pilot,v2b,gold_scene,left,8,3,8,3,0,4,0,8,4,3,3,2,0
+pilot,v2b,gold_scene,right,8,7,8,7,0,1,0,8,1,7,1,0,0
+pilot,v2b,lift_type,flow,15,13,15,13,8,10,8,7,2,5,2,0,0
+pilot,v2b,lift_type,unrecorded,8,4,8,4,0,3,0,8,3,4,2,2,0
+pilot,v2b,lift_type,silhouette,1,1,1,1,0,0,0,1,0,1,0,0,0
+pilot,no_flow,band,still,8,4,8,4,8,4,4,0,0,0,0,0,0
+pilot,no_flow,band,moderate,4,2,4,2,0,2,0,4,2,2,0,2,0
+pilot,no_flow,band,large,5,4,5,4,0,1,0,5,1,4,1,0,0
+pilot,no_flow,band,small,7,3,7,3,0,3,0,7,3,3,1,3,0
+pilot,no_flow,camera,moving,22,11,22,11,8,10,4,14,6,7,2,5,0
+pilot,no_flow,camera,static,2,2,2,2,0,0,0,2,0,2,0,0,0
+pilot,no_flow,rotation,<15 deg,9,4,9,4,8,5,4,1,1,0,0,1,0
+pilot,no_flow,rotation,>=15 deg,15,9,15,9,0,5,0,15,5,9,2,4,0
+pilot,no_flow,gold_scene,still,8,4,8,4,8,4,4,0,0,0,0,0,0
+pilot,no_flow,gold_scene,left,8,2,8,2,0,5,0,8,5,2,2,4,0
+pilot,no_flow,gold_scene,right,8,7,8,7,0,1,0,8,1,7,0,1,0
+pilot,no_flow,lift_type,silhouette,24,13,24,13,8,10,4,16,6,9,2,5,0
+pilot,raw_pose,band,still,8,8,8,8,8,8,8,0,0,0,0,0,0
+pilot,raw_pose,band,moderate,4,3,4,3,0,1,0,4,1,3,1,0,0
+pilot,raw_pose,band,large,5,4,5,4,0,1,0,5,1,4,1,0,0
+pilot,raw_pose,band,small,7,2,7,2,0,3,0,7,3,2,2,3,0
+pilot,raw_pose,camera,moving,22,15,22,15,8,13,8,14,5,7,4,3,0
+pilot,raw_pose,camera,static,2,2,2,2,0,0,0,2,0,2,0,0,0
+pilot,raw_pose,rotation,<15 deg,9,8,9,8,8,9,8,1,1,0,1,0,0
+pilot,raw_pose,rotation,>=15 deg,15,9,15,9,0,4,0,15,4,9,3,3,0
+pilot,raw_pose,gold_scene,still,8,8,8,8,8,8,8,0,0,0,0,0,0
+pilot,raw_pose,gold_scene,left,8,3,8,3,0,4,0,8,4,3,3,2,0
+pilot,raw_pose,gold_scene,right,8,6,8,6,0,1,0,8,1,6,1,1,0
+pilot,raw_pose,lift_type,unrecorded,24,17,24,17,8,13,8,16,5,9,4,3,0
+pilot,candidate,band,still,8,6,8,6,8,6,6,0,0,0,0,0,0
+pilot,candidate,band,moderate,4,3,4,3,0,1,0,4,1,3,1,0,0
+pilot,candidate,band,large,5,5,5,5,0,0,0,5,0,5,0,0,0
+pilot,candidate,band,small,7,4,7,4,0,0,0,7,0,4,0,3,0
+pilot,candidate,camera,moving,22,16,22,16,8,7,6,14,1,10,1,3,0
+pilot,candidate,camera,static,2,2,2,2,0,0,0,2,0,2,0,0,0
+pilot,candidate,rotation,<15 deg,9,7,9,7,8,6,6,1,0,1,0,0,0
+pilot,candidate,rotation,>=15 deg,15,11,15,11,0,1,0,15,1,11,1,3,0
+pilot,candidate,gold_scene,still,8,6,8,6,8,6,6,0,0,0,0,0,0
+pilot,candidate,gold_scene,left,8,6,8,6,0,0,0,8,0,6,0,2,0
+pilot,candidate,gold_scene,right,8,6,8,6,0,1,0,8,1,6,1,1,0
+pilot,candidate,lift_type,flow,16,12,16,12,8,7,6,8,1,6,1,1,0
+pilot,candidate,lift_type,unrecorded,8,6,8,6,0,0,0,8,0,6,0,2,0
+pilot,verified,band,still,8,8,8,8,8,8,8,0,0,0,0,0,0
+pilot,verified,band,moderate,4,4,4,4,0,0,0,4,0,4,0,0,0
+pilot,verified,band,large,5,5,5,5,0,0,0,5,0,5,0,0,0
+pilot,verified,band,small,7,7,7,7,0,0,0,7,0,7,0,0,0
+pilot,verified,camera,moving,22,22,22,22,8,8,8,14,0,14,0,0,0
+pilot,verified,camera,static,2,2,2,2,0,0,0,2,0,2,0,0,0
+pilot,verified,rotation,<15 deg,9,9,9,9,8,8,8,1,0,1,0,0,0
+pilot,verified,rotation,>=15 deg,15,15,15,15,0,0,0,15,0,15,0,0,0
+pilot,verified,gold_scene,still,8,8,8,8,8,8,8,0,0,0,0,0,0
+pilot,verified,gold_scene,left,8,8,8,8,0,0,0,8,0,8,0,0,0
+pilot,verified,gold_scene,right,8,8,8,8,0,0,0,8,0,8,0,0,0
+pilot,verified,lift_type,simulator center,24,24,24,24,8,8,8,16,0,16,0,0,0
+fresh,v2,band,small,12,3,11,3,0,8,0,12,8,3,7,2,0
+fresh,v2,band,still,12,9,12,9,12,9,9,0,0,0,0,0,0
+fresh,v2,band,moderate,12,6,11,6,0,5,0,12,5,6,1,5,0
+fresh,v2,band,large,12,11,12,11,0,1,0,12,1,11,1,0,0
+fresh,v2,camera,static,19,12,18,12,6,8,4,13,4,8,1,4,0
+fresh,v2,camera,moving,29,17,28,17,6,15,5,23,10,12,8,3,0
+fresh,v2,rotation,>=15 deg,32,19,30,19,8,13,5,24,8,14,5,5,0
+fresh,v2,rotation,<15 deg,16,10,16,10,4,10,4,12,6,6,4,2,0
+fresh,v2,gold_scene,right,18,12,16,12,0,6,0,18,6,12,5,1,0
+fresh,v2,gold_scene,still,12,9,12,9,12,9,9,0,0,0,0,0,0
+fresh,v2,gold_scene,left,18,8,18,8,0,8,0,18,8,8,4,6,0
+fresh,v2,lift_type,silhouette_median_fallback,15,11,15,11,0,3,0,15,3,11,0,4,0
+fresh,v2,lift_type,flow_matched_surface,33,18,31,18,12,20,9,21,11,9,9,3,0
+fresh,v2b,band,small,12,3,11,3,0,8,0,12,8,3,7,2,0
+fresh,v2b,band,still,12,9,12,9,12,9,9,0,0,0,0,0,0
+fresh,v2b,band,moderate,12,6,11,6,0,5,0,12,5,6,1,5,0
+fresh,v2b,band,large,12,11,12,11,0,1,0,12,1,11,1,0,0
+fresh,v2b,camera,static,19,12,18,12,6,8,4,13,4,8,1,4,0
+fresh,v2b,camera,moving,29,17,28,17,6,15,5,23,10,12,8,3,0
+fresh,v2b,rotation,>=15 deg,32,19,30,19,8,13,5,24,8,14,5,5,0
+fresh,v2b,rotation,<15 deg,16,10,16,10,4,10,4,12,6,6,4,2,0
+fresh,v2b,gold_scene,right,18,12,16,12,0,6,0,18,6,12,5,1,0
+fresh,v2b,gold_scene,still,12,9,12,9,12,9,9,0,0,0,0,0,0
+fresh,v2b,gold_scene,left,18,8,18,8,0,8,0,18,8,8,4,6,0
+fresh,v2b,lift_type,silhouette_median_fallback,15,11,15,11,0,3,0,15,3,11,0,4,0
+fresh,v2b,lift_type,flow_matched_surface,33,18,31,18,12,20,9,21,11,9,9,3,0
+fresh,no_flow,band,small,12,5,11,5,0,5,0,12,5,5,3,4,0
+fresh,no_flow,band,still,12,8,12,8,12,8,8,0,0,0,0,0,0
+fresh,no_flow,band,moderate,12,2,11,2,0,9,0,12,9,2,5,5,0
+fresh,no_flow,band,large,12,12,12,12,0,0,0,12,0,12,0,0,0
+fresh,no_flow,camera,static,19,12,18,12,6,9,5,13,4,7,2,4,0
+fresh,no_flow,camera,moving,29,15,28,15,6,13,3,23,10,12,6,5,0
+fresh,no_flow,rotation,>=15 deg,32,17,30,17,8,12,4,24,8,13,3,8,0
+fresh,no_flow,rotation,<15 deg,16,10,16,10,4,10,4,12,6,6,5,1,0
+fresh,no_flow,gold_scene,right,18,11,16,11,0,7,0,18,7,11,5,2,0
+fresh,no_flow,gold_scene,still,12,8,12,8,12,8,8,0,0,0,0,0,0
+fresh,no_flow,gold_scene,left,18,8,18,8,0,7,0,18,7,8,3,7,0
+fresh,no_flow,lift_type,silhouette_median_fallback,48,27,46,27,12,22,8,36,14,19,8,9,0
+fresh,raw_pose,band,small,12,2,11,2,0,9,0,12,9,2,8,2,0
+fresh,raw_pose,band,still,12,9,12,9,12,9,9,0,0,0,0,0,0
+fresh,raw_pose,band,moderate,12,6,11,6,0,5,0,12,5,6,1,5,0
+fresh,raw_pose,band,large,12,11,12,11,0,1,0,12,1,11,1,0,0
+fresh,raw_pose,camera,static,19,12,18,12,6,8,4,13,4,8,1,4,0
+fresh,raw_pose,camera,moving,29,16,28,16,6,16,5,23,11,11,9,3,0
+fresh,raw_pose,rotation,>=15 deg,32,19,30,19,8,13,5,24,8,14,5,5,0
+fresh,raw_pose,rotation,<15 deg,16,9,16,9,4,11,4,12,7,5,5,2,0
+fresh,raw_pose,gold_scene,right,18,12,16,12,0,6,0,18,6,12,5,1,0
+fresh,raw_pose,gold_scene,still,12,9,12,9,12,9,9,0,0,0,0,0,0
+fresh,raw_pose,gold_scene,left,18,7,18,7,0,9,0,18,9,7,5,6,0
+fresh,raw_pose,lift_type,silhouette_median_fallback,15,10,15,10,0,4,0,15,4,10,1,4,0
+fresh,raw_pose,lift_type,flow_matched_surface,33,18,31,18,12,20,9,21,11,9,9,3,0
+fresh,candidate,band,small,12,8,11,9,0,2,0,12,2,9,1,2,0
+fresh,candidate,band,still,12,6,12,6,12,6,6,0,0,0,0,0,0
+fresh,candidate,band,moderate,12,7,11,7,0,3,0,12,3,7,0,5,0
+fresh,candidate,band,large,12,11,12,11,0,1,0,12,1,11,1,0,0
+fresh,candidate,camera,static,19,12,18,12,6,5,3,13,2,9,0,4,0
+fresh,candidate,camera,moving,29,20,28,21,6,7,3,23,4,18,2,3,0
+fresh,candidate,rotation,>=15 deg,32,19,30,20,8,5,2,24,3,18,1,5,0
+fresh,candidate,rotation,<15 deg,16,13,16,13,4,7,4,12,3,9,1,2,0
+fresh,candidate,gold_scene,right,18,15,16,16,0,2,0,18,2,16,1,1,0
+fresh,candidate,gold_scene,still,12,6,12,6,12,6,6,0,0,0,0,0,0
+fresh,candidate,gold_scene,left,18,11,18,11,0,4,0,18,4,11,1,6,0
+fresh,candidate,lift_type,silhouette_median_fallback,15,11,15,11,0,2,0,15,2,11,0,4,0
+fresh,candidate,lift_type,flow_matched_surface,33,21,31,22,12,10,6,21,4,16,2,3,0
+fresh,verified,band,small,12,12,12,12,0,0,0,12,0,12,0,0,0
+fresh,verified,band,still,12,12,12,12,12,12,12,0,0,0,0,0,0
+fresh,verified,band,moderate,12,12,12,12,0,0,0,12,0,12,0,0,0
+fresh,verified,band,large,12,12,12,12,0,0,0,12,0,12,0,0,0
+fresh,verified,camera,static,19,19,19,19,6,6,6,13,0,13,0,0,0
+fresh,verified,camera,moving,29,29,29,29,6,6,6,23,0,23,0,0,0
+fresh,verified,rotation,>=15 deg,32,32,32,32,8,8,8,24,0,24,0,0,0
+fresh,verified,rotation,<15 deg,16,16,16,16,4,4,4,12,0,12,0,0,0
+fresh,verified,gold_scene,right,18,18,18,18,0,0,0,18,0,18,0,0,0
+fresh,verified,gold_scene,still,12,12,12,12,12,12,12,0,0,0,0,0,0
+fresh,verified,gold_scene,left,18,18,18,18,0,0,0,18,0,18,0,0,0
+fresh,verified,lift_type,simulator center,48,48,48,48,12,12,12,36,0,36,0,0,0

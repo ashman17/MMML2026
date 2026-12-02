@@ -1,0 +1,83 @@
+{
+ "created": "2026-12-01",
+ "task": "P0 idea10_proxy_bench",
+ "sealed_test": {
+  "items.jsonl": "e9cdf106229ae7ccf68b47ef039977a7cd4b32c64484da3e6fbe003161a501cd",
+  "README.md": "31dedabf96601e99ec788a89bf12d039108b8fea19c2f99ef9132e4f603aa8bf",
+  "n_items": 302,
+  "n_images": 840,
+  "images_manifest_sha256": "3d604089fdc9c413d98b37a937b645325307e4627f210f7fa3b6cac99aec00f6",
+  "rule": "No agent may read test/ until P6. Verify these hashes before any P6 run.",
+  "images_manifest.sha256": "3d604089fdc9c413d98b37a937b645325307e4627f210f7fa3b6cac99aec00f6"
+ },
+ "dev": {
+  "items.jsonl": "ad32f0bfe4f26c49792ebb84dd09d96570fdea7fa884245552abfb02bfabe3cc",
+  "n_items": 100,
+  "images_manifest_sha256": "45041a1a9968f355a2d92c7f8a57f69b967c54e050ae8b8699489ae98df45bdb"
+ },
+ "plan": {
+  "PLAN.md": "39998236fa9b44e620c05e95e41979bc5e48d7aa76ad7a845e1a4c4d51d23d66"
+ },
+ "data": {
+  "data/exclusions.json": "dbd7461671a8ada0aa59075c698f9f39c400e7a72563dc65bc8896c7252c4aa2",
+  "data/scenes_used.json": "c7e7b7867c65bc30dcfa516e3249b2693db2666e5e752a034ec5105ccd6872db",
+  "data/hypersim_pool.json": "e3eaabf593752460f734e41ef64b130038c648ed403fe28c5e1d9c039f09e496",
+  "data/arkit_pool.json": "038295e92032ad475f23d580cc1525c6a5fb41955347cf4a855a2f3fc51a7f70",
+  "data/queue_dev.jsonl": "d49d2e43f3c545e3b6b6c685941a2949bca131418a4d1fc22df5d510552223fa",
+  "data/queue_test.jsonl": "05e45e27bdf38f15fa8f5be9a870ed8e4e087cfc2cc553f120730df9242a0f12",
+  "data/queue_dev_ext.jsonl": "ddd82d36b01b7db60e3bcbf4b853483b74ac98cfa96746b4e35094604c16fa25",
+  "data/queue_test_ext.jsonl": "1c95ae340d131bff3907891aa1cb9c84511a3f55d49c96fbc3717f84bda89265"
+ },
+ "code_and_config": {
+  "src/arkit.py": "d0b5780e099785ed24e675ccd1b17d4e81b78a26bd64625323d6b08502950585",
+  "src/assemble.py": "d151397ad197a74ab81565ffcf39f23d480e842ed0c307a516be0449518b3610",
+  "src/extend_queue.py": "4bc7c6cf9c669d608218086df285bd3aa039705a52e9ec7d5c292fc743a8ae82",
+  "src/generate.py": "fd0f77652e03bbccf4430ab626561d311353b28644cce21b5be71cc427df6be6",
+  "src/geom.py": "cefc932f52bf22e0afaefabadd2047d636f96909dff802ef60a8999ab69e5d44",
+  "src/hypersim.py": "1363932f9c87bc630c3bab229695524e7b75c1896253d228424f42cf28d7a7ad",
+  "src/images.py": "260b18bc5b89b00186bce831c1063a3e933ebee6401a9905411ebf321085c84b",
+  "src/scene.py": "254595c01fc28b60996c5b301754a58dcba03d5d14e43fcbc8879513788014cb",
+  "src/select_items.py": "40620607946dc9a39ffe3e5e05e6adf110a794d80ddbdbdef77f856aaa31d320",
+  "src/specs.py": "1e12013bbd689f3546a9406caeeee127fd919105f9e5a887982045f201f2fa37",
+  "tools/build_exclusions.py": "c21ba33a4cdf9c29e0d6283bb666615c70af40efa5545201fac163df376f3c0a",
+  "tools/check_options.py": "b61ae0d18c1ef13606d6afb113a13772daee88fd55e7dfbe5aebe1e4ed738990",
+  "tools/ego_dist_check.py": "61bc518c7ac1bf42bc696967ffe61975d69c12d6ed7d2d77f23b641a7701f033",
+  "tools/geo_sheet.py": "6f294012ad4f1f7b52265e9c4f238b786bb5ca8c42fb6620793d20c57b4d651a",
+  "tools/recompute.py": "5b52999101df4999e48ce0b18fa8f43b830f4fca4ef492ee69924b3bb7af8e5b",
+  "tools/score_answerer.py": "d9d28610c5280b7bfcd13fa648e40aaad629b5222bec64e9f5bef6f8639d4932"
+ },
+ "prompts": {
+  "wording/BRIEF.md": "504778afe41fd872f334e318c9934408c5f70fc0e775f14fa64ae6a8977838c0",
+  "modal_baselines.py": "0155e82f4734aa98573a9a1f31b88c8642326617bfc15fd96bfbb42cacaec115",
+  "score.py": "3cb064777d158650e1f565db44debf0875f9ba543e088bec89199b849cd11561"
+ },
+ "wordings": {
+  "wording/wordings_dev_final.jsonl": "242a3a5f7a42270adb2b8bce5eaed5c0b1194f4868de2117548040676cd5aa35",
+  "wording/wordings_test_final.jsonl": "d2ad000c986f739bbe4cbe63b90473db75f7cdb8b2571226cc6348268de01e9d",
+  "wording/edits_dev.json": "37ea38a043416257656bed1d14bc8e7e52caa7078d7d53b05da67389fc8269a2",
+  "wording/edits_test.json": "2827bbeffaa410cf17d099da893f917ae3d7bdad1e041532dd6393c10a8c3adc"
+ },
+ "audits": {
+  "audit/answerer_dev_ext_scored.json": "ece3af9131083b4fa8aa3a150342f71703366feadbbe6338d18e83760f3a87d4",
+  "audit/answerer_dev_review.json": "2a7b58771276c4ad8c1b5187a18f8820a700db5c8858332a2a20ce689634a566",
+  "audit/answerer_dev_scored.json": "6067ecaf640254e51af24038a16e2d621f28daccd30d7bdfe874b4800f9c85de",
+  "audit/answerer_test_all_scored.json": "c475187de584f6e1d414cef49d7cf9820e0a905d41f3f942f2d03b12242265f3",
+  "audit/answerer_test_review.json": "26a3eeba0a90b2f81cd90a17191760917ecf5ad70bc0f56c7a9c9a104e31e2bd",
+  "audit/ego_dist_dev.json": "7439b501dc04081b32c04c45a115f1eebfbc38a492a5b39262f48f0eb3f6aece",
+  "audit/ego_dist_dev_ext.json": "b1ed2625728b484de9e1fb79e2e1a67fed83e33a3a36c2a0e75df1b67f2916be",
+  "audit/ego_dist_test.json": "62c302aa081fd512b3f08d22e10059e26917041097aa7d07f29a3c36db82d4f3",
+  "audit/ego_dist_test_ext.json": "287cfa54e0a9e991f8a5b4e901d53050ce5939fba6b5823ead98081cf4bcbfee",
+  "audit/recog_dev/review.json": "4cdcfaf8061528c0b6d5eebf0d32fae04df0a1ca342c3a6244fff4bd4214d56c",
+  "audit/recog_dev_ext/review.json": "7760379c0be0ba7b339589071c0fcc7340c3b21ed7c59dac17232b65dc80ee2a",
+  "audit/recog_test/review.json": "c6c849ab17b4c0a903cae392df2b11569413d3b29e5947695d80f6e7f3cd69ed",
+  "audit/recog_test_ext/review.json": "24a97d96bb607d3019923c8d4348048188f61be01bed0377a546b0adc8e3a941",
+  "audit/recompute_dev.json": "5855ed980730b3318447d505122430faa6467937774a8b972a54165b8e29776c",
+  "audit/recompute_dev_ext.json": "7b9bedc29b7a7ded8613f5196377a84b18516d72f6c054c1010b26c90eecc055",
+  "audit/recompute_test.json": "bbc48587949a2997a146775ea82cfef303c67f56bffed224357ef3ec97648530",
+  "audit/recompute_test_ext.json": "680f744b21c82a40cba093909c094c69713746748f5302515fb279bef0036535"
+ },
+ "lock_updates": [
+  "2026-12-01: modal_baselines.py smoke-subset selection changed to evenly spaced dev items (before any inference); hash updated",
+  "2026-12-01: smoke run failed on missing import; added idea6 model.py (read-only copy into the image); hash updated. No predictions were produced by the failed run."
+ ]
+}

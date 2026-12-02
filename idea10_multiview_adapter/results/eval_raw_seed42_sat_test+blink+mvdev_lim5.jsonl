@@ -1,0 +1,15 @@
+{"arm": "raw", "seed": 42, "set": "sat_test", "item_id": "SAT_test_0", "n_images": 2, "gold": "C", "pred": "A", "correct": false, "response": "A", "group": "obj_motion"}
+{"arm": "raw", "seed": 42, "set": "sat_test", "item_id": "SAT_test_1", "n_images": 2, "gold": "B", "pred": "C", "correct": false, "response": "C", "group": "obj_motion"}
+{"arm": "raw", "seed": 42, "set": "sat_test", "item_id": "SAT_test_2", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "group": "cam_motion"}
+{"arm": "raw", "seed": 42, "set": "sat_test", "item_id": "SAT_test_3", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "```\nA\n```", "group": "cam_motion"}
+{"arm": "raw", "seed": 42, "set": "sat_test", "item_id": "SAT_test_4", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "```\nA\n```", "group": "cam_motion"}
+{"arm": "raw", "seed": 42, "set": "blink", "item_id": "blink_0", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "B"}
+{"arm": "raw", "seed": 42, "set": "blink", "item_id": "blink_1", "n_images": 2, "gold": "A", "pred": "B", "correct": false, "response": "B"}
+{"arm": "raw", "seed": 42, "set": "blink", "item_id": "blink_2", "n_images": 2, "gold": "A", "pred": "B", "correct": false, "response": "B"}
+{"arm": "raw", "seed": 42, "set": "blink", "item_id": "blink_3", "n_images": 2, "gold": "A", "pred": "B", "correct": false, "response": "B"}
+{"arm": "raw", "seed": 42, "set": "blink", "item_id": "blink_4", "n_images": 2, "gold": "B", "pred": "A", "correct": false, "response": "A"}
+{"arm": "raw", "seed": 42, "set": "mvdev", "item_id": "47333482_0_0", "n_images": 4, "gold": "D", "pred": "A", "correct": false, "response": "A", "family": "rotation", "n_views": 4, "scene": "47333482"}
+{"arm": "raw", "seed": 42, "set": "mvdev", "item_id": "47333482_0_1", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "B", "family": "rotation", "n_views": 4, "scene": "47333482"}
+{"arm": "raw", "seed": 42, "set": "mvdev", "item_id": "47333482_2_0", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "D", "family": "rotation", "n_views": 3, "scene": "47333482"}
+{"arm": "raw", "seed": 42, "set": "mvdev", "item_id": "47333482_2_1", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "A", "family": "rotation", "n_views": 3, "scene": "47333482"}
+{"arm": "raw", "seed": 42, "set": "mvdev", "item_id": "48018927_0_0", "n_images": 3, "gold": "C", "pred": "A", "correct": false, "response": "A", "family": "rotation", "n_views": 3, "scene": "48018927"}

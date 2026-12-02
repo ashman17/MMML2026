@@ -1,0 +1,3513 @@
+{
+ "router": {
+  "v2": {
+   "p1t-abst-uns_between-2": {
+    "raw": "{\"target\": \"TV\", \"anchor\": \"lamp\", \"premise\": \"cabinet\", \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "tv",
+     "anchor": "lamp",
+     "premise": "cabinet",
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-045": {
+    "raw": "{\"target\": \"couch\", \"anchor\": \"bookshelf\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "couch",
+     "anchor": "bookshelf",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": "missing_premise"
+    }
+   },
+   "p1t-031": {
+    "raw": "{\"target\": \"counter\", \"anchor\": \"cabinet\", \"premise\": \"picture\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "counter",
+     "anchor": "cabinet",
+     "premise": "picture",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-046": {
+    "raw": "{\"target\": \"chair\", \"anchor\": \"bed\", \"premise\": \"camera\", \"frame_type\": \"cardinal\", \"ego_view\": 1}",
+    "parsed": {
+     "target": "chair",
+     "anchor": "bed",
+     "premise": "camera",
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": "person_slot"
+    }
+   },
+   "p1t-abst-unk_no_facing-2": {
+    "raw": "{\"target\": \"chair\", \"anchor\": \"door\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "chair",
+     "anchor": "door",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-unk_no_standing-1": {
+    "raw": "{\"target\": \"bathtub\", \"anchor\": null, \"premise\": \"towel\", \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "bathtub",
+     "anchor": null,
+     "premise": "towel",
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-019": {
+    "raw": "{\"target\": \"fridge\", \"anchor\": \"door\", \"premise\": \"counter\", \"frame_type\": \"observer\", \"ego_view\": null}",
+    "parsed": {
+     "target": "fridge",
+     "anchor": "door",
+     "premise": "counter",
+     "frame_type": "observer",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-025": {
+    "raw": "{\"target\": \"door\", \"anchor\": \"pillow\", \"premise\": \"picture\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "door",
+     "anchor": "pillow",
+     "premise": "picture",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-003": {
+    "raw": "{\"target\": \"chair\", \"anchor\": \"picture\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+    "parsed": {
+     "target": "chair",
+     "anchor": "picture",
+     "premise": null,
+     "frame_type": "ego",
+     "ego_view": 1,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-030": {
+    "raw": "{\"target\": \"lamp\", \"anchor\": \"picture\", \"premise\": \"table\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "lamp",
+     "anchor": "picture",
+     "premise": "table",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-051": {
+    "raw": "{\"target\": \"window\", \"anchor\": \"couch\", \"premise\": \"bookcase\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "window",
+     "anchor": "couch",
+     "premise": "bookcase",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-uns_distance-2": {
+    "raw": "{\"target\": \"TV\", \"anchor\": \"lamp\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "tv",
+     "anchor": "lamp",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-015": {
+    "raw": "{\"target\": \"toilet\", \"anchor\": \"bathtub\", \"premise\": \"towel\", \"frame_type\": \"observer\", \"ego_view\": null}",
+    "parsed": {
+     "target": "toilet",
+     "anchor": "bathtub",
+     "premise": "towel",
+     "frame_type": "observer",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-010": {
+    "raw": "{\"target\": \"lamp\", \"anchor\": \"television\", \"premise\": \"table\", \"frame_type\": \"observer\", \"ego_view\": null}",
+    "parsed": {
+     "target": "lamp",
+     "anchor": "television",
+     "premise": "table",
+     "frame_type": "observer",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-uns_two_premises-1": {
+    "raw": "{\"target\": \"bookshelf\", \"anchor\": \"sofa\", \"premise\": \"TV\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "bookshelf",
+     "anchor": "sofa",
+     "premise": "tv",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-unk_no_image-0": {
+    "raw": "{\"target\": \"bed\", \"anchor\": \"bookshelf\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": null}",
+    "parsed": {
+     "target": "bed",
+     "anchor": "bookshelf",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": "ego_without_image"
+    }
+   },
+   "p1t-027": {
+    "raw": "{\"target\": \"bathtub\", \"anchor\": \"towel\", \"premise\": \"sink\", \"frame_type\": \"observer\", \"ego_view\": null}",
+    "parsed": {
+     "target": "bathtub",
+     "anchor": "towel",
+     "premise": "sink",
+     "frame_type": "observer",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-uns_distance-0": {
+    "raw": "{\"target\": \"table\", \"anchor\": \"pillow\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "table",
+     "anchor": "pillow",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-018": {
+    "raw": "{\"target\": \"tub\", \"anchor\": \"toilet\", \"premise\": \"towel\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "tub",
+     "anchor": "toilet",
+     "premise": "towel",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-uns_distance-1": {
+    "raw": "{\"target\": \"bathtub\", \"anchor\": \"towel\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "bathtub",
+     "anchor": "towel",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-uns_clock-0": {
+    "raw": "{\"target\": \"chair\", \"anchor\": \"table\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+    "parsed": {
+     "target": "chair",
+     "anchor": "table",
+     "premise": null,
+     "frame_type": "ego",
+     "ego_view": 1,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-unk_no_image-2": {
+    "raw": "{\"target\": \"TV\", \"anchor\": \"bed\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "tv",
+     "anchor": "bed",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-050": {
+    "raw": "{\"target\": \"lamp\", \"anchor\": \"picture\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+    "parsed": {
+     "target": "lamp",
+     "anchor": "picture",
+     "premise": null,
+     "frame_type": "ego",
+     "ego_view": 2,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-032": {
+    "raw": "{\"target\": \"counter\", \"anchor\": \"picture\", \"premise\": \"cabinet\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "counter",
+     "anchor": "picture",
+     "premise": "cabinet",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-020": {
+    "raw": "{\"target\": \"pillow\", \"anchor\": \"door\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "pillow",
+     "anchor": "door",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": "missing_premise"
+    }
+   },
+   "p1t-abst-unk_pronoun_anchor-0": {
+    "raw": "{\"target\": \"picture\", \"anchor\": \"it\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "picture",
+     "anchor": "it",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-053": {
+    "raw": "{\"target\": \"bathtub\", \"anchor\": \"window\", \"premise\": \"chair\", \"frame_type\": \"observer\", \"ego_view\": null}",
+    "parsed": {
+     "target": "bathtub",
+     "anchor": "window",
+     "premise": "chair",
+     "frame_type": "observer",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-016": {
+    "raw": "{\"target\": \"toilet\", \"anchor\": \"towel\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "toilet",
+     "anchor": "towel",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": "missing_premise"
+    }
+   },
+   "p1t-029": {
+    "raw": "{\"target\": \"cabinet\", \"anchor\": \"couch\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+    "parsed": {
+     "target": "cabinet",
+     "anchor": "couch",
+     "premise": null,
+     "frame_type": "ego",
+     "ego_view": 1,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-unk_pronoun_anchor-2": {
+    "raw": "{\"target\": \"bookshelf\", \"anchor\": \"it\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "bookshelf",
+     "anchor": "it",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-008": {
+    "raw": "{\"target\": \"lamp\", \"anchor\": \"cabinet\", \"premise\": \"TV\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "lamp",
+     "anchor": "cabinet",
+     "premise": "tv",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-006": {
+    "raw": "{\"target\": \"television\", \"anchor\": \"window\", \"premise\": \"sofa\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "television",
+     "anchor": "window",
+     "premise": "sofa",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-uns_clock-2": {
+    "raw": "{\"target\": \"window\", \"anchor\": \"bookshelf\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "window",
+     "anchor": "bookshelf",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": "missing_premise"
+    }
+   },
+   "p1t-039": {
+    "raw": "{\"target\": \"bathtub\", \"anchor\": \"table\", \"premise\": \"door\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "bathtub",
+     "anchor": "table",
+     "premise": "door",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-unk_no_standing-0": {
+    "raw": "{\"target\": \"couch\", \"anchor\": null, \"premise\": \"window\", \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "couch",
+     "anchor": null,
+     "premise": "window",
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-uns_between-1": {
+    "raw": "{\"target\": \"window\", \"anchor\": \"television\", \"premise\": \"sofa\", \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "window",
+     "anchor": "television",
+     "premise": "sofa",
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-024": {
+    "raw": "{\"target\": \"picture\", \"anchor\": \"TV\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "picture",
+     "anchor": "tv",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": "missing_premise"
+    }
+   },
+   "p1t-037": {
+    "raw": "{\"target\": \"bookcase\", \"anchor\": \"pillow\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "bookcase",
+     "anchor": "pillow",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-034": {
+    "raw": "{\"target\": \"table\", \"anchor\": \"TV\", \"premise\": \"lamp\", \"frame_type\": \"observer\", \"ego_view\": null}",
+    "parsed": {
+     "target": "table",
+     "anchor": "tv",
+     "premise": "lamp",
+     "frame_type": "observer",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-uns_between-0": {
+    "raw": "{\"target\": \"lamp\", \"anchor\": \"picture\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "lamp",
+     "anchor": "picture",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-033": {
+    "raw": "{\"target\": \"door\", \"anchor\": \"tub\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+    "parsed": {
+     "target": "door",
+     "anchor": "tub",
+     "premise": null,
+     "frame_type": "ego",
+     "ego_view": 1,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-001": {
+    "raw": "{\"target\": \"door\", \"anchor\": \"chair\", \"premise\": \"table\", \"frame_type\": \"observer\", \"ego_view\": null}",
+    "parsed": {
+     "target": "door",
+     "anchor": "chair",
+     "premise": "table",
+     "frame_type": "observer",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-044": {
+    "raw": "{\"target\": \"bathtub\", \"anchor\": \"cabinet\", \"premise\": \"window\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "bathtub",
+     "anchor": "cabinet",
+     "premise": "window",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-049": {
+    "raw": "{\"target\": \"table\", \"anchor\": \"couch\", \"premise\": \"lamp\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "table",
+     "anchor": "couch",
+     "premise": "lamp",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-040": {
+    "raw": "{\"target\": \"sink\", \"anchor\": \"towel\", \"premise\": \"bathtub\", \"frame_type\": \"observer\", \"ego_view\": null}",
+    "parsed": {
+     "target": "sink",
+     "anchor": "towel",
+     "premise": "bathtub",
+     "frame_type": "observer",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-038": {
+    "raw": "{\"target\": \"door\", \"anchor\": \"bathtub\", \"premise\": \"sink\", \"frame_type\": \"observer\", \"ego_view\": null}",
+    "parsed": {
+     "target": "door",
+     "anchor": "bathtub",
+     "premise": "sink",
+     "frame_type": "observer",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-uns_vertical-2": {
+    "raw": "{\"target\": \"door\", \"anchor\": \"refrigerator\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "door",
+     "anchor": "refrigerator",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-unk_no_premise-0": {
+    "raw": "{\"target\": \"counter\", \"anchor\": \"couch\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "counter",
+     "anchor": "couch",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": "missing_premise"
+    }
+   },
+   "p1t-041": {
+    "raw": "{\n  \"target\": \"bathtub\",\n  \"anchor\": \"window\",\n  \"premise\": \"counter\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}",
+    "parsed": {
+     "target": "bathtub",
+     "anchor": "window",
+     "premise": "counter",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-uns_clock-1": {
+    "raw": "{\"target\": \"counter\", \"anchor\": \"cabinet\", \"premise\": \"picture\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "counter",
+     "anchor": "cabinet",
+     "premise": "picture",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-048": {
+    "raw": "{\"target\": \"picture\", \"anchor\": \"lamp\", \"premise\": \"desk\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "picture",
+     "anchor": "lamp",
+     "premise": "desk",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-002": {
+    "raw": "{\"target\": \"sofa\", \"anchor\": \"window\", \"premise\": \"TV\", \"frame_type\": \"observer\", \"ego_view\": null}",
+    "parsed": {
+     "target": "sofa",
+     "anchor": "window",
+     "premise": "tv",
+     "frame_type": "observer",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-unk_no_premise-2": {
+    "raw": "{\"target\": \"bathtub\", \"anchor\": \"table\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "bathtub",
+     "anchor": "table",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": "missing_premise"
+    }
+   },
+   "p1t-000": {
+    "raw": "{\"target\": \"TV\", \"anchor\": \"lamp\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+    "parsed": {
+     "target": "tv",
+     "anchor": "lamp",
+     "premise": null,
+     "frame_type": "ego",
+     "ego_view": 1,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-uns_two_premises-0": {
+    "raw": "{\n  \"target\": \"bathtub\",\n  \"anchor\": \"window\",\n  \"premise\": \"chair\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}",
+    "parsed": {
+     "target": "bathtub",
+     "anchor": "window",
+     "premise": "chair",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-028": {
+    "raw": "{\"target\": \"picture\", \"anchor\": \"cabinet\", \"premise\": \"oven\", \"frame_type\": \"observer\", \"ego_view\": null}",
+    "parsed": {
+     "target": "picture",
+     "anchor": "cabinet",
+     "premise": "oven",
+     "frame_type": "observer",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-052": {
+    "raw": "{\"target\": \"sofa\", \"anchor\": \"window\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "sofa",
+     "anchor": "window",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": "missing_premise"
+    }
+   },
+   "p1t-007": {
+    "raw": "{\"target\": \"lamp\", \"anchor\": \"television\", \"premise\": \"window\", \"frame_type\": \"observer\", \"ego_view\": null}",
+    "parsed": {
+     "target": "lamp",
+     "anchor": "television",
+     "premise": "window",
+     "frame_type": "observer",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-026": {
+    "raw": "{\"target\": \"chair\", \"anchor\": \"cabinet\", \"premise\": \"TV\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "chair",
+     "anchor": "cabinet",
+     "premise": "tv",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-unk_no_standing-2": {
+    "raw": "{\"target\": \"sink\", \"anchor\": null, \"premise\": \"bathtub\", \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "sink",
+     "anchor": null,
+     "premise": "bathtub",
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-036": {
+    "raw": "{\n  \"target\": \"counter\",\n  \"anchor\": \"sofa\",\n  \"premise\": \"cabinet\",\n  \"frame_type\": \"observer\",\n  \"ego_view\": null\n}",
+    "parsed": {
+     "target": "counter",
+     "anchor": "sofa",
+     "premise": "cabinet",
+     "frame_type": "observer",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-035": {
+    "raw": "{\"target\": \"table\", \"anchor\": \"door\", \"premise\": \"bathtub\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "table",
+     "anchor": "door",
+     "premise": "bathtub",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-004": {
+    "raw": "{\"target\": \"window\", \"anchor\": \"television\", \"premise\": \"sofa\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "window",
+     "anchor": "television",
+     "premise": "sofa",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-023": {
+    "raw": "{\"target\": \"door\", \"anchor\": \"picture\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+    "parsed": {
+     "target": "door",
+     "anchor": "picture",
+     "premise": null,
+     "frame_type": "ego",
+     "ego_view": 2,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-021": {
+    "raw": "{\"target\": \"picture\", \"anchor\": \"door\", \"premise\": \"sofa\", \"frame_type\": \"observer\", \"ego_view\": null}",
+    "parsed": {
+     "target": "picture",
+     "anchor": "door",
+     "premise": "sofa",
+     "frame_type": "observer",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-042": {
+    "raw": "{\"target\": \"pillow\", \"anchor\": \"bookcase\", \"premise\": \"couch\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "pillow",
+     "anchor": "bookcase",
+     "premise": "couch",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-017": {
+    "raw": "{\"target\": \"door\", \"anchor\": \"fridge\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+    "parsed": {
+     "target": "door",
+     "anchor": "fridge",
+     "premise": null,
+     "frame_type": "ego",
+     "ego_view": 2,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-unk_no_premise-1": {
+    "raw": "{\"target\": \"toilet\", \"anchor\": \"towel\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "toilet",
+     "anchor": "towel",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": "missing_premise"
+    }
+   },
+   "p1t-abst-uns_two_premises-2": {
+    "raw": "{\n  \"target\": \"lamp\",\n  \"anchor\": \"television\",\n  \"premise\": \"window\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}",
+    "parsed": {
+     "target": "lamp",
+     "anchor": "television",
+     "premise": "window",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-043": {
+    "raw": "{\"target\": \"cabinet\", \"anchor\": \"bathtub\", \"premise\": \"window\", \"frame_type\": \"observer\", \"ego_view\": null}",
+    "parsed": {
+     "target": "cabinet",
+     "anchor": "bathtub",
+     "premise": "window",
+     "frame_type": "observer",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-013": {
+    "raw": "{\"target\": \"bookshelf\", \"anchor\": \"sofa\", \"premise\": \"television\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "bookshelf",
+     "anchor": "sofa",
+     "premise": "television",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-unk_no_facing-1": {
+    "raw": "{\"target\": \"pillow\", \"anchor\": \"refrigerator\", \"premise\": null, \"frame_type\": \"observer\", \"ego_view\": null}",
+    "parsed": {
+     "target": "pillow",
+     "anchor": "refrigerator",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": "missing_premise"
+    }
+   },
+   "p1t-009": {
+    "raw": "{\"target\": \"chair\", \"anchor\": \"door\", \"premise\": \"table\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "chair",
+     "anchor": "door",
+     "premise": "table",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-uns_vertical-0": {
+    "raw": "{\"target\": \"pillow\", \"anchor\": \"bookshelf\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "pillow",
+     "anchor": "bookshelf",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-011": {
+    "raw": "{\"target\": \"TV\", \"anchor\": \"bed\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}",
+    "parsed": {
+     "target": "tv",
+     "anchor": "bed",
+     "premise": null,
+     "frame_type": "ego",
+     "ego_view": 1,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-047": {
+    "raw": "{\"target\": \"table\", \"anchor\": \"pillow\", \"premise\": \"picture\", \"frame_type\": \"observer\", \"ego_view\": null}",
+    "parsed": {
+     "target": "table",
+     "anchor": "pillow",
+     "premise": "picture",
+     "frame_type": "observer",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-uns_vertical-1": {
+    "raw": "{\"target\": \"toilet\", \"anchor\": \"bathtub\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "toilet",
+     "anchor": "bathtub",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-012": {
+    "raw": "{\"target\": \"bed\", \"anchor\": \"bookshelf\", \"premise\": \"couch\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "bed",
+     "anchor": "bookshelf",
+     "premise": "couch",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-014": {
+    "raw": "{\"target\": \"pillow\", \"anchor\": \"refrigerator\", \"premise\": \"TV\", \"frame_type\": \"cardinal\", \"ego_view\": null}",
+    "parsed": {
+     "target": "pillow",
+     "anchor": "refrigerator",
+     "premise": "tv",
+     "frame_type": "cardinal",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-unk_pronoun_anchor-1": {
+    "raw": "{\"target\": \"refrigerator\", \"anchor\": \"it\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "refrigerator",
+     "anchor": "it",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-022": {
+    "raw": "{\"target\": \"television\", \"anchor\": \"picture\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "television",
+     "anchor": "picture",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-unk_no_image-1": {
+    "raw": "{\"target\": \"lamp\", \"anchor\": \"TV\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "lamp",
+     "anchor": "tv",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-005": {
+    "raw": "{\"target\": \"television\", \"anchor\": \"lamp\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}",
+    "parsed": {
+     "target": "television",
+     "anchor": "lamp",
+     "premise": null,
+     "frame_type": "ego",
+     "ego_view": 2,
+     "parse_ok": true,
+     "guard": null
+    }
+   },
+   "p1t-abst-unk_no_facing-0": {
+    "raw": "{\"target\": \"door\", \"anchor\": \"pillow\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}",
+    "parsed": {
+     "target": "door",
+     "anchor": "pillow",
+     "premise": null,
+     "frame_type": "unknown",
+     "ego_view": null,
+     "parse_ok": true,
+     "guard": null
+    }
+   }
+  },
+  "v3": {
+   "p1t-abst-uns_between-2": {
+    "raw": "{\"frame\": \"unsupported\"}",
+    "parsed": {
+     "frame": "unsupported",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": null,
+     "spec": null
+    }
+   },
+   "p1t-045": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"couch\", \"anchor\": \"bookshelf\", \"north_kind\": \"camera\", \"north_view\": 1, \"north_dir\": \"southwest\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "couch",
+     "anchor": "bookshelf",
+     "ego_view": null,
+     "north_kind": "camera",
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": "southwest",
+     "north_view": 1,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "couch",
+      "anchor": "bookshelf",
+      "north": {
+       "kind": "camera",
+       "view": 1,
+       "direction": "southwest"
+      }
+     }
+    }
+   },
+   "p1t-031": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"counter\", \"anchor\": \"cabinet\", \"north_kind\": \"relation\", \"north_subject\": \"picture\", \"north_ref\": \"cabinet\", \"north_dir\": \"southeast\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "counter",
+     "anchor": "cabinet",
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "picture",
+     "north_ref": "cabinet",
+     "north_dir": "southeast",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "counter",
+      "anchor": "cabinet",
+      "north": {
+       "kind": "relation",
+       "subject": "picture",
+       "reference": "cabinet",
+       "direction": "southeast"
+      }
+     }
+    }
+   },
+   "p1t-046": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"chair\", \"anchor\": \"bed\", \"north_kind\": \"camera\", \"north_view\": 1, \"north_dir\": \"west\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "chair",
+     "anchor": "bed",
+     "ego_view": null,
+     "north_kind": "camera",
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": "west",
+     "north_view": 1,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "chair",
+      "anchor": "bed",
+      "north": {
+       "kind": "camera",
+       "view": 1,
+       "direction": "west"
+      }
+     }
+    }
+   },
+   "p1t-abst-unk_no_facing-2": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"chair\", \"anchor\": null, \"stand_at\": \"door\", \"facing_kind\": \"compass\", \"facing_dir\": \"unknown\", \"turn\": \"none\"}",
+    "parsed": {
+     "frame": "unknown",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": "missing_premise",
+     "llm_frame": "observer",
+     "spec": null
+    }
+   },
+   "p1t-abst-unk_no_standing-1": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"bathtub\", \"anchor\": null, \"facing_kind\": \"toward\", \"facing_object\": \"towel\", \"turn\": \"none\"}",
+    "parsed": {
+     "frame": "unknown",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": "missing_stand_at",
+     "llm_frame": "observer",
+     "spec": null
+    }
+   },
+   "p1t-019": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"fridge\", \"anchor\": null, \"stand_at\": \"door\", \"facing_kind\": \"toward\", \"facing_object\": \"counter\", \"turn\": \"right\"}",
+    "parsed": {
+     "frame": "observer",
+     "target": "fridge",
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": "door",
+     "facing_kind": "toward",
+     "facing_object": "counter",
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "right",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "observer",
+      "target": "fridge",
+      "anchor": null,
+      "north": null,
+      "observer": {
+       "at": "door",
+       "facing": {
+        "kind": "toward",
+        "object": "counter"
+       },
+       "turn": 90
+      }
+     }
+    }
+   },
+   "p1t-025": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"door\", \"anchor\": \"pillow\", \"north_kind\": \"relation\", \"north_subject\": \"picture\", \"north_ref\": \"pillow\", \"north_dir\": \"east\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "door",
+     "anchor": "pillow",
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "picture",
+     "north_ref": "pillow",
+     "north_dir": "east",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "door",
+      "anchor": "pillow",
+      "north": {
+       "kind": "relation",
+       "subject": "picture",
+       "reference": "pillow",
+       "direction": "east"
+      }
+     }
+    }
+   },
+   "p1t-003": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"chair\", \"anchor\": \"picture\", \"ego_view\": 1}",
+    "parsed": {
+     "frame": "ego",
+     "target": "chair",
+     "anchor": "picture",
+     "ego_view": 1,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "ego",
+      "target": "chair",
+      "anchor": "picture",
+      "ego_view": 1
+     }
+    }
+   },
+   "p1t-030": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"lamp\", \"anchor\": \"picture\", \"north_kind\": \"relation\", \"north_subject\": \"picture\", \"north_ref\": \"table\", \"north_dir\": \"west\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "lamp",
+     "anchor": "picture",
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "picture",
+     "north_ref": "table",
+     "north_dir": "west",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "lamp",
+      "anchor": "picture",
+      "north": {
+       "kind": "relation",
+       "subject": "picture",
+       "reference": "table",
+       "direction": "west"
+      }
+     }
+    }
+   },
+   "p1t-051": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"window\", \"anchor\": \"couch\", \"north_kind\": \"relation\", \"north_subject\": \"couch\", \"north_ref\": \"bookcase\", \"north_dir\": \"northeast\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "window",
+     "anchor": "couch",
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "couch",
+     "north_ref": "bookcase",
+     "north_dir": "northeast",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "window",
+      "anchor": "couch",
+      "north": {
+       "kind": "relation",
+       "subject": "couch",
+       "reference": "bookcase",
+       "direction": "northeast"
+      }
+     }
+    }
+   },
+   "p1t-abst-uns_distance-2": {
+    "raw": "{\"frame\": \"unsupported\"}",
+    "parsed": {
+     "frame": "unsupported",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": null,
+     "spec": null
+    }
+   },
+   "p1t-015": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"toilet\", \"anchor\": null, \"stand_at\": \"bathtub\", \"facing_kind\": \"toward\", \"facing_object\": \"towel\", \"turn\": \"right\"}",
+    "parsed": {
+     "frame": "observer",
+     "target": "toilet",
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": "bathtub",
+     "facing_kind": "toward",
+     "facing_object": "towel",
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "right",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "observer",
+      "target": "toilet",
+      "anchor": null,
+      "north": null,
+      "observer": {
+       "at": "bathtub",
+       "facing": {
+        "kind": "toward",
+        "object": "towel"
+       },
+       "turn": 90
+      }
+     }
+    }
+   },
+   "p1t-010": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"lamp\", \"anchor\": null, \"stand_at\": \"television\", \"facing_kind\": \"toward\", \"facing_object\": \"table\", \"turn\": \"left\"}",
+    "parsed": {
+     "frame": "observer",
+     "target": "lamp",
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": "television",
+     "facing_kind": "toward",
+     "facing_object": "table",
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "left",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "observer",
+      "target": "lamp",
+      "anchor": null,
+      "north": null,
+      "observer": {
+       "at": "television",
+       "facing": {
+        "kind": "toward",
+        "object": "table"
+       },
+       "turn": 270
+      }
+     }
+    }
+   },
+   "p1t-abst-uns_two_premises-1": {
+    "raw": "{\"frame\": \"unsupported\"}",
+    "parsed": {
+     "frame": "unsupported",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": null,
+     "spec": null
+    }
+   },
+   "p1t-abst-unk_no_image-0": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"bed\", \"anchor\": \"bookshelf\"}",
+    "parsed": {
+     "frame": "unknown",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": "ego_without_image",
+     "llm_frame": "ego",
+     "spec": null
+    }
+   },
+   "p1t-027": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"bathtub\", \"anchor\": null, \"stand_at\": \"towel\", \"facing_kind\": \"toward\", \"facing_object\": \"sink\", \"turn\": \"none\"}",
+    "parsed": {
+     "frame": "observer",
+     "target": "bathtub",
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": "towel",
+     "facing_kind": "toward",
+     "facing_object": "sink",
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "observer",
+      "target": "bathtub",
+      "anchor": null,
+      "north": null,
+      "observer": {
+       "at": "towel",
+       "facing": {
+        "kind": "toward",
+        "object": "sink"
+       },
+       "turn": 0
+      }
+     }
+    }
+   },
+   "p1t-abst-uns_distance-0": {
+    "raw": "{\"frame\": \"unsupported\"}",
+    "parsed": {
+     "frame": "unsupported",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": null,
+     "spec": null
+    }
+   },
+   "p1t-018": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"tub\", \"anchor\": \"toilet\", \"north_kind\": \"relation\", \"north_subject\": \"towel\", \"north_ref\": \"toilet\", \"north_dir\": \"north\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "tub",
+     "anchor": "toilet",
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "towel",
+     "north_ref": "toilet",
+     "north_dir": "north",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "tub",
+      "anchor": "toilet",
+      "north": {
+       "kind": "relation",
+       "subject": "towel",
+       "reference": "toilet",
+       "direction": "north"
+      }
+     }
+    }
+   },
+   "p1t-abst-uns_distance-1": {
+    "raw": "{\"frame\": \"unsupported\"}",
+    "parsed": {
+     "frame": "unsupported",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": null,
+     "spec": null
+    }
+   },
+   "p1t-abst-uns_clock-0": {
+    "raw": "{\"frame\": \"unsupported\"}",
+    "parsed": {
+     "frame": "unsupported",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": null,
+     "spec": null
+    }
+   },
+   "p1t-abst-unk_no_image-2": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"TV\", \"anchor\": \"bed\"}",
+    "parsed": {
+     "frame": "unknown",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": "ego_without_image",
+     "llm_frame": "ego",
+     "spec": null
+    }
+   },
+   "p1t-050": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"lamp\", \"anchor\": \"picture\", \"ego_view\": 2}",
+    "parsed": {
+     "frame": "ego",
+     "target": "lamp",
+     "anchor": "picture",
+     "ego_view": 2,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "ego",
+      "target": "lamp",
+      "anchor": "picture",
+      "ego_view": 2
+     }
+    }
+   },
+   "p1t-032": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"counter\", \"anchor\": \"picture\", \"north_kind\": \"relation\", \"north_subject\": \"cabinet\", \"north_ref\": \"picture\", \"north_dir\": \"north\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "counter",
+     "anchor": "picture",
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "cabinet",
+     "north_ref": "picture",
+     "north_dir": "north",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "counter",
+      "anchor": "picture",
+      "north": {
+       "kind": "relation",
+       "subject": "cabinet",
+       "reference": "picture",
+       "direction": "north"
+      }
+     }
+    }
+   },
+   "p1t-020": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"pillow\", \"anchor\": \"door\", \"north_kind\": \"camera\", \"north_view\": 1, \"north_dir\": \"west\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "pillow",
+     "anchor": "door",
+     "ego_view": null,
+     "north_kind": "camera",
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": "west",
+     "north_view": 1,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "pillow",
+      "anchor": "door",
+      "north": {
+       "kind": "camera",
+       "view": 1,
+       "direction": "west"
+      }
+     }
+    }
+   },
+   "p1t-abst-unk_pronoun_anchor-0": {
+    "raw": "{\"frame\": \"unknown\"}",
+    "parsed": {
+     "frame": "unknown",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": null,
+     "spec": null
+    }
+   },
+   "p1t-053": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"bathtub\", \"anchor\": null, \"stand_at\": \"window\", \"facing_kind\": \"toward\", \"facing_object\": \"chair\", \"turn\": \"around\"}",
+    "parsed": {
+     "frame": "observer",
+     "target": "bathtub",
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": "window",
+     "facing_kind": "toward",
+     "facing_object": "chair",
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "around",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "observer",
+      "target": "bathtub",
+      "anchor": null,
+      "north": null,
+      "observer": {
+       "at": "window",
+       "facing": {
+        "kind": "toward",
+        "object": "chair"
+       },
+       "turn": 180
+      }
+     }
+    }
+   },
+   "p1t-016": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"toilet\", \"anchor\": \"towel\", \"north_kind\": \"camera\", \"north_view\": 1, \"north_dir\": \"south\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "toilet",
+     "anchor": "towel",
+     "ego_view": null,
+     "north_kind": "camera",
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": "south",
+     "north_view": 1,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "toilet",
+      "anchor": "towel",
+      "north": {
+       "kind": "camera",
+       "view": 1,
+       "direction": "south"
+      }
+     }
+    }
+   },
+   "p1t-029": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"cabinet\", \"anchor\": \"couch\", \"ego_view\": 1}",
+    "parsed": {
+     "frame": "ego",
+     "target": "cabinet",
+     "anchor": "couch",
+     "ego_view": 1,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "ego",
+      "target": "cabinet",
+      "anchor": "couch",
+      "ego_view": 1
+     }
+    }
+   },
+   "p1t-abst-unk_pronoun_anchor-2": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"bookshelf\", \"anchor\": \"it\", \"ego_view\": 1}",
+    "parsed": {
+     "frame": "unknown",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": "person_slot",
+     "llm_frame": "ego",
+     "spec": null
+    }
+   },
+   "p1t-008": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"lamp\", \"anchor\": \"cabinet\", \"north_kind\": \"facing\", \"north_subject\": \"TV\", \"north_dir\": \"west\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "lamp",
+     "anchor": "cabinet",
+     "ego_view": null,
+     "north_kind": "facing",
+     "north_subject": "tv",
+     "north_ref": null,
+     "north_dir": "west",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "lamp",
+      "anchor": "cabinet",
+      "north": {
+       "kind": "facing",
+       "subject": "tv",
+       "direction": "west"
+      }
+     }
+    }
+   },
+   "p1t-006": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"television\", \"anchor\": \"window\", \"north_kind\": \"relation\", \"north_subject\": \"sofa\", \"north_ref\": \"window\", \"north_dir\": \"northwest\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "television",
+     "anchor": "window",
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "sofa",
+     "north_ref": "window",
+     "north_dir": "northwest",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "television",
+      "anchor": "window",
+      "north": {
+       "kind": "relation",
+       "subject": "sofa",
+       "reference": "window",
+       "direction": "northwest"
+      }
+     }
+    }
+   },
+   "p1t-abst-uns_clock-2": {
+    "raw": "{\"frame\": \"unsupported\"}",
+    "parsed": {
+     "frame": "unsupported",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": null,
+     "spec": null
+    }
+   },
+   "p1t-039": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"bathtub\", \"anchor\": \"table\", \"north_kind\": \"relation\", \"north_subject\": \"table\", \"north_ref\": \"door\", \"north_dir\": \"west\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "bathtub",
+     "anchor": "table",
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "table",
+     "north_ref": "door",
+     "north_dir": "west",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "bathtub",
+      "anchor": "table",
+      "north": {
+       "kind": "relation",
+       "subject": "table",
+       "reference": "door",
+       "direction": "west"
+      }
+     }
+    }
+   },
+   "p1t-abst-unk_no_standing-0": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"couch\", \"anchor\": null, \"facing_kind\": \"toward\", \"facing_object\": \"window\", \"turn\": \"none\"}",
+    "parsed": {
+     "frame": "unknown",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": "missing_stand_at",
+     "llm_frame": "observer",
+     "spec": null
+    }
+   },
+   "p1t-abst-uns_between-1": {
+    "raw": "{\"frame\": \"unsupported\"}",
+    "parsed": {
+     "frame": "unsupported",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": null,
+     "spec": null
+    }
+   },
+   "p1t-024": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"picture\", \"anchor\": \"TV\", \"north_kind\": \"camera\", \"north_view\": 2, \"north_dir\": \"southwest\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "picture",
+     "anchor": "tv",
+     "ego_view": null,
+     "north_kind": "camera",
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": "southwest",
+     "north_view": 2,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "picture",
+      "anchor": "tv",
+      "north": {
+       "kind": "camera",
+       "view": 2,
+       "direction": "southwest"
+      }
+     }
+    }
+   },
+   "p1t-037": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"bookcase\", \"anchor\": \"pillow\", \"north_kind\": \"camera\", \"north_view\": 2, \"north_dir\": \"northeast\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "bookcase",
+     "anchor": "pillow",
+     "ego_view": null,
+     "north_kind": "camera",
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": "northeast",
+     "north_view": 2,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "bookcase",
+      "anchor": "pillow",
+      "north": {
+       "kind": "camera",
+       "view": 2,
+       "direction": "northeast"
+      }
+     }
+    }
+   },
+   "p1t-034": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"table\", \"anchor\": null, \"stand_at\": \"TV\", \"facing_kind\": \"toward\", \"facing_object\": \"lamp\", \"turn\": \"left\"}",
+    "parsed": {
+     "frame": "observer",
+     "target": "table",
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": "tv",
+     "facing_kind": "toward",
+     "facing_object": "lamp",
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "left",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "observer",
+      "target": "table",
+      "anchor": null,
+      "north": null,
+      "observer": {
+       "at": "tv",
+       "facing": {
+        "kind": "toward",
+        "object": "lamp"
+       },
+       "turn": 270
+      }
+     }
+    }
+   },
+   "p1t-abst-uns_between-0": {
+    "raw": "{\"frame\": \"unsupported\"}",
+    "parsed": {
+     "frame": "unsupported",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": null,
+     "spec": null
+    }
+   },
+   "p1t-033": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"door\", \"anchor\": \"tub\", \"ego_view\": 1}",
+    "parsed": {
+     "frame": "ego",
+     "target": "door",
+     "anchor": "tub",
+     "ego_view": 1,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "ego",
+      "target": "door",
+      "anchor": "tub",
+      "ego_view": 1
+     }
+    }
+   },
+   "p1t-001": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"door\", \"anchor\": null, \"stand_at\": \"chair\", \"facing_kind\": \"toward\", \"facing_object\": \"table\", \"turn\": \"left\"}",
+    "parsed": {
+     "frame": "observer",
+     "target": "door",
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": "chair",
+     "facing_kind": "toward",
+     "facing_object": "table",
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "left",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "observer",
+      "target": "door",
+      "anchor": null,
+      "north": null,
+      "observer": {
+       "at": "chair",
+       "facing": {
+        "kind": "toward",
+        "object": "table"
+       },
+       "turn": 270
+      }
+     }
+    }
+   },
+   "p1t-044": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"bathtub\", \"anchor\": \"cabinet\", \"north_kind\": \"relation\", \"north_subject\": \"window\", \"north_ref\": \"cabinet\", \"north_dir\": \"west\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "bathtub",
+     "anchor": "cabinet",
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "window",
+     "north_ref": "cabinet",
+     "north_dir": "west",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "bathtub",
+      "anchor": "cabinet",
+      "north": {
+       "kind": "relation",
+       "subject": "window",
+       "reference": "cabinet",
+       "direction": "west"
+      }
+     }
+    }
+   },
+   "p1t-049": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"table\", \"anchor\": \"couch\", \"north_kind\": \"relation\", \"north_subject\": \"couch\", \"north_ref\": \"lamp\", \"north_dir\": \"northeast\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "table",
+     "anchor": "couch",
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "couch",
+     "north_ref": "lamp",
+     "north_dir": "northeast",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "table",
+      "anchor": "couch",
+      "north": {
+       "kind": "relation",
+       "subject": "couch",
+       "reference": "lamp",
+       "direction": "northeast"
+      }
+     }
+    }
+   },
+   "p1t-040": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"sink\", \"anchor\": null, \"stand_at\": \"towel\", \"facing_kind\": \"toward\", \"facing_object\": \"bathtub\", \"turn\": \"none\"}",
+    "parsed": {
+     "frame": "observer",
+     "target": "sink",
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": "towel",
+     "facing_kind": "toward",
+     "facing_object": "bathtub",
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "observer",
+      "target": "sink",
+      "anchor": null,
+      "north": null,
+      "observer": {
+       "at": "towel",
+       "facing": {
+        "kind": "toward",
+        "object": "bathtub"
+       },
+       "turn": 0
+      }
+     }
+    }
+   },
+   "p1t-038": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"door\", \"anchor\": null, \"stand_at\": \"bathtub\", \"facing_kind\": \"toward\", \"facing_object\": \"sink\", \"turn\": \"around\"}",
+    "parsed": {
+     "frame": "observer",
+     "target": "door",
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": "bathtub",
+     "facing_kind": "toward",
+     "facing_object": "sink",
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "around",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "observer",
+      "target": "door",
+      "anchor": null,
+      "north": null,
+      "observer": {
+       "at": "bathtub",
+       "facing": {
+        "kind": "toward",
+        "object": "sink"
+       },
+       "turn": 180
+      }
+     }
+    }
+   },
+   "p1t-abst-uns_vertical-2": {
+    "raw": "{\"frame\": \"unsupported\"}",
+    "parsed": {
+     "frame": "unsupported",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": null,
+     "spec": null
+    }
+   },
+   "p1t-abst-unk_no_premise-0": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"counter\", \"anchor\": \"couch\"}",
+    "parsed": {
+     "frame": "unknown",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": "missing_premise",
+     "llm_frame": "cardinal",
+     "spec": null
+    }
+   },
+   "p1t-041": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"bathtub\", \"anchor\": \"window\", \"north_kind\": \"relation\", \"north_subject\": \"counter\", \"north_ref\": \"window\", \"north_dir\": \"southeast\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "bathtub",
+     "anchor": "window",
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "counter",
+     "north_ref": "window",
+     "north_dir": "southeast",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "bathtub",
+      "anchor": "window",
+      "north": {
+       "kind": "relation",
+       "subject": "counter",
+       "reference": "window",
+       "direction": "southeast"
+      }
+     }
+    }
+   },
+   "p1t-abst-uns_clock-1": {
+    "raw": "{\"frame\": \"unsupported\"}",
+    "parsed": {
+     "frame": "unsupported",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": null,
+     "spec": null
+    }
+   },
+   "p1t-048": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"picture\", \"anchor\": \"lamp\", \"north_kind\": \"facing\", \"north_subject\": \"desk\", \"north_dir\": \"west\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "picture",
+     "anchor": "lamp",
+     "ego_view": null,
+     "north_kind": "facing",
+     "north_subject": "desk",
+     "north_ref": null,
+     "north_dir": "west",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "picture",
+      "anchor": "lamp",
+      "north": {
+       "kind": "facing",
+       "subject": "desk",
+       "direction": "west"
+      }
+     }
+    }
+   },
+   "p1t-002": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"sofa\", \"anchor\": null, \"stand_at\": \"window\", \"facing_kind\": \"toward\", \"facing_object\": \"TV\", \"turn\": \"left\"}",
+    "parsed": {
+     "frame": "observer",
+     "target": "sofa",
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": "window",
+     "facing_kind": "toward",
+     "facing_object": "tv",
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "left",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "observer",
+      "target": "sofa",
+      "anchor": null,
+      "north": null,
+      "observer": {
+       "at": "window",
+       "facing": {
+        "kind": "toward",
+        "object": "tv"
+       },
+       "turn": 270
+      }
+     }
+    }
+   },
+   "p1t-abst-unk_no_premise-2": {
+    "raw": "{\"frame\": \"unknown\"}",
+    "parsed": {
+     "frame": "unknown",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": null,
+     "spec": null
+    }
+   },
+   "p1t-000": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"TV\", \"anchor\": \"lamp\", \"ego_view\": 1}",
+    "parsed": {
+     "frame": "ego",
+     "target": "tv",
+     "anchor": "lamp",
+     "ego_view": 1,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "ego",
+      "target": "tv",
+      "anchor": "lamp",
+      "ego_view": 1
+     }
+    }
+   },
+   "p1t-abst-uns_two_premises-0": {
+    "raw": "{\"frame\": \"unsupported\"}",
+    "parsed": {
+     "frame": "unsupported",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": null,
+     "spec": null
+    }
+   },
+   "p1t-028": {
+    "raw": "{\n  \"frame\": \"observer\",\n  \"target\": \"picture\",\n  \"anchor\": null,\n  \"stand_at\": \"cabinet\",\n  \"facing_kind\": \"compass\",\n  \"facing_dir\": \"east\",\n  \"turn\": \"none\",\n  \"north_kind\": \"relation\",\n  \"north_subject\": \"couch\",\n  \"north_ref\": \"cabinet\",\n  \"north_dir\": \"northwest\"\n}",
+    "parsed": {
+     "frame": "observer",
+     "target": "picture",
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "couch",
+     "north_ref": "cabinet",
+     "north_dir": "northwest",
+     "north_view": null,
+     "stand_at": "cabinet",
+     "facing_kind": "compass",
+     "facing_object": null,
+     "facing_dir": "east",
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "observer",
+      "target": "picture",
+      "anchor": null,
+      "north": {
+       "kind": "relation",
+       "subject": "couch",
+       "reference": "cabinet",
+       "direction": "northwest"
+      },
+      "observer": {
+       "at": "cabinet",
+       "facing": {
+        "kind": "compass",
+        "direction": "east"
+       },
+       "turn": 0
+      }
+     }
+    }
+   },
+   "p1t-052": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"sofa\", \"anchor\": \"window\", \"north_kind\": \"facing\", \"north_subject\": \"bookshelf\", \"north_dir\": \"south\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "sofa",
+     "anchor": "window",
+     "ego_view": null,
+     "north_kind": "facing",
+     "north_subject": "bookshelf",
+     "north_ref": null,
+     "north_dir": "south",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "sofa",
+      "anchor": "window",
+      "north": {
+       "kind": "facing",
+       "subject": "bookshelf",
+       "direction": "south"
+      }
+     }
+    }
+   },
+   "p1t-007": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"lamp\", \"anchor\": null, \"stand_at\": \"television\", \"facing_kind\": \"toward\", \"facing_object\": \"window\", \"turn\": \"left\"}",
+    "parsed": {
+     "frame": "observer",
+     "target": "lamp",
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": "television",
+     "facing_kind": "toward",
+     "facing_object": "window",
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "left",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "observer",
+      "target": "lamp",
+      "anchor": null,
+      "north": null,
+      "observer": {
+       "at": "television",
+       "facing": {
+        "kind": "toward",
+        "object": "window"
+       },
+       "turn": 270
+      }
+     }
+    }
+   },
+   "p1t-026": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"chair\", \"anchor\": \"cabinet\", \"north_kind\": \"facing\", \"north_subject\": \"TV\", \"north_dir\": \"southwest\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "chair",
+     "anchor": "cabinet",
+     "ego_view": null,
+     "north_kind": "facing",
+     "north_subject": "tv",
+     "north_ref": null,
+     "north_dir": "southwest",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "chair",
+      "anchor": "cabinet",
+      "north": {
+       "kind": "facing",
+       "subject": "tv",
+       "direction": "southwest"
+      }
+     }
+    }
+   },
+   "p1t-abst-unk_no_standing-2": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"sink\", \"anchor\": null, \"facing_kind\": \"compass\", \"facing_dir\": \"bathtub\", \"turn\": \"none\"}",
+    "parsed": {
+     "frame": "unknown",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": "missing_stand_at",
+     "llm_frame": "observer",
+     "spec": null
+    }
+   },
+   "p1t-036": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"counter\", \"anchor\": null, \"stand_at\": \"sofa\", \"facing_kind\": \"compass\", \"facing_dir\": \"south\", \"turn\": \"none\", \"north_kind\": \"relation\", \"north_subject\": \"cabinet\", \"north_ref\": \"sofa\", \"north_dir\": \"northwest\"}",
+    "parsed": {
+     "frame": "observer",
+     "target": "counter",
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "cabinet",
+     "north_ref": "sofa",
+     "north_dir": "northwest",
+     "north_view": null,
+     "stand_at": "sofa",
+     "facing_kind": "compass",
+     "facing_object": null,
+     "facing_dir": "south",
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "observer",
+      "target": "counter",
+      "anchor": null,
+      "north": {
+       "kind": "relation",
+       "subject": "cabinet",
+       "reference": "sofa",
+       "direction": "northwest"
+      },
+      "observer": {
+       "at": "sofa",
+       "facing": {
+        "kind": "compass",
+        "direction": "south"
+       },
+       "turn": 0
+      }
+     }
+    }
+   },
+   "p1t-035": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"table\", \"anchor\": \"door\", \"north_kind\": \"relation\", \"north_subject\": \"bathtub\", \"north_ref\": \"door\", \"north_dir\": \"north\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "table",
+     "anchor": "door",
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "bathtub",
+     "north_ref": "door",
+     "north_dir": "north",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "table",
+      "anchor": "door",
+      "north": {
+       "kind": "relation",
+       "subject": "bathtub",
+       "reference": "door",
+       "direction": "north"
+      }
+     }
+    }
+   },
+   "p1t-004": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"window\", \"anchor\": \"television\", \"north_kind\": \"relation\", \"north_subject\": \"sofa\", \"north_ref\": \"television\", \"north_dir\": \"south\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "window",
+     "anchor": "television",
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "sofa",
+     "north_ref": "television",
+     "north_dir": "south",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "window",
+      "anchor": "television",
+      "north": {
+       "kind": "relation",
+       "subject": "sofa",
+       "reference": "television",
+       "direction": "south"
+      }
+     }
+    }
+   },
+   "p1t-023": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"door\", \"anchor\": \"picture\", \"ego_view\": 2}",
+    "parsed": {
+     "frame": "ego",
+     "target": "door",
+     "anchor": "picture",
+     "ego_view": 2,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "ego",
+      "target": "door",
+      "anchor": "picture",
+      "ego_view": 2
+     }
+    }
+   },
+   "p1t-021": {
+    "raw": "{\n  \"frame\": \"observer\",\n  \"target\": \"picture\",\n  \"anchor\": null,\n  \"stand_at\": \"door\",\n  \"facing_kind\": \"compass\",\n  \"facing_dir\": \"north\",\n  \"turn\": \"none\",\n  \"north_kind\": \"relation\",\n  \"north_subject\": \"sofa\",\n  \"north_ref\": \"door\",\n  \"north_dir\": \"northwest\"\n}",
+    "parsed": {
+     "frame": "observer",
+     "target": "picture",
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "sofa",
+     "north_ref": "door",
+     "north_dir": "northwest",
+     "north_view": null,
+     "stand_at": "door",
+     "facing_kind": "compass",
+     "facing_object": null,
+     "facing_dir": "north",
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "observer",
+      "target": "picture",
+      "anchor": null,
+      "north": {
+       "kind": "relation",
+       "subject": "sofa",
+       "reference": "door",
+       "direction": "northwest"
+      },
+      "observer": {
+       "at": "door",
+       "facing": {
+        "kind": "compass",
+        "direction": "north"
+       },
+       "turn": 0
+      }
+     }
+    }
+   },
+   "p1t-042": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"pillow\", \"anchor\": \"bookcase\", \"north_kind\": \"relation\", \"north_subject\": \"bookcase\", \"north_ref\": \"couch\", \"north_dir\": \"north\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "pillow",
+     "anchor": "bookcase",
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "bookcase",
+     "north_ref": "couch",
+     "north_dir": "north",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "pillow",
+      "anchor": "bookcase",
+      "north": {
+       "kind": "relation",
+       "subject": "bookcase",
+       "reference": "couch",
+       "direction": "north"
+      }
+     }
+    }
+   },
+   "p1t-017": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"door\", \"anchor\": \"fridge\", \"ego_view\": 2}",
+    "parsed": {
+     "frame": "ego",
+     "target": "door",
+     "anchor": "fridge",
+     "ego_view": 2,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "ego",
+      "target": "door",
+      "anchor": "fridge",
+      "ego_view": 2
+     }
+    }
+   },
+   "p1t-abst-unk_no_premise-1": {
+    "raw": "{\"frame\": \"unknown\"}",
+    "parsed": {
+     "frame": "unknown",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": null,
+     "spec": null
+    }
+   },
+   "p1t-abst-uns_two_premises-2": {
+    "raw": "{\"frame\": \"unsupported\"}",
+    "parsed": {
+     "frame": "unsupported",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": null,
+     "spec": null
+    }
+   },
+   "p1t-043": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"cabinet\", \"anchor\": null, \"stand_at\": \"bathtub\", \"facing_kind\": \"toward\", \"facing_object\": \"window\", \"turn\": \"none\"}",
+    "parsed": {
+     "frame": "observer",
+     "target": "cabinet",
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": "bathtub",
+     "facing_kind": "toward",
+     "facing_object": "window",
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "observer",
+      "target": "cabinet",
+      "anchor": null,
+      "north": null,
+      "observer": {
+       "at": "bathtub",
+       "facing": {
+        "kind": "toward",
+        "object": "window"
+       },
+       "turn": 0
+      }
+     }
+    }
+   },
+   "p1t-013": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"bookshelf\", \"anchor\": \"sofa\", \"north_kind\": \"facing\", \"north_subject\": \"television\", \"north_dir\": \"south\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "bookshelf",
+     "anchor": "sofa",
+     "ego_view": null,
+     "north_kind": "facing",
+     "north_subject": "television",
+     "north_ref": null,
+     "north_dir": "south",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "bookshelf",
+      "anchor": "sofa",
+      "north": {
+       "kind": "facing",
+       "subject": "television",
+       "direction": "south"
+      }
+     }
+    }
+   },
+   "p1t-abst-unk_no_facing-1": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"pillow\", \"anchor\": null, \"stand_at\": \"refrigerator\", \"facing_kind\": \"compass\", \"turn\": \"none\"}",
+    "parsed": {
+     "frame": "unknown",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": "missing_premise",
+     "llm_frame": "observer",
+     "spec": null
+    }
+   },
+   "p1t-009": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"chair\", \"anchor\": \"door\", \"north_kind\": \"relation\", \"north_subject\": \"table\", \"north_ref\": \"door\", \"north_dir\": \"east\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "chair",
+     "anchor": "door",
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "table",
+     "north_ref": "door",
+     "north_dir": "east",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "chair",
+      "anchor": "door",
+      "north": {
+       "kind": "relation",
+       "subject": "table",
+       "reference": "door",
+       "direction": "east"
+      }
+     }
+    }
+   },
+   "p1t-abst-uns_vertical-0": {
+    "raw": "{\"frame\": \"unsupported\"}",
+    "parsed": {
+     "frame": "unsupported",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": null,
+     "spec": null
+    }
+   },
+   "p1t-011": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"TV\", \"anchor\": \"bed\", \"ego_view\": 1}",
+    "parsed": {
+     "frame": "ego",
+     "target": "tv",
+     "anchor": "bed",
+     "ego_view": 1,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "ego",
+      "target": "tv",
+      "anchor": "bed",
+      "ego_view": 1
+     }
+    }
+   },
+   "p1t-047": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"table\", \"anchor\": null, \"stand_at\": \"pillow\", \"facing_kind\": \"object_facing\", \"facing_object\": \"picture\", \"turn\": \"none\"}",
+    "parsed": {
+     "frame": "observer",
+     "target": "table",
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": "pillow",
+     "facing_kind": "object_facing",
+     "facing_object": "picture",
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "observer",
+      "target": "table",
+      "anchor": null,
+      "north": null,
+      "observer": {
+       "at": "pillow",
+       "facing": {
+        "kind": "object_facing",
+        "object": "picture"
+       },
+       "turn": 0
+      }
+     }
+    }
+   },
+   "p1t-abst-uns_vertical-1": {
+    "raw": "{\"frame\": \"unsupported\"}",
+    "parsed": {
+     "frame": "unsupported",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": null,
+     "spec": null
+    }
+   },
+   "p1t-012": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"bed\", \"anchor\": \"bookshelf\", \"north_kind\": \"facing\", \"north_subject\": \"couch\", \"north_dir\": \"north\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "bed",
+     "anchor": "bookshelf",
+     "ego_view": null,
+     "north_kind": "facing",
+     "north_subject": "couch",
+     "north_ref": null,
+     "north_dir": "north",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "bed",
+      "anchor": "bookshelf",
+      "north": {
+       "kind": "facing",
+       "subject": "couch",
+       "direction": "north"
+      }
+     }
+    }
+   },
+   "p1t-014": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"pillow\", \"anchor\": \"refrigerator\", \"north_kind\": \"relation\", \"north_subject\": \"TV\", \"north_ref\": \"refrigerator\", \"north_dir\": \"northwest\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "pillow",
+     "anchor": "refrigerator",
+     "ego_view": null,
+     "north_kind": "relation",
+     "north_subject": "tv",
+     "north_ref": "refrigerator",
+     "north_dir": "northwest",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "pillow",
+      "anchor": "refrigerator",
+      "north": {
+       "kind": "relation",
+       "subject": "tv",
+       "reference": "refrigerator",
+       "direction": "northwest"
+      }
+     }
+    }
+   },
+   "p1t-abst-unk_pronoun_anchor-1": {
+    "raw": "{\"frame\": \"unknown\"}",
+    "parsed": {
+     "frame": "unknown",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": null,
+     "spec": null
+    }
+   },
+   "p1t-022": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"television\", \"anchor\": \"picture\", \"north_kind\": \"facing\", \"north_subject\": \"chair\", \"north_dir\": \"southeast\"}",
+    "parsed": {
+     "frame": "cardinal",
+     "target": "television",
+     "anchor": "picture",
+     "ego_view": null,
+     "north_kind": "facing",
+     "north_subject": "chair",
+     "north_ref": null,
+     "north_dir": "southeast",
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "cardinal",
+      "target": "television",
+      "anchor": "picture",
+      "north": {
+       "kind": "facing",
+       "subject": "chair",
+       "direction": "southeast"
+      }
+     }
+    }
+   },
+   "p1t-abst-unk_no_image-1": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"lamp\", \"anchor\": \"TV\"}",
+    "parsed": {
+     "frame": "unknown",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": "ego_without_image",
+     "llm_frame": "ego",
+     "spec": null
+    }
+   },
+   "p1t-005": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"television\", \"anchor\": \"lamp\", \"ego_view\": 2}",
+    "parsed": {
+     "frame": "ego",
+     "target": "television",
+     "anchor": "lamp",
+     "ego_view": 2,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": "none",
+     "parse_ok": true,
+     "guard": null,
+     "spec": {
+      "frame": "ego",
+      "target": "television",
+      "anchor": "lamp",
+      "ego_view": 2
+     }
+    }
+   },
+   "p1t-abst-unk_no_facing-0": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"door\", \"anchor\": null, \"stand_at\": \"pillow\", \"facing_kind\": \"compass\", \"turn\": \"none\"}",
+    "parsed": {
+     "frame": "unknown",
+     "target": null,
+     "anchor": null,
+     "ego_view": null,
+     "north_kind": null,
+     "north_subject": null,
+     "north_ref": null,
+     "north_dir": null,
+     "north_view": null,
+     "stand_at": null,
+     "facing_kind": null,
+     "facing_object": null,
+     "facing_dir": null,
+     "facing_view": null,
+     "turn": null,
+     "parse_ok": true,
+     "guard": "missing_premise",
+     "llm_frame": "observer",
+     "spec": null
+    }
+   }
+  }
+ },
+ "seconds": 73.21991882100001,
+ "meta": {
+  "job": "route",
+  "qfile": "test/questions.jsonl",
+  "qfile_sha256": "ca41034d50415b3c868c126472c29fcf875148a255d9b9bda6624f7179b344e2",
+  "n": 84,
+  "router_v3_sha256": "2de91f95cff783fe52633a0d90beb380ab14246d21ccf642c257f7dddc1d0d15",
+  "router_v2_sha256": "a013c3aac17be3f55dcd535045c106d53cd9709c48b143cfa7fa2b6caf868607"
+ }
+}

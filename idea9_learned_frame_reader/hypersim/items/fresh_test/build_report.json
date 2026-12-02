@@ -1,0 +1,24 @@
+{
+ "role": "fresh_test",
+ "n_items": 10,
+ "quota": {
+  "cross": 5,
+  "covis": 3,
+  "cap_cross": 2,
+  "cap_covis": 1
+ },
+ "by_slot": {
+  "covis/ego": 3,
+  "covis/observer": 3,
+  "cross/ego/div": 2,
+  "cross/ego/nondiv": 1,
+  "covis/cardinal": 1
+ },
+ "rejections": {
+  "object_too_small": 170,
+  "low_overlap": 298,
+  "centroid_vs_bbox": 2
+ },
+ "scenes": 10,
+ "items_sha256": "212f89fd89b2e240820f5282d20d26dc718e91d1406cad1fa5abe8b9d2d5d399"
+}

@@ -1,0 +1,405 @@
+{
+ "criteria": [
+  "named object not recognizable as its category in the shown view",
+  "mask covers a different or multiple distinct objects",
+  "object seen only through glass or as a reflection",
+  "category name wrong for the object"
+ ],
+ "note": "Pre-inference audit of GT-mask crops for the re-test cohort; blind to all model outputs.",
+ "audited_objects": [
+  [
+   "ai_003_002",
+   21
+  ],
+  [
+   "ai_003_002",
+   36
+  ],
+  [
+   "ai_003_004",
+   46
+  ],
+  [
+   "ai_003_004",
+   61
+  ],
+  [
+   "ai_004_001",
+   11
+  ],
+  [
+   "ai_004_006",
+   1
+  ],
+  [
+   "ai_004_006",
+   4
+  ],
+  [
+   "ai_004_006",
+   7
+  ],
+  [
+   "ai_006_001",
+   19
+  ],
+  [
+   "ai_006_001",
+   24
+  ],
+  [
+   "ai_006_001",
+   42
+  ],
+  [
+   "ai_006_009",
+   4
+  ],
+  [
+   "ai_006_009",
+   7
+  ],
+  [
+   "ai_006_009",
+   18
+  ],
+  [
+   "ai_006_009",
+   24
+  ],
+  [
+   "ai_006_009",
+   34
+  ],
+  [
+   "ai_011_005",
+   1
+  ],
+  [
+   "ai_011_005",
+   2
+  ],
+  [
+   "ai_011_005",
+   10
+  ],
+  [
+   "ai_027_008",
+   1
+  ],
+  [
+   "ai_027_008",
+   20
+  ],
+  [
+   "ai_027_008",
+   43
+  ],
+  [
+   "ai_027_008",
+   104
+  ],
+  [
+   "ai_029_005",
+   570
+  ],
+  [
+   "ai_029_005",
+   625
+  ],
+  [
+   "ai_045_010",
+   2
+  ],
+  [
+   "ai_045_010",
+   28
+  ],
+  [
+   "ai_045_010",
+   64
+  ],
+  [
+   "ai_045_010",
+   117
+  ],
+  [
+   "ai_048_010",
+   18
+  ],
+  [
+   "ai_048_010",
+   33
+  ],
+  [
+   "ai_048_010",
+   43
+  ],
+  [
+   "ai_050_002",
+   5
+  ],
+  [
+   "ai_050_005",
+   79
+  ],
+  [
+   "ai_050_005",
+   174
+  ],
+  [
+   "ai_051_002",
+   3
+  ],
+  [
+   "ai_051_002",
+   10
+  ],
+  [
+   "ai_051_002",
+   12
+  ],
+  [
+   "ai_051_002",
+   24
+  ],
+  [
+   "ai_051_002",
+   27
+  ],
+  [
+   "ai_051_002",
+   201
+  ],
+  [
+   "ai_051_002",
+   326
+  ],
+  [
+   "ai_052_010",
+   92
+  ],
+  [
+   "ai_052_010",
+   145
+  ],
+  [
+   "ai_052_010",
+   263
+  ],
+  [
+   "ai_054_003",
+   5
+  ],
+  [
+   "ai_054_003",
+   65
+  ],
+  [
+   "ai_054_004",
+   26
+  ],
+  [
+   "ai_054_004",
+   134
+  ],
+  [
+   "ai_054_004",
+   135
+  ],
+  [
+   "ai_054_007",
+   9
+  ],
+  [
+   "ai_054_007",
+   12
+  ],
+  [
+   "ai_054_007",
+   32
+  ],
+  [
+   "ai_054_007",
+   205
+  ],
+  [
+   "ai_001_010",
+   67
+  ],
+  [
+   "ai_006_002",
+   124
+  ],
+  [
+   "ai_006_002",
+   127
+  ],
+  [
+   "ai_006_010",
+   14
+  ],
+  [
+   "ai_006_010",
+   80
+  ],
+  [
+   "ai_006_010",
+   101
+  ],
+  [
+   "ai_023_007",
+   2
+  ],
+  [
+   "ai_023_007",
+   8
+  ],
+  [
+   "ai_027_008",
+   67
+  ],
+  [
+   "ai_029_005",
+   13
+  ],
+  [
+   "ai_029_005",
+   593
+  ],
+  [
+   "ai_045_010",
+   3
+  ],
+  [
+   "ai_045_010",
+   69
+  ],
+  [
+   "ai_050_002",
+   1
+  ],
+  [
+   "ai_054_007",
+   5
+  ],
+  [
+   "ai_054_007",
+   47
+  ]
+ ],
+ "excluded_objects": [
+  {
+   "scene": "ai_003_004",
+   "instance_id": 46,
+   "name": "door",
+   "reason": "thin door sliver",
+   "round": 1
+  },
+  {
+   "scene": "ai_004_001",
+   "instance_id": 11,
+   "name": "sink",
+   "reason": "bidet-like fixture; sink category uncertain",
+   "round": 1
+  },
+  {
+   "scene": "ai_006_001",
+   "instance_id": 19,
+   "name": "picture",
+   "reason": "mask spans hanging scroll and sword rack",
+   "round": 1
+  },
+  {
+   "scene": "ai_006_001",
+   "instance_id": 42,
+   "name": "chair",
+   "reason": "wooden frame; not recognizable as chair",
+   "round": 1
+  },
+  {
+   "scene": "ai_011_005",
+   "instance_id": 2,
+   "name": "shelves",
+   "reason": "thin wall-shelf strip",
+   "round": 1
+  },
+  {
+   "scene": "ai_029_005",
+   "instance_id": 625,
+   "name": "counter",
+   "reason": "white counter-edge sliver",
+   "round": 1
+  },
+  {
+   "scene": "ai_045_010",
+   "instance_id": 117,
+   "name": "counter",
+   "reason": "thin distant counter strip",
+   "round": 1
+  },
+  {
+   "scene": "ai_050_002",
+   "instance_id": 5,
+   "name": "chair",
+   "reason": "dark partial silhouette; not recognizable as chair",
+   "round": 1
+  },
+  {
+   "scene": "ai_051_002",
+   "instance_id": 12,
+   "name": "sofa",
+   "reason": "sofa mostly occluded; fragmented mask",
+   "round": 1
+  },
+  {
+   "scene": "ai_051_002",
+   "instance_id": 24,
+   "name": "picture",
+   "reason": "mask spans picture and vase",
+   "round": 1
+  },
+  {
+   "scene": "ai_051_002",
+   "instance_id": 201,
+   "name": "bookshelf",
+   "reason": "low side table; not clearly a bookshelf",
+   "round": 1
+  },
+  {
+   "scene": "ai_052_010",
+   "instance_id": 92,
+   "name": "window",
+   "reason": "mask covers two windows",
+   "round": 1
+  },
+  {
+   "scene": "ai_052_010",
+   "instance_id": 145,
+   "name": "cabinet",
+   "reason": "cabinet seen through glass wall",
+   "round": 1
+  },
+  {
+   "scene": "ai_054_003",
+   "instance_id": 5,
+   "name": "cabinet",
+   "reason": "cabinets seen through glass, two pieces",
+   "round": 1
+  },
+  {
+   "scene": "ai_054_007",
+   "instance_id": 205,
+   "name": "desk",
+   "reason": "fragmented mask behind plants; unclear desk",
+   "round": 1
+  },
+  {
+   "scene": "ai_054_007",
+   "instance_id": 47,
+   "name": "shelves",
+   "reason": "mask covers two separate wall shelves",
+   "round": 2
+  }
+ ]
+}

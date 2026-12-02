@@ -1,0 +1,7 @@
+{
+ "created": "2026-11-30T00:41:07",
+ "items_jsonl_sha256": "205b9879c2cb6cc20a3f6d67261f5da1e6760b6c47634f19f75a54be96b44e32",
+ "qa_exclusions_v2_sha256": "0d66a42abcf77f115fb6acde305414ac110d75c1ee9f845ef430979d23a82101",
+ "n_items": 31,
+ "note": "Re-test cohort frozen before questions were written and before any model inference."
+}

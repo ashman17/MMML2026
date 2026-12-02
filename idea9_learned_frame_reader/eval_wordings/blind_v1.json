@@ -1,0 +1,37 @@
+{
+  "image": [
+    "Between the first picture and the second, did the {t} shift toward the left edge of the frame, toward the right edge, or stay put?",
+    "In terms of on-screen position, which way did the {t} move from view 1 to view 2?",
+    "Looking only at pixel coordinates, did the {t} drift left, drift right, or hold its place in the image from the first shot to the second?",
+    "Ignoring whether the camera or the object caused it, where does the {t} sit in the second photo compared to the first: further left, further right, or in the same spot?",
+    "From the viewer's point of view, did the {t} appear to slide left or right within the picture between the two shots, or not appear to move?",
+    "If you laid the second photo directly on top of the first, would the {t} land to the left of, to the right of, or exactly on its earlier position?",
+    "Measured in image space, what is the horizontal direction of the {t}'s displacement from frame 1 to frame 2?",
+    "Which horizontal direction, if any, did the {t}'s apparent position within the frame shift between the two views?",
+    "Comparing the two snapshots purely as flat pictures, did the {t} move toward the left side, toward the right side, or not at all?",
+    "Whatever the cause, how did the {t}'s screen location change horizontally from the first image to the second?",
+    "Treating each photo as a 2D canvas, which way did the {t} travel sideways from the earlier picture to the later one?",
+    "As it shows up in the second shot versus the first, is the {t} drawn more to the left, more to the right, or at the same horizontal spot, no matter who or what moved?"
+  ],
+  "scene": [
+    "Discounting any camera movement, did the {t} physically move left, move right, or remain still, relative to the first camera's left-right direction?",
+    "In the real world, using the first view's left and right as the reference, which way did the {t} actually move?",
+    "Setting aside any shift caused by the camera moving, did the {t} itself travel to the left, to the right, or stay where it was, as judged from the original viewpoint?",
+    "In a camera-independent world frame aligned with view 1's horizontal axis, what was the {t}'s direction of motion?",
+    "Was the {t} actually displaced within the room toward the left or the right between the shots, with left and right defined as they appear in the first photo, or did it stay where it was?",
+    "Correcting for the camera's own motion, in which horizontal direction did the {t} genuinely move, taking the first camera's orientation as the fixed axis?",
+    "If the camera had stayed exactly where it was for the first shot, which way would the {t} have been seen to move?",
+    "Relative to the stationary surroundings, did the {t} move leftward or rightward from the perspective of the first viewpoint, or not move at all?",
+    "Physically speaking, with the horizontal axis locked to the initial camera pose, which way did the {t} go?",
+    "Ignoring apparent motion from camera panning or translation, what was the true sideways movement of the {t} in the world, measured along view 1's left-right axis?",
+    "From the standpoint of an observer who never left the first camera position, did the {t} itself shift left, shift right, or stay put?",
+    "In world coordinates anchored to the first camera's left-right direction, how did the {t} move horizontally?"
+  ],
+  "suffix": [
+    "Answer with only one word: left, right, or still.",
+    "Respond with exactly one of the following: left, right, still.",
+    "Reply using a single word chosen from left, right, or still, with no explanation.",
+    "Give your answer as just one of these options and nothing else: left / right / still."
+  ],
+  "author_note": "These wordings were written blind, without reading any code, prompts, or files in the idea9_learned_frame_reader project."
+}

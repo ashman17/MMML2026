@@ -1,0 +1,617 @@
+{
+ "router": {
+  "v3": {
+   "p0d-0000": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0001": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0002": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0003": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0004": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"camera that took Image 2\", \"anchor\": \"camera that took Image 1\", \"north_kind\": \"camera\", \"north_view\": 1, \"north_dir\": \"dominant direction\"}"
+   },
+   "p0d-0005": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0006": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0007": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"camera of Image 2\", \"anchor\": \"camera of Image 1\", \"north_kind\": \"camera\", \"north_view\": 1}"
+   },
+   "p0d-0008": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0009": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"camera that took Image 1\", \"anchor\": null, \"stand_at\": \"camera that took Image 2\", \"facing_kind\": \"camera\", \"facing_view\": 2, \"turn\": \"none\"}"
+   },
+   "p0d-0010": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0011": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"camera\", \"anchor\": null, \"stand_at\": null, \"facing_kind\": \"camera\", \"facing_view\": 1, \"turn\": \"none\"}"
+   },
+   "p0d-0012": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"camera 2\", \"anchor\": null, \"ego_view\": 1}"
+   },
+   "p0d-0013": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0014": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0015": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0016": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0017": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0018": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0019": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0020": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"object\", \"anchor\": null, \"ego_view\": 1}"
+   },
+   "p0d-0021": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"sofa\", \"anchor\": \"counter\", \"ego_view\": 1}"
+   },
+   "p0d-0022": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"toilet\", \"anchor\": null, \"north_kind\": \"camera\", \"north_view\": 2}"
+   },
+   "p0d-0023": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0024": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"sink\", \"anchor\": null, \"stand_at\": null, \"facing_kind\": \"camera\", \"facing_view\": 2, \"turn\": \"none\"}"
+   },
+   "p0d-0025": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0026": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0027": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"TV\", \"ego_view\": 1}"
+   },
+   "p0d-0028": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0029": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0030": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"shelf\", \"anchor\": null, \"facing_kind\": \"camera\", \"facing_view\": 1, \"turn\": \"none\"}"
+   },
+   "p0d-0031": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"lamp\", \"anchor\": null, \"stand_at\": null, \"facing_kind\": \"camera\", \"facing_view\": 1, \"turn\": \"none\"}"
+   },
+   "p0d-0032": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0033": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"table\", \"anchor\": null, \"north_kind\": \"camera\", \"north_view\": 1}"
+   },
+   "p0d-0034": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0035": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"stool\", \"anchor\": null, \"north_kind\": \"camera\", \"north_view\": 2}"
+   },
+   "p0d-0036": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0037": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0038": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0039": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"cabinet\", \"anchor\": null, \"ego_view\": 2}"
+   },
+   "p0d-0040": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0041": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"sofa\", \"anchor\": null, \"ego_view\": 1}"
+   },
+   "p0d-0042": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"door\", \"anchor\": null, \"north_kind\": \"camera\", \"north_view\": 1}"
+   },
+   "p0d-0043": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0044": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"sofa\", \"anchor\": null, \"stand_at\": null, \"facing_kind\": \"camera\", \"facing_view\": 1, \"turn\": \"none\"}"
+   },
+   "p0d-0045": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0046": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0047": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0048": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0049": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"table\", \"anchor\": \"TV\", \"north_kind\": \"camera\", \"north_view\": 2}"
+   },
+   "p0d-0050": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"TV\", \"anchor\": \"sofa\", \"north_kind\": \"camera\", \"north_view\": 1}"
+   },
+   "p0d-0051": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"table\", \"anchor\": \"TV\", \"north_kind\": \"facing\", \"north_subject\": \"TV\", \"north_dir\": \"southeast\"}"
+   },
+   "p0d-0052": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0053": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"door\", \"anchor\": null, \"north_kind\": \"camera\", \"north_view\": 4}"
+   },
+   "p0d-0054": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0055": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"table\", \"anchor\": null, \"ego_view\": 1}"
+   },
+   "p0d-0056": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0057": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0058": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"stool\", \"anchor\": null, \"stand_at\": \"cabinet\", \"facing_kind\": \"away\", \"facing_object\": \"table\", \"turn\": \"none\"}"
+   },
+   "p0d-0059": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"sofa\", \"anchor\": null, \"stand_at\": \"TV\", \"facing_kind\": \"away\", \"facing_object\": \"fireplace\", \"turn\": \"none\"}"
+   },
+   "p0d-0060": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"table\", \"anchor\": \"TV\", \"north_kind\": \"relation\", \"north_subject\": \"TV\", \"north_ref\": \"chair\", \"north_dir\": \"west\"}"
+   },
+   "p0d-0061": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"sofa\", \"anchor\": \"TV\", \"north_kind\": \"relation\", \"north_subject\": \"fireplace\", \"north_ref\": \"TV\", \"north_dir\": \"northeast\"}"
+   },
+   "p0d-0062": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"door\", \"anchor\": \"lamp\", \"north_kind\": \"relation\", \"north_subject\": \"table\", \"north_ref\": \"lamp\", \"north_dir\": \"north\"}"
+   },
+   "p0d-0063": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"stool\", \"anchor\": \"table\", \"north_kind\": \"relation\", \"north_subject\": \"cabinet\", \"north_ref\": \"table\", \"north_dir\": \"southwest\"}"
+   },
+   "p0d-0064": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0065": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0066": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0067": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"camera\", \"anchor\": null, \"stand_at\": \"camera\", \"facing_kind\": \"camera\", \"facing_view\": 1, \"turn\": \"none\"}"
+   },
+   "p0d-0068": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0069": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"camera\", \"anchor\": null, \"ego_view\": 6}"
+   },
+   "p0d-0070": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"table\", \"anchor\": \"TV\", \"ego_view\": 2}"
+   },
+   "p0d-0071": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"table\", \"anchor\": \"chair\", \"ego_view\": 1}"
+   },
+   "p0d-0072": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"bathtub\", \"anchor\": \"toilet\", \"ego_view\": 2}"
+   },
+   "p0d-0073": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"TV\", \"anchor\": \"stool\", \"ego_view\": 1}"
+   },
+   "p0d-0074": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"refrigerator\", \"anchor\": \"table\", \"ego_view\": 2}"
+   },
+   "p0d-0075": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"door\", \"anchor\": null, \"stand_at\": null, \"facing_kind\": \"camera\", \"facing_view\": 2}"
+   },
+   "p0d-0076": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"picture\", \"anchor\": \"door\", \"ego_view\": 1}"
+   },
+   "p0d-0077": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"TV\", \"anchor\": null, \"stand_at\": \"photographer\", \"facing_kind\": \"camera\", \"facing_view\": 1, \"turn\": \"none\"}"
+   },
+   "p0d-0078": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"sofa\", \"anchor\": \"door\", \"ego_view\": 2}"
+   },
+   "p0d-0079": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"stool\", \"anchor\": \"TV\", \"north_kind\": \"facing\", \"north_subject\": \"TV\", \"north_dir\": \"south\"}"
+   },
+   "p0d-0080": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"table\", \"anchor\": \"TV\", \"north_kind\": \"facing\", \"north_subject\": \"TV\", \"north_dir\": \"northwest\"}"
+   },
+   "p0d-0081": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"fireplace\", \"anchor\": \"TV\", \"north_kind\": \"facing\", \"north_subject\": \"TV\", \"north_dir\": \"east\"}"
+   },
+   "p0d-0082": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"sofa\", \"anchor\": \"picture\", \"north_kind\": \"camera\", \"north_view\": null, \"north_dir\": \"east\"}"
+   },
+   "p0d-0083": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"stool\", \"anchor\": \"table\", \"north_kind\": \"facing\", \"north_subject\": \"TV\", \"north_dir\": \"north\"}"
+   },
+   "p0d-0084": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"door\", \"anchor\": \"picture\", \"north_kind\": \"facing\", \"north_subject\": \"picture\", \"north_dir\": \"west\"}"
+   },
+   "p0d-0085": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"table\", \"anchor\": \"door\", \"north_kind\": \"camera\", \"north_view\": null, \"north_dir\": \"southeast\"}"
+   },
+   "p0d-0086": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"door\", \"anchor\": \"picture\", \"north_kind\": \"camera\", \"north_view\": null, \"north_dir\": \"northeast\"}"
+   },
+   "p0d-0087": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"door\", \"anchor\": null, \"stand_at\": \"cabinet\", \"facing_kind\": \"toward\", \"facing_object\": \"sofa\", \"turn\": \"none\"}"
+   },
+   "p0d-0088": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"door\", \"anchor\": null, \"stand_at\": \"lamp\", \"facing_kind\": \"toward\", \"facing_object\": \"bookshelf\", \"turn\": \"none\"}"
+   },
+   "p0d-0089": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"TV\", \"anchor\": null, \"stand_at\": \"sofa\", \"facing_kind\": \"toward\", \"facing_object\": \"bookshelf\", \"turn\": \"none\"}"
+   },
+   "p0d-0090": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"washing machine\", \"anchor\": null, \"stand_at\": \"toilet\", \"facing_kind\": \"away\", \"facing_object\": \"sink\", \"turn\": \"none\"}"
+   },
+   "p0d-0091": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"lamp\", \"anchor\": null, \"stand_at\": \"sofa\", \"facing_kind\": \"toward\", \"facing_object\": \"table\", \"turn\": \"none\"}"
+   },
+   "p0d-0092": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"door\", \"anchor\": \"sofa\", \"north_kind\": \"relation\", \"north_subject\": \"cabinet\", \"north_ref\": \"sofa\", \"north_dir\": \"northeast\"}"
+   },
+   "p0d-0093": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"sofa\", \"anchor\": \"TV\", \"north_kind\": \"relation\", \"north_subject\": \"table\", \"north_ref\": \"TV\", \"north_dir\": \"north\"}"
+   },
+   "p0d-0094": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"bookshelf\", \"anchor\": \"table\", \"north_kind\": \"relation\", \"north_subject\": \"sofa\", \"north_ref\": \"table\", \"north_dir\": \"south\"}"
+   },
+   "p0d-0095": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"door\", \"anchor\": \"lamp\", \"north_kind\": \"relation\", \"north_subject\": \"table\", \"north_ref\": \"lamp\", \"north_dir\": \"southwest\"}"
+   },
+   "p0d-0096": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"toilet\", \"anchor\": \"sink\", \"north_kind\": \"relation\", \"north_subject\": \"sink\", \"north_ref\": \"washing machine\", \"north_dir\": \"southwest\"}"
+   },
+   "p0d-0097": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"picture\", \"anchor\": \"door\", \"north_kind\": \"relation\", \"north_subject\": \"sofa\", \"north_ref\": \"door\", \"north_dir\": \"southwest\"}"
+   },
+   "p0d-0098": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"table\", \"anchor\": \"door\", \"north_kind\": \"relation\", \"north_subject\": \"picture\", \"north_ref\": \"door\", \"north_dir\": \"northeast\"}"
+   },
+   "p0d-0099": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"table\", \"anchor\": \"sofa\", \"north_kind\": \"relation\", \"north_subject\": \"cabinet\", \"north_ref\": \"sofa\", \"north_dir\": \"southwest\"}"
+   }
+  },
+  "l8": {
+   "p0d-0000": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0001": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0002": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0003": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0004": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"Image 2\", \"anchor\": \"Image 1\", \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0005": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0006": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0007": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0008": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0009": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0010": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0011": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"camera that took Image 2\", \"anchor\": \"camera of Image 1\", \"ego_view\": 1, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0012": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0013": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0014": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0015": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0016": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0017": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0018": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0019": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0020": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0021": {
+    "raw": "{\"frame\": \"ego\", \"target\": null, \"anchor\": null, \"ego_view\": 1, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0022": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"toilet\", \"anchor\": null, \"ego_view\": 2, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0023": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0024": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"sink\", \"anchor\": null, \"ego_view\": 2, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0025": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"TV\", \"anchor\": null, \"ego_view\": 1, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0026": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0027": {
+    "raw": "{\"frame\": \"ego\", \"target\": null, \"anchor\": null, \"ego_view\": 1, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0028": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0029": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0030": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"shelf\", \"anchor\": null, \"ego_view\": 1, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0031": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"lamp\", \"anchor\": null, \"ego_view\": 1, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0032": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0033": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"table\", \"anchor\": \"Image 1\", \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0034": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0035": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"stool\", \"anchor\": null, \"ego_view\": 2, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0036": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"cabinet\", \"anchor\": null, \"ego_view\": 1, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0037": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"chair\", \"anchor\": null, \"ego_view\": 1, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0038": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"sink\", \"anchor\": null, \"ego_view\": 1, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0039": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0040": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0041": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"sofa\", \"anchor\": null, \"ego_view\": 1, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0042": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"door\", \"anchor\": null, \"ego_view\": 1, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0043": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"chair\", \"anchor\": null, \"ego_view\": 2, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0044": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0045": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0046": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0047": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0048": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0049": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"table\", \"anchor\": \"TV\", \"ego_view\": 2, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0050": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"TV\", \"anchor\": \"sofa\", \"ego_view\": 1, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0051": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0052": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"toilet\", \"anchor\": null, \"ego_view\": 1, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0053": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0054": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0055": {
+    "raw": "{\"frame\": \"ego\", \"target\": null, \"anchor\": null, \"ego_view\": 1, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0056": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0057": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"stove\", \"anchor\": null, \"ego_view\": 1, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0058": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"stool\", \"anchor\": \"cabinet\", \"ego_view\": null, \"pivot\": \"table\", \"pivot_ref\": null, \"pivot_dir\": \"back\"}"
+   },
+   "p0d-0059": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"sofa\", \"anchor\": \"TV\", \"ego_view\": null, \"pivot\": \"fireplace\", \"pivot_ref\": null, \"pivot_dir\": \"back\"}"
+   },
+   "p0d-0060": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"table\", \"anchor\": \"TV\", \"ego_view\": null, \"pivot\": \"chair\", \"pivot_ref\": \"TV\", \"pivot_dir\": \"east\"}"
+   },
+   "p0d-0061": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"sofa\", \"anchor\": \"TV\", \"ego_view\": null, \"pivot\": \"fireplace\", \"pivot_ref\": \"TV\", \"pivot_dir\": \"northeast\"}"
+   },
+   "p0d-0062": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"door\", \"anchor\": \"lamp\", \"ego_view\": null, \"pivot\": \"table\", \"pivot_ref\": \"lamp\", \"pivot_dir\": \"north\"}"
+   },
+   "p0d-0063": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"stool\", \"anchor\": \"table\", \"ego_view\": null, \"pivot\": \"cabinet\", \"pivot_ref\": \"table\", \"pivot_dir\": \"southwest\"}"
+   },
+   "p0d-0064": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0065": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0066": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0067": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0068": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0069": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0070": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"table\", \"anchor\": \"TV\", \"ego_view\": 2, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0071": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"table\", \"anchor\": \"chair\", \"ego_view\": 1, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0072": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"bathtub\", \"anchor\": \"toilet\", \"ego_view\": 2, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0073": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"TV\", \"anchor\": \"stool\", \"ego_view\": 1, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0074": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"refrigerator\", \"anchor\": \"table\", \"ego_view\": 2, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0075": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0076": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"picture\", \"anchor\": \"door\", \"ego_view\": 1, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0077": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"TV\", \"anchor\": \"sofa\", \"ego_view\": 1, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0078": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"sofa\", \"anchor\": \"door\", \"ego_view\": 2, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0079": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0080": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0081": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0082": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0083": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0084": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0085": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0086": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0087": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"door\", \"anchor\": \"cabinet\", \"ego_view\": null, \"pivot\": \"sofa\", \"pivot_ref\": null, \"pivot_dir\": \"front\"}"
+   },
+   "p0d-0088": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"door\", \"anchor\": \"lamp\", \"ego_view\": null, \"pivot\": \"bookshelf\", \"pivot_ref\": null, \"pivot_dir\": \"front\"}"
+   },
+   "p0d-0089": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"TV\", \"anchor\": \"sofa\", \"ego_view\": null, \"pivot\": \"bookshelf\", \"pivot_ref\": null, \"pivot_dir\": \"front\"}"
+   },
+   "p0d-0090": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"washing machine\", \"anchor\": \"toilet\", \"ego_view\": null, \"pivot\": \"sink\", \"pivot_ref\": null, \"pivot_dir\": \"back\"}"
+   },
+   "p0d-0091": {
+    "raw": "{\"frame\": \"observer\", \"target\": \"lamp\", \"anchor\": \"sofa\", \"ego_view\": null, \"pivot\": \"table\", \"pivot_ref\": null, \"pivot_dir\": \"front\"}"
+   },
+   "p0d-0092": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"door\", \"anchor\": \"sofa\", \"ego_view\": null, \"pivot\": \"cabinet\", \"pivot_ref\": \"sofa\", \"pivot_dir\": \"northeast\"}"
+   },
+   "p0d-0093": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"sofa\", \"anchor\": \"TV\", \"ego_view\": null, \"pivot\": \"table\", \"pivot_ref\": \"TV\", \"pivot_dir\": \"north\"}"
+   },
+   "p0d-0094": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"bookshelf\", \"anchor\": \"table\", \"ego_view\": null, \"pivot\": \"sofa\", \"pivot_ref\": \"table\", \"pivot_dir\": \"south\"}"
+   },
+   "p0d-0095": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"door\", \"anchor\": \"lamp\", \"ego_view\": null, \"pivot\": \"table\", \"pivot_ref\": \"lamp\", \"pivot_dir\": \"southwest\"}"
+   },
+   "p0d-0096": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"toilet\", \"anchor\": \"sink\", \"ego_view\": null, \"pivot\": \"washing machine\", \"pivot_ref\": \"sink\", \"pivot_dir\": \"northeast\"}"
+   },
+   "p0d-0097": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"picture\", \"anchor\": \"door\", \"ego_view\": null, \"pivot\": \"sofa\", \"pivot_ref\": \"door\", \"pivot_dir\": \"southwest\"}"
+   },
+   "p0d-0098": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"table\", \"anchor\": \"door\", \"ego_view\": null, \"pivot\": \"picture\", \"pivot_ref\": \"door\", \"pivot_dir\": \"northeast\"}"
+   },
+   "p0d-0099": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"table\", \"anchor\": \"sofa\", \"ego_view\": null, \"pivot\": \"cabinet\", \"pivot_ref\": \"sofa\", \"pivot_dir\": \"southwest\"}"
+   }
+  }
+ },
+ "seconds": 412.047795898,
+ "meta": {
+  "job": "route",
+  "qfile": "payloads/dev_route.jsonl",
+  "qfile_sha256": "c5aed2ca42a02bb69a8147c38e867af077697d30088475f9b4f0c5738287e8b0",
+  "n": 100,
+  "router_v3_sha256": "2de91f95cff783fe52633a0d90beb380ab14246d21ccf642c257f7dddc1d0d15",
+  "p2_prompts_sha256": "9c7427b54134045547e25b5b9dc19f6ae8bdc95e29d14ec7c14a9c944bc3c39f"
+ }
+}

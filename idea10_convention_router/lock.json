@@ -1,0 +1,69 @@
+{
+ "system": {
+  "locked_at": "2026-12-01T13:50:10",
+  "files": {
+   "PLAN.md": "4f933f81a097aeb1de304f299b27c18d2c90601fcef1b5f5d565f97aae3ad440",
+   "SCHEMA.md": "593470831023b65446ba43f6541e0fdb65c6486e0d89b86c77b97335b824dff1",
+   "frames_v3.py": "cd0abba247ee8294a53159c5d751219b32f91eac0756c2ee104cd4e9889c4484",
+   "router_v3.py": "2de91f95cff783fe52633a0d90beb380ab14246d21ccf642c257f7dddc1d0d15",
+   "framefit.py": "d97d6023466502718f0a50ebbbbdea6f9f2612ee80b9dd025efa720e92778275",
+   "pipeline_v3.py": "8a0615f980b3ce1da969148ffb6e7eaf494876cd3f70feb303b6343bf75ea34e",
+   "orientation.py": "01e5921c3c26899ec11247ef7de36ae0adc5aa0185cb9498b6128e6ce5cf017c",
+   "mismatch.py": "ebce4f3b676127d958063c09d1ab3757d6e1c771b1260ebf90e2223f4000a168",
+   "stats.py": "ed7e0079eac17db3405d209e5bc6a316f78625d6f5cb35ff41a274e8a85ac8d9",
+   "modal_text.py": "c6c51a60b93270646ec0d8a59c65a9c091c12fdfb5f1045786f4d2379aea5df7",
+   "modal_vlm.py": "241c7afebf24edcbdd9a3c3cb883fbdaa629c90c111fa57775552c051ccfaaa0",
+   "dev/score_dev.py": "223bce596844dd919d1a692c53311e232f05bc4148fefe51ea5b738460ed96c3"
+  },
+  "upstream_read_only": {
+   "idea8_two_obj_routing/router_v2.py": "a013c3aac17be3f55dcd535045c106d53cd9709c48b143cfa7fa2b6caf868607",
+   "idea8_two_obj_routing/identity.py": "bb238aca262aacada83c4f7b7cb15469df97dd6f18f2b86c199cc859471b2333",
+   "idea8_two_obj_routing/analyze.py": "47f13364106fa461144792dfceb9c40d14a1fce762c1e6ad91fbfd4aa847d6ea",
+   "idea8_two_obj_routing/modal_recall.py": "24066f170b0868a11325bfdd896554d26f4daa26ddf76bd355a993b6dbf9f896",
+   "idea8_two_obj_routing/modal_pilot.py": "1c486672207381e30180bde06e060434880067757a117324e99ada69a4797acd",
+   "idea8_two_obj_routing/recall/analyze_recall.py": "633ef0b376f0de975365eeadc95ef5e59afa415dabc50101a22ab6606615c7a1",
+   "idea8_two_obj_routing/cohort/frames.py": "2437e2a58b8663a3b05325889e80bde4454fbfc675241d3c4238b9786b9af3e4"
+  },
+  "router_v3_prompt_sha256": "74cd22cdae4569c8d93e84d13be60aa94f01b867ecded78d3b69625565608fb4",
+  "framefit_tau": 0.95,
+  "stability_gate": {
+   "t4": 0.8,
+   "t1": -2.0
+  },
+  "qwen": {
+   "repo": "Qwen/Qwen3-VL-8B-Instruct",
+   "rev": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b"
+  },
+  "note": "router v3 prompt rev1; framefit audit rev1; tau by pre-registered dev rule; dev results in RESEARCH_REPORT.md"
+ },
+ "test": {
+  "locked_at": "2026-12-01T15:46:32",
+  "files": {
+   "abstain_specs.jsonl": "4cd9a68d9fe0f82de8f4d96f777a1eef8eb2ab4470c61cf6b7244449652c3cf1",
+   "build/candidates.jsonl": "7b8826466795c739920b1c91409f1245ebac00a143a9a733f3d9e433b3455cb8",
+   "build/items_round1.jsonl": "4d50ff27f164ba95e6e6be9f36634b72860f152f6029c99198944abd46140c13",
+   "build/items_round2.jsonl": "337fea35f5546e1e7b830270a3b0b3bef3da087ac2814641f6369be666f1d974",
+   "build/items_round3.jsonl": "0be7f8054af9c1fa8d4ceb7abc609a88d06e4aab0432be2580fd5bf9383fdccb",
+   "build/items_round4.jsonl": "e979c1658c298b248064283cc9521e8c9e241476fc11edcb81d1db674ba2af2f",
+   "build/shortlist.jsonl": "d52784b296bd130a04d0ff9af88ab0ca83d17ce978e4043c5a10fd2ef36b1e6a",
+   "gold.jsonl": "5f294520c302278038292eef0e95159b75dba807806eb0ce0cf07e415fe01613",
+   "items.jsonl": "e18b91ce58343f0ab6068d2bc84e97159c030008c63cdad0bee93d872c4533de",
+   "questions.jsonl": "ca41034d50415b3c868c126472c29fcf875148a255d9b9bda6624f7179b344e2",
+   "verify_meta.jsonl": "0a4a1e6f2df57bf34e0c0482478619483d591f0e89df7498a162a65381f89eba",
+   "verify_pairs.jsonl": "46a3cbc0c95e56fbd0a04fa38ecc58ff53c1d51d5bc21107b8936a950c5b1bbf",
+   "wordings.jsonl": "cc4cfe5d11367830589ef5877d69a2643d3c585429a9dcccaaf316e988070b1d",
+   "writer_specs.jsonl": "ad313e727dd418d4a01aaadb2b2a9bc48e359be95af3d19c7d9a6a3f6a1549a5",
+   "build/build_report.json": "6b4ace6ab251ff302fd68e6a77f793951dc2adad7e0dbe9e8fa38df23d9184cb",
+   "build/camera_frames.json": "bab3ae1a92decd985c0d8ef36e7c4078d575c0c7944affb5f74735476953181c",
+   "build/facing_review.json": "46d4af34ad4f3643a25a049d7555031da5929b9b30f87da1a4a97314faa2158f",
+   "build/freeze.json": "b65be869f88dc6b36b47af61cb0a0897a81930ce969aff9e76db5720cb892783",
+   "build/qa_exclusions.json": "db27db2fcedf7703d0a60f4fef63ac9c4af046ed928f68950a59527c796de75b",
+   "build/scenes.json": "3d3341c5e8c9fa149363c42d2b4bba6e2886f37482b226bc70cfdf459b6a6be0",
+   "wording_review.json": "b6e76ecda70aca5cb5526ee3d98f22875295f2b3db6471a39eb739ad970328c3"
+  },
+  "modal_extract_py_sha256": "9394d400b53ee43f3b3c6b43fac179f883f663ca62a668a4265fce6718137203",
+  "run_test_py_sha256": "0c54331b8b1783bb08619fdd79ebc2440e98f2d2e75fb8ae2f061d40c239eb94",
+  "plan_md_sha256_at_test_lock": "534a90fa4665dbc1a9151ec6663717a3c6599201da09ef78361f14c4f45f0ae9",
+  "note": "54 items + 30 abstention; blind wordings hand-checked; G3 pairs seeded; before any test inference"
+ }
+}

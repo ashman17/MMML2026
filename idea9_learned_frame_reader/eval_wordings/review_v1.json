@@ -1,0 +1,11 @@
+{
+ "file": "eval_wordings/blind_v1.json",
+ "sha256": "f59c3eb062b5b3cccf1124e1772469b84ea831b90a1090b9fea00fc93f323962",
+ "reviewer": "main session, by hand, 2026-11-30",
+ "exclusions": [],
+ "notes": [
+  "scene[6] (#7) is a counterfactual static-camera wording of the scene frame; kept",
+  "author agent was instructed not to read the project and only wrote this file"
+ ],
+ "overlap_with_train_templates": 0
+}

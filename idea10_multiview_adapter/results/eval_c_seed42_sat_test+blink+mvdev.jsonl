@@ -1,0 +1,696 @@
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_0", "n_images": 2, "gold": "C", "pred": "A", "correct": false, "response": "``A``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_1", "n_images": 2, "gold": "B", "pred": "D", "correct": false, "response": "``D``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_2", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_3", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_4", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_5", "n_images": 2, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_6", "n_images": 2, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_7", "n_images": 2, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_8", "n_images": 2, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_9", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_10", "n_images": 2, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_11", "n_images": 2, "gold": "C", "pred": "D", "correct": false, "response": "``D``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_12", "n_images": 2, "gold": "A", "pred": "C", "correct": false, "response": "``C``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_13", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_14", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_15", "n_images": 2, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_16", "n_images": 2, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_17", "n_images": 2, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_18", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_19", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_20", "n_images": 2, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_21", "n_images": 2, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_22", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_23", "n_images": 2, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_82", "n_images": 2, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_83", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_84", "n_images": 2, "gold": "D", "pred": "C", "correct": false, "response": "``C``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_85", "n_images": 2, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_86", "n_images": 2, "gold": "D", "pred": "C", "correct": false, "response": "``C``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_87", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_88", "n_images": 2, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_89", "n_images": 2, "gold": "C", "pred": "A", "correct": false, "response": "``A``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_100", "n_images": 2, "gold": "C", "pred": "A", "correct": false, "response": "``A``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_101", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_102", "n_images": 2, "gold": "A", "pred": "D", "correct": false, "response": "``D``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_103", "n_images": 2, "gold": "A", "pred": "D", "correct": false, "response": "``D``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_104", "n_images": 2, "gold": "C", "pred": "A", "correct": false, "response": "``A``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_105", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "group": "obj_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_140", "n_images": 2, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_141", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_142", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_143", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_144", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_145", "n_images": 2, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_146", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "sat_test", "item_id": "SAT_test_147", "n_images": 2, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "group": "cam_motion"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_0", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_1", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_2", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_3", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_4", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_5", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_6", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_7", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_8", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_9", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_10", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_11", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_12", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_13", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_14", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_15", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_16", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_17", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_18", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_19", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_20", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_21", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_22", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_23", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_24", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_25", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_26", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_27", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_28", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_29", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_30", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_31", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_32", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_33", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_34", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_35", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_36", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_37", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_38", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_39", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_40", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_41", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_42", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_43", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_44", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_45", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_46", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_47", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_48", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_49", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_50", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_51", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_52", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_53", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_54", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_55", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_56", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_57", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_58", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_59", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_60", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_61", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_62", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_63", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_64", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_65", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_66", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_67", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_68", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_69", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_70", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_71", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_72", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_73", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_74", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_75", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_76", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_77", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_78", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_79", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_80", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_81", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_82", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_83", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_84", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_85", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_86", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_87", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_88", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_89", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_90", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_91", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_92", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_93", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_94", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_95", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_96", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_97", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_98", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_99", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_100", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_101", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_102", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_103", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_104", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_105", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_106", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_107", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_108", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_109", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_110", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_111", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_112", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_113", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_114", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_115", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_116", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_117", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_118", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_119", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_120", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_121", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_122", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_123", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_124", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_125", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_126", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_127", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_128", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_129", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_130", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_131", "n_images": 2, "gold": "B", "pred": "B", "correct": true, "response": "``B``"}
+{"arm": "c", "seed": 42, "set": "blink", "item_id": "blink_132", "n_images": 2, "gold": "A", "pred": "A", "correct": true, "response": "``A``"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_0_0", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 4, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_0_1", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 4, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_1_0", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 5, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_1_1", "n_images": 5, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "family": "rotation", "n_views": 5, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_2_0", "n_images": 4, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 4, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_2_1", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 4, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_0_0", "n_images": 6, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 6, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_0_1", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 6, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_1_0", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 5, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_1_1", "n_images": 5, "gold": "A", "pred": "B", "correct": false, "response": "``B``", "family": "rotation", "n_views": 5, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_2_0", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 3, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_2_1", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 3, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_0_0", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 6, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_0_1", "n_images": 6, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 6, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_1_0", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 5, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_1_1", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 5, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_2_0", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 6, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_2_1", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 6, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_0_0", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 3, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_2_0", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 5, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_2_1", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 5, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_0_0", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 5, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_0_1", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 5, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_1_0", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 3, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_1_1", "n_images": 3, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 3, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_2_0", "n_images": 6, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 6, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_2_1", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 6, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_0_0", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 3, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_0_1", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 3, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_1_0", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 5, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_1_1", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 5, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_2_0", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 4, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_2_1", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 4, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_0_0", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 5, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_0_1", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 5, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_1_0", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 6, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_1_1", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 6, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_2_0", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 4, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_2_1", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 4, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_0_0", "n_images": 6, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 6, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_0_1", "n_images": 6, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 6, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_1_0", "n_images": 3, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 3, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_1_1", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 3, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_2_0", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 4, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_2_1", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 4, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_0_0", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 5, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_0_1", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 5, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_1_0", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 4, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_1_1", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 4, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_2_0", "n_images": 6, "gold": "C", "pred": "B", "correct": false, "response": "``B``", "family": "rotation", "n_views": 6, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_2_1", "n_images": 6, "gold": "A", "pred": "B", "correct": false, "response": "``B``", "family": "rotation", "n_views": 6, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_0_0", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 5, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_0_1", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 5, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_1_0", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 4, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_1_1", "n_images": 4, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 4, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_2_0", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 3, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_2_1", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 3, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_0_0", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 5, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_0_1", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 5, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_1_0", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 5, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_1_1", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 5, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_2_0", "n_images": 4, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 4, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_2_1", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 4, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_0_0", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 3, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_0_1", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 3, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_1_0", "n_images": 4, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 4, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_1_1", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 4, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_2_0", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 5, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_2_1", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 5, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_0_0", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 4, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_0_1", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 4, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_1_0", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 4, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_1_1", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 4, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_2_0", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 3, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_2_1", "n_images": 3, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 3, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_0_0", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 6, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_0_1", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 6, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_1_0", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 3, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_1_1", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 3, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_2_0", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 6, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_2_1", "n_images": 6, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 6, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_0_0", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 5, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_0_1", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 5, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_1_0", "n_images": 6, "gold": "D", "pred": "A", "correct": false, "response": "``A``", "family": "rotation", "n_views": 6, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_1_1", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 6, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_0_0", "n_images": 6, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 6, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_0_1", "n_images": 6, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 6, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_1_0", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 3, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_1_1", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 3, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_2_0", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 5, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_2_1", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 5, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_0_0", "n_images": 6, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 6, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_0_1", "n_images": 6, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 6, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_1_0", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 4, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_1_1", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 4, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_2_0", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 6, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_2_1", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 6, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_0_0", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 5, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_0_1", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 5, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_1_0", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 5, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_1_1", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "rotation", "n_views": 5, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_2_0", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 3, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_2_1", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 3, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_0_0", "n_images": 5, "gold": "D", "pred": "A", "correct": false, "response": "``A``", "family": "rotation", "n_views": 5, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_0_1", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 5, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_1_0", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "rotation", "n_views": 3, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_1_1", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "rotation", "n_views": 3, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_2_0", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 5, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_2_1", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "rotation", "n_views": 5, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_0_2", "n_images": 4, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "family": "translation", "n_views": 4, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_0_3", "n_images": 4, "gold": "C", "pred": "B", "correct": false, "response": "``B``", "family": "translation", "n_views": 4, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_1_2", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "translation", "n_views": 5, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_1_3", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "translation", "n_views": 5, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_2_2", "n_images": 4, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 4, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_2_3", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "translation", "n_views": 4, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_0_2", "n_images": 6, "gold": "A", "pred": "C", "correct": false, "response": "``C``", "family": "translation", "n_views": 6, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_0_3", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 6, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_1_2", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "translation", "n_views": 5, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_1_3", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 5, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_2_2", "n_images": 3, "gold": "A", "pred": "C", "correct": false, "response": "``C``", "family": "translation", "n_views": 3, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_2_3", "n_images": 3, "gold": "C", "pred": "A", "correct": false, "response": "``A``", "family": "translation", "n_views": 3, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_0_2", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "translation", "n_views": 6, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_0_3", "n_images": 6, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "family": "translation", "n_views": 6, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_1_2", "n_images": 5, "gold": "A", "pred": "D", "correct": false, "response": "``D``", "family": "translation", "n_views": 5, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_1_3", "n_images": 5, "gold": "A", "pred": "B", "correct": false, "response": "``B``", "family": "translation", "n_views": 5, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_2_2", "n_images": 6, "gold": "D", "pred": "A", "correct": false, "response": "``A``", "family": "translation", "n_views": 6, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_2_3", "n_images": 6, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "family": "translation", "n_views": 6, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_0_1", "n_images": 3, "gold": "C", "pred": "D", "correct": false, "response": "``D``", "family": "translation", "n_views": 3, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_0_2", "n_images": 3, "gold": "B", "pred": "D", "correct": false, "response": "``D``", "family": "translation", "n_views": 3, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_1_0", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 5, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_1_1", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "translation", "n_views": 5, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_2_2", "n_images": 5, "gold": "B", "pred": "D", "correct": false, "response": "``D``", "family": "translation", "n_views": 5, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_2_3", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 5, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_0_2", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 5, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_0_3", "n_images": 5, "gold": "C", "pred": "A", "correct": false, "response": "``A``", "family": "translation", "n_views": 5, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_1_2", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "translation", "n_views": 3, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_1_3", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "translation", "n_views": 3, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_2_2", "n_images": 6, "gold": "D", "pred": "A", "correct": false, "response": "``A``", "family": "translation", "n_views": 6, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_2_3", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "translation", "n_views": 6, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_0_2", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "translation", "n_views": 3, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_0_3", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "translation", "n_views": 3, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_1_2", "n_images": 5, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "family": "translation", "n_views": 5, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_1_3", "n_images": 5, "gold": "A", "pred": "B", "correct": false, "response": "``B``", "family": "translation", "n_views": 5, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_2_2", "n_images": 4, "gold": "A", "pred": "D", "correct": false, "response": "``D``", "family": "translation", "n_views": 4, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_2_3", "n_images": 4, "gold": "A", "pred": "C", "correct": false, "response": "``C``", "family": "translation", "n_views": 4, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_0_2", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "translation", "n_views": 5, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_0_3", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "translation", "n_views": 5, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_1_2", "n_images": 6, "gold": "D", "pred": "A", "correct": false, "response": "``A``", "family": "translation", "n_views": 6, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_1_3", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 6, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_2_2", "n_images": 4, "gold": "B", "pred": "C", "correct": false, "response": "``C``", "family": "translation", "n_views": 4, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_2_3", "n_images": 4, "gold": "C", "pred": "B", "correct": false, "response": "``B``", "family": "translation", "n_views": 4, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_0_2", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 6, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_0_3", "n_images": 6, "gold": "B", "pred": "A", "correct": false, "response": "``A``", "family": "translation", "n_views": 6, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_1_2", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "translation", "n_views": 3, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_1_3", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "translation", "n_views": 3, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_2_2", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "translation", "n_views": 4, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_2_3", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "translation", "n_views": 4, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_0_2", "n_images": 5, "gold": "D", "pred": "C", "correct": false, "response": "``C``", "family": "translation", "n_views": 5, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_0_3", "n_images": 5, "gold": "D", "pred": "A", "correct": false, "response": "``A``", "family": "translation", "n_views": 5, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_1_2", "n_images": 4, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 4, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_1_3", "n_images": 4, "gold": "C", "pred": "D", "correct": false, "response": "``D``", "family": "translation", "n_views": 4, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_2_0", "n_images": 3, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 3, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_2_1", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "translation", "n_views": 3, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_0_0", "n_images": 4, "gold": "A", "pred": "C", "correct": false, "response": "``C``", "family": "translation", "n_views": 4, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_0_1", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "translation", "n_views": 4, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_1_0", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "translation", "n_views": 3, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_1_1", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "translation", "n_views": 3, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_2_2", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "translation", "n_views": 6, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_2_3", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 6, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_0_2", "n_images": 5, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "family": "translation", "n_views": 5, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_0_3", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "translation", "n_views": 5, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_1_2", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "translation", "n_views": 4, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_1_3", "n_images": 4, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 4, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_2_2", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "translation", "n_views": 3, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_2_3", "n_images": 3, "gold": "D", "pred": "A", "correct": false, "response": "``A``", "family": "translation", "n_views": 3, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_0_2", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "translation", "n_views": 5, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_0_3", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "translation", "n_views": 5, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_1_2", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 5, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_1_3", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 5, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_2_2", "n_images": 4, "gold": "D", "pred": "C", "correct": false, "response": "``C``", "family": "translation", "n_views": 4, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_2_3", "n_images": 4, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "family": "translation", "n_views": 4, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_0_2", "n_images": 3, "gold": "A", "pred": "B", "correct": false, "response": "``B``", "family": "translation", "n_views": 3, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_0_3", "n_images": 3, "gold": "C", "pred": "D", "correct": false, "response": "``D``", "family": "translation", "n_views": 3, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_1_2", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "translation", "n_views": 4, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_1_3", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "translation", "n_views": 4, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_2_2", "n_images": 5, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "family": "translation", "n_views": 5, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_2_3", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "translation", "n_views": 5, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_0_2", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "translation", "n_views": 4, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_0_3", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "translation", "n_views": 4, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_1_2", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "translation", "n_views": 4, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_1_3", "n_images": 4, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 4, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_2_2", "n_images": 3, "gold": "D", "pred": "A", "correct": false, "response": "``A``", "family": "translation", "n_views": 3, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_2_3", "n_images": 3, "gold": "C", "pred": "B", "correct": false, "response": "``B``", "family": "translation", "n_views": 3, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_0_2", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "translation", "n_views": 6, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_0_3", "n_images": 6, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "translation", "n_views": 6, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_1_2", "n_images": 3, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 3, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_1_3", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "translation", "n_views": 3, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_2_2", "n_images": 6, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "translation", "n_views": 6, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_2_3", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "translation", "n_views": 6, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_0_2", "n_images": 5, "gold": "B", "pred": "A", "correct": false, "response": "``A``", "family": "translation", "n_views": 5, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_0_3", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "translation", "n_views": 5, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_1_2", "n_images": 6, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "family": "translation", "n_views": 6, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_1_3", "n_images": 6, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "family": "translation", "n_views": 6, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_2_0", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "translation", "n_views": 3, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_2_1", "n_images": 3, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 3, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_0_2", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "translation", "n_views": 6, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_0_3", "n_images": 6, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "translation", "n_views": 6, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_1_2", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "translation", "n_views": 3, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_1_3", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "translation", "n_views": 3, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_2_2", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "translation", "n_views": 5, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_2_3", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 5, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_0_2", "n_images": 6, "gold": "B", "pred": "A", "correct": false, "response": "``A``", "family": "translation", "n_views": 6, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_0_3", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "translation", "n_views": 6, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_1_2", "n_images": 4, "gold": "B", "pred": "C", "correct": false, "response": "``C``", "family": "translation", "n_views": 4, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_1_3", "n_images": 4, "gold": "C", "pred": "D", "correct": false, "response": "``D``", "family": "translation", "n_views": 4, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_2_2", "n_images": 6, "gold": "A", "pred": "D", "correct": false, "response": "``D``", "family": "translation", "n_views": 6, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_2_3", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 6, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_0_2", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 5, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_0_3", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "translation", "n_views": 5, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_1_2", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "translation", "n_views": 5, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_1_3", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 5, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_2_2", "n_images": 3, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "translation", "n_views": 3, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_2_3", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "translation", "n_views": 3, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_0_2", "n_images": 5, "gold": "B", "pred": "D", "correct": false, "response": "``D``", "family": "translation", "n_views": 5, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_0_3", "n_images": 5, "gold": "B", "pred": "A", "correct": false, "response": "``A``", "family": "translation", "n_views": 5, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_2_2", "n_images": 5, "gold": "B", "pred": "A", "correct": false, "response": "``A``", "family": "translation", "n_views": 5, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_2_3", "n_images": 5, "gold": "B", "pred": "D", "correct": false, "response": "``D``", "family": "translation", "n_views": 5, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_0_4", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 4, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_0_5", "n_images": 4, "gold": "B", "pred": "C", "correct": false, "response": "``C``", "family": "cam_obj", "n_views": 4, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_1_4", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "cam_obj", "n_views": 5, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_1_5", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 5, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_2_4", "n_images": 4, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 4, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_2_5", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 4, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_0_4", "n_images": 6, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 6, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_0_5", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 6, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_1_4", "n_images": 5, "gold": "B", "pred": "D", "correct": false, "response": "``D``", "family": "cam_obj", "n_views": 5, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_1_5", "n_images": 5, "gold": "C", "pred": "B", "correct": false, "response": "``B``", "family": "cam_obj", "n_views": 5, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_2_4", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 3, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_2_5", "n_images": 3, "gold": "D", "pred": "A", "correct": false, "response": "``A``", "family": "cam_obj", "n_views": 3, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_0_4", "n_images": 6, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "family": "cam_obj", "n_views": 6, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_0_5", "n_images": 6, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 6, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_1_4", "n_images": 5, "gold": "C", "pred": "B", "correct": false, "response": "``B``", "family": "cam_obj", "n_views": 5, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_1_5", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 5, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_2_4", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 6, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_2_5", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 6, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_0_3", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 3, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_0_4", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 3, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_1_2", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 5, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_1_3", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 5, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_2_4", "n_images": 5, "gold": "D", "pred": "C", "correct": false, "response": "``C``", "family": "cam_obj", "n_views": 5, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_2_5", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 5, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_0_4", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 5, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_0_5", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "cam_obj", "n_views": 5, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_1_4", "n_images": 3, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 3, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_1_5", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 3, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_2_4", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 6, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_2_5", "n_images": 6, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 6, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_0_4", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 3, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_0_5", "n_images": 3, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 3, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_1_4", "n_images": 5, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "family": "cam_obj", "n_views": 5, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_1_5", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "cam_obj", "n_views": 5, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_2_4", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "cam_obj", "n_views": 4, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_2_5", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 4, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_0_4", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 5, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_0_5", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "cam_obj", "n_views": 5, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_1_4", "n_images": 6, "gold": "B", "pred": "D", "correct": false, "response": "``D``", "family": "cam_obj", "n_views": 6, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_1_5", "n_images": 6, "gold": "D", "pred": "A", "correct": false, "response": "``A``", "family": "cam_obj", "n_views": 6, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_2_4", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 4, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_2_5", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 4, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_0_4", "n_images": 6, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 6, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_0_5", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 6, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_1_4", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 3, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_1_5", "n_images": 3, "gold": "A", "pred": "B", "correct": false, "response": "``B``", "family": "cam_obj", "n_views": 3, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_2_4", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 4, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_2_5", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 4, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_0_4", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 5, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_0_5", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 5, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_1_4", "n_images": 4, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 4, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_1_5", "n_images": 4, "gold": "C", "pred": "A", "correct": false, "response": "``A``", "family": "cam_obj", "n_views": 4, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_2_2", "n_images": 3, "gold": "B", "pred": "A", "correct": false, "response": "``A``", "family": "cam_obj", "n_views": 3, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_2_3", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 3, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_0_2", "n_images": 4, "gold": "B", "pred": "C", "correct": false, "response": "``C``", "family": "cam_obj", "n_views": 4, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_0_3", "n_images": 4, "gold": "C", "pred": "B", "correct": false, "response": "``B``", "family": "cam_obj", "n_views": 4, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_1_2", "n_images": 3, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 3, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_1_3", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 3, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_2_4", "n_images": 6, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 6, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_2_5", "n_images": 6, "gold": "D", "pred": "A", "correct": false, "response": "``A``", "family": "cam_obj", "n_views": 6, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_0_4", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 5, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_0_5", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 5, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_1_4", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 4, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_1_5", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "cam_obj", "n_views": 4, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_2_4", "n_images": 3, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 3, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_2_5", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 3, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_0_4", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "cam_obj", "n_views": 5, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_0_5", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "cam_obj", "n_views": 5, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_1_4", "n_images": 5, "gold": "C", "pred": "D", "correct": false, "response": "``D``", "family": "cam_obj", "n_views": 5, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_1_5", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 5, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_2_4", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 4, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_2_5", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 4, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_0_4", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 3, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_0_5", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 3, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_1_4", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 4, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_1_5", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 4, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_2_4", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 5, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_2_5", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 5, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_0_4", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 4, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_0_5", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 4, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_1_4", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "cam_obj", "n_views": 4, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_1_5", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 4, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_2_4", "n_images": 3, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 3, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_2_5", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "cam_obj", "n_views": 3, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_0_4", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 6, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_0_5", "n_images": 6, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 6, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_1_4", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 3, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_1_5", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "cam_obj", "n_views": 3, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_2_4", "n_images": 6, "gold": "B", "pred": "A", "correct": false, "response": "``A``", "family": "cam_obj", "n_views": 6, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_2_5", "n_images": 6, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "cam_obj", "n_views": 6, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_0_4", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 5, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_0_5", "n_images": 5, "gold": "B", "pred": "D", "correct": false, "response": "``D``", "family": "cam_obj", "n_views": 5, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_1_4", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 6, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_1_5", "n_images": 6, "gold": "B", "pred": "D", "correct": false, "response": "``D``", "family": "cam_obj", "n_views": 6, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_2_2", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 3, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_2_3", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "cam_obj", "n_views": 3, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_0_4", "n_images": 6, "gold": "A", "pred": "D", "correct": false, "response": "``D``", "family": "cam_obj", "n_views": 6, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_0_5", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 6, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_1_4", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 3, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_1_5", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 3, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_2_4", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 5, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_2_5", "n_images": 5, "gold": "B", "pred": "A", "correct": false, "response": "``A``", "family": "cam_obj", "n_views": 5, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_0_4", "n_images": 6, "gold": "C", "pred": "A", "correct": false, "response": "``A``", "family": "cam_obj", "n_views": 6, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_0_5", "n_images": 6, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 6, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_1_4", "n_images": 4, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 4, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_1_5", "n_images": 4, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 4, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_2_4", "n_images": 6, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 6, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_2_5", "n_images": 6, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "cam_obj", "n_views": 6, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_0_4", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 5, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_0_5", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 5, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_1_4", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 5, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_1_5", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "cam_obj", "n_views": 5, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_2_4", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "cam_obj", "n_views": 3, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_2_5", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 3, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_0_4", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "cam_obj", "n_views": 5, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_0_5", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 5, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_1_2", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "cam_obj", "n_views": 3, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_1_3", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 3, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_2_4", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "cam_obj", "n_views": 5, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_2_5", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "cam_obj", "n_views": 5, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_0_6", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "obj_obj", "n_views": 4, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_0_7", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "obj_obj", "n_views": 4, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_1_6", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "obj_obj", "n_views": 5, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_1_7", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "obj_obj", "n_views": 5, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_2_6", "n_images": 4, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "obj_obj", "n_views": 4, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_2_7", "n_images": 4, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "obj_obj", "n_views": 4, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_0_6", "n_images": 6, "gold": "A", "pred": "B", "correct": false, "response": "``B``", "family": "obj_obj", "n_views": 6, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_0_7", "n_images": 6, "gold": "C", "pred": "B", "correct": false, "response": "``B``", "family": "obj_obj", "n_views": 6, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_1_6", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "obj_obj", "n_views": 5, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_1_7", "n_images": 5, "gold": "D", "pred": "A", "correct": false, "response": "``A``", "family": "obj_obj", "n_views": 5, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_2_6", "n_images": 3, "gold": "A", "pred": "C", "correct": false, "response": "``C``", "family": "obj_obj", "n_views": 3, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_2_7", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "obj_obj", "n_views": 3, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_0_6", "n_images": 6, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "family": "obj_obj", "n_views": 6, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_0_7", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "obj_obj", "n_views": 6, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_1_6", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "obj_obj", "n_views": 5, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_1_7", "n_images": 5, "gold": "A", "pred": "D", "correct": false, "response": "``D``", "family": "obj_obj", "n_views": 5, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_2_6", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "obj_obj", "n_views": 6, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_2_7", "n_images": 6, "gold": "C", "pred": "A", "correct": false, "response": "``A``", "family": "obj_obj", "n_views": 6, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_0_5", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "obj_obj", "n_views": 3, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_0_6", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "obj_obj", "n_views": 3, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_1_4", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "obj_obj", "n_views": 5, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_1_5", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "obj_obj", "n_views": 5, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_2_6", "n_images": 5, "gold": "A", "pred": "B", "correct": false, "response": "``B``", "family": "obj_obj", "n_views": 5, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_2_7", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "obj_obj", "n_views": 5, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_0_6", "n_images": 5, "gold": "B", "pred": "D", "correct": false, "response": "``D``", "family": "obj_obj", "n_views": 5, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_0_7", "n_images": 5, "gold": "C", "pred": "D", "correct": false, "response": "``D``", "family": "obj_obj", "n_views": 5, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_1_6", "n_images": 3, "gold": "B", "pred": "A", "correct": false, "response": "``A``", "family": "obj_obj", "n_views": 3, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_1_7", "n_images": 3, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "obj_obj", "n_views": 3, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_2_6", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "obj_obj", "n_views": 6, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_2_7", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "obj_obj", "n_views": 6, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_0_6", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "obj_obj", "n_views": 3, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_0_7", "n_images": 3, "gold": "C", "pred": "B", "correct": false, "response": "``B``", "family": "obj_obj", "n_views": 3, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_1_6", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "obj_obj", "n_views": 5, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_1_7", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "obj_obj", "n_views": 5, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_2_6", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "obj_obj", "n_views": 4, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_2_7", "n_images": 4, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "family": "obj_obj", "n_views": 4, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_0_6", "n_images": 5, "gold": "D", "pred": "C", "correct": false, "response": "``C``", "family": "obj_obj", "n_views": 5, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_0_7", "n_images": 5, "gold": "A", "pred": "B", "correct": false, "response": "``B``", "family": "obj_obj", "n_views": 5, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_1_6", "n_images": 6, "gold": "D", "pred": "A", "correct": false, "response": "``A``", "family": "obj_obj", "n_views": 6, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_1_7", "n_images": 6, "gold": "B", "pred": "A", "correct": false, "response": "``A``", "family": "obj_obj", "n_views": 6, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_2_6", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "obj_obj", "n_views": 4, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_2_7", "n_images": 4, "gold": "A", "pred": "D", "correct": false, "response": "``D``", "family": "obj_obj", "n_views": 4, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_0_6", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "obj_obj", "n_views": 6, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_0_7", "n_images": 6, "gold": "C", "pred": "B", "correct": false, "response": "``B``", "family": "obj_obj", "n_views": 6, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_1_6", "n_images": 3, "gold": "A", "pred": "C", "correct": false, "response": "``C``", "family": "obj_obj", "n_views": 3, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_1_7", "n_images": 3, "gold": "B", "pred": "D", "correct": false, "response": "``D``", "family": "obj_obj", "n_views": 3, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_2_6", "n_images": 4, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "obj_obj", "n_views": 4, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_2_7", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "obj_obj", "n_views": 4, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_0_6", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "obj_obj", "n_views": 5, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_0_7", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "obj_obj", "n_views": 5, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_1_6", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "obj_obj", "n_views": 4, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_1_7", "n_images": 4, "gold": "D", "pred": "C", "correct": false, "response": "``C``", "family": "obj_obj", "n_views": 4, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_0_4", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "obj_obj", "n_views": 4, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_0_5", "n_images": 4, "gold": "A", "pred": "D", "correct": false, "response": "``D``", "family": "obj_obj", "n_views": 4, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_1_4", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "obj_obj", "n_views": 3, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_1_5", "n_images": 3, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "obj_obj", "n_views": 3, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_0_6", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "obj_obj", "n_views": 5, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_0_7", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "obj_obj", "n_views": 5, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_1_6", "n_images": 4, "gold": "B", "pred": "C", "correct": false, "response": "``C``", "family": "obj_obj", "n_views": 4, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_1_7", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "obj_obj", "n_views": 4, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_0_6", "n_images": 5, "gold": "D", "pred": "C", "correct": false, "response": "``C``", "family": "obj_obj", "n_views": 5, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_0_7", "n_images": 5, "gold": "C", "pred": "B", "correct": false, "response": "``B``", "family": "obj_obj", "n_views": 5, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_1_6", "n_images": 5, "gold": "C", "pred": "A", "correct": false, "response": "``A``", "family": "obj_obj", "n_views": 5, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_1_7", "n_images": 5, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "family": "obj_obj", "n_views": 5, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_2_6", "n_images": 4, "gold": "A", "pred": "D", "correct": false, "response": "``D``", "family": "obj_obj", "n_views": 4, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_2_7", "n_images": 4, "gold": "B", "pred": "A", "correct": false, "response": "``A``", "family": "obj_obj", "n_views": 4, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_0_6", "n_images": 3, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "obj_obj", "n_views": 3, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_0_7", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "obj_obj", "n_views": 3, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_1_6", "n_images": 4, "gold": "B", "pred": "D", "correct": false, "response": "``D``", "family": "obj_obj", "n_views": 4, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_1_7", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "obj_obj", "n_views": 4, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_2_6", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "obj_obj", "n_views": 5, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_2_7", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "obj_obj", "n_views": 5, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_0_6", "n_images": 4, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "family": "obj_obj", "n_views": 4, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_0_7", "n_images": 4, "gold": "C", "pred": "A", "correct": false, "response": "``A``", "family": "obj_obj", "n_views": 4, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_1_6", "n_images": 4, "gold": "C", "pred": "A", "correct": false, "response": "``A``", "family": "obj_obj", "n_views": 4, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_1_7", "n_images": 4, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "obj_obj", "n_views": 4, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_2_6", "n_images": 3, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "family": "obj_obj", "n_views": 3, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_2_7", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "obj_obj", "n_views": 3, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_0_6", "n_images": 6, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "obj_obj", "n_views": 6, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_0_7", "n_images": 6, "gold": "A", "pred": "D", "correct": false, "response": "``D``", "family": "obj_obj", "n_views": 6, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_1_6", "n_images": 3, "gold": "A", "pred": "C", "correct": false, "response": "``C``", "family": "obj_obj", "n_views": 3, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_1_7", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "obj_obj", "n_views": 3, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_2_6", "n_images": 6, "gold": "D", "pred": "C", "correct": false, "response": "``C``", "family": "obj_obj", "n_views": 6, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_2_7", "n_images": 6, "gold": "A", "pred": "D", "correct": false, "response": "``D``", "family": "obj_obj", "n_views": 6, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_0_6", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "obj_obj", "n_views": 5, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_0_7", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "obj_obj", "n_views": 5, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_1_6", "n_images": 6, "gold": "B", "pred": "A", "correct": false, "response": "``A``", "family": "obj_obj", "n_views": 6, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_1_7", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "obj_obj", "n_views": 6, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_2_4", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "obj_obj", "n_views": 3, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_2_5", "n_images": 3, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "obj_obj", "n_views": 3, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_0_6", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "obj_obj", "n_views": 6, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_0_7", "n_images": 6, "gold": "A", "pred": "B", "correct": false, "response": "``B``", "family": "obj_obj", "n_views": 6, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_1_6", "n_images": 3, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "obj_obj", "n_views": 3, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_1_7", "n_images": 3, "gold": "A", "pred": "C", "correct": false, "response": "``C``", "family": "obj_obj", "n_views": 3, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_2_6", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "obj_obj", "n_views": 5, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_2_7", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "obj_obj", "n_views": 5, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_0_6", "n_images": 6, "gold": "C", "pred": "A", "correct": false, "response": "``A``", "family": "obj_obj", "n_views": 6, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_0_7", "n_images": 6, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "obj_obj", "n_views": 6, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_1_6", "n_images": 4, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "obj_obj", "n_views": 4, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_1_7", "n_images": 4, "gold": "B", "pred": "A", "correct": false, "response": "``A``", "family": "obj_obj", "n_views": 4, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_2_6", "n_images": 6, "gold": "C", "pred": "D", "correct": false, "response": "``D``", "family": "obj_obj", "n_views": 6, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_2_7", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "obj_obj", "n_views": 6, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_0_6", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "obj_obj", "n_views": 5, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_0_7", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "obj_obj", "n_views": 5, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_1_6", "n_images": 5, "gold": "B", "pred": "C", "correct": false, "response": "``C``", "family": "obj_obj", "n_views": 5, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_1_7", "n_images": 5, "gold": "C", "pred": "A", "correct": false, "response": "``A``", "family": "obj_obj", "n_views": 5, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_2_6", "n_images": 3, "gold": "C", "pred": "B", "correct": false, "response": "``B``", "family": "obj_obj", "n_views": 3, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_2_7", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "obj_obj", "n_views": 3, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_1_4", "n_images": 3, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "obj_obj", "n_views": 3, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_1_5", "n_images": 3, "gold": "A", "pred": "C", "correct": false, "response": "``C``", "family": "obj_obj", "n_views": 3, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_2_6", "n_images": 5, "gold": "D", "pred": "B", "correct": false, "response": "``B``", "family": "obj_obj", "n_views": 5, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_2_7", "n_images": 5, "gold": "B", "pred": "C", "correct": false, "response": "``C``", "family": "obj_obj", "n_views": 5, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_0_8", "n_images": 4, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "nearest", "n_views": 4, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_1_8", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "extreme_turn", "n_views": 5, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48458447_2_8", "n_images": 4, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "nearest", "n_views": 4, "scene": "48458447"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_0_8", "n_images": 6, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "extreme_turn", "n_views": 6, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_1_8", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "extreme_turn", "n_views": 5, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018970_2_8", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "nearest", "n_views": 3, "scene": "48018970"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_0_8", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "extreme_turn", "n_views": 6, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_1_8", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "nearest", "n_views": 5, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47334131_2_8", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "nearest", "n_views": 6, "scene": "47334131"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_0_7", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "extreme_turn", "n_views": 3, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_1_6", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "nearest", "n_views": 5, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331154_2_8", "n_images": 5, "gold": "C", "pred": "A", "correct": false, "response": "``A``", "family": "nearest", "n_views": 5, "scene": "47331154"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_0_8", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "nearest", "n_views": 5, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_1_8", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "nearest", "n_views": 3, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333949_2_8", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "nearest", "n_views": 6, "scene": "47333949"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_0_8", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "nearest", "n_views": 3, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_1_8", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "extreme_turn", "n_views": 5, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333217_2_8", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "extreme_turn", "n_views": 4, "scene": "47333217"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_0_8", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "nearest", "n_views": 5, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_1_8", "n_images": 6, "gold": "B", "pred": "C", "correct": false, "response": "``C``", "family": "extreme_turn", "n_views": 6, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333494_2_8", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "extreme_turn", "n_views": 4, "scene": "47333494"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_0_8", "n_images": 6, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "nearest", "n_views": 6, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_1_8", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "extreme_turn", "n_views": 3, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47333035_2_8", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "extreme_turn", "n_views": 4, "scene": "47333035"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_0_8", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "extreme_turn", "n_views": 5, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_1_8", "n_images": 4, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "extreme_turn", "n_views": 4, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "45663149_2_4", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "nearest", "n_views": 3, "scene": "45663149"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_0_6", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "nearest", "n_views": 4, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_1_6", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "extreme_turn", "n_views": 3, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445865_2_6", "n_images": 6, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "nearest", "n_views": 6, "scene": "42445865"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_0_8", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "extreme_turn", "n_views": 5, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_1_8", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "nearest", "n_views": 4, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47670323_2_6", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "extreme_turn", "n_views": 3, "scene": "47670323"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_0_8", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "nearest", "n_views": 5, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_1_8", "n_images": 5, "gold": "D", "pred": "C", "correct": false, "response": "``C``", "family": "nearest", "n_views": 5, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47331173_2_8", "n_images": 4, "gold": "C", "pred": "B", "correct": false, "response": "``B``", "family": "nearest", "n_views": 4, "scene": "47331173"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_0_8", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "extreme_turn", "n_views": 3, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "42445716_2_8", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "nearest", "n_views": 5, "scene": "42445716"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_0_8", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "extreme_turn", "n_views": 4, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_1_8", "n_images": 4, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "extreme_turn", "n_views": 4, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018811_2_8", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "nearest", "n_views": 3, "scene": "48018811"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_0_8", "n_images": 6, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "extreme_turn", "n_views": 6, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_1_8", "n_images": 3, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "nearest", "n_views": 3, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43896517_2_8", "n_images": 6, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "nearest", "n_views": 6, "scene": "43896517"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_0_8", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "nearest", "n_views": 5, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "44358460_1_8", "n_images": 6, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "nearest", "n_views": 6, "scene": "44358460"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_0_8", "n_images": 6, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "nearest", "n_views": 6, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_1_8", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "extreme_turn", "n_views": 3, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "48018155_2_8", "n_images": 5, "gold": "C", "pred": "C", "correct": true, "response": "``C``", "family": "nearest", "n_views": 5, "scene": "48018155"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_0_8", "n_images": 6, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "extreme_turn", "n_views": 6, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_1_8", "n_images": 4, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "nearest", "n_views": 4, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47330990_2_8", "n_images": 6, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "nearest", "n_views": 6, "scene": "47330990"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_0_8", "n_images": 5, "gold": "B", "pred": "C", "correct": false, "response": "``C``", "family": "extreme_turn", "n_views": 5, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_1_8", "n_images": 5, "gold": "D", "pred": "D", "correct": true, "response": "``D``", "family": "nearest", "n_views": 5, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "47430857_2_8", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "extreme_turn", "n_views": 3, "scene": "47430857"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_0_6", "n_images": 5, "gold": "B", "pred": "B", "correct": true, "response": "``B``", "family": "nearest", "n_views": 5, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_1_6", "n_images": 3, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "extreme_turn", "n_views": 3, "scene": "43828250"}
+{"arm": "c", "seed": 42, "set": "mvdev", "item_id": "43828250_2_8", "n_images": 5, "gold": "A", "pred": "A", "correct": true, "response": "``A``", "family": "extreme_turn", "n_views": 5, "scene": "43828250"}

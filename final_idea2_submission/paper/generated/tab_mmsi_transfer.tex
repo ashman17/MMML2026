@@ -1,0 +1,16 @@
+\begin{tabular}{@{}lrl@{}}
+\toprule
+Arm ($n=94$) & Correct & Wilson 95\% \\
+\midrule
+Hybrid (grounded, else raw) & 26 & [19.6, 37.4] \\
+Raw Qwen3-VL-8B & 27 & [20.6, 38.6] \\
+Raw + pose text & 30 & [23.4, 41.9] \\
+Adapted + pose & 24 & [17.8, 35.2] \\
+Hybrid (grounded, else adapted) & 23 & [16.9, 34.0] \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{16 accepted but wrong (post hoc):}} \\
+\quad frame mismatch & 13 & \\
+\quad wrong instance & 2 & \\
+\quad geometry & 1 & \\
+\bottomrule
+\end{tabular}

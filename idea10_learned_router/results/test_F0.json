@@ -1,0 +1,1130 @@
+{
+ "model": "Qwen/Qwen3-VL-8B-Instruct@0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+ "adapter": "",
+ "rows": [
+  {
+   "key": "test-000",
+   "raw": "{\"target\": \"TV\", \"anchor\": \"cabinet\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-001",
+   "raw": "{\"target\": \"window\", \"anchor\": \"lamp\", \"premise\": \"cabinet\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-002",
+   "raw": "{\"target\": \"table\", \"anchor\": \"bookcase\", \"premise\": \"TV\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-003",
+   "raw": "{\"target\": \"door\", \"anchor\": \"shelves\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-004",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"shelves\", \"premise\": \"bookshelf\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-005",
+   "raw": "{\"target\": \"shelf\", \"anchor\": \"fireplace\", \"premise\": \"chair\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-006",
+   "raw": "{\n  \"target\": \"television\",\n  \"anchor\": \"table\",\n  \"premise\": null,\n  \"frame_type\": \"ego\",\n  \"ego_view\": 1\n}"
+  },
+  {
+   "key": "test-007",
+   "raw": "{\n  \"target\": \"TV\",\n  \"anchor\": \"couch\",\n  \"premise\": \"bookshelf\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-008",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"window\", \"premise\": \"door\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-009",
+   "raw": "{\"target\": \"counter\", \"anchor\": \"shelves\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-010",
+   "raw": "{\"target\": \"bookshelf\", \"anchor\": \"table\", \"premise\": \"cabinet\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-011",
+   "raw": "{\"target\": \"TV\", \"anchor\": \"chair\", \"premise\": \"fireplace\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-012",
+   "raw": "{\n  \"target\": \"door\",\n  \"anchor\": \"shelves\",\n  \"premise\": null,\n  \"frame_type\": \"ego\",\n  \"ego_view\": 2\n}"
+  },
+  {
+   "key": "test-013",
+   "raw": "{\n  \"target\": \"bookshelf\",\n  \"anchor\": \"picture\",\n  \"premise\": \"shelves\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-014",
+   "raw": "{\"target\": \"television\", \"anchor\": \"sofa\", \"premise\": \"door\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-015",
+   "raw": "{\"target\": \"counter\", \"anchor\": \"window\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-016",
+   "raw": "{\n  \"target\": \"shelves\",\n  \"anchor\": \"door\",\n  \"premise\": \"table\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-017",
+   "raw": "{\"target\": \"window\", \"anchor\": \"bed\", \"premise\": \"cabinet\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-018",
+   "raw": "{\n  \"target\": \"TV\",\n  \"anchor\": \"chair\",\n  \"premise\": null,\n  \"frame_type\": \"ego\",\n  \"ego_view\": 2\n}"
+  },
+  {
+   "key": "test-019",
+   "raw": "{\n  \"target\": \"fireplace\",\n  \"anchor\": \"TV\",\n  \"premise\": \"cabinet\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-020",
+   "raw": "{\"target\": \"sofa\", \"anchor\": \"cabinet\", \"premise\": \"window\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-021",
+   "raw": "{\"target\": \"lamp\", \"anchor\": \"picture\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-022",
+   "raw": "{\n  \"target\": \"TV\",\n  \"anchor\": \"chair\",\n  \"premise\": \"fireplace\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-023",
+   "raw": "{\"target\": \"shelves\", \"anchor\": \"door\", \"premise\": \"counter\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-024",
+   "raw": "{\"target\": \"sofa\", \"anchor\": \"picture\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-025",
+   "raw": "{\"target\": \"shelf\", \"anchor\": \"fireplace\", \"premise\": \"chair\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-026",
+   "raw": "{\"target\": \"door\", \"anchor\": \"lamp\", \"premise\": \"picture\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-027",
+   "raw": "{\"target\": \"chair\", \"anchor\": \"table\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-028",
+   "raw": "{\n  \"target\": \"door\",\n  \"anchor\": \"window\",\n  \"premise\": \"picture\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-029",
+   "raw": "{\"target\": \"fireplace\", \"anchor\": \"chair\", \"premise\": \"table\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-030",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"sofa\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-031",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"window\", \"premise\": \"table\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-032",
+   "raw": "{\"target\": \"TV\", \"anchor\": \"door\", \"premise\": \"window\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-033",
+   "raw": "{\"target\": \"door\", \"anchor\": \"lamp\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-034",
+   "raw": "{\n  \"target\": \"chair\",\n  \"anchor\": \"fireplace\",\n  \"premise\": \"shelf\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-035",
+   "raw": "{\"target\": \"fireplace\", \"anchor\": \"chair\", \"premise\": \"TV\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-036",
+   "raw": "{\"target\": \"shelves\", \"anchor\": \"door\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-037",
+   "raw": "{\n  \"target\": \"window\",\n  \"anchor\": \"door\",\n  \"premise\": \"television\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-038",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"chair\", \"premise\": \"table\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-039",
+   "raw": "{\"target\": \"door\", \"anchor\": \"shelves\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-040",
+   "raw": "{\n  \"target\": \"table\",\n  \"anchor\": \"window\",\n  \"premise\": \"counter\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-041",
+   "raw": "{\"target\": \"table\", \"anchor\": \"bookshelf\", \"premise\": \"cabinet\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-042",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"chair\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-043",
+   "raw": "{\"target\": \"fireplace\", \"anchor\": \"cabinet\", \"premise\": \"TV\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-044",
+   "raw": "{\"target\": \"toilet\", \"anchor\": \"sink\", \"premise\": \"cabinet\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-045",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"sofa\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-046",
+   "raw": "{\n  \"target\": \"chair\",\n  \"anchor\": \"window\",\n  \"premise\": \"cabinet\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-047",
+   "raw": "{\"target\": \"table\", \"anchor\": \"cabinet\", \"premise\": \"bookshelf\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-048",
+   "raw": "{\"target\": \"door\", \"anchor\": \"picture\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-049",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"table\", \"premise\": \"bookshelf\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-050",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"window\", \"premise\": \"couch\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-051",
+   "raw": "{\"target\": \"sofa\", \"anchor\": \"table\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-052",
+   "raw": "{\n  \"target\": \"picture\",\n  \"anchor\": \"bookshelf\",\n  \"premise\": \"door\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-053",
+   "raw": "{\"target\": \"sink\", \"anchor\": \"toilet\", \"premise\": \"cabinet\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-054",
+   "raw": "{\"target\": \"table\", \"anchor\": \"bookcase\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-055",
+   "raw": "{\n  \"target\": \"table\",\n  \"anchor\": \"counter\",\n  \"premise\": \"window\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-056",
+   "raw": "{\"target\": \"chair\", \"anchor\": \"TV\", \"premise\": \"table\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-057",
+   "raw": "{\"target\": \"sofa\", \"anchor\": \"bookshelf\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-058",
+   "raw": "{\n  \"target\": \"table\",\n  \"anchor\": \"television\",\n  \"premise\": \"cabinet\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-059",
+   "raw": "{\"target\": \"table\", \"anchor\": \"cabinet\", \"premise\": \"chair\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-060",
+   "raw": "{\n  \"target\": \"bookshelf\",\n  \"anchor\": \"picture\",\n  \"premise\": null,\n  \"frame_type\": \"ego\",\n  \"ego_view\": 2\n}"
+  },
+  {
+   "key": "test-061",
+   "raw": "{\n  \"target\": \"window\",\n  \"anchor\": \"counter\",\n  \"premise\": \"table\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-062",
+   "raw": "{\"target\": \"table\", \"anchor\": \"chair\", \"premise\": \"television\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-063",
+   "raw": "{\"target\": \"chair\", \"anchor\": \"TV\", \"premise\": \"fireplace\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-064",
+   "raw": "{\"target\": \"TV\", \"anchor\": \"cabinet\", \"premise\": \"table\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-065",
+   "raw": "{\"target\": \"door\", \"anchor\": \"picture\", \"premise\": \"bookshelf\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-066",
+   "raw": "{\"target\": \"bookshelf\", \"anchor\": \"picture\", \"premise\": \"shelves\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-067",
+   "raw": "{\n  \"target\": \"table\",\n  \"anchor\": \"picture\",\n  \"premise\": \"window\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-068",
+   "raw": "{\"target\": \"door\", \"anchor\": \"window\", \"premise\": \"TV\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-069",
+   "raw": "{\"target\": \"table\", \"anchor\": \"window\", \"premise\": \"picture\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-070",
+   "raw": "{\n  \"target\": \"table\",\n  \"anchor\": \"cabinet\",\n  \"premise\": \"TV\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-071",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"window\", \"premise\": \"bed\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-072",
+   "raw": "{\n  \"target\": \"cabinet\",\n  \"anchor\": \"window\",\n  \"premise\": \"bookshelf\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-073",
+   "raw": "{\"target\": \"bookshelf\", \"anchor\": \"television\", \"premise\": \"sofa\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-074",
+   "raw": "{\"target\": \"chair\", \"anchor\": \"table\", \"premise\": \"cabinet\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-075",
+   "raw": "{\"target\": \"table\", \"anchor\": \"TV\", \"premise\": \"sofa\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-076",
+   "raw": "{\n  \"target\": \"chair\",\n  \"anchor\": \"table\",\n  \"premise\": \"TV\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-077",
+   "raw": "{\"target\": \"sofa\", \"anchor\": \"table\", \"premise\": \"television\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-078",
+   "raw": "{\n  \"target\": \"window\",\n  \"anchor\": \"chair\",\n  \"premise\": \"television\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-079",
+   "raw": "{\"target\": \"table\", \"anchor\": \"couch\", \"premise\": \"picture\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-080",
+   "raw": "{\"target\": \"fireplace\", \"anchor\": \"shelf\", \"premise\": \"chair\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-081",
+   "raw": "{\"target\": \"sofa\", \"anchor\": \"bookshelf\", \"premise\": \"television\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-082",
+   "raw": "{\n  \"target\": \"window\",\n  \"anchor\": \"bed\",\n  \"premise\": \"cabinet\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-083",
+   "raw": "{\"target\": \"sink\", \"anchor\": \"toilet\", \"premise\": \"cabinet\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-084",
+   "raw": "{\"target\": \"table\", \"anchor\": \"cabinet\", \"premise\": \"television\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-085",
+   "raw": "{\n  \"target\": \"picture\",\n  \"anchor\": \"door\",\n  \"premise\": \"bookshelf\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-086",
+   "raw": "{\"target\": \"bookshelf\", \"anchor\": \"cabinet\", \"premise\": \"table\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-087",
+   "raw": "{\n  \"target\": \"cabinet\",\n  \"anchor\": \"toilet\",\n  \"premise\": \"sink\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-088",
+   "raw": "{\n  \"target\": \"cabinet\",\n  \"anchor\": \"TV\",\n  \"premise\": null,\n  \"frame_type\": \"ego\",\n  \"ego_view\": 1\n}"
+  },
+  {
+   "key": "test-089",
+   "raw": "{\"target\": \"table\", \"anchor\": \"chair\", \"premise\": \"cabinet\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-090",
+   "raw": "{\"target\": \"window\", \"anchor\": \"cabinet\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-091",
+   "raw": "{\n  \"target\": \"shelf\",\n  \"anchor\": \"fireplace\",\n  \"premise\": \"chair\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-092",
+   "raw": "{\"target\": \"table\", \"anchor\": \"chair\", \"premise\": \"cabinet\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-093",
+   "raw": "{\n  \"target\": \"picture\",\n  \"anchor\": \"bookshelf\",\n  \"premise\": \"door\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-094",
+   "raw": "{\n  \"target\": \"television\",\n  \"anchor\": \"table\",\n  \"premise\": \"cabinet\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-095",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"chair\", \"premise\": \"bookcase\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-096",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"lamp\", \"premise\": \"door\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-097",
+   "raw": "{\n  \"target\": \"bookshelf\",\n  \"anchor\": \"table\",\n  \"premise\": \"picture\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-098",
+   "raw": "{\"target\": \"chair\", \"anchor\": \"cabinet\", \"premise\": \"window\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-099",
+   "raw": "{\"target\": \"window\", \"anchor\": \"chair\", \"premise\": \"cabinet\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-100",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"chair\", \"premise\": \"table\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-101",
+   "raw": "{\"target\": \"TV\", \"anchor\": \"door\", \"premise\": \"window\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-102",
+   "raw": "{\n  \"target\": \"chair\",\n  \"anchor\": \"cabinet\",\n  \"premise\": \"bookshelf\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-103",
+   "raw": "{\n  \"target\": \"window\",\n  \"anchor\": \"bookshelf\",\n  \"premise\": \"cabinet\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-104",
+   "raw": "{\"target\": \"door\", \"anchor\": \"window\", \"premise\": \"picture\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-105",
+   "raw": "{\"target\": \"table\", \"anchor\": \"TV\", \"premise\": \"cabinet\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-106",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"table\", \"premise\": \"chair\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-107",
+   "raw": "{\n  \"target\": \"table\",\n  \"anchor\": \"fireplace\",\n  \"premise\": \"chair\",\n  \"frame_type\": \"observer\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-108",
+   "raw": "{\"target\": \"door\", \"anchor\": \"sofa\", \"premise\": \"TV\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-109",
+   "raw": "{\n  \"target\": \"door\",\n  \"anchor\": \"sofa\",\n  \"premise\": \"television\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-110",
+   "raw": "{\"target\": \"window\", \"anchor\": \"TV\", \"premise\": \"door\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-111",
+   "raw": "{\n  \"target\": \"lamp\",\n  \"anchor\": \"cabinet\",\n  \"premise\": \"window\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-112",
+   "raw": "{\n  \"target\": \"table\",\n  \"anchor\": \"chair\",\n  \"premise\": \"TV\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-113",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"window\", \"premise\": \"bed\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-114",
+   "raw": "{\"target\": \"sink\", \"anchor\": \"cabinet\", \"premise\": \"toilet\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-115",
+   "raw": "{\"target\": \"chair\", \"anchor\": \"table\", \"premise\": \"cabinet\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-116",
+   "raw": "{\"target\": \"door\", \"anchor\": \"picture\", \"premise\": \"bookshelf\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-117",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"bed\", \"premise\": \"window\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-118",
+   "raw": "{\n  \"target\": \"window\",\n  \"anchor\": \"door\",\n  \"premise\": \"television\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-119",
+   "raw": "{\"target\": \"TV\", \"anchor\": \"chair\", \"premise\": \"fireplace\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-120",
+   "raw": "{\n  \"target\": \"cabinet\",\n  \"anchor\": \"window\",\n  \"premise\": \"chair\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-121",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"sink\", \"premise\": \"toilet\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-122",
+   "raw": "{\n  \"target\": \"television\",\n  \"anchor\": \"table\",\n  \"premise\": \"bookcase\",\n  \"frame_type\": \"observer\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-123",
+   "raw": "{\"target\": \"couch\", \"anchor\": \"door\", \"premise\": \"TV\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-124",
+   "raw": "{\"target\": \"chair\", \"anchor\": \"window\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-125",
+   "raw": "{\"target\": \"bookshelf\", \"anchor\": \"cabinet\", \"premise\": \"chair\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-126",
+   "raw": "{\"target\": \"window\", \"anchor\": \"television\", \"premise\": \"chair\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-127",
+   "raw": "{\"target\": \"bed\", \"anchor\": \"window\", \"premise\": \"cabinet\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-128",
+   "raw": "{\"target\": \"television\", \"anchor\": \"chair\", \"premise\": \"table\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-129",
+   "raw": "{\"target\": \"TV\", \"anchor\": \"door\", \"premise\": \"window\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-130",
+   "raw": "{\n  \"target\": \"chair\",\n  \"anchor\": \"bookshelf\",\n  \"premise\": \"cabinet\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-131",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"table\", \"premise\": \"chair\", \"frame_type\": \"ego\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-132",
+   "raw": "{\n  \"target\": \"cabinet\",\n  \"anchor\": \"bed\",\n  \"premise\": null,\n  \"frame_type\": \"ego\",\n  \"ego_view\": 1\n}"
+  },
+  {
+   "key": "test-133",
+   "raw": "{\"target\": \"counter\", \"anchor\": \"door\", \"premise\": \"shelves\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-134",
+   "raw": "{\"target\": \"fireplace\", \"anchor\": \"chair\", \"premise\": \"table\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-135",
+   "raw": "{\n  \"target\": \"cabinet\",\n  \"anchor\": \"lamp\",\n  \"premise\": \"window\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-136",
+   "raw": "{\"target\": \"television\", \"anchor\": \"table\", \"premise\": \"chair\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-137",
+   "raw": "{\"target\": \"window\", \"anchor\": \"television\", \"premise\": \"door\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-138",
+   "raw": "{\n  \"target\": \"door\",\n  \"anchor\": \"window\",\n  \"premise\": \"TV\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-139",
+   "raw": "{\n  \"target\": \"door\",\n  \"anchor\": \"counter\",\n  \"premise\": \"shelves\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-140",
+   "raw": "{\"target\": \"television\", \"anchor\": \"window\", \"premise\": \"door\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-141",
+   "raw": "{\"target\": \"bed\", \"anchor\": \"cabinet\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-142",
+   "raw": "{\n  \"target\": \"door\",\n  \"anchor\": \"table\",\n  \"premise\": \"shelves\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-143",
+   "raw": "{\"target\": \"TV\", \"anchor\": \"cabinet\", \"premise\": \"table\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-144",
+   "raw": "{\n  \"target\": \"picture\",\n  \"anchor\": \"door\",\n  \"premise\": \"lamp\",\n  \"frame_type\": \"unknown\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-145",
+   "raw": "{\"target\": \"television\", \"anchor\": \"table\", \"premise\": \"sofa\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-146",
+   "raw": "{\"target\": \"counter\", \"anchor\": \"door\", \"premise\": \"shelves\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-147",
+   "raw": "{\n  \"target\": \"sofa\",\n  \"anchor\": \"table\",\n  \"premise\": null,\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-148",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"window\", \"premise\": \"door\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-149",
+   "raw": "{\"target\": \"window\", \"anchor\": \"couch\", \"premise\": \"cabinet\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-150",
+   "raw": "{\n  \"target\": \"table\",\n  \"anchor\": \"door\",\n  \"premise\": null,\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-151",
+   "raw": "{\"target\": \"sofa\", \"anchor\": \"table\", \"premise\": \"television\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-152",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"door\", \"premise\": \"window\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-153",
+   "raw": "{\"target\": \"counter\", \"anchor\": \"door\", \"premise\": \"shelves\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-154",
+   "raw": "{\n  \"target\": \"chair\",\n  \"anchor\": \"fireplace\",\n  \"premise\": \"TV\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-155",
+   "raw": "{\"target\": \"table\", \"anchor\": \"shelves\", \"premise\": \"door\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-156",
+   "raw": "{\n  \"target\": \"chair\",\n  \"anchor\": \"table\",\n  \"premise\": \"fireplace\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-157",
+   "raw": "{\"target\": \"door\", \"anchor\": \"television\", \"premise\": \"window\", \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-158",
+   "raw": "{\"target\": \"table\", \"anchor\": \"picture\", \"premise\": \"couch\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-159",
+   "raw": "{\n  \"target\": \"door\",\n  \"anchor\": \"window\",\n  \"premise\": \"picture\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-160",
+   "raw": "{\"target\": \"door\", \"anchor\": \"lamp\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-161",
+   "raw": "{\n  \"target\": \"window\",\n  \"anchor\": \"bed\",\n  \"premise\": \"cabinet\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-162",
+   "raw": "{\n  \"target\": \"lamp\",\n  \"anchor\": \"picture\",\n  \"premise\": \"door\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-163",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"table\", \"premise\": \"window\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-164",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"window\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-165",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"window\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-166",
+   "raw": "{\n  \"target\": \"fireplace\",\n  \"anchor\": \"chair\",\n  \"premise\": \"table\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-167",
+   "raw": "{\n  \"target\": \"sofa\",\n  \"anchor\": \"table\",\n  \"premise\": \"picture\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-168",
+   "raw": "{\"target\": \"bed\", \"anchor\": \"cabinet\", \"premise\": \"window\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-169",
+   "raw": "{\"target\": \"door\", \"anchor\": \"shelves\", \"premise\": \"counter\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-170",
+   "raw": "{\"target\": \"bed\", \"anchor\": \"cabinet\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-171",
+   "raw": "{\n  \"target\": \"table\",\n  \"anchor\": \"chair\",\n  \"premise\": \"fireplace\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-172",
+   "raw": "{\n  \"target\": \"door\",\n  \"anchor\": \"TV\",\n  \"premise\": \"window\",\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-173",
+   "raw": "{\"target\": \"table\", \"anchor\": \"chair\", \"premise\": \"TV\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-174",
+   "raw": "{\"target\": \"bookshelf\", \"anchor\": \"couch\", \"premise\": \"TV\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-175",
+   "raw": "{\"target\": \"bookcase\", \"anchor\": \"chair\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-176",
+   "raw": "{\"target\": \"door\", \"anchor\": \"sofa\", \"premise\": \"television\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-177",
+   "raw": "{\"target\": \"bed\", \"anchor\": \"window\", \"premise\": \"cabinet\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-178",
+   "raw": "{\"target\": \"table\", \"anchor\": \"TV\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-179",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"lamp\", \"premise\": \"door\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-180",
+   "raw": "{\"target\": \"chair\", \"anchor\": \"shelf\", \"premise\": \"fireplace\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-181",
+   "raw": "{\"target\": \"window\", \"anchor\": \"picture\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-182",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"window\", \"premise\": \"lamp\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-183",
+   "raw": "{\n  \"target\": \"door\",\n  \"anchor\": \"lamp\",\n  \"premise\": \"picture\",\n  \"frame_type\": \"observer\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-184",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"bookshelf\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-185",
+   "raw": "{\"target\": \"door\", \"anchor\": \"table\", \"premise\": \"shelves\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-186",
+   "raw": "{\"target\": \"door\", \"anchor\": \"table\", \"premise\": \"shelves\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-187",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"table\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-188",
+   "raw": "{\"target\": \"bed\", \"anchor\": \"cabinet\", \"premise\": \"window\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-189",
+   "raw": "{\"target\": \"TV\", \"anchor\": \"cabinet\", \"premise\": \"table\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-190",
+   "raw": "{\"target\": \"table\", \"anchor\": \"chair\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-191",
+   "raw": "{\"target\": \"TV\", \"anchor\": \"door\", \"premise\": \"sofa\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-192",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"window\", \"premise\": \"table\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-193",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"shelves\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-194",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"TV\", \"premise\": \"table\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-195",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"window\", \"premise\": \"table\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-196",
+   "raw": "{\"target\": \"door\", \"anchor\": \"window\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-197",
+   "raw": "{\"target\": \"bookcase\", \"anchor\": \"table\", \"premise\": \"picture\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-198",
+   "raw": "{\"target\": \"sofa\", \"anchor\": \"picture\", \"premise\": \"table\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-199",
+   "raw": "{\"target\": \"chair\", \"anchor\": \"table\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-200",
+   "raw": "{\"target\": \"door\", \"anchor\": \"picture\", \"premise\": \"bookshelf\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-201",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"table\", \"premise\": \"sofa\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-202",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"TV\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-203",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"table\", \"premise\": \"bookshelf\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-204",
+   "raw": "{\"target\": \"television\", \"anchor\": \"table\", \"premise\": \"couch\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-205",
+   "raw": "{\"target\": \"table\", \"anchor\": \"picture\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-206",
+   "raw": "{\"target\": \"table\", \"anchor\": \"bookcase\", \"premise\": \"picture\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-207",
+   "raw": "{\"target\": \"sofa\", \"anchor\": \"table\", \"premise\": \"TV\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-208",
+   "raw": "{\"target\": \"sofa\", \"anchor\": \"door\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-209",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"table\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-210",
+   "raw": "{\"target\": \"window\", \"anchor\": \"cabinet\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-211",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"window\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-212",
+   "raw": "{\"target\": \"door\", \"anchor\": \"TV\", \"premise\": null, \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-213",
+   "raw": "{\"target\": \"table\", \"anchor\": \"counter\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-214",
+   "raw": "{\"target\": \"it\", \"anchor\": \"TV\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-215",
+   "raw": "{\"target\": \"chair\", \"anchor\": \"table\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 3}"
+  },
+  {
+   "key": "test-216",
+   "raw": "{\"target\": \"window\", \"anchor\": \"bed\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-217",
+   "raw": "{\"target\": \"fireplace\", \"anchor\": \"TV\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-218",
+   "raw": "{\n  \"target\": \"couch\",\n  \"anchor\": \"window\",\n  \"premise\": \"east\",\n  \"frame_type\": \"observer\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-219",
+   "raw": "{\"target\": \"table\", \"anchor\": \"window\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-220",
+   "raw": "{\"target\": \"TV\", \"anchor\": \"chair\", \"premise\": \"fireplace\", \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-221",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"lamp\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-222",
+   "raw": "{\"target\": \"window\", \"anchor\": \"door\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-223",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"table\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-224",
+   "raw": "{\"target\": \"chair\", \"anchor\": null, \"premise\": \"cabinet\", \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-225",
+   "raw": "{\"target\": \"chair\", \"anchor\": \"window\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-226",
+   "raw": "{\"target\": \"that thing\", \"anchor\": \"TV\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-227",
+   "raw": "{\"target\": \"table\", \"anchor\": \"picture\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 3}"
+  },
+  {
+   "key": "test-228",
+   "raw": "{\n  \"target\": \"door\",\n  \"anchor\": \"picture\",\n  \"premise\": null,\n  \"frame_type\": \"cardinal\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-229",
+   "raw": "{\"target\": \"television\", \"anchor\": \"chair\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-230",
+   "raw": "{\"target\": \"television\", \"anchor\": \"chair\", \"premise\": \"window\", \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-231",
+   "raw": "{\"target\": \"shelves\", \"anchor\": \"door\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-232",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"bookshelf\", \"premise\": \"table\", \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-233",
+   "raw": "{\"target\": \"television\", \"anchor\": \"door\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-234",
+   "raw": "{\"target\": \"counter\", \"anchor\": \"shelves\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-235",
+   "raw": "{\"target\": \"door\", \"anchor\": \"shelves\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-236",
+   "raw": "{\"target\": \"chair\", \"anchor\": null, \"premise\": \"table\", \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-237",
+   "raw": "{\"target\": \"bed\", \"anchor\": \"cabinet\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-238",
+   "raw": "{\"target\": \"photo 2 camera\", \"anchor\": \"chair\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 2}"
+  },
+  {
+   "key": "test-239",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"door\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-240",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"door\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-241",
+   "raw": "{\"target\": \"lamp\", \"anchor\": \"picture\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-242",
+   "raw": "{\n  \"target\": \"cabinet\",\n  \"anchor\": \"sofa\",\n  \"premise\": \"window\",\n  \"frame_type\": \"observer\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-243",
+   "raw": "{\"target\": \"table\", \"anchor\": \"picture\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-244",
+   "raw": "{\"target\": \"bed\", \"anchor\": \"cabinet\", \"premise\": \"window\", \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-245",
+   "raw": "{\"target\": \"cabinets\", \"anchor\": null, \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-246",
+   "raw": "{\"target\": \"table\", \"anchor\": \"shelves\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-247",
+   "raw": "{\"target\": \"chair\", \"anchor\": \"cabinet\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-248",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": null, \"premise\": \"TV\", \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-249",
+   "raw": "{\"target\": \"picture\", \"anchor\": \"window\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-250",
+   "raw": "{\"target\": \"it\", \"anchor\": \"cabinet\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-251",
+   "raw": "{\"target\": \"table\", \"anchor\": \"bookshelf\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 4}"
+  },
+  {
+   "key": "test-252",
+   "raw": "{\"target\": \"bookshelf\", \"anchor\": \"cabinet\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-253",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"window\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-254",
+   "raw": "{\n  \"target\": \"chair\",\n  \"anchor\": \"television\",\n  \"premise\": \"table\",\n  \"frame_type\": \"observer\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-255",
+   "raw": "{\"target\": \"chair\", \"anchor\": \"cabinet\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-256",
+   "raw": "{\"target\": \"chair\", \"anchor\": \"TV\", \"premise\": \"table\", \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-257",
+   "raw": "{\"target\": \"bed\", \"anchor\": \"window\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-258",
+   "raw": "{\"target\": \"table\", \"anchor\": \"cabinet\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-259",
+   "raw": "{\"target\": \"table\", \"anchor\": \"television\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-260",
+   "raw": "{\"target\": \"table\", \"anchor\": null, \"premise\": \"TV\", \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-261",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"bed\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-262",
+   "raw": "{\"target\": \"that thing\", \"anchor\": \"door\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-263",
+   "raw": "{\"target\": \"bookcase\", \"anchor\": \"table\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 3}"
+  },
+  {
+   "key": "test-264",
+   "raw": "{\"target\": \"door\", \"anchor\": \"picture\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-265",
+   "raw": "{\"target\": \"door\", \"anchor\": \"picture\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-266",
+   "raw": "{\n  \"target\": \"table\",\n  \"anchor\": \"cabinet\",\n  \"premise\": \"east\",\n  \"frame_type\": \"observer\",\n  \"ego_view\": null\n}"
+  },
+  {
+   "key": "test-267",
+   "raw": "{\"target\": \"bookshelf\", \"anchor\": \"table\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-268",
+   "raw": "{\"target\": \"window\", \"anchor\": \"cabinet\", \"premise\": \"bed\", \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-269",
+   "raw": "{\"target\": \"TV\", \"anchor\": \"window\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-270",
+   "raw": "{\"target\": \"bookshelf\", \"anchor\": \"couch\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-271",
+   "raw": "{\"target\": \"bookshelf\", \"anchor\": null, \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-272",
+   "raw": "{\"target\": \"picture\", \"anchor\": null, \"premise\": \"door\", \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-273",
+   "raw": "{\"target\": \"bookshelf\", \"anchor\": \"TV\", \"premise\": null, \"frame_type\": \"observer\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-274",
+   "raw": "{\"target\": \"it\", \"anchor\": \"shelf\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 1}"
+  },
+  {
+   "key": "test-275",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"bed\", \"premise\": null, \"frame_type\": \"ego\", \"ego_view\": 3}"
+  },
+  {
+   "key": "test-276",
+   "raw": "{\"target\": \"TV\", \"anchor\": \"sofa\", \"premise\": null, \"frame_type\": \"cardinal\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-277",
+   "raw": "{\"target\": \"chair\", \"anchor\": \"table\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-278",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"this person\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  },
+  {
+   "key": "test-279",
+   "raw": "{\"target\": \"cabinet\", \"anchor\": \"TV\", \"premise\": null, \"frame_type\": \"unknown\", \"ego_view\": null}"
+  }
+ ],
+ "seconds": 55.1,
+ "arm": "F0",
+ "split": "test",
+ "time": "2026-12-01 12:46:47"
+}

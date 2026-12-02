@@ -1,0 +1,58 @@
+{
+ "initial": {
+  "time": "2026-12-01T13:16:28",
+  "files": {
+   "PLAN.md": "1f3c664155bd41745cf9acfcbf2b66b0942ef4f7c61162b121d0971cc8e45044",
+   "mv_common.py": "e62391675154e117b6102bfcfd16a4a0577e30954dcd510558e0249a9d6063dc",
+   "modal_labelgen.py": "a37905e85428533da916117c58948aee42fbc51f774d2cdb9338ffa3f134a1cd",
+   "modal_train.py": "cc317c80f57788f7ae88fc706df10f3d6c5a809c345b0fd32445fe331023c10a",
+   "analyze.py": "01b297c1184024ade7f826fc0ddc5775edabb5c5af0a25f5cdaf4456a80a3849",
+   "data_build/arkit_fetch.py": "b5c341c74716323e25b5e9f3c81e5e0608c3b01a494347d7334f2d4b7ab9eaab",
+   "data_build/build_items.py": "acd7e310ae6848291d3cabd605bca6d4bf2b5c32a1eac30753fc8e506fdb0360",
+   "tests/test_mv_common.py": "54314b560002ffdf77bd3115a8ad6789b9f3e6496b025a6407f8c80cfcb11a63",
+   "data/viewsets.jsonl": "059a0ae26af8151a6aef310c6d331d521c76b7f59ed2833dac8ad668c42f6959",
+   "data/train_scenes.txt": "8b274c95c9ee0569a3d9a4c62b3e795c231a399c8a82cee65d327d6687e2d510",
+   "data/dev_scenes.txt": "a954da2eb6d8b4c3782639dc8236184fdc1b28b936d5497c6ab7f77091421c9d",
+   "data/earlier_folder_arkit_ids.txt": "b28bd5138441a8bf32ac340db4019ca2b7b99875f9426f24b803deb20e2a80b7",
+   "data/mv_items_train.jsonl": "5e6154888b6ebd8105d245d8ea308b9a490c9594573f80513b1be22c857d9d5a",
+   "data/mv_items_dev.jsonl": "26f8869748d21a32be66bd048321767a74bc4c8f29f224fbd2e264ad9bdc79a2"
+  },
+  "missing": [],
+  "prompts_sha": {
+   "POST_PROMPT": "65f2df8b19fa65797367b05ba2fbba1ec6cd21f5ecc12bdb59b37b8b53b3147e",
+   "POSE_HEADER": "64ea98b8fbf7f14aa9fe4cea7ca01e94d64f018c292b9bc0cec2a66d22d90c09"
+  },
+  "config": {
+   "lora_r": 16,
+   "alpha": 32,
+   "dropout": 0.05,
+   "lr": 5e-05,
+   "prefix_lr": 0.0002,
+   "accum": 8,
+   "epochs": 1,
+   "n_train": 3600,
+   "b_mix": "1800 two-view + 1800 multi-view",
+   "c_mix": "3600 multi-view",
+   "seeds": [
+    42,
+    "winner:123"
+   ],
+   "eval_max_side": 512,
+   "gate_rule": "n_images == 2 -> a (idea6 boot_lora_pose_text s42), else raw"
+  }
+ },
+ "addenda": [
+  {
+   "time": "2026-12-01T14:01:19",
+   "what": "PLAN.md Addendum A1 (b = 3,604 items; detached relaunch)",
+   "file": "PLAN.md",
+   "sha256": "3b11fb0413b69e7aca23d72a8838d289490f5dd4f408d941ec9b074a019c6003"
+  },
+  {
+   "time": "2026-12-01T19:03:10",
+   "what": "E1 item list (P0 dev) before first E1 inference",
+   "file": "data/eval/p0dev_noposes.jsonl",
+   "sha256": "508101020361b45e18a6fdfacce3f576e2624c84fb6745b6e81237d8ca654faf"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "router": {
+  "v3": {
+   "p0d-0000": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0001": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0002": {
+    "raw": "{\"frame\": \"unsupported\"}"
+   },
+   "p0d-0003": {
+    "raw": "{\"frame\": \"unknown\"}"
+   },
+   "p0d-0004": {
+    "raw": "{\"frame\": \"cardinal\", \"target\": \"camera that took Image 2\", \"anchor\": \"camera that took Image 1\", \"north_kind\": \"camera\", \"north_view\": 1, \"north_dir\": \"dominant direction\"}"
+   }
+  },
+  "l8": {
+   "p0d-0000": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0001": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0002": {
+    "raw": "{\"frame\": \"unknown\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0003": {
+    "raw": "{\"frame\": \"unsupported\", \"target\": null, \"anchor\": null, \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   },
+   "p0d-0004": {
+    "raw": "{\"frame\": \"ego\", \"target\": \"Image 2\", \"anchor\": \"Image 1\", \"ego_view\": null, \"pivot\": null, \"pivot_ref\": null, \"pivot_dir\": null}"
+   }
+  }
+ },
+ "seconds": 12.994533695000001,
+ "meta": {
+  "job": "route",
+  "qfile": "payloads/dev_route.jsonl",
+  "qfile_sha256": "c5aed2ca42a02bb69a8147c38e867af077697d30088475f9b4f0c5738287e8b0",
+  "n": 5,
+  "router_v3_sha256": "2de91f95cff783fe52633a0d90beb380ab14246d21ccf642c257f7dddc1d0d15",
+  "p2_prompts_sha256": "9c7427b54134045547e25b5b9dc19f6ae8bdc95e29d14ec7c14a9c944bc3c39f"
+ }
+}

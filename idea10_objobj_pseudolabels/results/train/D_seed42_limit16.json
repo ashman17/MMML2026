@@ -1,0 +1,18 @@
+{
+  "arm": "D",
+  "seed": 42,
+  "n_train": 16,
+  "counts": {
+    "sat_obj": 8,
+    "p5_obj_obj": 3,
+    "boot_cam_obj": 4,
+    "sat_cam": 1
+  },
+  "train_seconds": 15.0,
+  "loss_last200": {
+    "sat_obj": 2.0564,
+    "p5_obj_obj": 2.0317,
+    "boot_cam_obj": 2.059,
+    "sat_cam": 1.3593
+  }
+}

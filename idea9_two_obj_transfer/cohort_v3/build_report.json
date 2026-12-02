@@ -1,0 +1,28 @@
+{
+ "n_items": 25,
+ "by_stratum": {
+  "covis/cardinal/div": 1,
+  "covis/cardinal": 2,
+  "covis/ego": 3,
+  "covis/observer": 2,
+  "cross/cardinal": 2,
+  "cross/cardinal/div": 4,
+  "cross/ego": 4,
+  "cross/ego/div": 4,
+  "cross/observer/div": 3
+ },
+ "unfilled": {
+  "cross/cardinal/nondiv": 2,
+  "cross/observer/div": 1,
+  "cross/observer/nondiv": 4
+ },
+ "rejections": {
+  "low_overlap": 2618,
+  "object_too_small": 345,
+  "centroid_vs_bbox": 19,
+  "shortcut_flip": 6
+ },
+ "scenes": 18,
+ "scenes_never_in_items_before": 2,
+ "unaudited_objects": 0
+}

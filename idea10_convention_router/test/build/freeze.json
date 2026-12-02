@@ -1,0 +1,10 @@
+{
+ "frozen_at": "2026-12-01T15:43:11",
+ "items_jsonl_sha256": "e18b91ce58343f0ab6068d2bc84e97159c030008c63cdad0bee93d872c4533de",
+ "qa_exclusions_sha256": "db27db2fcedf7703d0a60f4fef63ac9c4af046ed928f68950a59527c796de75b",
+ "facing_review_sha256": "46d4af34ad4f3643a25a049d7555031da5929b9b30f87da1a4a97314faa2158f",
+ "build_test_py_sha256": "578da3ce5dedecf566cd3fc14620f68144085955341a936d1162eafbbed4ff2a",
+ "scenes_json_sha256": "3d3341c5e8c9fa149363c42d2b4bba6e2886f37482b226bc70cfdf459b6a6be0",
+ "n_items": 54,
+ "note": "frozen after 5 hand-audit rounds; gold recomputed from camera-1 evidence 54/54; min margin 15.3 deg"
+}

@@ -1,0 +1,70 @@
+{
+ "created": "2026-12-01 14:04:06",
+ "round": 2,
+ "plan": "PLAN_v2.md",
+ "arms": {
+  "F0": [
+   "8b",
+   "router_v2"
+  ],
+  "F1": [
+   "8b",
+   "fewshot rev2 (unchanged)"
+  ],
+  "L8": [
+   "8b",
+   "lora8_s42"
+  ],
+  "L2": [
+   "2b",
+   "lora2_s42"
+  ],
+  "L8v2": [
+   "8b",
+   "lora8v2_s42"
+  ]
+ },
+ "gates_v2": {
+  "V1a_min_acc": 0.9,
+  "V1b_p": 0.05,
+  "V2_cued_slack_pp": 5.0,
+  "V2_fa_slack_pp": 5.0,
+  "V3_margin_pp": 10.0,
+  "V3_p": 0.05,
+  "V4_slack_pp": 3.0
+ },
+ "test": {
+  "n": 200,
+  "cue_free": 120,
+  "cued": 40,
+  "abstain": 40,
+  "abstain_uncontested": 31
+ },
+ "held_out_runs_once": [
+  "v2_test"
+ ],
+ "files": {
+  "idea10_learned_router/PLAN_v2.md": "8a054703e7370bcb29929f82486099fcc1a1a284914c8b7b3f2b097556a310ef",
+  "idea10_learned_router/build_v2.py": "b6f038fe2bba023e2d94b6eb485a98d6d01b02df71c96df4d06455e63117d17e",
+  "idea10_learned_router/build_data_v2.py": "85ed8c18ebee9f01e1e4ec75cb1ec723d42eeda1ee73f584115e432275e8119c",
+  "idea10_learned_router/modal_router_v2.py": "40bcb9b7ca5a659fc8c28793875cd098691e5e0b65916fb5a7a20be83a85f832",
+  "idea10_learned_router/score_v2.py": "68975e8ba603ef06d05629c5c3d32b99eaaa785ab94debc55d7003917ccc4016",
+  "idea10_learned_router/score.py": "35d3db65205c057ffbdc2ad05896ca2c719473f28412626fc91885ff19bf438e",
+  "idea10_learned_router/schema.py": "ad5f6aa8bfea12e30d9eb061d19605e12e431bdb03a0c7e70bd445f05a3ebf7a",
+  "idea10_learned_router/prompts.py": "9c7427b54134045547e25b5b9dc19f6ae8bdc95e29d14ec7c14a9c944bc3c39f",
+  "idea10_learned_router/build_specs.py": "686a054671c044745190bf82b5954b71001468376a3aa90d77532dc606de4630",
+  "idea10_learned_router/data/v2_test.jsonl": "046be843be7a6012012dc633368c078311adc839eb53b42fca3e42ffd590d680",
+  "idea10_learned_router/data/train_v2.jsonl": "190ac10d128cf50e559011bff38b44e4aa9cf31671335cc85136d53e4dbba0d7",
+  "idea10_learned_router/data/train_cf.jsonl": "26f35fda67a7809401b0351b1c703c9b1a76c24bf59e4bc52128b0565a99ff87",
+  "idea10_learned_router/specs/v2_test_specs.jsonl": "8dd137fbd92bca134ec6e19100a34000413b027851ebfb883c737217f4ed155c",
+  "idea10_learned_router/specs/train_cf_specs.jsonl": "c59c9206efa29e47c93840da27596105e7f86326eee80136834be59d7f7e7925",
+  "idea10_learned_router/wordings/v2_test_blind.jsonl": "ed74e1f1ef6fa0c3865927f4413e94e30df200862886eaf7600943d06f69dced",
+  "idea10_learned_router/wordings/v2_test_briefs.txt": "f281d5f6204c3708d521fdc7591377da9588c7d3e29383a75d0b791c677bb419",
+  "idea10_learned_router/wordings/v2_test_review.json": "7ba590979d83c674c8e7951e3bcb36fb4f13099761fbf5dd57b18015c4928331",
+  "idea10_learned_router/results/train_lora8v2_s42.json": "cace2da62382bbcaac056c5b1f3e1023302a4718d4d7b42a0259726571e2700d",
+  "idea10_learned_router/results/train_lora8_s42.json": "74fc931c8e2f7121ab3a05f8ac150365ee99fcd4f431cbb50d0ef7e4ad32d2a8",
+  "idea10_learned_router/results/train_lora2_s42.json": "e1a60aef64f5888d7a1126bfb5e189ad75e4ce4655694972d0a5155d62940955",
+  "idea8_two_obj_routing/router_v2.py": "a013c3aac17be3f55dcd535045c106d53cd9709c48b143cfa7fa2b6caf868607",
+  "idea8_two_obj_routing/router.py": "a6c986bf9cf0a81f0322ecd4c37f673cfb43574f082e19c40bb2c2bbd68a959f"
+ }
+}

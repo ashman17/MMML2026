@@ -1,0 +1,30 @@
+[
+{
+"n": 0,
+"scene": "ai_006_009",
+"instance_id": 8,
+"name": "lamp",
+"item": "h9-test-010"
+},
+{
+"n": 1,
+"scene": "ai_045_010",
+"instance_id": 111,
+"name": "window",
+"item": "h9-test-013"
+},
+{
+"n": 2,
+"scene": "ai_051_002",
+"instance_id": 4,
+"name": "lamp",
+"item": "h9-test-021"
+},
+{
+"n": 3,
+"scene": "ai_054_004",
+"instance_id": 70,
+"name": "television",
+"item": "h9-test-002"
+}
+]

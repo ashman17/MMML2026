@@ -1,0 +1,1147 @@
+{
+  "elapsed_seconds": 167.82,
+  "estimated_l40s_usd": 0.1012,
+  "sat_test_real": {
+    "idea6_published_reference": {
+      "obj_lat_acc": 0.4348,
+      "obj_lat_n": 23,
+      "obj_depth_acc": 0.65,
+      "obj_depth_n": 20
+    },
+    "naive_box_mean_pts": {
+      "n_total": 23,
+      "obj_lat_n": 23,
+      "obj_lat_correct": 21,
+      "obj_lat_acc": 0.913,
+      "obj_depth_n": 20,
+      "obj_depth_correct": 18,
+      "obj_depth_acc": 0.9
+    },
+    "qwen3_paired_sam2_depth": {
+      "n_total": 23,
+      "obj_lat_n": 23,
+      "obj_lat_correct": 21,
+      "obj_lat_acc": 0.913,
+      "obj_depth_n": 20,
+      "obj_depth_correct": 20,
+      "obj_depth_acc": 1.0
+    },
+    "items_primary": [
+      {
+        "id": "sat_test_0",
+        "phrase": "chair",
+        "gold_lat": "left",
+        "pred_lat": "left",
+        "gold_depth": "away",
+        "pred_depth": "away",
+        "dX_rel": [
+          -0.0509,
+          -0.0487,
+          0.0898
+        ]
+      },
+      {
+        "id": "sat_test_1",
+        "phrase": "chair",
+        "gold_lat": "left",
+        "pred_lat": "left",
+        "gold_depth": "away",
+        "pred_depth": "away",
+        "dX_rel": [
+          -0.0507,
+          -0.0241,
+          0.1117
+        ]
+      },
+      {
+        "id": "sat_test_8",
+        "phrase": "silver mug",
+        "gold_lat": "left",
+        "pred_lat": "left",
+        "gold_depth": "away",
+        "pred_depth": "away",
+        "dX_rel": [
+          -0.0273,
+          -0.0137,
+          0.1203
+        ]
+      },
+      {
+        "id": "sat_test_11",
+        "phrase": "chair",
+        "gold_lat": "right",
+        "pred_lat": "right",
+        "gold_depth": "toward",
+        "pred_depth": "toward",
+        "dX_rel": [
+          0.081,
+          0.0584,
+          -0.1817
+        ]
+      },
+      {
+        "id": "sat_test_12",
+        "phrase": "chair",
+        "gold_lat": "right",
+        "pred_lat": "right",
+        "gold_depth": "away",
+        "pred_depth": "away",
+        "dX_rel": [
+          0.1907,
+          -0.0464,
+          0.1465
+        ]
+      },
+      {
+        "id": "sat_test_13",
+        "phrase": "bottle",
+        "gold_lat": "left",
+        "pred_lat": "left",
+        "gold_depth": "toward",
+        "pred_depth": "toward",
+        "dX_rel": [
+          -0.186,
+          0.0113,
+          -0.0159
+        ]
+      },
+      {
+        "id": "sat_test_14",
+        "phrase": "paper bag",
+        "gold_lat": "left",
+        "pred_lat": "left",
+        "gold_depth": "toward",
+        "pred_depth": "toward",
+        "dX_rel": [
+          -0.3222,
+          0.1268,
+          -0.1617
+        ]
+      },
+      {
+        "id": "sat_test_18",
+        "phrase": "coffee mug",
+        "gold_lat": "right",
+        "pred_lat": "right",
+        "gold_depth": "toward",
+        "pred_depth": "toward",
+        "dX_rel": [
+          0.0638,
+          0.0272,
+          -0.1118
+        ]
+      },
+      {
+        "id": "sat_test_21",
+        "phrase": "houseplant",
+        "gold_lat": "right",
+        "pred_lat": "right",
+        "gold_depth": "toward",
+        "pred_depth": "toward",
+        "dX_rel": [
+          0.0943,
+          0.066,
+          -0.161
+        ]
+      },
+      {
+        "id": "sat_test_22",
+        "phrase": "remote",
+        "gold_lat": "left",
+        "pred_lat": "left",
+        "gold_depth": "toward",
+        "pred_depth": "toward",
+        "dX_rel": [
+          -0.192,
+          0.0584,
+          -0.1705
+        ]
+      },
+      {
+        "id": "sat_test_23",
+        "phrase": "chair",
+        "gold_lat": "right",
+        "pred_lat": "left",
+        "gold_depth": "away",
+        "pred_depth": "away",
+        "dX_rel": [
+          -0.001,
+          -0.0013,
+          0.0128
+        ]
+      },
+      {
+        "id": "sat_test_83",
+        "phrase": "side table",
+        "gold_lat": "right",
+        "pred_lat": "right",
+        "gold_depth": "toward",
+        "pred_depth": "toward",
+        "dX_rel": [
+          0.1907,
+          0.09,
+          -0.2113
+        ]
+      },
+      {
+        "id": "sat_test_84",
+        "phrase": "cardboard box",
+        "gold_lat": "left",
+        "pred_lat": "left",
+        "gold_depth": "away",
+        "pred_depth": "away",
+        "dX_rel": [
+          -0.0116,
+          -0.0125,
+          0.0891
+        ]
+      },
+      {
+        "id": "sat_test_85",
+        "phrase": "bowl",
+        "gold_lat": "right",
+        "pred_lat": "right",
+        "gold_depth": null,
+        "pred_depth": "away",
+        "dX_rel": [
+          0.2365,
+          -0.05,
+          0.0998
+        ]
+      },
+      {
+        "id": "sat_test_86",
+        "phrase": "soap bottle",
+        "gold_lat": "left",
+        "pred_lat": "left",
+        "gold_depth": "toward",
+        "pred_depth": "toward",
+        "dX_rel": [
+          -0.0822,
+          0.0287,
+          -0.202
+        ]
+      },
+      {
+        "id": "sat_test_87",
+        "phrase": "bowl",
+        "gold_lat": "right",
+        "pred_lat": "right",
+        "gold_depth": "toward",
+        "pred_depth": "toward",
+        "dX_rel": [
+          0.0899,
+          0.1438,
+          -0.2563
+        ]
+      },
+      {
+        "id": "sat_test_89",
+        "phrase": "kettle",
+        "gold_lat": "left",
+        "pred_lat": "left",
+        "gold_depth": "toward",
+        "pred_depth": "toward",
+        "dX_rel": [
+          -0.1184,
+          0.0091,
+          -0.0268
+        ]
+      },
+      {
+        "id": "sat_test_100",
+        "phrase": "chair",
+        "gold_lat": "left",
+        "pred_lat": "left",
+        "gold_depth": null,
+        "pred_depth": "toward",
+        "dX_rel": [
+          -0.1293,
+          0.0288,
+          -0.1624
+        ]
+      },
+      {
+        "id": "sat_test_101",
+        "phrase": "bottle",
+        "gold_lat": "right",
+        "pred_lat": "right",
+        "gold_depth": "away",
+        "pred_depth": "away",
+        "dX_rel": [
+          0.1804,
+          0.0025,
+          0.0005
+        ]
+      },
+      {
+        "id": "sat_test_102",
+        "phrase": "paper bag",
+        "gold_lat": "right",
+        "pred_lat": "right",
+        "gold_depth": null,
+        "pred_depth": "away",
+        "dX_rel": [
+          0.31,
+          -0.1162,
+          0.1576
+        ]
+      },
+      {
+        "id": "sat_test_103",
+        "phrase": "houseplant",
+        "gold_lat": "left",
+        "pred_lat": "left",
+        "gold_depth": "away",
+        "pred_depth": "away",
+        "dX_rel": [
+          -0.0754,
+          -0.0683,
+          0.1537
+        ]
+      },
+      {
+        "id": "sat_test_104",
+        "phrase": "remote",
+        "gold_lat": "right",
+        "pred_lat": "right",
+        "gold_depth": "away",
+        "pred_depth": "away",
+        "dX_rel": [
+          0.2011,
+          -0.0472,
+          0.0915
+        ]
+      },
+      {
+        "id": "sat_test_105",
+        "phrase": "chair",
+        "gold_lat": "left",
+        "pred_lat": "right",
+        "gold_depth": "toward",
+        "pred_depth": "toward",
+        "dX_rel": [
+          0.0005,
+          0.0006,
+          -0.0142
+        ]
+      }
+    ]
+  },
+  "realestate10k_camera_only": {
+    "n_pairs": 20,
+    "det_paired_indoor_2.5pct": 6,
+    "det_paired_tight_1.0pct": 2,
+    "det_paired_naive_box_mean_2.5pct": 5,
+    "vggt_colmap_rot_err_median_deg": 3.332,
+    "qwen3_reader_arms": {
+      "images": {
+        "paired": 0,
+        "image": 10,
+        "scene": 0,
+        "n": 20
+      },
+      "both": {
+        "paired": 0,
+        "image": 11,
+        "scene": 0,
+        "n": 20
+      },
+      "structured": {
+        "paired": 0,
+        "image": 18,
+        "scene": 0,
+        "n": 20
+      },
+      "structured_cot": {
+        "paired": 2,
+        "image": 20,
+        "scene": 2,
+        "n": 20
+      }
+    },
+    "items": [
+      {
+        "id": "re10k_57d25dafabb5a238",
+        "target": "armchair",
+        "rot_deg_colmap": 22.91,
+        "vggt_colmap_rot_err_deg": 6.104,
+        "gold": {
+          "image": "right",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": -0.14839,
+        "lift_mode": "flow_consistent_surface",
+        "det_indoor_2.5pct": {
+          "image": "right",
+          "scene": "left"
+        },
+        "det_tight_1.0pct": {
+          "image": "right",
+          "scene": "left"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "right",
+          "scene": "still"
+        }
+      },
+      {
+        "id": "re10k_e4f4574df7938f37",
+        "target": "desk",
+        "rot_deg_colmap": 20.03,
+        "vggt_colmap_rot_err_deg": 3.558,
+        "gold": {
+          "image": "left",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": -0.04961,
+        "lift_mode": "foreground_silhouette_median",
+        "det_indoor_2.5pct": {
+          "image": "left",
+          "scene": "left"
+        },
+        "det_tight_1.0pct": {
+          "image": "left",
+          "scene": "left"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "left",
+          "scene": "left"
+        }
+      },
+      {
+        "id": "re10k_f7c0fa5b81552d35",
+        "target": "cabinet",
+        "rot_deg_colmap": 34.19,
+        "vggt_colmap_rot_err_deg": 4.311,
+        "gold": {
+          "image": "left",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": 0.15737,
+        "lift_mode": "foreground_silhouette_median",
+        "det_indoor_2.5pct": {
+          "image": "left",
+          "scene": "right"
+        },
+        "det_tight_1.0pct": {
+          "image": "left",
+          "scene": "right"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "left",
+          "scene": "right"
+        }
+      },
+      {
+        "id": "re10k_a6fa92e8204f6118",
+        "target": "mirror",
+        "rot_deg_colmap": 12.4,
+        "vggt_colmap_rot_err_deg": 0.642,
+        "gold": {
+          "image": "left",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": -0.9145,
+        "lift_mode": "foreground_silhouette_median",
+        "det_indoor_2.5pct": {
+          "image": "left",
+          "scene": "left"
+        },
+        "det_tight_1.0pct": {
+          "image": "left",
+          "scene": "left"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "left",
+          "scene": "left"
+        }
+      },
+      {
+        "id": "re10k_84ab392d682f296b",
+        "target": "cabinet",
+        "rot_deg_colmap": 22.71,
+        "vggt_colmap_rot_err_deg": 3.964,
+        "gold": {
+          "image": "left",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": -0.48055,
+        "lift_mode": "foreground_silhouette_median",
+        "det_indoor_2.5pct": {
+          "image": "left",
+          "scene": "left"
+        },
+        "det_tight_1.0pct": {
+          "image": "left",
+          "scene": "left"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "left",
+          "scene": "left"
+        }
+      },
+      {
+        "id": "re10k_6771a51bf0cfce7f",
+        "target": "armchair",
+        "rot_deg_colmap": 31.94,
+        "vggt_colmap_rot_err_deg": 4.342,
+        "gold": {
+          "image": "right",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": 1.60699,
+        "lift_mode": "foreground_silhouette_median",
+        "det_indoor_2.5pct": {
+          "image": "right",
+          "scene": "right"
+        },
+        "det_tight_1.0pct": {
+          "image": "right",
+          "scene": "right"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "right",
+          "scene": "right"
+        }
+      },
+      {
+        "id": "re10k_17d9303ee77c3a3d",
+        "target": "lamp",
+        "rot_deg_colmap": 21.77,
+        "vggt_colmap_rot_err_deg": 3.161,
+        "gold": {
+          "image": "left",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": -0.00263,
+        "lift_mode": "flow_consistent_surface",
+        "det_indoor_2.5pct": {
+          "image": "left",
+          "scene": "still"
+        },
+        "det_tight_1.0pct": {
+          "image": "left",
+          "scene": "still"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "left",
+          "scene": "still"
+        }
+      },
+      {
+        "id": "re10k_67a69088a2695987",
+        "target": "armchair",
+        "rot_deg_colmap": 24.21,
+        "vggt_colmap_rot_err_deg": 6.782,
+        "gold": {
+          "image": "right",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": 0.13995,
+        "lift_mode": "flow_consistent_surface",
+        "det_indoor_2.5pct": {
+          "image": "right",
+          "scene": "right"
+        },
+        "det_tight_1.0pct": {
+          "image": "right",
+          "scene": "right"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "right",
+          "scene": "right"
+        }
+      },
+      {
+        "id": "re10k_29e0bfbad00f0d5e",
+        "target": "armchair",
+        "rot_deg_colmap": 28.44,
+        "vggt_colmap_rot_err_deg": 7.872,
+        "gold": {
+          "image": "left",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": -0.59821,
+        "lift_mode": "foreground_silhouette_median",
+        "det_indoor_2.5pct": {
+          "image": "left",
+          "scene": "left"
+        },
+        "det_tight_1.0pct": {
+          "image": "left",
+          "scene": "left"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "left",
+          "scene": "left"
+        }
+      },
+      {
+        "id": "re10k_7c7bc5285126e6ad",
+        "target": "bed",
+        "rot_deg_colmap": 20.88,
+        "vggt_colmap_rot_err_deg": 0.879,
+        "gold": {
+          "image": "left",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": -0.01497,
+        "lift_mode": "flow_consistent_surface",
+        "det_indoor_2.5pct": {
+          "image": "left",
+          "scene": "still"
+        },
+        "det_tight_1.0pct": {
+          "image": "left",
+          "scene": "left"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "left",
+          "scene": "still"
+        }
+      },
+      {
+        "id": "re10k_cb38d67088b66084",
+        "target": "bed",
+        "rot_deg_colmap": 15.11,
+        "vggt_colmap_rot_err_deg": 1.042,
+        "gold": {
+          "image": "left",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": -0.26982,
+        "lift_mode": "flow_consistent_surface",
+        "det_indoor_2.5pct": {
+          "image": "left",
+          "scene": "left"
+        },
+        "det_tight_1.0pct": {
+          "image": "left",
+          "scene": "left"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "left",
+          "scene": "left"
+        }
+      },
+      {
+        "id": "re10k_bc143130c1842e4b",
+        "target": "bed",
+        "rot_deg_colmap": 28.91,
+        "vggt_colmap_rot_err_deg": 0.729,
+        "gold": {
+          "image": "right",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": 0.01079,
+        "lift_mode": "flow_consistent_surface",
+        "det_indoor_2.5pct": {
+          "image": "right",
+          "scene": "still"
+        },
+        "det_tight_1.0pct": {
+          "image": "right",
+          "scene": "right"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "right",
+          "scene": "right"
+        }
+      },
+      {
+        "id": "re10k_afe4e799a94e06b3",
+        "target": "bed",
+        "rot_deg_colmap": 30.66,
+        "vggt_colmap_rot_err_deg": 7.008,
+        "gold": {
+          "image": "left",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": 0.09911,
+        "lift_mode": "foreground_silhouette_median",
+        "det_indoor_2.5pct": {
+          "image": "left",
+          "scene": "right"
+        },
+        "det_tight_1.0pct": {
+          "image": "left",
+          "scene": "right"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "left",
+          "scene": "right"
+        }
+      },
+      {
+        "id": "re10k_14f477e7d5af5b91",
+        "target": "globe",
+        "rot_deg_colmap": 32.9,
+        "vggt_colmap_rot_err_deg": 1.88,
+        "gold": {
+          "image": "right",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": 0.1542,
+        "lift_mode": "foreground_silhouette_median",
+        "det_indoor_2.5pct": {
+          "image": "right",
+          "scene": "right"
+        },
+        "det_tight_1.0pct": {
+          "image": "right",
+          "scene": "right"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "right",
+          "scene": "right"
+        }
+      },
+      {
+        "id": "re10k_de45926738229f67",
+        "target": "bed",
+        "rot_deg_colmap": 27.47,
+        "vggt_colmap_rot_err_deg": 5.445,
+        "gold": {
+          "image": "right",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": -0.11522,
+        "lift_mode": "flow_consistent_surface",
+        "det_indoor_2.5pct": {
+          "image": "right",
+          "scene": "left"
+        },
+        "det_tight_1.0pct": {
+          "image": "right",
+          "scene": "left"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "right",
+          "scene": "left"
+        }
+      },
+      {
+        "id": "re10k_aa91dfdd5f4ad32b",
+        "target": "bed",
+        "rot_deg_colmap": 14.27,
+        "vggt_colmap_rot_err_deg": 0.62,
+        "gold": {
+          "image": "left",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": 0.0117,
+        "lift_mode": "flow_consistent_surface",
+        "det_indoor_2.5pct": {
+          "image": "left",
+          "scene": "still"
+        },
+        "det_tight_1.0pct": {
+          "image": "left",
+          "scene": "right"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "left",
+          "scene": "still"
+        }
+      },
+      {
+        "id": "re10k_622ef98e83ed5239",
+        "target": "vanity",
+        "rot_deg_colmap": 23.84,
+        "vggt_colmap_rot_err_deg": 1.51,
+        "gold": {
+          "image": "right",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": 0.00685,
+        "lift_mode": "flow_consistent_surface",
+        "det_indoor_2.5pct": {
+          "image": "right",
+          "scene": "still"
+        },
+        "det_tight_1.0pct": {
+          "image": "right",
+          "scene": "still"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "right",
+          "scene": "left"
+        }
+      },
+      {
+        "id": "re10k_8b760ac05c93a6bb",
+        "target": "cabinet",
+        "rot_deg_colmap": 25.26,
+        "vggt_colmap_rot_err_deg": 1.07,
+        "gold": {
+          "image": "left",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": 0.07946,
+        "lift_mode": "foreground_silhouette_median",
+        "det_indoor_2.5pct": {
+          "image": "left",
+          "scene": "right"
+        },
+        "det_tight_1.0pct": {
+          "image": "left",
+          "scene": "right"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "left",
+          "scene": "right"
+        }
+      },
+      {
+        "id": "re10k_674dabef8f53b566",
+        "target": "dining table",
+        "rot_deg_colmap": 20.29,
+        "vggt_colmap_rot_err_deg": 1.193,
+        "gold": {
+          "image": "right",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": 0.02284,
+        "lift_mode": "flow_consistent_surface",
+        "det_indoor_2.5pct": {
+          "image": "right",
+          "scene": "still"
+        },
+        "det_tight_1.0pct": {
+          "image": "right",
+          "scene": "right"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "right",
+          "scene": "still"
+        }
+      },
+      {
+        "id": "re10k_d3a01038c5f21473",
+        "target": "sofa",
+        "rot_deg_colmap": 16.14,
+        "vggt_colmap_rot_err_deg": 3.503,
+        "gold": {
+          "image": "left",
+          "scene": "still"
+        },
+        "rel_scene_dx_over_z": -0.16079,
+        "lift_mode": "foreground_silhouette_median",
+        "det_indoor_2.5pct": {
+          "image": "left",
+          "scene": "left"
+        },
+        "det_tight_1.0pct": {
+          "image": "left",
+          "scene": "left"
+        },
+        "det_naive_box_mean_2.5pct": {
+          "image": "left",
+          "scene": "left"
+        }
+      }
+    ]
+  },
+  "ref_davis17_multi_object": {
+    "n_items": 24,
+    "mean_iou_clipseg_idea5": 0.3047,
+    "mean_iou_qwen3_paired_sam2": 0.6136,
+    "det_acc_clipseg_idea5": 0.5417,
+    "det_acc_qwen3_paired_sam2": 0.7917,
+    "items": [
+      {
+        "video": "bike-packing",
+        "frame": "00020",
+        "obj_id": 2,
+        "phrase": "a man wearing a cap",
+        "gold_label_idea5": "roughly unchanged",
+        "iou_clipseg_idea5": 0.3233,
+        "iou_qwen3_paired_sam2": 0.856,
+        "pred_label_clipseg": "left",
+        "pred_label_qwen3_sam2": "roughly unchanged",
+        "uv_err_view2_sam2": 0.016
+      },
+      {
+        "video": "bike-packing",
+        "frame": "00020",
+        "obj_id": 1,
+        "phrase": "a black bike",
+        "gold_label_idea5": "right",
+        "iou_clipseg_idea5": 0.4341,
+        "iou_qwen3_paired_sam2": 0.6566,
+        "pred_label_clipseg": "right",
+        "pred_label_qwen3_sam2": "right",
+        "uv_err_view2_sam2": 0.0389
+      },
+      {
+        "video": "dogs-jump",
+        "frame": "00038",
+        "obj_id": 3,
+        "phrase": "a woman in a yellow jacket",
+        "gold_label_idea5": "roughly unchanged",
+        "iou_clipseg_idea5": 0.2883,
+        "iou_qwen3_paired_sam2": 0.9355,
+        "pred_label_clipseg": "roughly unchanged",
+        "pred_label_qwen3_sam2": "roughly unchanged",
+        "uv_err_view2_sam2": 0.004
+      },
+      {
+        "video": "dogs-jump",
+        "frame": "00038",
+        "obj_id": 1,
+        "phrase": "a white dog with black patches",
+        "gold_label_idea5": "right",
+        "iou_clipseg_idea5": 0.3397,
+        "iou_qwen3_paired_sam2": 0.0,
+        "pred_label_clipseg": "roughly unchanged",
+        "pred_label_qwen3_sam2": "left",
+        "uv_err_view2_sam2": 0.5058
+      },
+      {
+        "video": "gold-fish",
+        "frame": "00055",
+        "obj_id": 1,
+        "phrase": "a largest orange goldfish",
+        "gold_label_idea5": "left",
+        "iou_clipseg_idea5": 0.0,
+        "iou_qwen3_paired_sam2": 0.9177,
+        "pred_label_clipseg": "roughly unchanged",
+        "pred_label_qwen3_sam2": "left",
+        "uv_err_view2_sam2": 0.0069
+      },
+      {
+        "video": "gold-fish",
+        "frame": "00055",
+        "obj_id": 2,
+        "phrase": "an orange goldfish in the center next to the largest fish",
+        "gold_label_idea5": "roughly unchanged",
+        "iou_clipseg_idea5": 0.1243,
+        "iou_qwen3_paired_sam2": 0.001,
+        "pred_label_clipseg": "right",
+        "pred_label_qwen3_sam2": "right",
+        "uv_err_view2_sam2": 0.1808
+      },
+      {
+        "video": "india",
+        "frame": "00024",
+        "obj_id": 1,
+        "phrase": "a woman in a yellow salwar suit",
+        "gold_label_idea5": "left",
+        "iou_clipseg_idea5": 0.8151,
+        "iou_qwen3_paired_sam2": 0.9554,
+        "pred_label_clipseg": "left",
+        "pred_label_qwen3_sam2": "left",
+        "uv_err_view2_sam2": 0.0034
+      },
+      {
+        "video": "india",
+        "frame": "00024",
+        "obj_id": 2,
+        "phrase": "a woman in a red sari in the middle",
+        "gold_label_idea5": "roughly unchanged",
+        "iou_clipseg_idea5": 0.383,
+        "iou_qwen3_paired_sam2": 0.9083,
+        "pred_label_clipseg": "roughly unchanged",
+        "pred_label_qwen3_sam2": "roughly unchanged",
+        "uv_err_view2_sam2": 0.0096
+      },
+      {
+        "video": "judo",
+        "frame": "00024",
+        "obj_id": 2,
+        "phrase": "a bald man with a black belt in the center",
+        "gold_label_idea5": "left",
+        "iou_clipseg_idea5": 0.0,
+        "iou_qwen3_paired_sam2": 0.0109,
+        "pred_label_clipseg": "roughly unchanged",
+        "pred_label_qwen3_sam2": "roughly unchanged",
+        "uv_err_view2_sam2": 0.2284
+      },
+      {
+        "video": "judo",
+        "frame": "00024",
+        "obj_id": 1,
+        "phrase": "a man with a blue belt on the right",
+        "gold_label_idea5": "roughly unchanged",
+        "iou_clipseg_idea5": 0.0,
+        "iou_qwen3_paired_sam2": 0.9208,
+        "pred_label_clipseg": "left",
+        "pred_label_qwen3_sam2": "roughly unchanged",
+        "uv_err_view2_sam2": 0.003
+      },
+      {
+        "video": "loading",
+        "frame": "00015",
+        "obj_id": 1,
+        "phrase": "a fat man on the right in a black jacket",
+        "gold_label_idea5": "right",
+        "iou_clipseg_idea5": 0.6728,
+        "iou_qwen3_paired_sam2": 0.9831,
+        "pred_label_clipseg": "right",
+        "pred_label_qwen3_sam2": "right",
+        "uv_err_view2_sam2": 0.0011
+      },
+      {
+        "video": "loading",
+        "frame": "00015",
+        "obj_id": 2,
+        "phrase": "a cardboard box held by a man",
+        "gold_label_idea5": "roughly unchanged",
+        "iou_clipseg_idea5": 0.0077,
+        "iou_qwen3_paired_sam2": 0.8231,
+        "pred_label_clipseg": "roughly unchanged",
+        "pred_label_qwen3_sam2": "roughly unchanged",
+        "uv_err_view2_sam2": 0.0094
+      },
+      {
+        "video": "mbike-trick",
+        "frame": "00078",
+        "obj_id": 1,
+        "phrase": "a biker man in a white tshirt",
+        "gold_label_idea5": "roughly unchanged",
+        "iou_clipseg_idea5": 0.4815,
+        "iou_qwen3_paired_sam2": 0.9283,
+        "pred_label_clipseg": "left",
+        "pred_label_qwen3_sam2": "roughly unchanged",
+        "uv_err_view2_sam2": 0.0045
+      },
+      {
+        "video": "mbike-trick",
+        "frame": "00078",
+        "obj_id": 2,
+        "phrase": "a black stunt bike",
+        "gold_label_idea5": "left",
+        "iou_clipseg_idea5": 0.5646,
+        "iou_qwen3_paired_sam2": 0.9254,
+        "pred_label_clipseg": "left",
+        "pred_label_qwen3_sam2": "left",
+        "uv_err_view2_sam2": 0.0098
+      },
+      {
+        "video": "motocross-jump",
+        "frame": "00017",
+        "obj_id": 1,
+        "phrase": "a man riding a motorbike",
+        "gold_label_idea5": "roughly unchanged",
+        "iou_clipseg_idea5": 0.0959,
+        "iou_qwen3_paired_sam2": 0.0,
+        "pred_label_clipseg": "left",
+        "pred_label_qwen3_sam2": "left",
+        "uv_err_view2_sam2": 0.46
+      },
+      {
+        "video": "motocross-jump",
+        "frame": "00017",
+        "obj_id": 2,
+        "phrase": "a green motorbike",
+        "gold_label_idea5": "left",
+        "iou_clipseg_idea5": 0.1084,
+        "iou_qwen3_paired_sam2": 0.0281,
+        "pred_label_clipseg": "left",
+        "pred_label_qwen3_sam2": "left",
+        "uv_err_view2_sam2": 0.1845
+      },
+      {
+        "video": "pigs",
+        "frame": "00056",
+        "obj_id": 1,
+        "phrase": "a brown and white colored piglet",
+        "gold_label_idea5": "right",
+        "iou_clipseg_idea5": 0.6582,
+        "iou_qwen3_paired_sam2": 0.9202,
+        "pred_label_clipseg": "left",
+        "pred_label_qwen3_sam2": "right",
+        "uv_err_view2_sam2": 0.0074
+      },
+      {
+        "video": "pigs",
+        "frame": "00056",
+        "obj_id": 2,
+        "phrase": "a brown piglet in the middle",
+        "gold_label_idea5": "roughly unchanged",
+        "iou_clipseg_idea5": 0.0827,
+        "iou_qwen3_paired_sam2": 0.0453,
+        "pred_label_clipseg": "roughly unchanged",
+        "pred_label_qwen3_sam2": "roughly unchanged",
+        "uv_err_view2_sam2": 0.06
+      },
+      {
+        "video": "scooter-black",
+        "frame": "00013",
+        "obj_id": 1,
+        "phrase": "a man in a suit riding a scooter",
+        "gold_label_idea5": "roughly unchanged",
+        "iou_clipseg_idea5": 0.1128,
+        "iou_qwen3_paired_sam2": 0.2077,
+        "pred_label_clipseg": "left",
+        "pred_label_qwen3_sam2": "left",
+        "uv_err_view2_sam2": 0.0914
+      },
+      {
+        "video": "scooter-black",
+        "frame": "00013",
+        "obj_id": 2,
+        "phrase": "a black scooter ridden by a man",
+        "gold_label_idea5": "left",
+        "iou_clipseg_idea5": 0.3748,
+        "iou_qwen3_paired_sam2": 0.8756,
+        "pred_label_clipseg": "roughly unchanged",
+        "pred_label_qwen3_sam2": "left",
+        "uv_err_view2_sam2": 0.0049
+      },
+      {
+        "video": "shooting",
+        "frame": "00012",
+        "obj_id": 1,
+        "phrase": "a black shooting gun",
+        "gold_label_idea5": "roughly unchanged",
+        "iou_clipseg_idea5": 0.2957,
+        "iou_qwen3_paired_sam2": 0.5704,
+        "pred_label_clipseg": "roughly unchanged",
+        "pred_label_qwen3_sam2": "roughly unchanged",
+        "uv_err_view2_sam2": 0.0585
+      },
+      {
+        "video": "shooting",
+        "frame": "00012",
+        "obj_id": 2,
+        "phrase": "a black man",
+        "gold_label_idea5": "left",
+        "iou_clipseg_idea5": 0.6364,
+        "iou_qwen3_paired_sam2": 0.7967,
+        "pred_label_clipseg": "left",
+        "pred_label_qwen3_sam2": "left",
+        "uv_err_view2_sam2": 0.0265
+      },
+      {
+        "video": "bike-packing",
+        "frame": "00030",
+        "obj_id": 2,
+        "phrase": "a man wearing a cap",
+        "gold_label_idea5": "roughly unchanged",
+        "iou_clipseg_idea5": 0.1572,
+        "iou_qwen3_paired_sam2": 0.8074,
+        "pred_label_clipseg": "roughly unchanged",
+        "pred_label_qwen3_sam2": "roughly unchanged",
+        "uv_err_view2_sam2": 0.0178
+      },
+      {
+        "video": "bike-packing",
+        "frame": "00030",
+        "obj_id": 1,
+        "phrase": "a black bike",
+        "gold_label_idea5": "right",
+        "iou_clipseg_idea5": 0.3552,
+        "iou_qwen3_paired_sam2": 0.6527,
+        "pred_label_clipseg": "right",
+        "pred_label_qwen3_sam2": "right",
+        "uv_err_view2_sam2": 0.043
+      }
+    ],
+    "phrase_swap_pairs_n": 12,
+    "phrase_swap_both_correct_clipseg": 4,
+    "phrase_swap_both_correct_qwen3_sam2": 7
+  },
+  "re10k_followup_seconds": 179.73
+}

@@ -1,0 +1,31 @@
+{
+ "role": "train",
+ "split_file": "scene_split_v2.json",
+ "min_overlap": 0.05,
+ "n_items": 90,
+ "quota": {
+  "cross": 20,
+  "covis": 10,
+  "cap_cross": 4,
+  "cap_covis": 2
+ },
+ "by_slot": {
+  "covis/observer": 10,
+  "covis/ego": 10,
+  "covis/cardinal": 10,
+  "cross/ego/nondiv": 20,
+  "cross/observer/nondiv": 4,
+  "cross/cardinal/nondiv": 3,
+  "cross/cardinal/div": 7,
+  "cross/observer/div": 6,
+  "cross/ego/div": 20
+ },
+ "rejections": {
+  "shortcut_flip": 8,
+  "low_overlap": 964,
+  "object_too_small": 385,
+  "centroid_vs_bbox": 10
+ },
+ "scenes": 47,
+ "items_sha256": "37a84e2cf65961948492ce3f30c982598174a1712692d36d8965643bc4f21057"
+}

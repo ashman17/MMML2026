@@ -1,0 +1,17 @@
+{
+ "created": "2026-11-30T00:43:23",
+ "paraphrases_sha256": "f6652d1ee2e4e5701b84c3e6d64363de76686799f27e39b6501eab80a402b633",
+ "cohort_v2_items_sha256": "205b9879c2cb6cc20a3f6d67261f5da1e6760b6c47634f19f75a54be96b44e32",
+ "router_v2_sha256": "a013c3aac17be3f55dcd535045c106d53cd9709c48b143cfa7fa2b6caf868607",
+ "gate": {
+  "t4": 0.8,
+  "t1": -2.0,
+  "calib_accepted_acc": 0.75,
+  "calib_coverage": 0.5454545454545454,
+  "n_calib": 22
+ },
+ "variant": "dp",
+ "excluded_from_scoring": {},
+ "review": "All 62 item questions and 12 underspecified checked by hand against specs before inference; no exclusions.",
+ "pipeline_question": "k=1"
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "scene": "484",
+    "record_sha256": "7e54eeea45c32118fa67ea6324420dcc6cc7ea70bd5ab9bff21effb8f7ddefd7",
+    "frames": [
+      8,
+      16
+    ],
+    "shard": "https://storage.googleapis.com/kubric-public/tfds/movi_d/128x128/1.0.0/movi_d-test.tfrecord-00005-of-00064",
+    "source_folder": "d-005-01",
+    "rgb_hashes": [
+      "fe61dd040bd4073ba1dab7e87ff6faf6eb45c72971a2e0a0af9a9a071b98650e",
+      "af59f704d93b2626b3545ab520178c973d1d062e974e37c48716188f58280a9e"
+    ],
+    "focal_widths": 1.09375
+  },
+  {
+    "scene": "60",
+    "record_sha256": "1eaae635fc2a1b0684ea4b1e2c61ce6f9f0acc6d1c1620fd9698987f2b0bd171",
+    "frames": [
+      8,
+      16
+    ],
+    "shard": "https://storage.googleapis.com/kubric-public/tfds/movi_d/128x128/1.0.0/movi_d-test.tfrecord-00005-of-00064",
+    "source_folder": "d-005-02",
+    "rgb_hashes": [
+      "23f4b7ba98a3e5e7a993bfdfe4363273c8279bf7542aa1b41a6778a246f2eac6",
+      "8c22d938b715ad9d41af69fa4775491784205d0d8cba23c14252733d3b5393ce"
+    ],
+    "focal_widths": 1.09375
+  },
+  {
+    "scene": "81",
+    "record_sha256": "5cec637d8c1f602675325ae22910e29799971be69be7d394f1a65ea70de98b8c",
+    "frames": [
+      8,
+      16
+    ],
+    "shard": "https://storage.googleapis.com/kubric-public/tfds/movi_d/128x128/1.0.0/movi_d-test.tfrecord-00005-of-00064",
+    "source_folder": "d-005-08",
+    "rgb_hashes": [
+      "4c04b867dd1ffb5e0df65a4161205c5e02fa4d09b4d494701b03c64234e27c2d",
+      "485ad50937fffbfb32259c80f7a95a8f4ad329900591534f2aecf0085dc6ba15"
+    ],
+    "focal_widths": 1.09375
+  },
+  {
+    "scene": "288",
+    "record_sha256": "5f8ba4c3c966e21236dff083c4dfbcfca16172fed466ce81da2991ea8309a0d1",
+    "frames": [
+      8,
+      16
+    ],
+    "shard": "https://storage.googleapis.com/kubric-public/tfds/movi_d/128x128/1.0.0/movi_d-test.tfrecord-00005-of-00064",
+    "source_folder": "d-005-14",
+    "rgb_hashes": [
+      "a4e34a53d13da138eee3c12cb49117486553fc24da93a86d84f389009fe3bbe8",
+      "639c884dc0a3dfeb5a12affcb3fc7acec31a9c54e0f3edc64132187ba67d924c"
+    ],
+    "focal_widths": 1.09375
+  },
+  {
+    "scene": "629",
+    "record_sha256": "681566532bd4cd6fe9363a6cac2c8ce90db9c032c7cbedf71fd5cd6e7710ab4b",
+    "frames": [
+      8,
+      16
+    ],
+    "shard": "https://storage.googleapis.com/kubric-public/tfds/movi_d/128x128/1.0.0/movi_d-test.tfrecord-00006-of-00064",
+    "source_folder": "d-006-01",
+    "rgb_hashes": [
+      "e3630a6f2127066738de4d466fb058c846dbf775fd81a7d8eb267bf760cdf805",
+      "f776864e62124ce558d96195195046b634265a39917c282e1ce64ce73050d9c7"
+    ],
+    "focal_widths": 1.09375
+  },
+  {
+    "scene": "596",
+    "record_sha256": "bb283eda13724178e9d80902feb7a8c83b1b5ae8dc2035523f9848e901f94567",
+    "frames": [
+      8,
+      16
+    ],
+    "shard": "https://storage.googleapis.com/kubric-public/tfds/movi_d/128x128/1.0.0/movi_d-test.tfrecord-00006-of-00064",
+    "source_folder": "d-006-04",
+    "rgb_hashes": [
+      "19ffe6c73c1d9beea644c5fa754235a8f4807dc92d0f1b6ac24dfadbecda6bcc",
+      "2b4a3bad4c17cfd5bd9f8bd1602facb6a16455358ba0cfb33e4fbc53125ac407"
+    ],
+    "focal_widths": 1.09375
+  },
+  {
+    "scene": "99",
+    "record_sha256": "ab993c76f7e62885ec6ec77045af4277d580cb84756b1e1758ba4870d75be96a",
+    "frames": [
+      8,
+      16
+    ],
+    "shard": "https://storage.googleapis.com/kubric-public/tfds/movi_d/128x128/1.0.0/movi_d-test.tfrecord-00006-of-00064",
+    "source_folder": "d-006-07",
+    "rgb_hashes": [
+      "6769f6bd7e0444818401d2ed07851bcde99f560fd6120e1e947473c8e3746af8",
+      "6ec77843d02c1ce9c5648caaa4f9d25f8e98189eebf54ef5ed9049a724a13dd8"
+    ],
+    "focal_widths": 1.09375
+  },
+  {
+    "scene": "619",
+    "record_sha256": "342e557ac2d70dd41f756599ee4eaa9fb01c8b5a533a1ef006456434c95d057d",
+    "frames": [
+      8,
+      16
+    ],
+    "shard": "https://storage.googleapis.com/kubric-public/tfds/movi_d/128x128/1.0.0/movi_d-test.tfrecord-00006-of-00064",
+    "source_folder": "d-006-11",
+    "rgb_hashes": [
+      "cbfe8604ff775cdb6244d2d2688e5302535466221a803e2ec73708231540d128",
+      "8836b064814c29c4d37d5e295b1eff526fac0a1127a2ac03e57774dd823a1ddf"
+    ],
+    "focal_widths": 1.09375
+  },
+  {
+    "scene": "201",
+    "record_sha256": "d20283ceaf2d2940e0f001f74fe2bbd4118c17b15f9cf3dd3201b0002f0944f9",
+    "frames": [
+      8,
+      16
+    ],
+    "shard": "https://storage.googleapis.com/kubric-public/tfds/movi_d/128x128/1.0.0/movi_d-test.tfrecord-00006-of-00064",
+    "source_folder": "d-006-12",
+    "rgb_hashes": [
+      "2c356e314a83d01d44d6e1944f86bac571efa59a1036fa18ff04b2f4dcb5a535",
+      "95d1c855eeff2bbf760f501b143328e6b46e150cb3b0ffe7f49191661e50e7d7"
+    ],
+    "focal_widths": 1.09375
+  },
+  {
+    "scene": "590",
+    "record_sha256": "02c9a40e70ffa953a0ef316fb75c2b00024c52eaf83a7cee5ff9acb26b54d715",
+    "frames": [
+      8,
+      16
+    ],
+    "shard": "https://storage.googleapis.com/kubric-public/tfds/movi_d/128x128/1.0.0/movi_d-test.tfrecord-00007-of-00064",
+    "source_folder": "d-007-02",
+    "rgb_hashes": [
+      "c25477871e56eeb3c0a5c41155c5ca2b31737e54438ef6251ab218f18597919b",
+      "f46b5751a39a3b139f9bc34ba5e6979c826f512eabce11b3d6a0b15409670676"
+    ],
+    "focal_widths": 1.09375
+  },
+  {
+    "scene": "304",
+    "record_sha256": "4c6a492e9f94071c52a8d44ee90ebb247e701b5205010483651b4569049284a7",
+    "frames": [
+      8,
+      16
+    ],
+    "shard": "https://storage.googleapis.com/kubric-public/tfds/movi_d/128x128/1.0.0/movi_d-test.tfrecord-00007-of-00064",
+    "source_folder": "d-007-05",
+    "rgb_hashes": [
+      "878989968b6d72086f4df8027c39e505fdcd9734bc0e2be8963f5fc6ed1c21b0",
+      "7b9815f974ed03ecb7d4a98eb785e3f621f88461f52bbe6a7ad73902682aedf0"
+    ],
+    "focal_widths": 1.09375
+  },
+  {
+    "scene": "998",
+    "record_sha256": "ca0cf6399db33bbc6ff29ec0a3bed1c0bdfbc184059061cf561734ceb3f6b6be",
+    "frames": [
+      8,
+      16
+    ],
+    "shard": "https://storage.googleapis.com/kubric-public/tfds/movi_d/128x128/1.0.0/movi_d-test.tfrecord-00007-of-00064",
+    "source_folder": "d-007-07",
+    "rgb_hashes": [
+      "1bab0fd1880fba1618d2376535480798c35f1699aca6eac52595164bc11056da",
+      "08f8532929504a2424004be65628e12ff225752c9584c303872b4af79d2dba42"
+    ],
+    "focal_widths": 1.09375
+  }
+]

@@ -1,0 +1,338 @@
+[
+  {
+    "id": "movi-e-36",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-36",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-37",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-37",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-d-139",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-d-139",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-168",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-168",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-170",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-170",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-190",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-190",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-202",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-202",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-215",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-215",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-d-249",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-d-249",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-275",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-275",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-277",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-277",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-308",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-308",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-396",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-396",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-416",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-416",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-560",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-560",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-663",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-663",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-731",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-731",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-753",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-753",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-858",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-858",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-862",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-862",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-878",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-878",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-889",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-889",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-963",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-963",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  },
+  {
+    "id": "movi-e-978",
+    "true_frame": "image",
+    "raw_reply": "image",
+    "routed_frame": "image",
+    "correct": true
+  },
+  {
+    "id": "movi-e-978",
+    "true_frame": "scene",
+    "raw_reply": "scene",
+    "routed_frame": "scene",
+    "correct": true
+  }
+]

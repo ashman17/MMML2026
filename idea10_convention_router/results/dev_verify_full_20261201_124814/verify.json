@@ -1,0 +1,4505 @@
+{
+ "verify": {
+  "i9v3:h9-test-002:obs_at_premise:036704|gold": {
+   "p_yes": 0.9999833106994629,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-002:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 0.005220125429332256,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-002:obs_at_premise:036704|router:A0": {
+   "p_yes": 0.9999785423278809,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-003:obs_camera:640453|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-003:obs_camera:640453|perturb:turn": {
+   "p_yes": 2.2603242086915998e-06,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-003:obs_camera:640453|router:A0": {
+   "p_yes": 0.0019267346942797303,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-012:obs_compass:395752|gold": {
+   "p_yes": 0.9975274205207825,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-012:obs_compass:395752|perturb:premise_subject": {
+   "p_yes": 0.9999645948410034,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-012:obs_compass:395752|router:A0": {
+   "p_yes": 0.07585817575454712,
+   "mass": 0.999998927116394
+  },
+  "i8v2:h8r-test-012:obs_compass:395752|router:A2": {
+   "p_yes": 0.9999417066574097,
+   "mass": 1.0
+  },
+  "i8c:h8-test-025:ego:373719|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-025:ego:373719|perturb:ego_view": {
+   "p_yes": 0.04742587357759476,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-042:card_rel_north:723958|gold": {
+   "p_yes": 0.9241418242454529,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-test-042:card_rel_north:723958|perturb:north_kind_swap": {
+   "p_yes": 1.4449801710725296e-07,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-022:obs_compass:059863|gold": {
+   "p_yes": 0.9997387528419495,
+   "mass": 1.0
+  },
+  "i8c:h8-test-022:obs_compass:059863|perturb:dir_rotate": {
+   "p_yes": 1.3709573067899328e-06,
+   "mass": 0.9999997019767761
+  },
+  "i8c:h8-test-022:obs_compass:059863|router:A0": {
+   "p_yes": 6.475947884609923e-07,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-009:ego:373719|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-009:ego:373719|perturb:ego_view": {
+   "p_yes": 0.00015843621804378927,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-009:ego:373719|router:A0": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-027:card_camera:592991|gold": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "i8c:h8-test-027:card_camera:592991|perturb:dir_rotate": {
+   "p_yes": 0.0011695103021338582,
+   "mass": 0.9999991059303284
+  },
+  "i8v2:h8r-test-016:obs_camera:054075|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-016:obs_camera:054075|perturb:turn": {
+   "p_yes": 0.003172682598233223,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-test-036:ego:373719|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-036:ego:373719|perturb:swap_target_anchor": {
+   "p_yes": 0.9933071732521057,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-007:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999971389770508,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-007:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 0.0007096704212017357,
+   "mass": 0.9999997019767761
+  },
+  "i8c:h8-calib-007:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9998766183853149,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-015:card_camera:455715|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-015:card_camera:455715|perturb:swap_target_anchor": {
+   "p_yes": 0.0011695103021338582,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-000:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9997965693473816,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-000:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 4.539786823443137e-05,
+   "mass": 0.9999997019767761
+  },
+  "i8c:h8-test-042:card_rel_reversed:452322|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-042:card_rel_reversed:452322|perturb:legacy_north": {
+   "p_yes": 1.760343138812459e-06,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-042:card_rel_reversed:452322|router:A0": {
+   "p_yes": 0.9046505093574524,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-042:card_rel_reversed:452322|router:A1": {
+   "p_yes": 0.9999977350234985,
+   "mass": 1.0
+  },
+  "i8c:h8-test-042:card_rel_reversed:452322|router:A2": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-007:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9933071732521057,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-007:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 0.00043055712012574077,
+   "mass": 0.9999997019767761
+  },
+  "i8c:h8-test-043:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9999645948410034,
+   "mass": 1.0
+  },
+  "i8c:h8-test-043:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 6.475947884609923e-07,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-test-043:obs_toward_turn270:103416|router:A0": {
+   "p_yes": 0.4378235340118408,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-calib-012:ego:388770|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-012:ego:388770|perturb:swap_target_anchor": {
+   "p_yes": 0.9995694756507874,
+   "mass": 1.0
+  },
+  "i8c:h8-test-046:card_rel_north:723958|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-046:card_rel_north:723958|perturb:north_kind_swap": {
+   "p_yes": 0.9999039173126221,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-008:obs_at_premise:036704|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-008:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 0.003172682598233223,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-test-046:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.9999833106994629,
+   "mass": 1.0
+  },
+  "i8c:h8-test-046:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 0.0024726230185478926,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-test-028:card_facing:241495|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8c:h8-test-028:card_facing:241495|perturb:dir_rotate": {
+   "p_yes": 2.64657362691878e-09,
+   "mass": 1.0
+  },
+  "i8c:h8-test-028:card_facing:241495|router:A0": {
+   "p_yes": 8.315279842463497e-07,
+   "mass": 1.0
+  },
+  "i8c:h8-test-028:card_facing:241495|router:A1": {
+   "p_yes": 0.00043055712012574077,
+   "mass": 1.0
+  },
+  "i8c:h8-test-028:card_facing:241495|router:A2": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-018:card_rel_other:502430|gold": {
+   "p_yes": 0.977022647857666,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-018:card_rel_other:502430|perturb:swap_target_anchor": {
+   "p_yes": 9.23744991609965e-09,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-018:card_rel_other:502430|router:A0": {
+   "p_yes": 8.315279842463497e-07,
+   "mass": 0.9999995231628418
+  },
+  "i8c:h8-test-032:obs_compass:229347|gold": {
+   "p_yes": 0.9999645948410034,
+   "mass": 1.0
+  },
+  "i8c:h8-test-032:obs_compass:229347|perturb:premise_subject": {
+   "p_yes": 0.9999251365661621,
+   "mass": 1.0
+  },
+  "i8c:h8-test-032:obs_compass:229347|router:A0": {
+   "p_yes": 0.9999963045120239,
+   "mass": 1.0
+  },
+  "i8c:h8-test-029:card_camera:793758|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8c:h8-test-029:card_camera:793758|perturb:dir_rotate": {
+   "p_yes": 8.315279842463497e-07,
+   "mass": 0.9999996423721313
+  },
+  "i9b:h9b-test-001:ego:373719|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-001:ego:373719|perturb:swap_target_anchor": {
+   "p_yes": 0.9959298968315125,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-021:card_facing:241495|gold": {
+   "p_yes": 0.9999971389770508,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-021:card_facing:241495|perturb:swap_target_anchor": {
+   "p_yes": 0.0019267346942797303,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-021:card_facing:241495|router:A0": {
+   "p_yes": 2.7535690605873242e-05,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-calib-021:card_facing:241495|router:A1": {
+   "p_yes": 0.0015011823270469904,
+   "mass": 0.9999996423721313
+  },
+  "i9b:h9b-test-012:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9996646642684937,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-012:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 1.1253515452835927e-07,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-012:obs_toward_turn180:000948|router:A0": {
+   "p_yes": 2.51099923076481e-08,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-007:card_camera:601714|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-007:card_camera:601714|perturb:dir_rotate": {
+   "p_yes": 3.0590220490012143e-07,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-012:card_rel_north:723958|gold": {
+   "p_yes": 0.9046505093574524,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-012:card_rel_north:723958|perturb:dir_rotate": {
+   "p_yes": 1.855391076333035e-07,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-018:ego:373719|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-018:ego:373719|perturb:ego_view": {
+   "p_yes": 0.970687747001648,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-018:ego:373719|router:A0": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-002:obs_at_premise:036704|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-002:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 2.902311962316162e-06,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-002:obs_at_premise:036704|router:A0": {
+   "p_yes": 0.9999997615814209,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-026:obs_compass:570209|gold": {
+   "p_yes": 0.9996646642684937,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-026:obs_compass:570209|perturb:premise_subject": {
+   "p_yes": 0.9996646642684937,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-026:obs_compass:570209|router:A0": {
+   "p_yes": 8.315279842463497e-07,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-047:card_facing:786311|gold": {
+   "p_yes": 0.9999997615814209,
+   "mass": 1.0
+  },
+  "i8c:h8-test-047:card_facing:786311|perturb:north_kind_swap": {
+   "p_yes": 0.3775406777858734,
+   "mass": 0.9999993443489075
+  },
+  "i8c:h8-test-047:card_facing:786311|router:A0": {
+   "p_yes": 2.7535690605873242e-05,
+   "mass": 0.9999996423721313
+  },
+  "i8v2:h8r-test-013:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999977350234985,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-013:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 0.000552778656128794,
+   "mass": 0.9999997019767761
+  },
+  "i8v2:h8r-test-013:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.999998927116394,
+   "mass": 1.0
+  },
+  "i8c:h8-test-045:card_camera:601714|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-045:card_camera:601714|perturb:dir_rotate": {
+   "p_yes": 3.581747953784742e-10,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:obs_compass:256817|gold": {
+   "p_yes": 0.9999645948410034,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:obs_compass:256817|perturb:dir_rotate": {
+   "p_yes": 2.7535690605873242e-05,
+   "mass": 0.9999998807907104
+  },
+  "i9b:h9b-test-014:obs_compass:256817|router:A0": {
+   "p_yes": 0.5,
+   "mass": 0.9999982714653015
+  },
+  "i8v2:h8r-test-008:card_camera:909325|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-008:card_camera:909325|perturb:north_kind_swap": {
+   "p_yes": 0.037326887249946594,
+   "mass": 0.9999997019767761
+  },
+  "i9b:h9b-test-012:card_rel_query_from_premise:496337|gold": {
+   "p_yes": 0.9999963045120239,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-012:card_rel_query_from_premise:496337|perturb:legacy_north": {
+   "p_yes": 3.0590220490012143e-07,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-012:card_rel_query_from_premise:496337|router:A0": {
+   "p_yes": 0.999841570854187,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-012:card_rel_query_from_premise:496337|router:A1": {
+   "p_yes": 0.9992903470993042,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-013:card_rel_north:723958|gold": {
+   "p_yes": 0.9999898672103882,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-013:card_rel_north:723958|perturb:swap_target_anchor": {
+   "p_yes": 4.139937814784389e-08,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-013:card_rel_north:723958|router:A0": {
+   "p_yes": 0.9999921321868896,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-002:card_rel_north:723958|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-002:card_rel_north:723958|perturb:north_kind_swap": {
+   "p_yes": 0.22270013391971588,
+   "mass": 0.9999992251396179
+  },
+  "i8c:h8-test-037:obs_camera:640453|gold": {
+   "p_yes": 0.9999938011169434,
+   "mass": 1.0
+  },
+  "i8c:h8-test-037:obs_camera:640453|perturb:turn": {
+   "p_yes": 3.7266393064783188e-06,
+   "mass": 1.0
+  },
+  "i8c:h8-test-037:obs_camera:640453|router:A0": {
+   "p_yes": 0.9994471669197083,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-030:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9999645948410034,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-030:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 0.0011695103021338582,
+   "mass": 0.9999977350234985
+  },
+  "i8v2:h8r-test-030:obs_toward_turn270:103416|router:A0": {
+   "p_yes": 0.07585817575454712,
+   "mass": 0.9999991059303284
+  },
+  "i8v2:h8r-test-009:card_rel_query_from_premise:201493|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-009:card_rel_query_from_premise:201493|perturb:swap_target_anchor": {
+   "p_yes": 6.825602838489431e-08,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-009:card_rel_query_from_premise:201493|router:A0": {
+   "p_yes": 0.9998766183853149,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-009:card_rel_query_from_premise:201493|router:A1": {
+   "p_yes": 0.9998766183853149,
+   "mass": 1.0
+  },
+  "i8c:h8-test-044:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9997965693473816,
+   "mass": 1.0
+  },
+  "i8c:h8-test-044:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 4.539786823443137e-05,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-029:card_rel_other:306519|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-029:card_rel_other:306519|perturb:north_kind_swap": {
+   "p_yes": 0.9999724626541138,
+   "mass": 1.0
+  },
+  "i8c:h8-test-029:card_rel_other:306519|router:A0": {
+   "p_yes": 1.5229979055675358e-08,
+   "mass": 1.0
+  },
+  "i8c:h8-test-044:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.9999985694885254,
+   "mass": 1.0
+  },
+  "i8c:h8-test-044:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 0.0009110511746257544,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-011:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9999985694885254,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-011:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 3.0590220490012143e-07,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-011:obs_toward_turn90:991951|router:A0": {
+   "p_yes": 3.0590220490012143e-07,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-011:obs_toward_turn90:991951|router:A2": {
+   "p_yes": 0.999998927116394,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-026:card_rel_north:723958|gold": {
+   "p_yes": 0.9999994039535522,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-026:card_rel_north:723958|perturb:premise_subject": {
+   "p_yes": 0.11920291930437088,
+   "mass": 0.999999463558197
+  },
+  "i8v2:h8r-test-020:ego:373719|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-020:ego:373719|perturb:swap_target_anchor": {
+   "p_yes": 0.7772998809814453,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-020:ego:373719|router:A0": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-028:obs_at_premise:036704|gold": {
+   "p_yes": 0.9999982118606567,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-028:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 1.3007129382458515e-05,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-024:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9999921321868896,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-024:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 2.1444948288262822e-05,
+   "mass": 0.9999991059303284
+  },
+  "i8v2:h8r-test-027:card_rel_other:536420|gold": {
+   "p_yes": 0.9999977350234985,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-027:card_rel_other:536420|perturb:north_kind_swap": {
+   "p_yes": 0.000552778656128794,
+   "mass": 0.9999997615814209
+  },
+  "i8v2:h8r-test-027:card_rel_other:536420|router:A0": {
+   "p_yes": 1.0677027830752195e-06,
+   "mass": 0.9999998807907104
+  },
+  "i9b:h9b-test-014:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999724626541138,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 0.00012339458044152707,
+   "mass": 0.9999998807907104
+  },
+  "i9b:h9b-test-014:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.999995231628418,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-007:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9859364032745361,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-007:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 2.7535690605873242e-05,
+   "mass": 0.9999998807907104
+  },
+  "i9b:h9b-test-013:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9995694756507874,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-013:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 0.02931223064661026,
+   "mass": 0.9999986290931702
+  },
+  "i9b:h9b-test-013:obs_toward_turn270:103416|router:A0": {
+   "p_yes": 0.00407013762742281,
+   "mass": 0.9999997019767761
+  },
+  "i9b:h9b-test-013:obs_toward_turn270:103416|router:A2": {
+   "p_yes": 0.9992903470993042,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-014:ego:373719|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-014:ego:373719|perturb:swap_target_anchor": {
+   "p_yes": 0.04742587357759476,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-013:card_camera:529271|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-013:card_camera:529271|perturb:swap_target_anchor": {
+   "p_yes": 2.1444948288262822e-05,
+   "mass": 1.0
+  },
+  "i8c:h8-test-042:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9999963045120239,
+   "mass": 1.0
+  },
+  "i8c:h8-test-042:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 0.6791787147521973,
+   "mass": 0.9999990463256836
+  },
+  "i8c:h8-test-042:obs_toward_turn90:991951|router:A0": {
+   "p_yes": 0.0009110511746257544,
+   "mass": 0.9999997615814209
+  },
+  "i8v2:h8r-test-001:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999995231628418,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-001:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 1.3709573067899328e-06,
+   "mass": 0.9999997615814209
+  },
+  "i8v2:h8r-test-001:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9999997615814209,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-012:card_rel_other:051936|gold": {
+   "p_yes": 0.9999785423278809,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-012:card_rel_other:051936|perturb:north_kind_swap": {
+   "p_yes": 1.3709573067899328e-06,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-012:card_rel_other:051936|router:A0": {
+   "p_yes": 8.315279842463497e-07,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-012:card_rel_other:051936|router:A1": {
+   "p_yes": 0.9999039173126221,
+   "mass": 1.0
+  },
+  "i8c:h8-test-046:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9996646642684937,
+   "mass": 1.0
+  },
+  "i8c:h8-test-046:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 0.01798621006309986,
+   "mass": 0.9999997019767761
+  },
+  "i8v2:h8r-test-024:card_rel_other:306519|gold": {
+   "p_yes": 0.9995694756507874,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-024:card_rel_other:306519|perturb:premise_subject": {
+   "p_yes": 0.18242552876472473,
+   "mass": 0.9999995231628418
+  },
+  "i8v2:h8r-test-024:card_rel_other:306519|router:A0": {
+   "p_yes": 6.475947884609923e-07,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-024:card_rel_reversed:382253|gold": {
+   "p_yes": 0.9999997615814209,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-024:card_rel_reversed:382253|perturb:legacy_north": {
+   "p_yes": 5.829126530443318e-05,
+   "mass": 0.9999996423721313
+  },
+  "i9v3:h9-test-024:card_rel_reversed:382253|router:A0": {
+   "p_yes": 0.22270013391971588,
+   "mass": 0.9999996423721313
+  },
+  "i9v3:h9-test-024:card_rel_reversed:382253|router:A1": {
+   "p_yes": 0.9999645948410034,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-000:ego:373719|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-000:ego:373719|perturb:swap_target_anchor": {
+   "p_yes": 0.9626730680465698,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-019:ego:388770|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-019:ego:388770|perturb:ego_view": {
+   "p_yes": 0.00033535013790242374,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-014:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9999982118606567,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-014:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 2.1444948288262822e-05,
+   "mass": 0.9999997019767761
+  },
+  "i9v3:h9-test-002:card_facing:142372|gold": {
+   "p_yes": 0.9959298968315125,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-002:card_facing:142372|perturb:premise_subject": {
+   "p_yes": 1.0677027830752195e-06,
+   "mass": 0.9999991059303284
+  },
+  "i9v3:h9-test-002:card_facing:142372|router:A0": {
+   "p_yes": 2.2603242086915998e-06,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-002:card_facing:142372|router:A2": {
+   "p_yes": 0.999987006187439,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-011:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9999898672103882,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-011:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 0.022977370768785477,
+   "mass": 0.999999463558197
+  },
+  "i8c:h8-test-045:card_rel_reversed:295089|gold": {
+   "p_yes": 0.9999785423278809,
+   "mass": 1.0
+  },
+  "i8c:h8-test-045:card_rel_reversed:295089|perturb:premise_subject": {
+   "p_yes": 0.00012339458044152707,
+   "mass": 0.9999997019767761
+  },
+  "i8c:h8-test-045:card_rel_reversed:295089|router:A0": {
+   "p_yes": 0.9525741338729858,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-045:card_rel_reversed:295089|router:A1": {
+   "p_yes": 0.9999724626541138,
+   "mass": 1.0
+  },
+  "i8c:h8-test-033:card_rel_query_from_premise:080714|gold": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "i8c:h8-test-033:card_rel_query_from_premise:080714|perturb:north_kind_swap": {
+   "p_yes": 4.363462480228009e-09,
+   "mass": 1.0
+  },
+  "i8c:h8-test-033:card_rel_query_from_premise:080714|router:A0": {
+   "p_yes": 0.9980732202529907,
+   "mass": 1.0
+  },
+  "i8c:h8-test-033:card_rel_query_from_premise:080714|router:A1": {
+   "p_yes": 0.07585817575454712,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-test-047:obs_camera:640453|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-047:obs_camera:640453|perturb:turn": {
+   "p_yes": 1.3007129382458515e-05,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-011:card_facing:241495|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-011:card_facing:241495|perturb:premise_subject": {
+   "p_yes": 3.0590220490012143e-07,
+   "mass": 0.9999996423721313
+  },
+  "i9v3:h9-test-011:card_facing:241495|router:A0": {
+   "p_yes": 0.00407013762742281,
+   "mass": 0.9999995231628418
+  },
+  "i9v3:h9-test-011:card_facing:241495|router:A1": {
+   "p_yes": 0.4378235340118408,
+   "mass": 0.9999993443489075
+  },
+  "i8v2:h8r-test-025:card_facing:341818|gold": {
+   "p_yes": 0.9999997615814209,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-025:card_facing:341818|perturb:premise_subject": {
+   "p_yes": 3.9278620533877984e-07,
+   "mass": 0.9999997615814209
+  },
+  "i8v2:h8r-test-025:card_facing:341818|router:A0": {
+   "p_yes": 8.764246928194552e-08,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-025:card_facing:341818|router:A1": {
+   "p_yes": 2.2603242086915998e-06,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-027:card_rel_query_from_premise:496337|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-027:card_rel_query_from_premise:496337|perturb:legacy_north": {
+   "p_yes": 2.64657362691878e-09,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-027:card_rel_query_from_premise:496337|router:A0": {
+   "p_yes": 0.9988304972648621,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-027:card_rel_query_from_premise:496337|router:A1": {
+   "p_yes": 0.9999985694885254,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-027:card_rel_query_from_premise:496337|router:A2": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9996646642684937,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 0.0011695103021338582,
+   "mass": 0.9999985694885254
+  },
+  "i8v2:h8r-test-023:obs_toward_turn90:991951|router:A0": {
+   "p_yes": 0.0002611903182696551,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-test-023:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9999417066574097,
+   "mass": 1.0
+  },
+  "i8c:h8-test-023:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 0.970687747001648,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-test-023:obs_toward_turn90:991951|router:A0": {
+   "p_yes": 2.902311962316162e-06,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-015:card_rel_other:463814|gold": {
+   "p_yes": 0.9997965693473816,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-015:card_rel_other:463814|perturb:swap_target_anchor": {
+   "p_yes": 1.4449801710725296e-07,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-015:card_rel_other:463814|router:A0": {
+   "p_yes": 1.760343138812459e-06,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-025:card_camera:592991|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-025:card_camera:592991|perturb:north_kind_swap": {
+   "p_yes": 0.9998766183853149,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-024:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999417066574097,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-024:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 1.3007129382458515e-05,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-024:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9994471669197083,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-011:card_rel_query_from_premise:080714|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-011:card_rel_query_from_premise:080714|perturb:legacy_north": {
+   "p_yes": 2.1444948288262822e-05,
+   "mass": 0.9999996423721313
+  },
+  "i8v2:h8r-test-011:card_rel_query_from_premise:080714|router:A0": {
+   "p_yes": 0.9992903470993042,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-011:card_rel_query_from_premise:080714|router:A1": {
+   "p_yes": 0.9999995231628418,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-006:card_rel_other:477838|gold": {
+   "p_yes": 0.060086652636528015,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-006:card_rel_other:477838|perturb:legacy_north": {
+   "p_yes": 5.315785145398877e-08,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-005:obs_at_premise:036704|gold": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-005:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 0.0007096704212017357,
+   "mass": 0.9999997615814209
+  },
+  "i9v3:h9-test-009:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-009:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 1.760343138812459e-06,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-029:card_rel_reversed:920007|gold": {
+   "p_yes": 0.622459352016449,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-test-029:card_rel_reversed:920007|perturb:north_kind_swap": {
+   "p_yes": 2.1444948288262822e-05,
+   "mass": 0.9999995231628418
+  },
+  "i8c:h8-test-029:card_rel_reversed:920007|router:A0": {
+   "p_yes": 0.9999994039535522,
+   "mass": 1.0
+  },
+  "i8c:h8-test-029:card_rel_reversed:920007|router:A1": {
+   "p_yes": 0.9999995231628418,
+   "mass": 1.0
+  },
+  "i8c:h8-test-023:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9980732202529907,
+   "mass": 1.0
+  },
+  "i8c:h8-test-023:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 0.0011695103021338582,
+   "mass": 0.9999993443489075
+  },
+  "i8c:h8-test-023:obs_toward_turn180:000948|router:A0": {
+   "p_yes": 2.3823690753488336e-07,
+   "mass": 1.0
+  },
+  "i8c:h8-test-023:obs_toward_turn180:000948|router:A1": {
+   "p_yes": 0.9626730680465698,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-000:obs_at_premise:036704|gold": {
+   "p_yes": 0.9999997615814209,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-000:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 0.11920291930437088,
+   "mass": 0.9999996423721313
+  },
+  "i9v3:h9-test-008:obs_compass:402464|gold": {
+   "p_yes": 0.9997387528419495,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-008:obs_compass:402464|perturb:legacy_north": {
+   "p_yes": 0.000552778656128794,
+   "mass": 0.9999985694885254
+  },
+  "i9v3:h9-test-008:obs_compass:402464|router:A0": {
+   "p_yes": 1.1253515452835927e-07,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.999995231628418,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 0.014063628390431404,
+   "mass": 0.9999993443489075
+  },
+  "i9b:h9b-test-014:obs_toward_turn90:991951|router:A0": {
+   "p_yes": 1.3007129382458515e-05,
+   "mass": 0.9999997615814209
+  },
+  "i9v3:h9-test-009:obs_camera:054075|gold": {
+   "p_yes": 0.9999995231628418,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-009:obs_camera:054075|perturb:turn": {
+   "p_yes": 2.2603242086915998e-06,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-009:obs_camera:054075|router:A0": {
+   "p_yes": 0.9999039173126221,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-009:obs_camera:054075|router:A2": {
+   "p_yes": 0.9999995231628418,
+   "mass": 1.0
+  },
+  "i8c:h8-test-046:card_facing:341818|gold": {
+   "p_yes": 0.999998927116394,
+   "mass": 1.0
+  },
+  "i8c:h8-test-046:card_facing:341818|perturb:swap_target_anchor": {
+   "p_yes": 1.3709573067899328e-06,
+   "mass": 1.0
+  },
+  "i8c:h8-test-046:card_facing:341818|router:A0": {
+   "p_yes": 1.4449801710725296e-07,
+   "mass": 1.0
+  },
+  "i8c:h8-test-046:card_facing:341818|router:A1": {
+   "p_yes": 4.539786823443137e-05,
+   "mass": 0.9999997019767761
+  },
+  "i8c:h8-test-046:card_facing:341818|router:A2": {
+   "p_yes": 0.9999785423278809,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-006:card_rel_reversed:452322|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-006:card_rel_reversed:452322|perturb:swap_target_anchor": {
+   "p_yes": 1.3709573067899328e-06,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-006:card_rel_reversed:452322|router:A0": {
+   "p_yes": 0.9959298968315125,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-006:card_rel_reversed:452322|router:A1": {
+   "p_yes": 0.9999991655349731,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:card_rel_other:051936|gold": {
+   "p_yes": 0.9999417066574097,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:card_rel_other:051936|perturb:dir_rotate": {
+   "p_yes": 1.855391076333035e-07,
+   "mass": 0.9999997615814209
+  },
+  "i9b:h9b-test-014:card_rel_other:051936|router:A0": {
+   "p_yes": 8.764246928194552e-08,
+   "mass": 0.9999997019767761
+  },
+  "i8c:h8-test-023:card_camera:592991|gold": {
+   "p_yes": 0.8175744414329529,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-test-023:card_camera:592991|perturb:north_kind_swap": {
+   "p_yes": 4.785094461112749e-06,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-012:card_facing:913521|gold": {
+   "p_yes": 0.9999994039535522,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-012:card_facing:913521|perturb:premise_subject": {
+   "p_yes": 1.0677027830752195e-06,
+   "mass": 0.9999993443489075
+  },
+  "i8v2:h8r-test-012:card_facing:913521|router:A2": {
+   "p_yes": 0.999998927116394,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-020:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9999963045120239,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-020:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 0.00033535013790242374,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-calib-020:obs_toward_turn180:000948|router:A0": {
+   "p_yes": 0.5,
+   "mass": 0.9999997615814209
+  },
+  "i9b:h9b-test-013:card_rel_other:477838|gold": {
+   "p_yes": 0.999841570854187,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-013:card_rel_other:477838|perturb:premise_subject": {
+   "p_yes": 0.01798621006309986,
+   "mass": 0.9999996423721313
+  },
+  "i9b:h9b-test-013:card_rel_other:477838|router:A0": {
+   "p_yes": 6.825602838489431e-08,
+   "mass": 0.9999997615814209
+  },
+  "i9b:h9b-test-013:card_rel_other:477838|router:A1": {
+   "p_yes": 0.9997387528419495,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-013:ego:373719|gold": {
+   "p_yes": 0.9999898672103882,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-013:ego:373719|perturb:swap_target_anchor": {
+   "p_yes": 0.4378235340118408,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-013:ego:373719|router:A0": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-006:obs_at_premise:036704|gold": {
+   "p_yes": 0.9999994039535522,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-006:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 0.0019267346942797303,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-calib-006:card_facing:796529|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-006:card_facing:796529|perturb:premise_subject": {
+   "p_yes": 0.9997965693473816,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-006:card_facing:796529|router:A0": {
+   "p_yes": 8.315279842463497e-07,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-006:card_facing:796529|router:A1": {
+   "p_yes": 0.0007096704212017357,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-015:obs_camera:054075|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-015:obs_camera:054075|perturb:turn": {
+   "p_yes": 2.2603242086915998e-06,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-015:obs_camera:054075|router:A0": {
+   "p_yes": 0.9999898672103882,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-012:obs_object_facing:342378|gold": {
+   "p_yes": 0.999995231628418,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-012:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 1.3007129382458515e-05,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-012:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9999785423278809,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-010:card_rel_north:723958|gold": {
+   "p_yes": 0.999987006187439,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-010:card_rel_north:723958|perturb:premise_subject": {
+   "p_yes": 0.037326887249946594,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-test-044:card_rel_query_from_premise:201493|gold": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "i8c:h8-test-044:card_rel_query_from_premise:201493|perturb:premise_subject": {
+   "p_yes": 1.0129991096619051e-05,
+   "mass": 0.9999995231628418
+  },
+  "i8c:h8-test-044:card_rel_query_from_premise:201493|router:A0": {
+   "p_yes": 0.977022647857666,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-044:card_rel_query_from_premise:201493|router:A1": {
+   "p_yes": 0.7772998809814453,
+   "mass": 0.999999463558197
+  },
+  "i8c:h8-calib-019:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9999991655349731,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-019:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 3.535625000949949e-05,
+   "mass": 0.9999997019767761
+  },
+  "i8c:h8-calib-019:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9994471669197083,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-019:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 1.3709573067899328e-06,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-019:obs_toward_turn180:000948|router:A0": {
+   "p_yes": 1.67014204635052e-05,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-001:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9999724626541138,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-001:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 4.539786823443137e-05,
+   "mass": 0.9999997019767761
+  },
+  "i9v3:h9-test-012:card_facing:913521|gold": {
+   "p_yes": 0.9997965693473816,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-012:card_facing:913521|perturb:dir_rotate": {
+   "p_yes": 2.061153470123145e-09,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-012:card_facing:913521|router:A0": {
+   "p_yes": 5.315785145398877e-08,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-012:card_facing:913521|router:A1": {
+   "p_yes": 3.7266393064783188e-06,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-012:card_facing:913521|router:A2": {
+   "p_yes": 0.9999724626541138,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-024:card_rel_north:723958|gold": {
+   "p_yes": 0.9959298968315125,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-024:card_rel_north:723958|perturb:premise_subject": {
+   "p_yes": 0.8807970285415649,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-010:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9999898672103882,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-010:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 0.022977370768785477,
+   "mass": 0.9999995231628418
+  },
+  "i8v2:h8r-test-010:obs_toward_turn180:000948|router:A0": {
+   "p_yes": 0.00033535013790242374,
+   "mass": 0.9999997615814209
+  },
+  "i8v2:h8r-test-010:obs_toward_turn180:000948|router:A1": {
+   "p_yes": 0.9999898672103882,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-008:card_rel_reversed:961475|gold": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-008:card_rel_reversed:961475|perturb:north_kind_swap": {
+   "p_yes": 1.9555681518568235e-08,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-008:card_rel_reversed:961475|router:A0": {
+   "p_yes": 0.32082128524780273,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-008:card_rel_reversed:961475|router:A1": {
+   "p_yes": 0.11920291930437088,
+   "mass": 0.9999997615814209
+  },
+  "i8v2:h8r-test-025:card_rel_reversed:920007|gold": {
+   "p_yes": 0.9999991655349731,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-025:card_rel_reversed:920007|perturb:swap_target_anchor": {
+   "p_yes": 1.855391076333035e-07,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-025:card_rel_reversed:920007|router:A0": {
+   "p_yes": 0.9999898672103882,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-025:card_rel_reversed:920007|router:A1": {
+   "p_yes": 0.9999898672103882,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-025:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.9999991655349731,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-025:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 0.00015843621804378927,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-011:card_rel_other:162114|gold": {
+   "p_yes": 0.9999724626541138,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-011:card_rel_other:162114|perturb:swap_target_anchor": {
+   "p_yes": 1.0677027830752195e-06,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-011:card_rel_other:162114|router:A0": {
+   "p_yes": 1.855391076333035e-07,
+   "mass": 0.9999997019767761
+  },
+  "i8v2:h8r-test-022:ego:373719|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-022:ego:373719|perturb:ego_view": {
+   "p_yes": 1.0129991096619051e-05,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-022:ego:373719|router:A0": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-019:card_facing:786311|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-019:card_facing:786311|perturb:swap_target_anchor": {
+   "p_yes": 1.1253515452835927e-07,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-019:card_facing:786311|router:A0": {
+   "p_yes": 7.889262633398175e-06,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-calib-019:card_facing:786311|router:A1": {
+   "p_yes": 0.0011695103021338582,
+   "mass": 0.9999996423721313
+  },
+  "i9v3:h9-test-024:obs_compass:456120|gold": {
+   "p_yes": 0.9992903470993042,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-024:obs_compass:456120|perturb:turn": {
+   "p_yes": 0.00012339458044152707,
+   "mass": 0.9999997615814209
+  },
+  "i9v3:h9-test-024:obs_compass:456120|router:A0": {
+   "p_yes": 0.22270013391971588,
+   "mass": 0.9999984502792358
+  },
+  "i9v3:h9-test-001:obs_at_premise:036704|gold": {
+   "p_yes": 0.9999898672103882,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-001:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 1.0129991096619051e-05,
+   "mass": 0.9999997615814209
+  },
+  "i9b:h9b-test-001:card_camera:280743|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-001:card_camera:280743|perturb:dir_rotate": {
+   "p_yes": 1.6052279505629485e-09,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:card_facing:913521|gold": {
+   "p_yes": 0.9999991655349731,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:card_facing:913521|perturb:premise_subject": {
+   "p_yes": 4.139937814784389e-08,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:card_facing:913521|router:A0": {
+   "p_yes": 2.51099923076481e-08,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:card_facing:913521|router:A1": {
+   "p_yes": 1.3709573067899328e-06,
+   "mass": 1.0
+  },
+  "i8c:h8-test-044:card_rel_north:723958|gold": {
+   "p_yes": 0.999841570854187,
+   "mass": 1.0
+  },
+  "i8c:h8-test-044:card_rel_north:723958|perturb:swap_target_anchor": {
+   "p_yes": 7.194132845000922e-09,
+   "mass": 1.0
+  },
+  "i8c:h8-test-026:card_camera:793758|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-026:card_camera:793758|perturb:north_kind_swap": {
+   "p_yes": 0.00043055712012574077,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-009:card_camera:601714|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-009:card_camera:601714|perturb:north_kind_swap": {
+   "p_yes": 2.7535690605873242e-05,
+   "mass": 0.9999998807907104
+  },
+  "i9b:h9b-test-009:card_camera:601714|router:A2": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-013:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.9999991655349731,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-013:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 0.008577484637498856,
+   "mass": 0.999999463558197
+  },
+  "i9b:h9b-test-013:obs_toward_turn0:047298|router:A0": {
+   "p_yes": 0.9999938011169434,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-012:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9999921321868896,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-012:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 0.02931223064661026,
+   "mass": 0.9999982714653015
+  },
+  "i9b:h9b-test-012:obs_toward_turn270:103416|router:A0": {
+   "p_yes": 0.622459352016449,
+   "mass": 0.9999995231628418
+  },
+  "i9b:h9b-test-015:obs_toward_turn0:047298|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-015:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 0.00033535013790242374,
+   "mass": 0.9999997615814209
+  },
+  "i9v3:h9-test-013:obs_at_premise:036704|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-013:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 4.539786823443137e-05,
+   "mass": 0.9999997019767761
+  },
+  "i9v3:h9-test-013:obs_at_premise:036704|router:A0": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8c:h8-test-033:obs_at_premise:036704|gold": {
+   "p_yes": 0.9999991655349731,
+   "mass": 1.0
+  },
+  "i8c:h8-test-033:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 9.610241977497935e-05,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-000:obs_at_premise:036704|gold": {
+   "p_yes": 0.9999724626541138,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-000:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 3.7266393064783188e-06,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-calib-021:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.999995231628418,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-021:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 0.0015011823270469904,
+   "mass": 0.9999993443489075
+  },
+  "i8c:h8-calib-021:obs_toward_turn270:103416|router:A0": {
+   "p_yes": 0.0024726230185478926,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-test-035:card_camera:601700|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-035:card_camera:601700|perturb:north_kind_swap": {
+   "p_yes": 1.4449801710725296e-07,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-calib-009:card_rel_other:051936|gold": {
+   "p_yes": 0.9999545812606812,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-009:card_rel_other:051936|perturb:swap_target_anchor": {
+   "p_yes": 0.00015843621804378927,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-calib-009:card_rel_other:051936|router:A0": {
+   "p_yes": 8.315279842463497e-07,
+   "mass": 0.9999996423721313
+  },
+  "i8v2:h8r-test-013:card_rel_other:536420|gold": {
+   "p_yes": 0.9999251365661621,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-013:card_rel_other:536420|perturb:legacy_north": {
+   "p_yes": 1.760343138812459e-06,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-030:card_facing:549167|gold": {
+   "p_yes": 0.9999997615814209,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-030:card_facing:549167|perturb:swap_target_anchor": {
+   "p_yes": 3.9278620533877984e-07,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-030:card_facing:549167|router:A2": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-030:card_camera:761145|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-030:card_camera:761145|perturb:dir_rotate": {
+   "p_yes": 2.64657362691878e-09,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-023:obs_compass:457975|gold": {
+   "p_yes": 0.9997965693473816,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-023:obs_compass:457975|perturb:turn": {
+   "p_yes": 5.829126530443318e-05,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-023:obs_compass:457975|router:A0": {
+   "p_yes": 0.22270013391971588,
+   "mass": 0.9999988675117493
+  },
+  "i8v2:h8r-test-008:card_facing:142372|gold": {
+   "p_yes": 0.9999898672103882,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-008:card_facing:142372|perturb:north_kind_swap": {
+   "p_yes": 3.224186428951725e-08,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-020:card_facing:341818|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-020:card_facing:341818|perturb:north_kind_swap": {
+   "p_yes": 6.144174221844878e-06,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-calib-020:card_facing:341818|router:A0": {
+   "p_yes": 8.315279842463497e-07,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-020:card_facing:341818|router:A1": {
+   "p_yes": 0.000552778656128794,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-calib-020:card_facing:341818|router:A2": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-013:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9995694756507874,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-013:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 0.14804719388484955,
+   "mass": 0.9999974966049194
+  },
+  "i9b:h9b-test-013:obs_toward_turn90:991951|router:A0": {
+   "p_yes": 5.829126530443318e-05,
+   "mass": 0.9999998807907104
+  },
+  "i9b:h9b-test-013:obs_toward_turn90:991951|router:A1": {
+   "p_yes": 0.9995694756507874,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-023:card_facing:549167|gold": {
+   "p_yes": 0.9999963045120239,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-023:card_facing:549167|perturb:premise_subject": {
+   "p_yes": 8.315279842463497e-07,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-023:card_facing:549167|router:A0": {
+   "p_yes": 1.9555681518568235e-08,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-023:card_facing:549167|router:A1": {
+   "p_yes": 3.9278620533877984e-07,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-024:card_rel_query_from_premise:548996|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-024:card_rel_query_from_premise:548996|perturb:legacy_north": {
+   "p_yes": 0.01798621006309986,
+   "mass": 0.9999977350234985
+  },
+  "i9v3:h9-test-024:card_rel_query_from_premise:548996|router:A0": {
+   "p_yes": 0.9980732202529907,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-024:card_rel_query_from_premise:548996|router:A1": {
+   "p_yes": 0.999987006187439,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-003:obs_compass:953551|gold": {
+   "p_yes": 0.9999938011169434,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-003:obs_compass:953551|perturb:dir_rotate": {
+   "p_yes": 1.4449801710725296e-07,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-003:obs_compass:953551|router:A0": {
+   "p_yes": 6.475947884609923e-07,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-009:card_rel_query_from_premise:080714|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-009:card_rel_query_from_premise:080714|perturb:north_kind_swap": {
+   "p_yes": 3.9278620533877984e-07,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-009:card_rel_query_from_premise:080714|router:A0": {
+   "p_yes": 0.9994471669197083,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-009:card_rel_query_from_premise:080714|router:A1": {
+   "p_yes": 0.977022647857666,
+   "mass": 1.0
+  },
+  "i8c:h8-test-028:card_rel_reversed:452322|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-028:card_rel_reversed:452322|perturb:legacy_north": {
+   "p_yes": 6.825602838489431e-08,
+   "mass": 1.0
+  },
+  "i8c:h8-test-028:card_rel_reversed:452322|router:A0": {
+   "p_yes": 0.9968273043632507,
+   "mass": 1.0
+  },
+  "i8c:h8-test-028:card_rel_reversed:452322|router:A1": {
+   "p_yes": 0.9999921321868896,
+   "mass": 1.0
+  },
+  "i8c:h8-test-028:card_rel_reversed:452322|router:A2": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8c:h8-test-043:obs_object_facing:342378|gold": {
+   "p_yes": 0.9997965693473816,
+   "mass": 1.0
+  },
+  "i8c:h8-test-043:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 9.610241977497935e-05,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-043:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9968273043632507,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-014:obs_compass:256817|gold": {
+   "p_yes": 0.999987006187439,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-014:obs_compass:256817|perturb:legacy_north": {
+   "p_yes": 8.315279842463497e-07,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-014:obs_compass:256817|router:A0": {
+   "p_yes": 0.11920293420553207,
+   "mass": 0.9999983906745911
+  },
+  "i8v2:h8r-test-010:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.999841570854187,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-010:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 2.902311962316162e-06,
+   "mass": 0.9999997615814209
+  },
+  "i8v2:h8r-test-010:obs_toward_turn270:103416|router:A0": {
+   "p_yes": 1.67014204635052e-05,
+   "mass": 0.9999995231628418
+  },
+  "i8c:h8-calib-018:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999977350234985,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-018:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 1.3007129382458515e-05,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-calib-018:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9999971389770508,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-020:obs_at_premise:036704|gold": {
+   "p_yes": 0.9999971389770508,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-020:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 0.000552778656128794,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-calib-020:obs_at_premise:036704|router:A0": {
+   "p_yes": 0.9999921321868896,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-018:obs_compass:925937|gold": {
+   "p_yes": 0.9999971389770508,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-018:obs_compass:925937|perturb:dir_rotate": {
+   "p_yes": 4.785094461112749e-06,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-calib-018:obs_compass:925937|router:A0": {
+   "p_yes": 0.00033535013790242374,
+   "mass": 0.9999996423721313
+  },
+  "i9v3:h9-test-009:card_rel_north:723958|gold": {
+   "p_yes": 0.9999982118606567,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-009:card_rel_north:723958|perturb:premise_subject": {
+   "p_yes": 0.01798621006309986,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-test-022:obs_object_facing:342378|gold": {
+   "p_yes": 0.9996646642684937,
+   "mass": 1.0
+  },
+  "i8c:h8-test-022:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 2.1444948288262822e-05,
+   "mass": 1.0
+  },
+  "i8c:h8-test-022:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9997965693473816,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9999417066574097,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 0.07585817575454712,
+   "mass": 0.999998927116394
+  },
+  "i9b:h9b-test-014:obs_toward_turn270:103416|router:A0": {
+   "p_yes": 6.475947884609923e-07,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:card_rel_north:723958|gold": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:card_rel_north:723958|perturb:premise_subject": {
+   "p_yes": 0.2689414322376251,
+   "mass": 0.9999997019767761
+  },
+  "i8v2:h8r-test-010:obs_camera:054075|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-010:obs_camera:054075|perturb:turn": {
+   "p_yes": 3.7266393064783188e-06,
+   "mass": 1.0
+  },
+  "i8c:h8-test-047:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9990890026092529,
+   "mass": 1.0
+  },
+  "i8c:h8-test-047:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 0.000552778656128794,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-test-047:obs_toward_turn270:103416|router:A0": {
+   "p_yes": 5.829126530443318e-05,
+   "mass": 0.9999995231628418
+  },
+  "i8c:h8-test-022:card_rel_other:477838|gold": {
+   "p_yes": 0.9968273043632507,
+   "mass": 1.0
+  },
+  "i8c:h8-test-022:card_rel_other:477838|perturb:dir_rotate": {
+   "p_yes": 1.3709573067899328e-06,
+   "mass": 0.9999997019767761
+  },
+  "i8c:h8-test-022:card_rel_other:477838|router:A0": {
+   "p_yes": 3.0590220490012143e-07,
+   "mass": 0.9999997019767761
+  },
+  "i9v3:h9-test-019:card_camera:601700|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-019:card_camera:601700|perturb:swap_target_anchor": {
+   "p_yes": 0.00033535013790242374,
+   "mass": 1.0
+  },
+  "i8c:h8-test-035:obs_camera:640453|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-035:obs_camera:640453|perturb:turn": {
+   "p_yes": 1.4449801710725296e-07,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-008:ego:373719|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-008:ego:373719|perturb:swap_target_anchor": {
+   "p_yes": 0.9859364032745361,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-011:obs_at_premise:036704|gold": {
+   "p_yes": 0.999995231628418,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-011:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 0.0019267346942797303,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-test-043:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8c:h8-test-043:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 1.67014204635052e-05,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-028:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9994471669197083,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-028:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 2.7535690605873242e-05,
+   "mass": 0.9999997615814209
+  },
+  "i8v2:h8r-test-028:obs_toward_turn270:103416|router:A0": {
+   "p_yes": 0.014063628390431404,
+   "mass": 0.9999997615814209
+  },
+  "i9v3:h9-test-021:obs_camera:640453|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-021:obs_camera:640453|perturb:turn": {
+   "p_yes": 1.760343138812459e-06,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-021:obs_camera:640453|router:A2": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-009:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9999251365661621,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-009:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 3.535625000949949e-05,
+   "mass": 0.9999991059303284
+  },
+  "i8c:h8-calib-009:obs_toward_turn270:103416|router:A0": {
+   "p_yes": 4.539786823443137e-05,
+   "mass": 0.9999988675117493
+  },
+  "i8v2:h8r-test-012:ego:373719|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-012:ego:373719|perturb:swap_target_anchor": {
+   "p_yes": 0.6791787147521973,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-012:ego:373719|router:A0": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-045:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999785423278809,
+   "mass": 1.0
+  },
+  "i8c:h8-test-045:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 0.00012339458044152707,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-045:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9999785423278809,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-025:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9999417066574097,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-025:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 0.005220125429332256,
+   "mass": 0.9999997615814209
+  },
+  "i8v2:h8r-test-025:obs_toward_turn180:000948|router:A0": {
+   "p_yes": 0.0024726230185478926,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-calib-018:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9999938011169434,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-018:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 3.7266393064783188e-06,
+   "mass": 0.999999463558197
+  },
+  "i8c:h8-calib-018:obs_toward_turn270:103416|router:A0": {
+   "p_yes": 0.0019267346942797303,
+   "mass": 0.9999985694885254
+  },
+  "i9b:h9b-test-005:obs_camera:640453|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-005:obs_camera:640453|perturb:turn": {
+   "p_yes": 1.3709573067899328e-06,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-005:obs_camera:640453|router:A2": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-014:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-014:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 8.315279842463497e-07,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-024:card_rel_query_from_premise:201493|gold": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-024:card_rel_query_from_premise:201493|perturb:premise_subject": {
+   "p_yes": 5.04347383412096e-07,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-024:card_rel_query_from_premise:201493|router:A0": {
+   "p_yes": 0.998498797416687,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-024:card_rel_query_from_premise:201493|router:A1": {
+   "p_yes": 0.060086652636528015,
+   "mass": 0.9999997019767761
+  },
+  "i9v3:h9-test-023:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999251365661621,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-023:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 5.829126530443318e-05,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-023:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9999833106994629,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-015:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9999977350234985,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-015:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 8.315279842463497e-07,
+   "mass": 0.9999998807907104
+  },
+  "i9b:h9b-test-015:obs_toward_turn180:000948|router:A0": {
+   "p_yes": 1.0129991096619051e-05,
+   "mass": 0.9999997615814209
+  },
+  "i9v3:h9-test-010:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999251365661621,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-010:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 0.0002611903182696551,
+   "mass": 0.9999996423721313
+  },
+  "i9v3:h9-test-010:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.999987006187439,
+   "mass": 1.0
+  },
+  "i8c:h8-test-046:card_rel_other:051936|gold": {
+   "p_yes": 0.9999545812606812,
+   "mass": 1.0
+  },
+  "i8c:h8-test-046:card_rel_other:051936|perturb:swap_target_anchor": {
+   "p_yes": 4.785094461112749e-06,
+   "mass": 1.0
+  },
+  "i8c:h8-test-046:card_rel_other:051936|router:A0": {
+   "p_yes": 2.3823690753488336e-07,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-test-023:card_facing:549167|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8c:h8-test-023:card_facing:549167|perturb:dir_rotate": {
+   "p_yes": 1.855391076333035e-07,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-019:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999977350234985,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-019:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 1.67014204635052e-05,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-calib-019:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.999998927116394,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-026:obs_camera:054075|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-026:obs_camera:054075|perturb:turn": {
+   "p_yes": 3.7266393064783188e-06,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-014:card_rel_north:723958|gold": {
+   "p_yes": 0.9999785423278809,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-014:card_rel_north:723958|perturb:north_kind_swap": {
+   "p_yes": 7.889262633398175e-06,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:obs_toward_turn0:047298|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 7.889262633398175e-06,
+   "mass": 0.9999998807907104
+  },
+  "i9b:h9b-test-004:card_rel_north:723958|gold": {
+   "p_yes": 0.9999251365661621,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-004:card_rel_north:723958|perturb:premise_subject": {
+   "p_yes": 0.2689414322376251,
+   "mass": 0.9999993443489075
+  },
+  "i9b:h9b-test-004:card_rel_north:723958|router:A0": {
+   "p_yes": 0.9999921321868896,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-010:card_rel_query_from_premise:765944|gold": {
+   "p_yes": 0.9999971389770508,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-010:card_rel_query_from_premise:765944|perturb:premise_subject": {
+   "p_yes": 1.855391076333035e-07,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-010:card_rel_query_from_premise:765944|router:A0": {
+   "p_yes": 0.4378235340118408,
+   "mass": 0.9999997019767761
+  },
+  "i9v3:h9-test-010:card_rel_query_from_premise:765944|router:A1": {
+   "p_yes": 0.0002611903182696551,
+   "mass": 0.9999997615814209
+  },
+  "i8v2:h8r-test-001:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9999039173126221,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-001:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 4.785094461112749e-06,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-001:obs_toward_turn180:000948|router:A0": {
+   "p_yes": 0.32082128524780273,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.999987006187439,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 2.7535690605873242e-05,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-011:obs_at_premise:036704|gold": {
+   "p_yes": 0.9999971389770508,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-011:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 3.535625000949949e-05,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-test-022:card_rel_north:723958|gold": {
+   "p_yes": 0.999998927116394,
+   "mass": 1.0
+  },
+  "i8c:h8-test-022:card_rel_north:723958|perturb:dir_rotate": {
+   "p_yes": 4.785094461112749e-06,
+   "mass": 0.9999998807907104
+  },
+  "i9b:h9b-test-000:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-000:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 3.7266393064783188e-06,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-000:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-018:card_rel_reversed:295089|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-018:card_rel_reversed:295089|perturb:dir_rotate": {
+   "p_yes": 2.3823690753488336e-07,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-calib-018:card_rel_reversed:295089|router:A0": {
+   "p_yes": 0.9994471669197083,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-018:card_rel_reversed:295089|router:A1": {
+   "p_yes": 0.9914224743843079,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-022:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999833106994629,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-022:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 4.539786823443137e-05,
+   "mass": 0.9999997019767761
+  },
+  "i9v3:h9-test-022:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9999724626541138,
+   "mass": 1.0
+  },
+  "i8c:h8-test-023:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9999997615814209,
+   "mass": 1.0
+  },
+  "i8c:h8-test-023:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 3.535625000949949e-05,
+   "mass": 0.9999997019767761
+  },
+  "i8c:h8-test-023:obs_toward_turn270:103416|router:A0": {
+   "p_yes": 3.535625000949949e-05,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-test-023:obs_toward_turn270:103416|router:A2": {
+   "p_yes": 0.9999995231628418,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-017:ego:373719|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-017:ego:373719|perturb:swap_target_anchor": {
+   "p_yes": 0.14804719388484955,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-009:card_camera:455715|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-009:card_camera:455715|perturb:north_kind_swap": {
+   "p_yes": 0.9999039173126221,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-030:obs_compass:177513|gold": {
+   "p_yes": 0.9994471669197083,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-030:obs_compass:177513|perturb:dir_rotate": {
+   "p_yes": 1.855391076333035e-07,
+   "mass": 0.9999997019767761
+  },
+  "i8v2:h8r-test-030:obs_compass:177513|router:A0": {
+   "p_yes": 3.9278620533877984e-07,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-030:obs_compass:177513|router:A2": {
+   "p_yes": 0.9992903470993042,
+   "mass": 1.0
+  },
+  "i8c:h8-test-040:ego:388770|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-040:ego:388770|perturb:swap_target_anchor": {
+   "p_yes": 0.8175744414329529,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-002:obs_object_facing:342378|gold": {
+   "p_yes": 0.9998766183853149,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-002:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 2.1444948288262822e-05,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-002:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9999039173126221,
+   "mass": 1.0
+  },
+  "i8c:h8-test-030:card_rel_other:536420|gold": {
+   "p_yes": 0.9999898672103882,
+   "mass": 1.0
+  },
+  "i8c:h8-test-030:card_rel_other:536420|perturb:premise_subject": {
+   "p_yes": 0.04742587357759476,
+   "mass": 0.9999997019767761
+  },
+  "i8c:h8-test-030:card_rel_other:536420|router:A0": {
+   "p_yes": 6.475947884609923e-07,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-005:card_rel_reversed:933181|gold": {
+   "p_yes": 0.9999995231628418,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-005:card_rel_reversed:933181|perturb:swap_target_anchor": {
+   "p_yes": 3.224186428951725e-08,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-005:card_rel_reversed:933181|router:A0": {
+   "p_yes": 0.6791787147521973,
+   "mass": 0.9999997019767761
+  },
+  "i9b:h9b-test-005:card_rel_reversed:933181|router:A2": {
+   "p_yes": 0.999998927116394,
+   "mass": 1.0
+  },
+  "i8c:h8-test-024:card_rel_reversed:961475|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-024:card_rel_reversed:961475|perturb:swap_target_anchor": {
+   "p_yes": 5.315785145398877e-08,
+   "mass": 1.0
+  },
+  "i8c:h8-test-024:card_rel_reversed:961475|router:A0": {
+   "p_yes": 0.999987006187439,
+   "mass": 1.0
+  },
+  "i8c:h8-test-024:card_rel_reversed:961475|router:A1": {
+   "p_yes": 0.9999977350234985,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-014:card_rel_reversed:933181|gold": {
+   "p_yes": 0.9990890026092529,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-014:card_rel_reversed:933181|perturb:north_kind_swap": {
+   "p_yes": 2.1444948288262822e-05,
+   "mass": 0.9999982118606567
+  },
+  "i8v2:h8r-test-014:card_rel_reversed:933181|router:A0": {
+   "p_yes": 0.9995694756507874,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-008:card_rel_north:723958|gold": {
+   "p_yes": 0.9999994039535522,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-008:card_rel_north:723958|perturb:dir_rotate": {
+   "p_yes": 8.764246928194552e-08,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-022:card_rel_query_from_premise:080714|gold": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-022:card_rel_query_from_premise:080714|perturb:swap_target_anchor": {
+   "p_yes": 0.0009110511746257544,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-022:card_rel_query_from_premise:080714|router:A0": {
+   "p_yes": 0.9998766183853149,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-022:card_rel_query_from_premise:080714|router:A1": {
+   "p_yes": 0.9999938011169434,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-000:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999971389770508,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-000:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 0.0015011823270469904,
+   "mass": 0.999999463558197
+  },
+  "i8c:h8-calib-000:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9997387528419495,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-013:card_rel_reversed:295089|gold": {
+   "p_yes": 0.999998927116394,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-013:card_rel_reversed:295089|perturb:dir_rotate": {
+   "p_yes": 1.9555681518568235e-08,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-013:card_rel_reversed:295089|router:A0": {
+   "p_yes": 0.9890130758285522,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-013:card_rel_reversed:295089|router:A1": {
+   "p_yes": 0.999987006187439,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-013:card_rel_reversed:295089|router:A2": {
+   "p_yes": 0.9999994039535522,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-007:card_rel_north:723958|gold": {
+   "p_yes": 0.9999995231628418,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-007:card_rel_north:723958|perturb:north_kind_swap": {
+   "p_yes": 0.8175744414329529,
+   "mass": 0.9999988079071045
+  },
+  "i9v3:h9-test-023:obs_camera:640453|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-023:obs_camera:640453|perturb:turn": {
+   "p_yes": 1.4449801710725296e-07,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-006:card_facing:549167|gold": {
+   "p_yes": 0.9999991655349731,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-006:card_facing:549167|perturb:north_kind_swap": {
+   "p_yes": 6.825602838489431e-08,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-calib-005:card_rel_other:162114|gold": {
+   "p_yes": 0.9996646642684937,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-005:card_rel_other:162114|perturb:swap_target_anchor": {
+   "p_yes": 5.315785145398877e-08,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-005:card_rel_other:162114|router:A0": {
+   "p_yes": 6.475947884609923e-07,
+   "mass": 0.9999997019767761
+  },
+  "i9v3:h9-test-012:obs_at_premise:036704|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-012:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 4.785094461112749e-06,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-011:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.8807970285415649,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-011:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 8.315279842463497e-07,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:obs_compass:602622|gold": {
+   "p_yes": 0.9999251365661621,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:obs_compass:602622|perturb:premise_subject": {
+   "p_yes": 0.9998766183853149,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:obs_compass:602622|router:A0": {
+   "p_yes": 2.902311962316162e-06,
+   "mass": 0.9999997615814209
+  },
+  "i9b:h9b-test-012:card_facing:241495|gold": {
+   "p_yes": 0.9999977350234985,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-012:card_facing:241495|perturb:swap_target_anchor": {
+   "p_yes": 0.008577484637498856,
+   "mass": 0.9999998807907104
+  },
+  "i9b:h9b-test-012:card_facing:241495|router:A0": {
+   "p_yes": 0.00015843621804378927,
+   "mass": 0.999998927116394
+  },
+  "i9b:h9b-test-012:card_facing:241495|router:A1": {
+   "p_yes": 0.008577484637498856,
+   "mass": 0.9999982118606567
+  },
+  "i8c:h8-test-027:obs_camera:054075|gold": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "i8c:h8-test-027:obs_camera:054075|perturb:turn": {
+   "p_yes": 1.3709573067899328e-06,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-023:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9999994039535522,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-023:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 5.829126530443318e-05,
+   "mass": 0.9999997615814209
+  },
+  "i9v3:h9-test-023:obs_toward_turn180:000948|router:A0": {
+   "p_yes": 0.32082128524780273,
+   "mass": 0.9999996423721313
+  },
+  "i8v2:h8r-test-011:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9980732202529907,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-011:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 0.00043055712012574077,
+   "mass": 1.0
+  },
+  "i8c:h8-test-035:ego:388770|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-035:ego:388770|perturb:ego_view": {
+   "p_yes": 0.00043055712012574077,
+   "mass": 1.0
+  },
+  "i8c:h8-test-029:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.999987006187439,
+   "mass": 1.0
+  },
+  "i8c:h8-test-029:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 7.484622619813308e-05,
+   "mass": 0.9999997019767761
+  },
+  "i9v3:h9-test-013:card_rel_query_from_premise:973753|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-013:card_rel_query_from_premise:973753|perturb:north_kind_swap": {
+   "p_yes": 0.3775406777858734,
+   "mass": 0.9999985694885254
+  },
+  "i9v3:h9-test-013:card_rel_query_from_premise:973753|router:A0": {
+   "p_yes": 0.9999417066574097,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-013:card_rel_query_from_premise:973753|router:A1": {
+   "p_yes": 0.999995231628418,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-013:card_rel_query_from_premise:973753|router:A2": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-013:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.999998927116394,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-013:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 1.0129991096619051e-05,
+   "mass": 0.9999998807907104
+  },
+  "i9b:h9b-test-013:obs_toward_turn180:000948|router:A0": {
+   "p_yes": 0.000552778656128794,
+   "mass": 0.9999993443489075
+  },
+  "i9b:h9b-test-013:obs_toward_turn180:000948|router:A1": {
+   "p_yes": 0.9999991655349731,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-000:card_rel_reversed:412282|gold": {
+   "p_yes": 0.9999921321868896,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-000:card_rel_reversed:412282|perturb:dir_rotate": {
+   "p_yes": 0.0011695103021338582,
+   "mass": 0.9999993443489075
+  },
+  "i8v2:h8r-test-000:card_rel_reversed:412282|router:A0": {
+   "p_yes": 0.9980732202529907,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-000:card_rel_reversed:412282|router:A1": {
+   "p_yes": 0.9999417066574097,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-018:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.9999985694885254,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-018:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 0.04742587357759476,
+   "mass": 0.9999995231628418
+  },
+  "i8v2:h8r-test-024:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.9999921321868896,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-024:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 1.67014204635052e-05,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-024:obs_toward_turn0:047298|router:A0": {
+   "p_yes": 0.9999724626541138,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-023:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9999898672103882,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-023:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 0.0007096704212017357,
+   "mass": 0.999998927116394
+  },
+  "i9v3:h9-test-011:obs_toward_turn0:047298|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-011:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 4.539786823443137e-05,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-calib-008:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.9999963045120239,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-008:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 0.006692850962281227,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-012:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999938011169434,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-012:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 5.829126530443318e-05,
+   "mass": 0.9999997615814209
+  },
+  "i9v3:h9-test-012:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9999039173126221,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-012:obs_object_facing:342378|router:A2": {
+   "p_yes": 0.9999724626541138,
+   "mass": 1.0
+  },
+  "i8c:h8-test-028:obs_compass:209360|gold": {
+   "p_yes": 0.9997965693473816,
+   "mass": 1.0
+  },
+  "i8c:h8-test-028:obs_compass:209360|perturb:legacy_north": {
+   "p_yes": 3.0590220490012143e-07,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-test-028:obs_compass:209360|router:A0": {
+   "p_yes": 0.09534945338964462,
+   "mass": 0.9999991059303284
+  },
+  "i8v2:h8r-test-014:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9999985694885254,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-014:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 0.9947799444198608,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-014:obs_toward_turn270:103416|router:A0": {
+   "p_yes": 0.0009110511746257544,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-calib-009:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9999898672103882,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-009:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 0.00020342698553577065,
+   "mass": 0.999999463558197
+  },
+  "i8c:h8-calib-009:obs_toward_turn90:991951|router:A0": {
+   "p_yes": 0.970687747001648,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-017:card_camera:529271|gold": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-017:card_camera:529271|perturb:north_kind_swap": {
+   "p_yes": 0.5,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-test-042:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9999994039535522,
+   "mass": 1.0
+  },
+  "i8c:h8-test-042:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 7.484622619813308e-05,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-test-042:obs_toward_turn180:000948|router:A0": {
+   "p_yes": 0.04742587357759476,
+   "mass": 0.9999991059303284
+  },
+  "i8c:h8-calib-007:card_facing:913521|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-007:card_facing:913521|perturb:north_kind_swap": {
+   "p_yes": 4.539786823443137e-05,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-calib-021:ego:373719|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-021:ego:373719|perturb:ego_view": {
+   "p_yes": 3.0590220490012143e-07,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9999994039535522,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 1.67014204635052e-05,
+   "mass": 0.9999993443489075
+  },
+  "i8v2:h8r-test-023:obs_toward_turn270:103416|router:A0": {
+   "p_yes": 4.539786823443137e-05,
+   "mass": 0.9999993443489075
+  },
+  "i9v3:h9-test-009:obs_at_premise:036704|gold": {
+   "p_yes": 0.060086652636528015,
+   "mass": 0.9999997019767761
+  },
+  "i9v3:h9-test-009:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 0.00043055712012574077,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-009:card_facing:241495|gold": {
+   "p_yes": 0.9999971389770508,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-009:card_facing:241495|perturb:swap_target_anchor": {
+   "p_yes": 3.535625000949949e-05,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-000:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999997615814209,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-000:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 7.889262633398175e-06,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-000:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9999963045120239,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-000:obs_object_facing:342378|router:A2": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:obs_at_premise:036704|gold": {
+   "p_yes": 0.999998927116394,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 0.0007096704212017357,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-020:card_rel_other:536420|gold": {
+   "p_yes": 0.22270013391971588,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-020:card_rel_other:536420|perturb:swap_target_anchor": {
+   "p_yes": 3.7266393064783188e-06,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-020:card_rel_other:536420|router:A0": {
+   "p_yes": 1.3709573067899328e-06,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-test-033:card_facing:142372|gold": {
+   "p_yes": 0.9999997615814209,
+   "mass": 1.0
+  },
+  "i8c:h8-test-033:card_facing:142372|perturb:premise_subject": {
+   "p_yes": 5.829126530443318e-05,
+   "mass": 0.9999985694885254
+  },
+  "i8c:h8-test-033:card_facing:142372|router:A0": {
+   "p_yes": 0.0002611903182696551,
+   "mass": 0.999999463558197
+  },
+  "i8c:h8-test-033:card_facing:142372|router:A2": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "i8c:h8-test-022:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9999994039535522,
+   "mass": 1.0
+  },
+  "i8c:h8-test-022:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 0.0009110511746257544,
+   "mass": 0.9999997019767761
+  },
+  "i8c:h8-test-022:obs_toward_turn90:991951|router:A0": {
+   "p_yes": 1.760343138812459e-06,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-calib-020:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.9999982118606567,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-020:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 0.008577484637498856,
+   "mass": 0.9999996423721313
+  },
+  "i9v3:h9-test-002:card_rel_north:723958|gold": {
+   "p_yes": 0.9626730680465698,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-002:card_rel_north:723958|perturb:dir_rotate": {
+   "p_yes": 3.224186428951725e-08,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-002:card_rel_north:723958|router:A0": {
+   "p_yes": 0.9959298968315125,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-005:obs_object_facing:342378|gold": {
+   "p_yes": 0.9996646642684937,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-005:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 4.539786823443137e-05,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-calib-005:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9996646642684937,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-000:obs_at_premise:036704|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-000:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 0.014063628390431404,
+   "mass": 0.9999992251396179
+  },
+  "i8v2:h8r-test-007:card_camera:592991|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-007:card_camera:592991|perturb:swap_target_anchor": {
+   "p_yes": 0.07585817575454712,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-000:obs_compass:626847|gold": {
+   "p_yes": 0.9999545812606812,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-000:obs_compass:626847|perturb:dir_rotate": {
+   "p_yes": 1.760343138812459e-06,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-000:obs_compass:626847|router:A0": {
+   "p_yes": 2.902311962316162e-06,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-005:card_facing:142372|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-005:card_facing:142372|perturb:north_kind_swap": {
+   "p_yes": 3.7266393064783188e-06,
+   "mass": 0.9999997615814209
+  },
+  "i9b:h9b-test-005:card_facing:142372|router:A0": {
+   "p_yes": 0.000552778656128794,
+   "mass": 0.9999997019767761
+  },
+  "i9b:h9b-test-005:card_facing:142372|router:A2": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:card_rel_other:463814|gold": {
+   "p_yes": 0.9859364032745361,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:card_rel_other:463814|perturb:dir_rotate": {
+   "p_yes": 1.760343138812459e-06,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:card_rel_other:463814|router:A0": {
+   "p_yes": 1.0677027830752195e-06,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-011:obs_compass:912949|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-011:obs_compass:912949|perturb:turn": {
+   "p_yes": 1.0129991096619051e-05,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-011:obs_compass:912949|router:A0": {
+   "p_yes": 0.005220125429332256,
+   "mass": 0.9999992251396179
+  },
+  "i8c:h8-calib-008:card_rel_north:723958|gold": {
+   "p_yes": 0.999995231628418,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-008:card_rel_north:723958|perturb:premise_subject": {
+   "p_yes": 0.9399133324623108,
+   "mass": 0.9999995231628418
+  },
+  "i8c:h8-calib-001:card_rel_reversed:920007|gold": {
+   "p_yes": 0.9999921321868896,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-001:card_rel_reversed:920007|perturb:swap_target_anchor": {
+   "p_yes": 2.2603242086915998e-06,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-001:card_rel_reversed:920007|router:A0": {
+   "p_yes": 0.999841570854187,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-001:card_rel_reversed:920007|router:A1": {
+   "p_yes": 0.9999724626541138,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-011:ego:373719|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-011:ego:373719|perturb:swap_target_anchor": {
+   "p_yes": 0.9999039173126221,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-011:ego:373719|router:A0": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-015:card_camera:464956|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-015:card_camera:464956|perturb:north_kind_swap": {
+   "p_yes": 0.5,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-calib-018:obs_camera:054075|gold": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-018:obs_camera:054075|perturb:turn": {
+   "p_yes": 0.22270013391971588,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-calib-018:obs_camera:054075|router:A0": {
+   "p_yes": 0.037326887249946594,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-001:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.9997965693473816,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-001:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 3.0590220490012143e-07,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:card_camera:592991|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:card_camera:592991|perturb:dir_rotate": {
+   "p_yes": 1.1861120086109622e-08,
+   "mass": 1.0
+  },
+  "i8c:h8-test-023:obs_toward_turn0:047298|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-023:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 2.2603242086915998e-06,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-023:obs_toward_turn0:047298|router:A0": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-010:card_rel_reversed:382253|gold": {
+   "p_yes": 0.9995694756507874,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-010:card_rel_reversed:382253|perturb:north_kind_swap": {
+   "p_yes": 4.785094461112749e-06,
+   "mass": 0.9999995231628418
+  },
+  "i9v3:h9-test-010:card_rel_reversed:382253|router:A0": {
+   "p_yes": 0.8175744414329529,
+   "mass": 0.9999992847442627
+  },
+  "i9v3:h9-test-010:card_rel_reversed:382253|router:A1": {
+   "p_yes": 0.6791787147521973,
+   "mass": 0.9999992251396179
+  },
+  "i8c:h8-calib-021:obs_compass:252986|gold": {
+   "p_yes": 0.9933071732521057,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-021:obs_compass:252986|perturb:dir_rotate": {
+   "p_yes": 0.00043055712012574077,
+   "mass": 0.999999463558197
+  },
+  "i8c:h8-calib-021:obs_compass:252986|router:A0": {
+   "p_yes": 3.7266393064783188e-06,
+   "mass": 0.9999997019767761
+  },
+  "i8v2:h8r-test-008:card_rel_other:477838|gold": {
+   "p_yes": 0.9995694756507874,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-008:card_rel_other:477838|perturb:north_kind_swap": {
+   "p_yes": 0.00033535013790242374,
+   "mass": 0.9999997615814209
+  },
+  "i8v2:h8r-test-008:card_rel_other:477838|router:A0": {
+   "p_yes": 2.2603242086915998e-06,
+   "mass": 0.9999997615814209
+  },
+  "i9b:h9b-test-015:card_rel_north:723958|gold": {
+   "p_yes": 0.9959298968315125,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-015:card_rel_north:723958|perturb:premise_subject": {
+   "p_yes": 0.970687747001648,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-test-029:obs_object_facing:342378|gold": {
+   "p_yes": 0.999995231628418,
+   "mass": 1.0
+  },
+  "i8c:h8-test-029:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 5.829126530443318e-05,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-test-029:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.999995231628418,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-006:card_rel_query_from_premise:496337|gold": {
+   "p_yes": 0.9999995231628418,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-006:card_rel_query_from_premise:496337|perturb:north_kind_swap": {
+   "p_yes": 9.23744991609965e-09,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-006:card_rel_query_from_premise:496337|router:A0": {
+   "p_yes": 0.3775406777858734,
+   "mass": 0.9999997019767761
+  },
+  "i8v2:h8r-test-006:card_rel_query_from_premise:496337|router:A1": {
+   "p_yes": 0.060086652636528015,
+   "mass": 0.9999996423721313
+  },
+  "i8v2:h8r-test-021:card_camera:601714|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-021:card_camera:601714|perturb:swap_target_anchor": {
+   "p_yes": 0.060086652636528015,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-002:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9994471669197083,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-002:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 0.00020342698553577065,
+   "mass": 0.9999993443489075
+  },
+  "i9v3:h9-test-002:obs_toward_turn270:103416|router:A0": {
+   "p_yes": 0.00015843621804378927,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-002:obs_toward_turn270:103416|router:A2": {
+   "p_yes": 0.9992903470993042,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-010:obs_compass:252986|gold": {
+   "p_yes": 0.9996646642684937,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-010:obs_compass:252986|perturb:legacy_north": {
+   "p_yes": 1.760343138812459e-06,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-010:obs_compass:252986|router:A0": {
+   "p_yes": 1.1253515452835927e-07,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-013:obs_at_premise:036704|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-013:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 4.539786823443137e-05,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-022:obs_at_premise:036704|gold": {
+   "p_yes": 0.9980732202529907,
+   "mass": 1.0
+  },
+  "i8c:h8-test-022:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 2.7535690605873242e-05,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-000:obs_compass:912949|gold": {
+   "p_yes": 0.9999985694885254,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-000:obs_compass:912949|perturb:dir_rotate": {
+   "p_yes": 2.7535690605873242e-05,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-calib-000:obs_compass:912949|router:A0": {
+   "p_yes": 2.902311962316162e-06,
+   "mass": 0.9999997019767761
+  },
+  "i8c:h8-test-023:obs_camera:054075|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-023:obs_camera:054075|perturb:turn": {
+   "p_yes": 1.760343138812459e-06,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-024:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.998498797416687,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-024:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 2.7535690605873242e-05,
+   "mass": 0.9999997615814209
+  },
+  "i8v2:h8r-test-024:obs_toward_turn270:103416|router:A2": {
+   "p_yes": 0.9990890026092529,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-019:ego:373719|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-019:ego:373719|perturb:ego_view": {
+   "p_yes": 0.18242552876472473,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-013:card_facing:241495|gold": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-013:card_facing:241495|perturb:north_kind_swap": {
+   "p_yes": 2.1444948288262822e-05,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-013:card_facing:241495|router:A0": {
+   "p_yes": 2.2603242086915998e-06,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-026:card_facing:142372|gold": {
+   "p_yes": 0.9999991655349731,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-026:card_facing:142372|perturb:north_kind_swap": {
+   "p_yes": 0.02931223064661026,
+   "mass": 0.9999995231628418
+  },
+  "i8c:h8-test-044:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8c:h8-test-044:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 1.3709573067899328e-06,
+   "mass": 0.9999993443489075
+  },
+  "i8c:h8-test-044:obs_toward_turn270:103416|router:A0": {
+   "p_yes": 0.5,
+   "mass": 0.9999990463256836
+  },
+  "i9b:h9b-test-003:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9992903470993042,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-003:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 0.18242552876472473,
+   "mass": 0.999998927116394
+  },
+  "i9b:h9b-test-003:obs_toward_turn90:991951|router:A0": {
+   "p_yes": 7.889262633398175e-06,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-006:obs_camera:640453|gold": {
+   "p_yes": 0.9999833106994629,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-006:obs_camera:640453|perturb:turn": {
+   "p_yes": 1.855391076333035e-07,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-006:obs_camera:640453|router:A0": {
+   "p_yes": 0.000552778656128794,
+   "mass": 1.0
+  },
+  "i8c:h8-test-042:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.9999938011169434,
+   "mass": 1.0
+  },
+  "i8c:h8-test-042:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 0.005220125429332256,
+   "mass": 0.9999997019767761
+  },
+  "i9b:h9b-test-004:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999995231628418,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-004:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 6.475947884609923e-07,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-004:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.998498797416687,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-004:obs_object_facing:342378|router:A2": {
+   "p_yes": 0.9999994039535522,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-024:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.9999995231628418,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-024:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 2.7535690605873242e-05,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-009:card_rel_north:723958|gold": {
+   "p_yes": 0.060086652636528015,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-009:card_rel_north:723958|perturb:premise_subject": {
+   "p_yes": 0.851952850818634,
+   "mass": 0.9999997019767761
+  },
+  "i8v2:h8r-test-025:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9999785423278809,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-025:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 1.3007129382458515e-05,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-002:ego:388770|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-002:ego:388770|perturb:ego_view": {
+   "p_yes": 0.0015011823270469904,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-calib-009:obs_toward_turn0:047298|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-009:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 0.00012339458044152707,
+   "mass": 0.9999997615814209
+  },
+  "i8v2:h8r-test-002:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.999987006187439,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-002:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 0.0019267346942797303,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-002:obs_toward_turn0:047298|router:A0": {
+   "p_yes": 0.9999417066574097,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-021:card_rel_north:723958|gold": {
+   "p_yes": 0.9947799444198608,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-021:card_rel_north:723958|perturb:north_kind_swap": {
+   "p_yes": 0.562176525592804,
+   "mass": 0.9999995231628418
+  },
+  "i9b:h9b-test-012:card_rel_other:536420|gold": {
+   "p_yes": 0.9980732202529907,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-012:card_rel_other:536420|perturb:premise_subject": {
+   "p_yes": 0.9999898672103882,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-012:card_rel_other:536420|router:A0": {
+   "p_yes": 0.00033535013790242374,
+   "mass": 0.9999997615814209
+  },
+  "i8v2:h8r-test-025:obs_camera:054075|gold": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-025:obs_camera:054075|perturb:turn": {
+   "p_yes": 1.3007129382458515e-05,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-004:obs_at_premise:036704|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-004:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 3.9278620533877984e-07,
+   "mass": 0.9999998807907104
+  },
+  "i9b:h9b-test-000:card_rel_other:502430|gold": {
+   "p_yes": 0.9525741338729858,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-000:card_rel_other:502430|perturb:swap_target_anchor": {
+   "p_yes": 1.760343138812459e-06,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-000:card_rel_other:502430|router:A0": {
+   "p_yes": 0.0024726230185478926,
+   "mass": 0.9999997019767761
+  },
+  "i8v2:h8r-test-002:card_rel_reversed:412282|gold": {
+   "p_yes": 0.9999995231628418,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-002:card_rel_reversed:412282|perturb:dir_rotate": {
+   "p_yes": 1.0677027830752195e-06,
+   "mass": 0.9999996423721313
+  },
+  "i8v2:h8r-test-002:card_rel_reversed:412282|router:A0": {
+   "p_yes": 0.9999833106994629,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-002:card_rel_reversed:412282|router:A1": {
+   "p_yes": 0.9999977350234985,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:card_camera:298319|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:card_camera:298319|perturb:north_kind_swap": {
+   "p_yes": 0.9990890026092529,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-025:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9999938011169434,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-025:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 0.09534945338964462,
+   "mass": 0.9999992251396179
+  },
+  "i8v2:h8r-test-025:obs_toward_turn270:103416|router:A0": {
+   "p_yes": 1.3007129382458515e-05,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-043:card_camera:909325|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-043:card_camera:909325|perturb:swap_target_anchor": {
+   "p_yes": 1.0129991096619051e-05,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-007:card_rel_other:477838|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-007:card_rel_other:477838|perturb:legacy_north": {
+   "p_yes": 3.224186428951725e-08,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-018:card_camera:769115|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-018:card_camera:769115|perturb:north_kind_swap": {
+   "p_yes": 0.9999785423278809,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-018:card_camera:769115|router:A2": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8c:h8-test-023:card_rel_query_from_premise:765944|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-023:card_rel_query_from_premise:765944|perturb:dir_rotate": {
+   "p_yes": 7.484622619813308e-05,
+   "mass": 0.9999991059303284
+  },
+  "i8c:h8-test-023:card_rel_query_from_premise:765944|router:A0": {
+   "p_yes": 0.9988304972648621,
+   "mass": 1.0
+  },
+  "i8c:h8-test-023:card_rel_query_from_premise:765944|router:A1": {
+   "p_yes": 0.9999921321868896,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-004:obs_compass:456120|gold": {
+   "p_yes": 0.9992903470993042,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-004:obs_compass:456120|perturb:north_kind_swap": {
+   "p_yes": 0.9241418242454529,
+   "mass": 0.999998927116394
+  },
+  "i8c:h8-calib-004:obs_compass:456120|router:A0": {
+   "p_yes": 0.9626730680465698,
+   "mass": 0.9999997019767761
+  },
+  "i8c:h8-calib-004:obs_compass:456120|router:A2": {
+   "p_yes": 0.998498797416687,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9999994039535522,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 8.315279842463497e-07,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:obs_toward_turn180:000948|router:A0": {
+   "p_yes": 9.610241977497935e-05,
+   "mass": 0.9999986290931702
+  },
+  "i8c:h8-calib-021:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9999251365661621,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-021:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 0.18242552876472473,
+   "mass": 0.999998152256012
+  },
+  "i8c:h8-calib-021:obs_toward_turn180:000948|router:A0": {
+   "p_yes": 0.0011695103021338582,
+   "mass": 0.9999997615814209
+  },
+  "i9b:h9b-test-014:card_facing:241495|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:card_facing:241495|perturb:swap_target_anchor": {
+   "p_yes": 2.2603242086915998e-06,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:card_facing:241495|router:A0": {
+   "p_yes": 0.003172682598233223,
+   "mass": 0.999998927116394
+  },
+  "i9b:h9b-test-014:card_facing:241495|router:A1": {
+   "p_yes": 0.22270013391971588,
+   "mass": 0.9999992251396179
+  },
+  "i8c:h8-test-030:card_rel_query_from_premise:496337|gold": {
+   "p_yes": 0.999998927116394,
+   "mass": 1.0
+  },
+  "i8c:h8-test-030:card_rel_query_from_premise:496337|perturb:north_kind_swap": {
+   "p_yes": 0.9241418242454529,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-test-030:card_rel_query_from_premise:496337|router:A0": {
+   "p_yes": 0.977022647857666,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-030:card_rel_query_from_premise:496337|router:A1": {
+   "p_yes": 0.999841570854187,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-006:ego:388770|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-006:ego:388770|perturb:swap_target_anchor": {
+   "p_yes": 0.977022647857666,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-003:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.999987006187439,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-003:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 1.0129991096619051e-05,
+   "mass": 0.9999998807907104
+  },
+  "i9b:h9b-test-013:obs_compass:741019|gold": {
+   "p_yes": 0.9999898672103882,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-013:obs_compass:741019|perturb:turn": {
+   "p_yes": 0.2689414322376251,
+   "mass": 0.9999978542327881
+  },
+  "i9b:h9b-test-013:obs_compass:741019|router:A0": {
+   "p_yes": 0.9999938011169434,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-010:card_rel_reversed:295089|gold": {
+   "p_yes": 0.9999985694885254,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-010:card_rel_reversed:295089|perturb:swap_target_anchor": {
+   "p_yes": 1.1253515452835927e-07,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-010:card_rel_reversed:295089|router:A0": {
+   "p_yes": 0.7310585379600525,
+   "mass": 0.9999995231628418
+  },
+  "i8v2:h8r-test-010:card_rel_reversed:295089|router:A1": {
+   "p_yes": 0.9999963045120239,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-007:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9999039173126221,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-007:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 7.484622619813308e-05,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-007:obs_toward_turn90:991951|router:A0": {
+   "p_yes": 0.00033535013790242374,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-007:obs_toward_turn90:991951|router:A2": {
+   "p_yes": 0.9999724626541138,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-002:card_facing:549167|gold": {
+   "p_yes": 0.9999997615814209,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-002:card_facing:549167|perturb:premise_subject": {
+   "p_yes": 0.0011695103021338582,
+   "mass": 0.9999982118606567
+  },
+  "i8v2:h8r-test-030:card_rel_reversed:961475|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-030:card_rel_reversed:961475|perturb:swap_target_anchor": {
+   "p_yes": 3.9278620533877984e-07,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-030:card_rel_reversed:961475|router:A0": {
+   "p_yes": 0.9999645948410034,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-030:card_rel_reversed:961475|router:A1": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-030:card_rel_reversed:961475|router:A2": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-011:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999938011169434,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-011:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 0.00015843621804378927,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-011:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9999971389770508,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-028:card_rel_other:162114|gold": {
+   "p_yes": 0.060086652636528015,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-028:card_rel_other:162114|perturb:north_kind_swap": {
+   "p_yes": 8.315279842463497e-07,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-028:card_rel_other:162114|router:A0": {
+   "p_yes": 1.0677027830752195e-06,
+   "mass": 0.9999998807907104
+  },
+  "i9b:h9b-test-010:ego:373719|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-010:ego:373719|perturb:swap_target_anchor": {
+   "p_yes": 0.8807970285415649,
+   "mass": 1.0
+  },
+  "i8c:h8-test-043:obs_camera:054075|gold": {
+   "p_yes": 0.9999898672103882,
+   "mass": 1.0
+  },
+  "i8c:h8-test-043:obs_camera:054075|perturb:turn": {
+   "p_yes": 2.902311962316162e-06,
+   "mass": 1.0
+  },
+  "i8c:h8-test-043:obs_camera:054075|router:A0": {
+   "p_yes": 0.11920291930437088,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-021:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.9999982118606567,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-021:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 6.144174221844878e-06,
+   "mass": 0.9999997615814209
+  },
+  "i9b:h9b-test-003:card_rel_query_from_premise:683471|gold": {
+   "p_yes": 0.998498797416687,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-003:card_rel_query_from_premise:683471|perturb:premise_subject": {
+   "p_yes": 4.785094461112749e-06,
+   "mass": 0.9999997615814209
+  },
+  "i9b:h9b-test-003:card_rel_query_from_premise:683471|router:A0": {
+   "p_yes": 0.7772998809814453,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-000:card_facing:913521|gold": {
+   "p_yes": 0.999995231628418,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-000:card_facing:913521|perturb:dir_rotate": {
+   "p_yes": 2.3823690753488336e-07,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-000:card_facing:913521|router:A0": {
+   "p_yes": 1.0129991096619051e-05,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-000:card_facing:913521|router:A1": {
+   "p_yes": 0.00033535013790242374,
+   "mass": 0.9999997615814209
+  },
+  "i9v3:h9-test-000:card_facing:913521|router:A2": {
+   "p_yes": 0.9999645948410034,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-015:card_rel_reversed:933181|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-015:card_rel_reversed:933181|perturb:swap_target_anchor": {
+   "p_yes": 2.902311962316162e-06,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-015:card_rel_reversed:933181|router:A0": {
+   "p_yes": 0.9947799444198608,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-010:card_camera:298319|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-010:card_camera:298319|perturb:dir_rotate": {
+   "p_yes": 3.0590220490012143e-07,
+   "mass": 0.9999997019767761
+  },
+  "i8v2:h8r-test-021:ego:388770|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-021:ego:388770|perturb:ego_view": {
+   "p_yes": 0.0019267346942797303,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-010:ego:388770|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-010:ego:388770|perturb:swap_target_anchor": {
+   "p_yes": 0.8807970285415649,
+   "mass": 1.0
+  },
+  "i8c:h8-test-042:card_facing:464654|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-042:card_facing:464654|perturb:swap_target_anchor": {
+   "p_yes": 0.008577484637498856,
+   "mass": 1.0
+  },
+  "i8c:h8-test-042:card_facing:464654|router:A0": {
+   "p_yes": 3.9278620533877984e-07,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-test-042:card_facing:464654|router:A1": {
+   "p_yes": 8.315279842463497e-07,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-test-042:card_facing:464654|router:A2": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8c:h8-test-046:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8c:h8-test-046:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 1.760343138812459e-06,
+   "mass": 1.0
+  },
+  "i8c:h8-test-046:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9999994039535522,
+   "mass": 1.0
+  },
+  "i8c:h8-test-024:card_rel_query_from_premise:765944|gold": {
+   "p_yes": 0.9999039173126221,
+   "mass": 1.0
+  },
+  "i8c:h8-test-024:card_rel_query_from_premise:765944|perturb:premise_subject": {
+   "p_yes": 1.1253515452835927e-07,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-024:card_rel_query_from_premise:765944|router:A0": {
+   "p_yes": 0.0007096704212017357,
+   "mass": 0.9999997019767761
+  },
+  "i8c:h8-test-024:card_rel_query_from_premise:765944|router:A1": {
+   "p_yes": 0.9933071732521057,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-002:card_camera:793758|gold": {
+   "p_yes": 0.9999994039535522,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-002:card_camera:793758|perturb:dir_rotate": {
+   "p_yes": 0.0009110511746257544,
+   "mass": 0.9999986290931702
+  },
+  "i8c:h8-calib-002:card_camera:793758|router:A2": {
+   "p_yes": 0.9999039173126221,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-011:card_rel_north:723958|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-011:card_rel_north:723958|perturb:premise_subject": {
+   "p_yes": 0.8807970285415649,
+   "mass": 0.999999463558197
+  },
+  "i8v2:h8r-test-002:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.4378235340118408,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-002:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 1.3007129382458515e-05,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-002:obs_toward_turn180:000948|router:A0": {
+   "p_yes": 2.2603242086915998e-06,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-013:card_camera:769115|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-013:card_camera:769115|perturb:north_kind_swap": {
+   "p_yes": 0.14804719388484955,
+   "mass": 0.9999991059303284
+  },
+  "i8v2:h8r-test-008:ego:388770|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-008:ego:388770|perturb:ego_view": {
+   "p_yes": 0.00012339458044152707,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-007:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.9999991655349731,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-007:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 7.889262633398175e-06,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-calib-018:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9996646642684937,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-018:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 0.0024726230185478926,
+   "mass": 0.9999997019767761
+  },
+  "i8v2:h8r-test-024:ego:388770|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-024:ego:388770|perturb:ego_view": {
+   "p_yes": 0.00043055712012574077,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-024:ego:388770|router:A0": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-032:card_rel_north:723958|gold": {
+   "p_yes": 0.9995694756507874,
+   "mass": 1.0
+  },
+  "i8c:h8-test-032:card_rel_north:723958|perturb:premise_subject": {
+   "p_yes": 0.9820137619972229,
+   "mass": 0.9999996423721313
+  },
+  "i8v2:h8r-test-008:card_rel_query_from_premise:080714|gold": {
+   "p_yes": 0.9999997615814209,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-008:card_rel_query_from_premise:080714|perturb:premise_subject": {
+   "p_yes": 0.32082128524780273,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-008:card_rel_query_from_premise:080714|router:A0": {
+   "p_yes": 0.9999982118606567,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-008:card_rel_query_from_premise:080714|router:A1": {
+   "p_yes": 0.9999977350234985,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:obs_camera:640453|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:obs_camera:640453|perturb:turn": {
+   "p_yes": 5.04347383412096e-07,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-000:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9999994039535522,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-000:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 0.07585817575454712,
+   "mass": 0.999999463558197
+  },
+  "i9b:h9b-test-013:card_rel_reversed:382253|gold": {
+   "p_yes": 0.9999833106994629,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-013:card_rel_reversed:382253|perturb:legacy_north": {
+   "p_yes": 1.4449801710725296e-07,
+   "mass": 0.9999995231628418
+  },
+  "i9b:h9b-test-013:card_rel_reversed:382253|router:A0": {
+   "p_yes": 0.010986941866576672,
+   "mass": 0.9999995231628418
+  },
+  "i9b:h9b-test-013:card_rel_reversed:382253|router:A1": {
+   "p_yes": 0.977022647857666,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-013:card_rel_reversed:382253|router:A2": {
+   "p_yes": 0.9999545812606812,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-018:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9999251365661621,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-018:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 0.010986941866576672,
+   "mass": 0.9999995231628418
+  },
+  "i8c:h8-calib-018:obs_toward_turn180:000948|router:A0": {
+   "p_yes": 0.970687747001648,
+   "mass": 1.0
+  },
+  "i8c:h8-test-047:obs_at_premise:036704|gold": {
+   "p_yes": 0.9999898672103882,
+   "mass": 1.0
+  },
+  "i8c:h8-test-047:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 1.3007129382458515e-05,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-021:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999898672103882,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-021:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 5.829126530443318e-05,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-calib-021:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9999417066574097,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-007:obs_object_facing:342378|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-007:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 3.9278620533877984e-07,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-007:obs_object_facing:342378|router:A0": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-023:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9999545812606812,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-023:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 0.04742587357759476,
+   "mass": 0.9999982714653015
+  },
+  "i9v3:h9-test-023:obs_toward_turn270:103416|router:A0": {
+   "p_yes": 0.2689414322376251,
+   "mass": 0.9999996423721313
+  },
+  "i9b:h9b-test-006:ego:373719|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-006:ego:373719|perturb:ego_view": {
+   "p_yes": 2.7535690605873242e-05,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-024:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9999833106994629,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-024:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 0.2689414322376251,
+   "mass": 0.9999978542327881
+  },
+  "i8c:h8-test-033:obs_camera:640453|gold": {
+   "p_yes": 0.9999997615814209,
+   "mass": 1.0
+  },
+  "i8c:h8-test-033:obs_camera:640453|perturb:turn": {
+   "p_yes": 3.0590220490012143e-07,
+   "mass": 1.0
+  },
+  "i8c:h8-test-033:obs_camera:640453|router:A0": {
+   "p_yes": 0.01798621006309986,
+   "mass": 1.0
+  },
+  "i8c:h8-test-032:obs_camera:640453|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-032:obs_camera:640453|perturb:turn": {
+   "p_yes": 2.2603242086915998e-06,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-009:card_rel_north:723958|gold": {
+   "p_yes": 0.9999833106994629,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-009:card_rel_north:723958|perturb:premise_subject": {
+   "p_yes": 0.998498797416687,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-044:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9992903470993042,
+   "mass": 1.0
+  },
+  "i8c:h8-test-044:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 0.09534945338964462,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-calib-006:card_rel_north:723958|gold": {
+   "p_yes": 0.9999997615814209,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-006:card_rel_north:723958|perturb:dir_rotate": {
+   "p_yes": 1.3709573067899328e-06,
+   "mass": 0.9999997615814209
+  },
+  "i9v3:h9-test-012:card_rel_query_from_premise:973753|gold": {
+   "p_yes": 0.9999724626541138,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-012:card_rel_query_from_premise:973753|perturb:premise_subject": {
+   "p_yes": 0.00043055712012574077,
+   "mass": 0.999998927116394
+  },
+  "i9v3:h9-test-012:card_rel_query_from_premise:973753|router:A0": {
+   "p_yes": 0.9959298968315125,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-012:card_rel_query_from_premise:973753|router:A1": {
+   "p_yes": 0.3775406777858734,
+   "mass": 0.9999990463256836
+  },
+  "i8v2:h8r-test-026:card_rel_reversed:920007|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-026:card_rel_reversed:920007|perturb:swap_target_anchor": {
+   "p_yes": 6.475947884609923e-07,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-026:card_rel_reversed:920007|router:A0": {
+   "p_yes": 0.9999991655349731,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-026:card_rel_reversed:920007|router:A1": {
+   "p_yes": 0.01798621006309986,
+   "mass": 0.9999991059303284
+  },
+  "i8v2:h8r-test-023:card_rel_query_from_premise:434932|gold": {
+   "p_yes": 0.9998766183853149,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:card_rel_query_from_premise:434932|perturb:legacy_north": {
+   "p_yes": 2.1444948288262822e-05,
+   "mass": 0.9999996423721313
+  },
+  "i8v2:h8r-test-023:card_rel_query_from_premise:434932|router:A0": {
+   "p_yes": 0.9399133324623108,
+   "mass": 0.9999997019767761
+  },
+  "i8v2:h8r-test-023:card_rel_query_from_premise:434932|router:A1": {
+   "p_yes": 0.9959298968315125,
+   "mass": 1.0
+  },
+  "i8c:h8-test-024:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9996646642684937,
+   "mass": 1.0
+  },
+  "i8c:h8-test-024:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 0.0011695103021338582,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-test-024:obs_toward_turn180:000948|router:A0": {
+   "p_yes": 0.0002611903182696551,
+   "mass": 0.9999997615814209
+  },
+  "i8v2:h8r-test-023:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9999039173126221,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-023:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 1.760343138812459e-06,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-023:obs_toward_turn180:000948|router:A0": {
+   "p_yes": 1.67014204635052e-05,
+   "mass": 0.9999996423721313
+  },
+  "i8v2:h8r-test-011:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.999841570854187,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-011:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 1.3007129382458515e-05,
+   "mass": 0.9999998807907104
+  },
+  "i9v3:h9-test-009:card_rel_query_from_premise:683471|gold": {
+   "p_yes": 0.9999963045120239,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-009:card_rel_query_from_premise:683471|perturb:dir_rotate": {
+   "p_yes": 6.475947884609923e-07,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-009:card_rel_query_from_premise:683471|router:A0": {
+   "p_yes": 0.9988304972648621,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-010:ego:373719|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-010:ego:373719|perturb:ego_view": {
+   "p_yes": 0.014063628390431404,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-test-025:obs_camera:640453|gold": {
+   "p_yes": 0.9999996423721313,
+   "mass": 1.0
+  },
+  "i8c:h8-test-025:obs_camera:640453|perturb:turn": {
+   "p_yes": 0.00020342698553577065,
+   "mass": 1.0
+  },
+  "i8c:h8-test-025:obs_camera:640453|router:A0": {
+   "p_yes": 0.8807970285415649,
+   "mass": 1.0
+  },
+  "i8c:h8-test-045:card_rel_query_from_premise:973753|gold": {
+   "p_yes": 0.9999997615814209,
+   "mass": 1.0
+  },
+  "i8c:h8-test-045:card_rel_query_from_premise:973753|perturb:legacy_north": {
+   "p_yes": 0.9241418242454529,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-test-045:card_rel_query_from_premise:973753|router:A0": {
+   "p_yes": 0.9999417066574097,
+   "mass": 1.0
+  },
+  "i8c:h8-test-045:card_rel_query_from_premise:973753|router:A1": {
+   "p_yes": 0.9999785423278809,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-002:card_rel_query_from_premise:434932|gold": {
+   "p_yes": 0.9999724626541138,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-002:card_rel_query_from_premise:434932|perturb:north_kind_swap": {
+   "p_yes": 8.764246928194552e-08,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-002:card_rel_query_from_premise:434932|router:A0": {
+   "p_yes": 0.8807970285415649,
+   "mass": 0.9999997615814209
+  },
+  "i9v3:h9-test-002:card_rel_query_from_premise:434932|router:A1": {
+   "p_yes": 0.9947799444198608,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-002:card_rel_query_from_premise:434932|router:A2": {
+   "p_yes": 0.9999724626541138,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-003:card_camera:769115|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-003:card_camera:769115|perturb:dir_rotate": {
+   "p_yes": 1.5229979055675358e-08,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-007:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9999997615814209,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-007:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 0.7772998809814453,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-calib-001:card_rel_other:536420|gold": {
+   "p_yes": 0.3775406777858734,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-001:card_rel_other:536420|perturb:swap_target_anchor": {
+   "p_yes": 8.315279842463497e-07,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-001:card_rel_other:536420|router:A0": {
+   "p_yes": 1.3709573067899328e-06,
+   "mass": 0.9999997615814209
+  },
+  "i8v2:h8r-test-013:obs_compass:279041|gold": {
+   "p_yes": 0.9999417066574097,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-013:obs_compass:279041|perturb:dir_rotate": {
+   "p_yes": 3.9278620533877984e-07,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-013:obs_compass:279041|router:A0": {
+   "p_yes": 6.144174221844878e-06,
+   "mass": 0.9999996423721313
+  },
+  "i9v3:h9-test-008:obs_at_premise:036704|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-008:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 0.04742587357759476,
+   "mass": 0.9999995231628418
+  },
+  "i9b:h9b-test-014:obs_at_premise:036704|gold": {
+   "p_yes": 0.9999785423278809,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-014:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 1.0677027830752195e-06,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-003:card_rel_reversed:775328|gold": {
+   "p_yes": 0.9999971389770508,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-003:card_rel_reversed:775328|perturb:dir_rotate": {
+   "p_yes": 1.0677027830752195e-06,
+   "mass": 0.9999998807907104
+  },
+  "i9b:h9b-test-003:card_rel_reversed:775328|router:A0": {
+   "p_yes": 0.9998766183853149,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-003:card_rel_reversed:775328|router:A1": {
+   "p_yes": 0.9999963045120239,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-022:obs_camera:640453|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-022:obs_camera:640453|perturb:turn": {
+   "p_yes": 0.0024726230185478926,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-calib-009:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999921321868896,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-009:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 0.003172682598233223,
+   "mass": 0.9999997615814209
+  },
+  "i8c:h8-calib-009:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9999963045120239,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-028:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999997615814209,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-028:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 1.4449801710725296e-07,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-028:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9947799444198608,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-028:obs_object_facing:342378|router:A2": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-000:card_rel_other:463814|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-000:card_rel_other:463814|perturb:north_kind_swap": {
+   "p_yes": 0.0011695103021338582,
+   "mass": 0.9999997615814209
+  },
+  "i9v3:h9-test-000:card_rel_other:463814|router:A0": {
+   "p_yes": 9.23744991609965e-09,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-000:card_rel_other:463814|router:A1": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-024:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9999645948410034,
+   "mass": 1.0
+  },
+  "i8c:h8-test-024:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 1.67014204635052e-05,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-calib-014:obs_camera:054075|gold": {
+   "p_yes": 0.9999995231628418,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-014:obs_camera:054075|perturb:turn": {
+   "p_yes": 9.610241977497935e-05,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-calib-014:obs_camera:054075|router:A0": {
+   "p_yes": 0.7310585379600525,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-023:card_rel_reversed:382253|gold": {
+   "p_yes": 0.9998766183853149,
+   "mass": 1.0
+  },
+  "i8c:h8-test-023:card_rel_reversed:382253|perturb:swap_target_anchor": {
+   "p_yes": 8.315279842463497e-07,
+   "mass": 1.0
+  },
+  "i8c:h8-test-023:card_rel_reversed:382253|router:A0": {
+   "p_yes": 0.060086652636528015,
+   "mass": 0.999998927116394
+  },
+  "i8c:h8-test-023:card_rel_reversed:382253|router:A1": {
+   "p_yes": 0.6791787147521973,
+   "mass": 0.9999990463256836
+  },
+  "i8v2:h8r-test-007:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9998766183853149,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-007:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 0.0024726230185478926,
+   "mass": 0.9999977946281433
+  },
+  "i8v2:h8r-test-007:obs_toward_turn90:991951|router:A0": {
+   "p_yes": 0.0007096704212017357,
+   "mass": 0.9999995231628418
+  },
+  "i9v3:h9-test-014:obs_camera:640453|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-014:obs_camera:640453|perturb:turn": {
+   "p_yes": 3.224186428951725e-08,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-008:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9399133324623108,
+   "mass": 0.9999997019767761
+  },
+  "i8c:h8-calib-008:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 0.0002611903182696551,
+   "mass": 0.9999997019767761
+  },
+  "i8c:h8-test-029:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9999977350234985,
+   "mass": 1.0
+  },
+  "i8c:h8-test-029:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 0.000552778656128794,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-test-029:obs_toward_turn270:103416|router:A0": {
+   "p_yes": 4.539786823443137e-05,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-test-030:obs_compass:395752|gold": {
+   "p_yes": 0.9999785423278809,
+   "mass": 1.0
+  },
+  "i8c:h8-test-030:obs_compass:395752|perturb:north_kind_swap": {
+   "p_yes": 0.9241418242454529,
+   "mass": 0.9999992847442627
+  },
+  "i8c:h8-test-030:obs_compass:395752|router:A0": {
+   "p_yes": 0.9999724626541138,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-009:obs_compass:177513|gold": {
+   "p_yes": 0.9999039173126221,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-009:obs_compass:177513|perturb:dir_rotate": {
+   "p_yes": 5.04347383412096e-07,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-009:obs_compass:177513|router:A0": {
+   "p_yes": 0.999987006187439,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-004:card_rel_query_from_premise:973753|gold": {
+   "p_yes": 0.9241418242454529,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-004:card_rel_query_from_premise:973753|perturb:dir_rotate": {
+   "p_yes": 3.7266393064783188e-06,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-004:card_rel_query_from_premise:973753|router:A0": {
+   "p_yes": 0.18242552876472473,
+   "mass": 0.9999996423721313
+  },
+  "i8c:h8-calib-004:card_rel_query_from_premise:973753|router:A1": {
+   "p_yes": 0.2689414322376251,
+   "mass": 0.9999997019767761
+  },
+  "i8c:h8-calib-004:card_rel_query_from_premise:973753|router:A2": {
+   "p_yes": 0.7772998809814453,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-028:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9999833106994629,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-028:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 0.0011695103021338582,
+   "mass": 0.9999996423721313
+  },
+  "i8v2:h8r-test-028:obs_toward_turn90:991951|router:A0": {
+   "p_yes": 1.3709573067899328e-06,
+   "mass": 0.9999997615814209
+  },
+  "i9v3:h9-test-007:card_rel_reversed:412282|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-007:card_rel_reversed:412282|perturb:north_kind_swap": {
+   "p_yes": 5.04347383412096e-07,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-007:card_rel_reversed:412282|router:A0": {
+   "p_yes": 0.977022647857666,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-007:card_rel_reversed:412282|router:A1": {
+   "p_yes": 0.9399133324623108,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-019:card_camera:769115|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-019:card_camera:769115|perturb:swap_target_anchor": {
+   "p_yes": 0.006692850962281227,
+   "mass": 1.0
+  },
+  "i8c:h8-test-045:card_facing:786311|gold": {
+   "p_yes": 0.9999994039535522,
+   "mass": 1.0
+  },
+  "i8c:h8-test-045:card_facing:786311|perturb:premise_subject": {
+   "p_yes": 0.998498797416687,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-029:obs_toward_turn180:000948|gold": {
+   "p_yes": 0.9995694756507874,
+   "mass": 1.0
+  },
+  "i8c:h8-test-029:obs_toward_turn180:000948|perturb:turn": {
+   "p_yes": 4.539786823443137e-05,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-029:obs_toward_turn180:000948|router:A0": {
+   "p_yes": 4.539786823443137e-05,
+   "mass": 0.9999998807907104
+  },
+  "i9b:h9b-test-015:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999998807907104,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-015:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 1.3709573067899328e-06,
+   "mass": 0.9999997615814209
+  },
+  "i9b:h9b-test-015:obs_object_facing:342378|router:A0": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-011:card_camera:909325|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i9b:h9b-test-011:card_camera:909325|perturb:dir_rotate": {
+   "p_yes": 2.3823690753488336e-07,
+   "mass": 0.9999995231628418
+  },
+  "i8v2:h8r-test-018:ego:388770|gold": {
+   "p_yes": 0.9999997615814209,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-018:ego:388770|perturb:ego_view": {
+   "p_yes": 0.005220125429332256,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-011:obs_toward_turn0:047298|gold": {
+   "p_yes": 0.9999991655349731,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-011:obs_toward_turn0:047298|perturb:turn": {
+   "p_yes": 9.610241977497935e-05,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-029:obs_object_facing:342378|gold": {
+   "p_yes": 0.9999994039535522,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-029:obs_object_facing:342378|perturb:turn": {
+   "p_yes": 1.0129991096619051e-05,
+   "mass": 0.9999998807907104
+  },
+  "i8v2:h8r-test-029:obs_object_facing:342378|router:A0": {
+   "p_yes": 0.9997965693473816,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-000:obs_toward_turn270:103416|gold": {
+   "p_yes": 0.9975274205207825,
+   "mass": 1.0
+  },
+  "i9v3:h9-test-000:obs_toward_turn270:103416|perturb:turn": {
+   "p_yes": 0.00043055712012574077,
+   "mass": 1.0
+  },
+  "i8c:h8-test-024:obs_toward_turn90:991951|gold": {
+   "p_yes": 0.9999994039535522,
+   "mass": 1.0
+  },
+  "i8c:h8-test-024:obs_toward_turn90:991951|perturb:turn": {
+   "p_yes": 0.0007096704212017357,
+   "mass": 0.9999995231628418
+  },
+  "i8c:h8-test-024:obs_toward_turn90:991951|router:A0": {
+   "p_yes": 5.829126530443318e-05,
+   "mass": 0.9999985694885254
+  },
+  "i8c:h8-calib-020:obs_compass:256817|gold": {
+   "p_yes": 0.9996646642684937,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-020:obs_compass:256817|perturb:legacy_north": {
+   "p_yes": 2.902311962316162e-06,
+   "mass": 1.0
+  },
+  "i8c:h8-calib-020:obs_compass:256817|router:A0": {
+   "p_yes": 3.7266393064783188e-06,
+   "mass": 0.9999997019767761
+  },
+  "i8c:h8-test-029:card_rel_query_from_premise:765944|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8c:h8-test-029:card_rel_query_from_premise:765944|perturb:dir_rotate": {
+   "p_yes": 3.9278620533877984e-07,
+   "mass": 0.9999998807907104
+  },
+  "i8c:h8-test-029:card_rel_query_from_premise:765944|router:A0": {
+   "p_yes": 0.32082128524780273,
+   "mass": 0.999998927116394
+  },
+  "i8c:h8-test-029:card_rel_query_from_premise:765944|router:A1": {
+   "p_yes": 0.9914224743843079,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-014:obs_at_premise:036704|gold": {
+   "p_yes": 1.0,
+   "mass": 1.0
+  },
+  "i8v2:h8r-test-014:obs_at_premise:036704|perturb:turn": {
+   "p_yes": 0.07585817575454712,
+   "mass": 0.9999986290931702
+  }
+ },
+ "seconds": 19.036346926,
+ "meta": {
+  "job": "verify",
+  "qfile": "dev/verify_pairs.jsonl",
+  "qfile_sha256": "f32136983c574e69b6e50ef261bbd128b1e440c597df927e74fa8e6134be6486",
+  "n": 1123,
+  "router_v3_sha256": "2de91f95cff783fe52633a0d90beb380ab14246d21ccf642c257f7dddc1d0d15",
+  "router_v2_sha256": "a013c3aac17be3f55dcd535045c106d53cd9709c48b143cfa7fa2b6caf868607"
+ }
+}

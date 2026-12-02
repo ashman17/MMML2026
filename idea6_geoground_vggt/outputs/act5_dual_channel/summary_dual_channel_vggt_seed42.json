@@ -1,0 +1,23 @@
+{
+  "condition": "dual_channel_vggt",
+  "seed": 42,
+  "n_train": 2400,
+  "train_seconds": 1048.6,
+  "geo_scale_final": 0.1711,
+  "sat_test_real_4opt": {
+    "cam_acc": 1.0,
+    "obj_acc": 0.3043
+  },
+  "blink_mv_real": {
+    "acc": 0.9925,
+    "n": 133
+  },
+  "mmsi_eval_seconds": {
+    "direct": 161.3,
+    "cot": 984.0
+  },
+  "mmsi_mean_completion_tokens": {
+    "direct": 4.0,
+    "cot": 37.9
+  }
+}

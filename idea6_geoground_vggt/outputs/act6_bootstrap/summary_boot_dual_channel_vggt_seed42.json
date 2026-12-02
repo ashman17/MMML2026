@@ -1,0 +1,16 @@
+{
+  "condition": "boot_dual_channel_vggt",
+  "seed": 42,
+  "n_train": 3600,
+  "train_seconds": 1586.0,
+  "eval_seconds": 159.3,
+  "geo_scale_final": 0.1831,
+  "sat_test_real_4opt": {
+    "cam_acc": 1.0,
+    "obj_acc": 0.4783
+  },
+  "blink_mv_real": {
+    "acc": 0.9925,
+    "n": 133
+  }
+}

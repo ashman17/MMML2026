@@ -1,0 +1,17 @@
+{'cross_ego': 17702, 'cross_cardinal': 9220, 'covis_ego': 6002, 'cross_observer': 8306, 'covis_cardinal': 4734, 'covis_observer': 4258} scenes with candidates: 50
+
+frames 1333, network 1.20 GB
+
+{
+ "n_items": 32,
+ "unfilled": {},
+ "rejections": {
+  "low_overlap": 831,
+  "object_too_small": 165,
+  "shortcut_flip": 1,
+  "centroid_vs_bbox": 11
+ },
+ "scenes": 19,
+ "unaudited_objects": 54
+}
+

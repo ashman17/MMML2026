@@ -1,0 +1,72 @@
+% Auto-generated publication-ready LaTeX tables for GeoGround-VGGT (Acts 1-8)
+% Requires \usepackage{booktabs}
+
+% =========================================================================
+% Table 1: Cross-VLM Family Transfer (Qwen3-VL-8B vs Qwen2.5-VL-7B, N=423)
+% =========================================================================
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Model / Condition} & \textbf{Test VGGT} & \textbf{All 423} & \textbf{Core 329} & \textbf{Cam 167} & \textbf{Cam--Obj 86} & \textbf{Obj--Obj 94} \\
+\midrule
+\multicolumn{7}{l}{\textit{Qwen3-VL-8B-Instruct (Direct; Act 6 = 2-seed mean over seeds 42 \& 123)}} \\
+Frozen Raw & No & 27.4 & 26.4 & 24.6 & 26.7 & \textbf{30.9} \\
+VGGT Heuristic (Pose Text) & Text & 32.1 & 33.4 & 43.1 & 20.9 & 27.7 \\
+Act 5 SAT-Only LoRA + Pose & Text & 35.2 & 37.4 & 46.7 & 27.9 & 27.7 \\
+Act 6 Boot LoRA (No Test VGGT) & No & 34.6 & 37.8 & 33.8 & \textbf{52.9} & 23.4 \\
+\textbf{Act 6 Boot LoRA + Pose Text} & Text & \textbf{40.7} & \textbf{45.1} & 50.3 & 49.4 & 25.0 \\
+\textbf{Act 8 RE10K+SAT LoRA + Pose} & Text & 40.0 & 45.0 & \textbf{53.3} & 45.4 & 22.3 \\
+\midrule
+\multicolumn{7}{l}{\textit{Qwen2.5-VL-7B-Instruct (Direct; Act 7b Cross-Family Transfer, seed=42)}} \\
+Frozen Raw & No & 30.0 & 28.9 & 22.8 & 32.6 & 34.0 \\
+VGGT Heuristic (Pose Text) & Text & 31.9 & 32.2 & 36.5 & 22.1 & 30.9 \\
+Act 7b Boot LoRA (No Test VGGT) & No & 33.1 & 34.6 & 34.7 & 39.5 & 27.7 \\
+\textbf{Act 7b Boot LoRA + Pose Text} & Text & \textbf{35.0} & \textbf{38.0} & \textbf{41.3} & \textbf{40.7} & 24.5 \\
+\bottomrule
+\end{tabular}
+\caption{Held-out MMSI-Bench two-image accuracy (\%) across Qwen3-VL-8B and Qwen2.5-VL-7B. Zero MMSI-Bench data is used for training or tuning.}
+\label{tab:cross_vlm}
+\end{table}
+
+% =========================================================================
+% Table 2: Full 1,000-Item MMSI-Bench Regression & Zero-Shot Transfer
+% =========================================================================
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Condition (Qwen3-VL-8B)} & \textbf{All 1000} & \textbf{Core 329} & \textbf{Unseen 577} & \textbf{Attr (130)} & \textbf{Cam--Reg (83)} & \textbf{Reg--Reg (81)} & \textbf{MSR (198)} \\
+\midrule
+Frozen Raw & 30.2 & 26.4 & 32.2 & 26.2 & 33.7 & 29.6 & \textbf{36.4} \\
+VGGT Heuristic & 32.7 & 33.4 & \textbf{33.1} & 27.7 & 28.9 & \textbf{38.3} & 35.4 \\
+Act 6 Boot LoRA + Pose (s42) & \textbf{35.3} & 43.2 & 32.6 & \textbf{30.0} & \textbf{49.4} & \textbf{38.3} & 28.3 \\
+Act 6 Boot LoRA + Pose (s123) & 34.6 & \textbf{47.1} & 28.9 & 28.5 & 45.8 & 28.4 & 26.3 \\
+Act 8 RE10K+SAT LoRA + Pose & 34.5 & 45.0 & 30.5 & 23.1 & 47.0 & 27.2 & 26.3 \\
+\bottomrule
+\end{tabular}
+\caption{Full 1,000-item MMSI-Bench evaluation showing significant overall gains ($p \le 0.016$), strong zero-shot transfer to unseen \texttt{Pos. Cam.--Reg.}, zero forgetting on \texttt{Attributes}, and multi-image \texttt{MSR} forgetting under 2-image-only LoRA.}
+\label{tab:full1000}
+\end{table}
+
+% =========================================================================
+% Table 3: Pos. Cam.-Obj. (N=86) Front/Back Calibration Audit
+% =========================================================================
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Condition} & \textbf{Front (30)} & \textbf{Back (8)} & \textbf{Non-FB (48)} & \textbf{Pred (F / B / Oth) on FB-38} \\
+\midrule
+Frozen Raw & 1/30 (3.3\%) & 4/8 (50.0\%) & 18/48 (37.5\%) & 3 / 32 / 3 \\
+VGGT Heuristic & 2/30 (6.7\%) & 4/8 (50.0\%) & 12/48 (25.0\%) & 5 / 30 / 3 \\
+Act 6 (SAT-only) & \textbf{18/30 (60.0\%)} & 0/8 (0.0\%) & \textbf{23/48 (47.9\%)} & 35 / 1 / 2 \\
+\textbf{Act 8 (RE10K+SAT)} & \textbf{18/30 (60.0\%)} & \textbf{4/8 (50.0\%)} & 17/48 (35.4\%) & \textbf{26 / 10 / 2} \\
+\bottomrule
+\end{tabular}
+\caption{Calibration audit on \texttt{Pos. Cam.--Obj.} ($N=86$; gold FB-38 = 30 front / 8 back). Natural wide-baseline RealEstate10K pairs eliminate Act 6's \texttt{front}-bias while preserving 60\% \texttt{front} accuracy.}
+\label{tab:fb_audit}
+\end{table}

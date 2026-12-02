@@ -1,0 +1,9 @@
+{
+ "hand_check": "all 145 dev items read against their specs (stem, facts, ask, option meanings); no errors found",
+ "edits": [],
+ "drop": [],
+ "notes": [
+  "p0-dev-0050 and p0-dev-0056 phrase nearer/farther inversely ('the toilet is closer to the camera' = bathtub farther); checked equivalent, kept"
+ ],
+ "ext_hand_check": "all 20 A4 extension items read against their specs; no errors"
+}

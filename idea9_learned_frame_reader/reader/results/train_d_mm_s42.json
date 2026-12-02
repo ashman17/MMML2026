@@ -1,0 +1,17 @@
+{
+ "run": "d_mm_s42",
+ "datasets": [
+  "train",
+  "hs_train",
+  "sat_reg"
+ ],
+ "condition": "mm",
+ "epochs": 2.0,
+ "lr": 5e-05,
+ "seed": 42,
+ "n_items": 2965,
+ "n_steps": 5930,
+ "train_seconds": 3001.2,
+ "final_loss_avg200": 0.1562713385117331,
+ "request_seconds": 3029
+}

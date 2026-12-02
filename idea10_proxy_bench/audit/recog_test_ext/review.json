@@ -1,0 +1,105 @@
+{
+ "reviewed_new_objects": 24,
+ "drop_objects": [
+  [
+   "hs_ai_028_005",
+   11
+  ],
+  [
+   "hs_ai_032_008",
+   21
+  ],
+  [
+   "hs_ai_045_005",
+   29
+  ],
+  [
+   "hs_ai_048_009",
+   7
+  ],
+  [
+   "hs_ai_050_003",
+   131
+  ],
+  [
+   "hs_ai_054_006",
+   93
+  ]
+ ],
+ "dropped": [
+  {
+   "scene": "hs_ai_028_005",
+   "oid": 11,
+   "name": "table",
+   "label": "table",
+   "frame": "cam_00:10",
+   "items": [
+    "p0-test-0466"
+   ],
+   "tile": 29,
+   "reason": "tiny, too far to verify"
+  },
+  {
+   "scene": "hs_ai_032_008",
+   "oid": 21,
+   "name": "sofa",
+   "label": "sofa",
+   "frame": "cam_00:20",
+   "items": [
+    "p0-test-0442",
+    "p0-test-0454"
+   ],
+   "tile": 33,
+   "reason": "armchair, ambiguous as 'sofa'"
+  },
+  {
+   "scene": "hs_ai_045_005",
+   "oid": 29,
+   "name": "table",
+   "label": "table",
+   "frame": "cam_00:80",
+   "items": [
+    "p0-test-0432"
+   ],
+   "tile": 48,
+   "reason": "corner edge only"
+  },
+  {
+   "scene": "hs_ai_048_009",
+   "oid": 7,
+   "name": "chair",
+   "label": "chair",
+   "frame": "cam_01:20",
+   "items": [
+    "p0-test-0426"
+   ],
+   "tile": 56,
+   "reason": "small unclear object"
+  },
+  {
+   "scene": "hs_ai_050_003",
+   "oid": 131,
+   "name": "chair",
+   "label": "chair",
+   "frame": "cam_00:5",
+   "items": [
+    "p0-test-0461"
+   ],
+   "tile": 64,
+   "reason": "bean bag, ambiguous as 'chair'"
+  },
+  {
+   "scene": "hs_ai_054_006",
+   "oid": 93,
+   "name": "TV",
+   "label": "television",
+   "frame": "cam_00:15",
+   "items": [
+    "p0-test-0463"
+   ],
+   "tile": 77,
+   "reason": "unclear panel at edge"
+  }
+ ],
+ "note": "objects already reviewed in audit/recog_test keep that verdict"
+}

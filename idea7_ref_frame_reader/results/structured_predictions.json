@@ -1,0 +1,338 @@
+[
+  {
+    "id": "movi-d-307",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the black-and-white patterned bowl. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.53285, 0.47074]; fixed-scene x = [0.31001, -0.27996].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-e-667",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the white upright file sorter. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.46663, 0.33099]; fixed-scene x = [-0.11979, -0.34354].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-e-711",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the red plastic bowl. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.5147, 0.5871]; fixed-scene x = [0.12501, -0.09482].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-d-510",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the rectangular wooden Melissa & Doug toy set. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.27805, 0.10586]; fixed-scene x = [-0.90174, -2.17745].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-e-587",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the rectangular LEGO Fusion box. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.25326, 0.21178]; fixed-scene x = [-2.26616, -2.26599].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-e-954",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the rectangular LEGO Fusion box. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.1467, 0.18706]; fixed-scene x = [-2.24522, -2.24507].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-d-362",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the white roll of anti-slip tape. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.20563, 0.70812]; fixed-scene x = [-1.71422, 1.1815].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-e-131",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the multicolored wooden ladybug bead toy. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.23428, 0.18228]; fixed-scene x = [-1.72093, -1.37184].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-e-711",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the red plastic bowl. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.5147, 0.5871]; fixed-scene x = [0.12501, -0.09482].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-e-166",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the white DIM CDG supplement bottle with a pink label. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.55085, 0.81577]; fixed-scene x = [0.32885, 1.83426].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-e-605",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the brown Rayna ankle boot. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.1202, 0.33652]; fixed-scene x = [-1.0673, -1.06735].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-e-812",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the black Reebok high-top sneaker. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.39859, 0.31489]; fixed-scene x = [-0.52101, -0.52104].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-e-609",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the pink plant pot. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.4775, 0.73184]; fixed-scene x = [-0.21384, -0.01578].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-e-358",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the white HP ink-cartridge box. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.42786, 0.48562]; fixed-scene x = [-0.59202, -0.74592].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-e-358",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the white HP ink-cartridge box. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.42786, 0.48562]; fixed-scene x = [-0.59202, -0.74592].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-e-667",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the white upright file sorter. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.46663, 0.33099]; fixed-scene x = [-0.11979, -0.34354].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-e-502",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the multicolored wooden ladybug bead toy. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.56968, 0.45475]; fixed-scene x = [0.20445, 0.20446].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-d-554",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the black Reebok high-top sneaker. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.43667, 0.63297]; fixed-scene x = [-0.3878, 0.62363].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-d-174",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the dark Reef Bantu shoe. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.38142, 0.62379]; fixed-scene x = [-0.90492, 0.82758].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-e-609",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the pink plant pot. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.4775, 0.73184]; fixed-scene x = [-0.21384, -0.01578].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-e-292",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the brown Timberland boat shoe. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.25219, 0.16945]; fixed-scene x = [-1.80485, -1.67883].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-e-812",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the black Reebok high-top sneaker. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.39859, 0.31489]; fixed-scene x = [-0.52101, -0.52104].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-e-292",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the brown Timberland boat shoe. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.25219, 0.16945]; fixed-scene x = [-1.80485, -1.67883].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-d-307",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the black-and-white patterned bowl. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.53285, 0.47074]; fixed-scene x = [0.31001, -0.27996].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-d-709",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the turquoise lace-up sneaker. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.52976, 0.15001]; fixed-scene x = [0.10314, -1.46648].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-e-528",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the white HP ink-cartridge box. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.43304, 0.39094]; fixed-scene x = [-0.50124, -0.68559].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-e-592",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the small wooden toy kitchen set. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.72798, 0.5766]; fixed-scene x = [1.544, 1.54405].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-e-131",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the multicolored wooden ladybug bead toy. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.23428, 0.18228]; fixed-scene x = [-1.72093, -1.37184].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-d-814",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the light-colored Reebok Classic sneaker. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.1298, 0.19609]; fixed-scene x = [-2.30352, -1.92619].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-e-592",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the small wooden toy kitchen set. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.72798, 0.5766]; fixed-scene x = [1.544, 1.54405].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-d-163",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the tan brimmed hat. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.31761, 0.25001]; fixed-scene x = [-1.15741, -1.49228].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-e-738",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the brown Rayna ankle boot. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.38841, 0.46698]; fixed-scene x = [-0.8283, -0.82818].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-e-166",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the white DIM CDG supplement bottle with a pink label. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.55085, 0.81577]; fixed-scene x = [0.32885, 1.83426].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-e-738",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the brown Rayna ankle boot. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.38841, 0.46698]; fixed-scene x = [-0.8283, -0.82818].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-d-174",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the dark Reef Bantu shoe. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.38142, 0.62379]; fixed-scene x = [-0.90492, 0.82758].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-d-510",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the rectangular wooden Melissa & Doug toy set. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.27805, 0.10586]; fixed-scene x = [-0.90174, -2.17745].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-e-587",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the rectangular LEGO Fusion box. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.25326, 0.21178]; fixed-scene x = [-2.26616, -2.26599].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-e-688",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the white Beta Glucan supplement bottle. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.53956, 0.59745]; fixed-scene x = [0.25915, 0.26355].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-d-814",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the light-colored Reebok Classic sneaker. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.1298, 0.19609]; fixed-scene x = [-2.30352, -1.92619].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-d-163",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the tan brimmed hat. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.31761, 0.25001]; fixed-scene x = [-1.15741, -1.49228].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-e-688",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the white Beta Glucan supplement bottle. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.53956, 0.59745]; fixed-scene x = [0.25915, 0.26355].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-e-528",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the white HP ink-cartridge box. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.43304, 0.39094]; fixed-scene x = [-0.50124, -0.68559].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-e-502",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the multicolored wooden ladybug bead toy. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.56968, 0.45475]; fixed-scene x = [0.20445, 0.20446].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-d-709",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the turquoise lace-up sneaker. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.52976, 0.15001]; fixed-scene x = [0.10314, -1.46648].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "left"
+  },
+  {
+    "id": "movi-d-554",
+    "arm": "structured",
+    "frame": "scene",
+    "prompt": "The images are in time order. Track the center of the black Reebok high-top sneaker. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.43667, 0.63297]; fixed-scene x = [-0.3878, 0.62363].\nFrom view 1 to view 2, which way did its center shift in the fixed scene? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-e-954",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the rectangular LEGO Fusion box. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.1467, 0.18706]; fixed-scene x = [-2.24522, -2.24507].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-e-605",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the brown Rayna ankle boot. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.1202, 0.33652]; fixed-scene x = [-1.0673, -1.06735].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  },
+  {
+    "id": "movi-d-362",
+    "arm": "structured",
+    "frame": "image",
+    "prompt": "The images are in time order. Track the center of the white roll of anti-slip tape. Consider horizontal displacement only. In image coordinates u increases to the right. The fixed scene axes coincide with camera 1 at view 1 (+x right, +y down, +z forward) and stay fixed. Count absolute shifts up to 0.02 of image width or 0.05 scene units as still in the corresponding frame.\nHorizontal positions at views 1,2: image u = [0.20563, 0.70812]; fixed-scene x = [-1.71422, 1.1815].\nFrom view 1 to view 2, which way did its center shift across the two images? Answer with exactly one word: left, right, or still.",
+    "answer": "right"
+  }
+]

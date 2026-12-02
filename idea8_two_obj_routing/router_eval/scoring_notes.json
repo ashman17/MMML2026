@@ -1,0 +1,9 @@
+{
+ "created": "2026-11-29T23:19:22",
+ "paraphrases_sha256": "1362ea77cd77783690552ee79a30bad4dee7102909b9309e824cf817827c97d7",
+ "excluded_from_scoring": {
+  "under-4": "arguably resolvable (premise implicitly north of the table); gold label uncertain"
+ },
+ "review": "All 96 item questions checked against specs by hand before any router inference: roles, frame type, image index preserved.",
+ "pipeline_question": "k=1 question of each item is the question given to the pipeline and to fallbacks F1/F2"
+}

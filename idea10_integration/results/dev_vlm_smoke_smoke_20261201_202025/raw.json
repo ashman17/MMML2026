@@ -1,0 +1,48 @@
+{
+ "arm": "raw",
+ "rows": [
+  {
+   "arm": "raw",
+   "item_id": "p0d-0000",
+   "n_images": 2,
+   "pose_text": false,
+   "pred": "A",
+   "response": "A"
+  },
+  {
+   "arm": "raw",
+   "item_id": "p0d-0001",
+   "n_images": 2,
+   "pose_text": false,
+   "pred": "B",
+   "response": "B"
+  },
+  {
+   "arm": "raw",
+   "item_id": "p0d-0002",
+   "n_images": 2,
+   "pose_text": false,
+   "pred": "D",
+   "response": "D"
+  },
+  {
+   "arm": "raw",
+   "item_id": "p0d-0003",
+   "n_images": 2,
+   "pose_text": false,
+   "pred": "B",
+   "response": "B"
+  },
+  {
+   "arm": "raw",
+   "item_id": "p0d-0004",
+   "n_images": 2,
+   "pose_text": false,
+   "pred": "B",
+   "response": "B"
+  }
+ ],
+ "seconds": 2.4,
+ "gpu": "NVIDIA L40S",
+ "torch": "2.6.0+cu124"
+}

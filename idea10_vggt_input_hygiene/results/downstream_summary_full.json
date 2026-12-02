@@ -1,0 +1,396 @@
+{
+ "tag": "full",
+ "acc": {
+  "cam_motion": {
+   "R0": {
+    "k": 63,
+    "n": 156,
+    "wilson": [
+     0.3300559282124958,
+     0.482258097135089
+    ]
+   },
+   "R-old": {
+    "k": 156,
+    "n": 156,
+    "wilson": [
+     0.9759670681925594,
+     1.0
+    ]
+   },
+   "R-new": {
+    "k": 155,
+    "n": 156,
+    "wilson": [
+     0.9645871351870126,
+     0.9988675346953859
+    ]
+   },
+   "A-old": {
+    "k": 155,
+    "n": 156,
+    "wilson": [
+     0.9645871351870126,
+     0.9988675346953859
+    ]
+   },
+   "A-new": {
+    "k": 152,
+    "n": 156,
+    "wilson": [
+     0.9359329409553758,
+     0.9899845339965394
+    ]
+   }
+  },
+  "cam_motion|sat": {
+   "R0": {
+    "k": 20,
+    "n": 23,
+    "wilson": [
+     0.6787251755146014,
+     0.9546234094181704
+    ]
+   },
+   "R-old": {
+    "k": 23,
+    "n": 23,
+    "wilson": [
+     0.8568833796149266,
+     1.0
+    ]
+   },
+   "R-new": {
+    "k": 23,
+    "n": 23,
+    "wilson": [
+     0.8568833796149266,
+     1.0
+    ]
+   },
+   "A-old": {
+    "k": 23,
+    "n": 23,
+    "wilson": [
+     0.8568833796149266,
+     1.0
+    ]
+   },
+   "A-new": {
+    "k": 23,
+    "n": 23,
+    "wilson": [
+     0.8568833796149266,
+     1.0
+    ]
+   }
+  },
+  "cam_motion|blink": {
+   "R0": {
+    "k": 43,
+    "n": 133,
+    "wilson": [
+     0.24974282618668775,
+     0.4067940129830083
+    ]
+   },
+   "R-old": {
+    "k": 133,
+    "n": 133,
+    "wilson": [
+     0.9719276678814986,
+     1.0
+    ]
+   },
+   "R-new": {
+    "k": 132,
+    "n": 133,
+    "wilson": [
+     0.9586407018220968,
+     0.9986715124070484
+    ]
+   },
+   "A-old": {
+    "k": 132,
+    "n": 133,
+    "wilson": [
+     0.9586407018220968,
+     0.9986715124070484
+    ]
+   },
+   "A-new": {
+    "k": 129,
+    "n": 133,
+    "wilson": [
+     0.9252223791041196,
+     0.9882434741679655
+    ]
+   }
+  },
+  "obj_movement|sat": {
+   "R0": {
+    "k": 14,
+    "n": 23,
+    "wilson": [
+     0.4078552224423677,
+     0.7784237731260946
+    ]
+   },
+   "R-old": {
+    "k": 14,
+    "n": 23,
+    "wilson": [
+     0.4078552224423677,
+     0.7784237731260946
+    ]
+   },
+   "R-new": {
+    "k": 14,
+    "n": 23,
+    "wilson": [
+     0.4078552224423677,
+     0.7784237731260946
+    ]
+   },
+   "A-old": {
+    "k": 17,
+    "n": 23,
+    "wilson": [
+     0.5352999499700668,
+     0.8745138402805501
+    ]
+   },
+   "A-new": {
+    "k": 17,
+    "n": 23,
+    "wilson": [
+     0.5352999499700668,
+     0.8745138402805501
+    ]
+   }
+  }
+ },
+ "tests": {
+  "cam_motion | D1 A-new vs A-old": {
+   "first_only": 0,
+   "second_only": 3,
+   "diff_pp": -1.9230769230769231,
+   "p_mcnemar": 0.25,
+   "n": 156
+  },
+  "cam_motion | D2 R-new vs R-old": {
+   "first_only": 0,
+   "second_only": 1,
+   "diff_pp": -0.6410256410256411,
+   "p_mcnemar": 1.0,
+   "n": 156
+  },
+  "cam_motion | A-old vs R-old": {
+   "first_only": 0,
+   "second_only": 1,
+   "diff_pp": -0.6410256410256411,
+   "p_mcnemar": 1.0,
+   "n": 156
+  },
+  "cam_motion | R-old vs R0": {
+   "first_only": 93,
+   "second_only": 0,
+   "diff_pp": 59.61538461538461,
+   "p_mcnemar": 2.0194839173657902e-28,
+   "n": 156
+  },
+  "cam_motion|sat | D1 A-new vs A-old": {
+   "first_only": 0,
+   "second_only": 0,
+   "diff_pp": 0.0,
+   "p_mcnemar": 1.0,
+   "n": 23
+  },
+  "cam_motion|sat | D2 R-new vs R-old": {
+   "first_only": 0,
+   "second_only": 0,
+   "diff_pp": 0.0,
+   "p_mcnemar": 1.0,
+   "n": 23
+  },
+  "cam_motion|sat | A-old vs R-old": {
+   "first_only": 0,
+   "second_only": 0,
+   "diff_pp": 0.0,
+   "p_mcnemar": 1.0,
+   "n": 23
+  },
+  "cam_motion|sat | R-old vs R0": {
+   "first_only": 3,
+   "second_only": 0,
+   "diff_pp": 13.043478260869565,
+   "p_mcnemar": 0.25,
+   "n": 23
+  },
+  "cam_motion|blink | D1 A-new vs A-old": {
+   "first_only": 0,
+   "second_only": 3,
+   "diff_pp": -2.255639097744361,
+   "p_mcnemar": 0.25,
+   "n": 133
+  },
+  "cam_motion|blink | D2 R-new vs R-old": {
+   "first_only": 0,
+   "second_only": 1,
+   "diff_pp": -0.7518796992481203,
+   "p_mcnemar": 1.0,
+   "n": 133
+  },
+  "cam_motion|blink | A-old vs R-old": {
+   "first_only": 0,
+   "second_only": 1,
+   "diff_pp": -0.7518796992481203,
+   "p_mcnemar": 1.0,
+   "n": 133
+  },
+  "cam_motion|blink | R-old vs R0": {
+   "first_only": 90,
+   "second_only": 0,
+   "diff_pp": 67.66917293233082,
+   "p_mcnemar": 1.6155871338926322e-27,
+   "n": 133
+  },
+  "obj_movement|sat | D1 A-new vs A-old": {
+   "first_only": 0,
+   "second_only": 0,
+   "diff_pp": 0.0,
+   "p_mcnemar": 1.0,
+   "n": 23
+  },
+  "obj_movement|sat | D2 R-new vs R-old": {
+   "first_only": 0,
+   "second_only": 0,
+   "diff_pp": 0.0,
+   "p_mcnemar": 1.0,
+   "n": 23
+  },
+  "obj_movement|sat | A-old vs R-old": {
+   "first_only": 5,
+   "second_only": 2,
+   "diff_pp": 13.043478260869565,
+   "p_mcnemar": 0.453125,
+   "n": 23
+  },
+  "obj_movement|sat | R-old vs R0": {
+   "first_only": 3,
+   "second_only": 3,
+   "diff_pp": 0.0,
+   "p_mcnemar": 1.0,
+   "n": 23
+  }
+ },
+ "hint_changed": {
+  "n": 179,
+  "cam_motion": {
+   "n": 156,
+   "lateral": 2,
+   "forward": 9,
+   "vertical": 7,
+   "yaw": 0,
+   "pitch": 4,
+   "any_flip": 18,
+   "lateral_or_yaw_flip": 2
+  },
+  "cam_motion|sat": {
+   "n": 23,
+   "lateral": 2,
+   "forward": 4,
+   "vertical": 4,
+   "yaw": 0,
+   "pitch": 2,
+   "any_flip": 8,
+   "lateral_or_yaw_flip": 2
+  },
+  "cam_motion|blink": {
+   "n": 133,
+   "lateral": 0,
+   "forward": 5,
+   "vertical": 3,
+   "yaw": 0,
+   "pitch": 2,
+   "any_flip": 10,
+   "lateral_or_yaw_flip": 0
+  },
+  "obj_movement|sat": {
+   "n": 23,
+   "lateral": 0,
+   "forward": 1,
+   "vertical": 0,
+   "yaw": 0,
+   "pitch": 0,
+   "any_flip": 1,
+   "lateral_or_yaw_flip": 0
+  }
+ },
+ "hint_agrees_with_gold_lr": {
+  "cam_motion|sat|R-old|yaw": {
+   "k": 23,
+   "n": 23,
+   "wilson": [
+    0.8568833796149266,
+    1.0
+   ]
+  },
+  "cam_motion|sat|R-old|lateral": {
+   "k": 20,
+   "n": 23,
+   "wilson": [
+    0.6787251755146014,
+    0.9546234094181704
+   ]
+  },
+  "cam_motion|sat|R-new|yaw": {
+   "k": 23,
+   "n": 23,
+   "wilson": [
+    0.8568833796149266,
+    1.0
+   ]
+  },
+  "cam_motion|sat|R-new|lateral": {
+   "k": 22,
+   "n": 23,
+   "wilson": [
+    0.7900884474454931,
+    0.9922833339420488
+   ]
+  },
+  "cam_motion|blink|R-old|yaw": {
+   "k": 0,
+   "n": 133,
+   "wilson": [
+    0.0,
+    0.028072332118501443
+   ]
+  },
+  "cam_motion|blink|R-old|lateral": {
+   "k": 133,
+   "n": 133,
+   "wilson": [
+    0.9719276678814986,
+    1.0
+   ]
+  },
+  "cam_motion|blink|R-new|yaw": {
+   "k": 0,
+   "n": 133,
+   "wilson": [
+    0.0,
+    0.028072332118501443
+   ]
+  },
+  "cam_motion|blink|R-new|lateral": {
+   "k": 133,
+   "n": 133,
+   "wilson": [
+    0.9719276678814986,
+    1.0
+   ]
+  }
+ }
+}

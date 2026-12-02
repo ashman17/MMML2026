@@ -1,0 +1,250 @@
+{
+  "judge_version": "judge-v2-extract-1",
+  "extractor": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "source_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "source_condition": "images",
+  "ids": "subset:motion-cam-v0",
+  "thresholds": {
+    "rot_deg": 5.0,
+    "trans_frac": 0.3,
+    "min_baseline": 0.05
+  },
+  "claims": {
+    "kept": 0,
+    "dropped": 37
+  },
+  "overall": {
+    "n": 74,
+    "flag_rate": 0.0,
+    "precision": null,
+    "base_error": 0.8513513513513513,
+    "recall": 0.0,
+    "verdicts": {
+      "no_claims": 74
+    }
+  },
+  "by_category": {
+    "Motion (Cam.)": {
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.8513513513513513,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 74
+      }
+    }
+  },
+  "judge_v1_same_ids": {
+    "n": 74,
+    "flag_rate": 0.6351351351351351,
+    "precision": 0.8936170212765957,
+    "base_error": 0.8513513513513513,
+    "recall": 0.6666666666666666,
+    "verdicts": {
+      "consistent": 27,
+      "inconsistent": 47
+    }
+  },
+  "sweep": [
+    {
+      "rot_deg": 0.0,
+      "trans_frac": 0.0,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.8513513513513513,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 74
+      }
+    },
+    {
+      "rot_deg": 0.0,
+      "trans_frac": 0.3,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.8513513513513513,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 74
+      }
+    },
+    {
+      "rot_deg": 0.0,
+      "trans_frac": 0.5,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.8513513513513513,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 74
+      }
+    },
+    {
+      "rot_deg": 2.0,
+      "trans_frac": 0.0,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.8513513513513513,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 74
+      }
+    },
+    {
+      "rot_deg": 2.0,
+      "trans_frac": 0.3,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.8513513513513513,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 74
+      }
+    },
+    {
+      "rot_deg": 2.0,
+      "trans_frac": 0.5,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.8513513513513513,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 74
+      }
+    },
+    {
+      "rot_deg": 5.0,
+      "trans_frac": 0.0,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.8513513513513513,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 74
+      }
+    },
+    {
+      "rot_deg": 5.0,
+      "trans_frac": 0.3,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.8513513513513513,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 74
+      }
+    },
+    {
+      "rot_deg": 5.0,
+      "trans_frac": 0.5,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.8513513513513513,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 74
+      }
+    },
+    {
+      "rot_deg": 10.0,
+      "trans_frac": 0.0,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.8513513513513513,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 74
+      }
+    },
+    {
+      "rot_deg": 10.0,
+      "trans_frac": 0.3,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.8513513513513513,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 74
+      }
+    },
+    {
+      "rot_deg": 10.0,
+      "trans_frac": 0.5,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.8513513513513513,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 74
+      }
+    },
+    {
+      "rot_deg": 15.0,
+      "trans_frac": 0.0,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.8513513513513513,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 74
+      }
+    },
+    {
+      "rot_deg": 15.0,
+      "trans_frac": 0.3,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.8513513513513513,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 74
+      }
+    },
+    {
+      "rot_deg": 15.0,
+      "trans_frac": 0.5,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.8513513513513513,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 74
+      }
+    }
+  ],
+  "wrong_geometry": {
+    "n": 74,
+    "flag_rate": 0.0,
+    "precision": null,
+    "base_error": 0.8513513513513513,
+    "recall": 0.0,
+    "verdicts": {
+      "no_claims": 74
+    }
+  },
+  "jitter": {
+    "rot_sigma_deg": 2.0,
+    "trans_sigma": 0.02,
+    "draws": 20,
+    "verdict_flip_rate": {
+      "dead_zone": 0.0,
+      "no_dead_zone": 0.0
+    }
+  }
+}

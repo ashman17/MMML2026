@@ -1,0 +1,110 @@
+{
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "ids": "subset:motion-obj-v0",
+  "n_common": 74,
+  "n_grounded_ok": 37,
+  "thresholds": {
+    "merge_frac": 0.15,
+    "rel_frac": 0.3,
+    "min_sep_frac": 0.05,
+    "rot_deg": 5.0,
+    "trans_frac": 0.3,
+    "min_baseline": 0.05
+  },
+  "rows": {
+    "all": {
+      "images": {
+        "accuracy": 0.2702702702702703,
+        "mcnemar_vs_previous": null,
+        "mcnemar_vs_baseline": null
+      },
+      "images_vggt": {
+        "accuracy": 0.24324324324324326,
+        "mcnemar_vs_previous": 0.8388197422027588,
+        "mcnemar_vs_baseline": 0.8388197422027588
+      },
+      "g_cot": {
+        "accuracy": 0.13513513513513514,
+        "mcnemar_vs_previous": 0.11531829833984375,
+        "mcnemar_vs_baseline": 0.06391465663909912
+      },
+      "g_struct": {
+        "accuracy": 0.24324324324324326,
+        "mcnemar_vs_previous": 0.11531829833984375,
+        "mcnemar_vs_baseline": 0.8450189828872681
+      },
+      "g_struct_verified": {
+        "accuracy": 0.25675675675675674,
+        "mcnemar_vs_previous": 1.0,
+        "mcnemar_vs_baseline": 1.0
+      }
+    },
+    "grounded_ok": {
+      "images": {
+        "accuracy": 0.32432432432432434,
+        "mcnemar_vs_previous": null,
+        "mcnemar_vs_baseline": null
+      },
+      "images_vggt": {
+        "accuracy": 0.2702702702702703,
+        "mcnemar_vs_previous": 0.75390625,
+        "mcnemar_vs_baseline": 0.75390625
+      },
+      "g_cot": {
+        "accuracy": 0.1891891891891892,
+        "mcnemar_vs_previous": 0.5810546875,
+        "mcnemar_vs_baseline": 0.3017578125
+      },
+      "g_struct": {
+        "accuracy": 0.21621621621621623,
+        "mcnemar_vs_previous": 1.0,
+        "mcnemar_vs_baseline": 0.3876953125
+      },
+      "g_struct_verified": {
+        "accuracy": 0.21621621621621623,
+        "mcnemar_vs_previous": 1.0,
+        "mcnemar_vs_baseline": 0.4239501953125
+      }
+    }
+  },
+  "controls": {
+    "g_struct_wronggeo": {
+      "n": 74,
+      "accuracy": 0.25675675675675674,
+      "reference_accuracy": 0.24324324324324326,
+      "mcnemar": 1.0
+    },
+    "g_struct_verified_wronggeo": {
+      "n": 74,
+      "accuracy": 0.2972972972972973,
+      "reference_accuracy": 0.25675675675675674,
+      "mcnemar": 0.629058837890625
+    }
+  },
+  "elimination": {
+    "first_round_verdicts": {
+      "no_claims": 21,
+      "consistent": 46,
+      "uncertain": 4,
+      "inconsistent": 3
+    },
+    "flag_precision": 0.6666666666666666,
+    "base_error": 0.7567567567567568,
+    "answers_changed": 3,
+    "wrong_to_right": 2,
+    "right_to_wrong": 1,
+    "claim_results": {
+      "supported": 120,
+      "uncertain": 69,
+      "contradicted": 4
+    },
+    "structured_rate": 0.972972972972973,
+    "confidence_auroc": 0.5421052631578948,
+    "selective_accuracy": {
+      "25%": 0.3333333333333333,
+      "50%": 0.2702702702702703,
+      "75%": 0.25,
+      "100%": 0.25675675675675674
+    }
+  }
+}

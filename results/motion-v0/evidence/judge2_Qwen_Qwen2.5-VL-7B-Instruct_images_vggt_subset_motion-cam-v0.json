@@ -1,0 +1,286 @@
+{
+  "judge_version": "judge-v2-extract-1",
+  "extractor": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "source_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "source_condition": "images_vggt",
+  "ids": "subset:motion-cam-v0",
+  "thresholds": {
+    "rot_deg": 5.0,
+    "trans_frac": 0.3,
+    "min_baseline": 0.05
+  },
+  "claims": {
+    "kept": 32,
+    "dropped": 77
+  },
+  "overall": {
+    "n": 74,
+    "flag_rate": 0.0,
+    "precision": null,
+    "base_error": 0.527027027027027,
+    "recall": 0.0,
+    "verdicts": {
+      "no_claims": 53,
+      "uncertain": 7,
+      "consistent": 14
+    }
+  },
+  "by_category": {
+    "Motion (Cam.)": {
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.527027027027027,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 53,
+        "uncertain": 7,
+        "consistent": 14
+      }
+    }
+  },
+  "judge_v1_same_ids": {
+    "n": 74,
+    "flag_rate": 0.1891891891891892,
+    "precision": 0.7857142857142857,
+    "base_error": 0.527027027027027,
+    "recall": 0.28205128205128205,
+    "verdicts": {
+      "consistent": 60,
+      "inconsistent": 14
+    }
+  },
+  "sweep": [
+    {
+      "rot_deg": 0.0,
+      "trans_frac": 0.0,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.527027027027027,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 53,
+        "consistent": 21
+      }
+    },
+    {
+      "rot_deg": 0.0,
+      "trans_frac": 0.3,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.527027027027027,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 53,
+        "consistent": 19,
+        "uncertain": 2
+      }
+    },
+    {
+      "rot_deg": 0.0,
+      "trans_frac": 0.5,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.527027027027027,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 53,
+        "consistent": 17,
+        "uncertain": 4
+      }
+    },
+    {
+      "rot_deg": 2.0,
+      "trans_frac": 0.0,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.527027027027027,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 53,
+        "uncertain": 1,
+        "consistent": 20
+      }
+    },
+    {
+      "rot_deg": 2.0,
+      "trans_frac": 0.3,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.527027027027027,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 53,
+        "uncertain": 3,
+        "consistent": 18
+      }
+    },
+    {
+      "rot_deg": 2.0,
+      "trans_frac": 0.5,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.527027027027027,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 53,
+        "uncertain": 5,
+        "consistent": 16
+      }
+    },
+    {
+      "rot_deg": 5.0,
+      "trans_frac": 0.0,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.527027027027027,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 53,
+        "uncertain": 4,
+        "consistent": 17
+      }
+    },
+    {
+      "rot_deg": 5.0,
+      "trans_frac": 0.3,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.527027027027027,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 53,
+        "uncertain": 7,
+        "consistent": 14
+      }
+    },
+    {
+      "rot_deg": 5.0,
+      "trans_frac": 0.5,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.527027027027027,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 53,
+        "uncertain": 9,
+        "consistent": 12
+      }
+    },
+    {
+      "rot_deg": 10.0,
+      "trans_frac": 0.0,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.527027027027027,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 53,
+        "uncertain": 6,
+        "consistent": 15
+      }
+    },
+    {
+      "rot_deg": 10.0,
+      "trans_frac": 0.3,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.527027027027027,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 53,
+        "uncertain": 9,
+        "consistent": 12
+      }
+    },
+    {
+      "rot_deg": 10.0,
+      "trans_frac": 0.5,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.527027027027027,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 53,
+        "uncertain": 11,
+        "consistent": 10
+      }
+    },
+    {
+      "rot_deg": 15.0,
+      "trans_frac": 0.0,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.527027027027027,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 53,
+        "uncertain": 6,
+        "consistent": 15
+      }
+    },
+    {
+      "rot_deg": 15.0,
+      "trans_frac": 0.3,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.527027027027027,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 53,
+        "uncertain": 9,
+        "consistent": 12
+      }
+    },
+    {
+      "rot_deg": 15.0,
+      "trans_frac": 0.5,
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.527027027027027,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 53,
+        "uncertain": 11,
+        "consistent": 10
+      }
+    }
+  ],
+  "wrong_geometry": {
+    "n": 74,
+    "flag_rate": 0.05405405405405406,
+    "precision": 0.25,
+    "base_error": 0.527027027027027,
+    "recall": 0.02564102564102564,
+    "verdicts": {
+      "no_claims": 53,
+      "uncertain": 12,
+      "inconsistent": 4,
+      "consistent": 5
+    }
+  },
+  "jitter": {
+    "rot_sigma_deg": 2.0,
+    "trans_sigma": 0.02,
+    "draws": 20,
+    "verdict_flip_rate": {
+      "dead_zone": 0.008783783783783784,
+      "no_dead_zone": 0.008783783783783784
+    }
+  }
+}

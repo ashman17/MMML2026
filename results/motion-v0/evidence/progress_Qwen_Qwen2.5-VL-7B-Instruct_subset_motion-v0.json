@@ -1,0 +1,191 @@
+{
+  "ids": "subset:motion-v0",
+  "n_ids": 150,
+  "stages": {
+    "objects_done": 150,
+    "objects_unparsed": 1,
+    "grounded": 149
+  },
+  "conditions": {
+    "images": {
+      "n": 150,
+      "correct": 31,
+      "unparsed": 2,
+      "accuracy": 0.20666666666666667,
+      "ci95": [
+        0.1495880352139403,
+        0.27839503308488134
+      ],
+      "by_category": {
+        "Motion (Cam.)": {
+          "n": 74,
+          "accuracy": 0.14864864864864866
+        },
+        "Motion (Obj.)": {
+          "n": 76,
+          "accuracy": 0.2631578947368421
+        }
+      }
+    },
+    "images_vggt": {
+      "n": 150,
+      "correct": 53,
+      "unparsed": 0,
+      "accuracy": 0.35333333333333333,
+      "ci95": [
+        0.28137142404545956,
+        0.4326201101039513
+      ],
+      "by_category": {
+        "Motion (Cam.)": {
+          "n": 74,
+          "accuracy": 0.47297297297297297
+        },
+        "Motion (Obj.)": {
+          "n": 76,
+          "accuracy": 0.23684210526315788
+        }
+      }
+    },
+    "g_cot": {
+      "n": 149,
+      "correct": 43,
+      "unparsed": 0,
+      "accuracy": 0.28859060402684567,
+      "ci95": [
+        0.22187300471396995,
+        0.36593555002505396
+      ],
+      "by_category": {
+        "Motion (Cam.)": {
+          "n": 73,
+          "accuracy": 0.4383561643835616
+        },
+        "Motion (Obj.)": {
+          "n": 76,
+          "accuracy": 0.14473684210526316
+        }
+      },
+      "vs_images_vggt": {
+        "n": 149,
+        "delta": -0.06711409395973154,
+        "mcnemar": 0.18392482137699062
+      }
+    },
+    "g_struct": {
+      "n": 149,
+      "correct": 55,
+      "unparsed": 3,
+      "accuracy": 0.3691275167785235,
+      "ci95": [
+        0.295840463974443,
+        0.4489934032449528
+      ],
+      "by_category": {
+        "Motion (Cam.)": {
+          "n": 73,
+          "accuracy": 0.5068493150684932
+        },
+        "Motion (Obj.)": {
+          "n": 76,
+          "accuracy": 0.23684210526315788
+        }
+      },
+      "vs_images_vggt": {
+        "n": 149,
+        "delta": 0.013422818791946308,
+        "mcnemar": 0.8776143287523155
+      }
+    },
+    "g_struct_verified": {
+      "n": 146,
+      "correct": 56,
+      "unparsed": 0,
+      "accuracy": 0.3835616438356164,
+      "ci95": [
+        0.30863182395160277,
+        0.46446189635036944
+      ],
+      "by_category": {
+        "Motion (Cam.)": {
+          "n": 72,
+          "accuracy": 0.5138888888888888
+        },
+        "Motion (Obj.)": {
+          "n": 74,
+          "accuracy": 0.25675675675675674
+        }
+      },
+      "vs_images_vggt": {
+        "n": 146,
+        "delta": 0.0273972602739726,
+        "mcnemar": 0.6439689563703723
+      }
+    },
+    "g_struct_wronggeo": {
+      "n": 149,
+      "correct": 35,
+      "unparsed": 2,
+      "accuracy": 0.2348993288590604,
+      "ci95": [
+        0.17402278009427918,
+        0.3091022329911635
+      ],
+      "by_category": {
+        "Motion (Cam.)": {
+          "n": 73,
+          "accuracy": 0.2191780821917808
+        },
+        "Motion (Obj.)": {
+          "n": 76,
+          "accuracy": 0.25
+        }
+      },
+      "vs_images_vggt": {
+        "n": 149,
+        "delta": -0.12080536912751678,
+        "mcnemar": 0.024746035842440797
+      }
+    },
+    "g_struct_verified_wronggeo": {
+      "n": 146,
+      "correct": 51,
+      "unparsed": 0,
+      "accuracy": 0.3493150684931507,
+      "ci95": [
+        0.2767438059072339,
+        0.42961277330708314
+      ],
+      "by_category": {
+        "Motion (Cam.)": {
+          "n": 72,
+          "accuracy": 0.4027777777777778
+        },
+        "Motion (Obj.)": {
+          "n": 74,
+          "accuracy": 0.2972972972972973
+        }
+      },
+      "vs_images_vggt": {
+        "n": 146,
+        "delta": -0.00684931506849315,
+        "mcnemar": 1.0
+      }
+    }
+  },
+  "verify": {
+    "verdicts": {
+      "no_claims": 45,
+      "uncertain": 13,
+      "consistent": 84,
+      "inconsistent": 4
+    },
+    "claims_kept": 348,
+    "claims_dropped": 70,
+    "structured": 144
+  },
+  "flags": [
+    "g_struct_wronggeo: -12% behind images_vggt on 149 shared questions",
+    "g_struct_wronggeo: -26% behind images_vggt on Motion (Cam.) (73 shared questions)"
+  ]
+}

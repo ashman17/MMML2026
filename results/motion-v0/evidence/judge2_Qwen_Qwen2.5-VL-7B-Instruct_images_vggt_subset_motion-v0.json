@@ -1,0 +1,299 @@
+{
+  "judge_version": "judge-v2-extract-1",
+  "extractor": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "source_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "source_condition": "images_vggt",
+  "ids": "subset:motion-v0",
+  "thresholds": {
+    "rot_deg": 5.0,
+    "trans_frac": 0.3,
+    "min_baseline": 0.05
+  },
+  "claims": {
+    "kept": 58,
+    "dropped": 103
+  },
+  "overall": {
+    "n": 150,
+    "flag_rate": 0.0,
+    "precision": null,
+    "base_error": 0.6466666666666666,
+    "recall": 0.0,
+    "verdicts": {
+      "no_claims": 118,
+      "uncertain": 8,
+      "consistent": 24
+    }
+  },
+  "by_category": {
+    "Motion (Cam.)": {
+      "n": 74,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.527027027027027,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 53,
+        "uncertain": 7,
+        "consistent": 14
+      }
+    },
+    "Motion (Obj.)": {
+      "n": 76,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.7631578947368421,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 65,
+        "consistent": 10,
+        "uncertain": 1
+      }
+    }
+  },
+  "judge_v1_same_ids": {
+    "n": 150,
+    "flag_rate": 0.22666666666666666,
+    "precision": 0.7352941176470589,
+    "base_error": 0.6466666666666666,
+    "recall": 0.25773195876288657,
+    "verdicts": {
+      "consistent": 116,
+      "inconsistent": 34
+    }
+  },
+  "sweep": [
+    {
+      "rot_deg": 0.0,
+      "trans_frac": 0.0,
+      "n": 150,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.6466666666666666,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 118,
+        "consistent": 31,
+        "uncertain": 1
+      }
+    },
+    {
+      "rot_deg": 0.0,
+      "trans_frac": 0.3,
+      "n": 150,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.6466666666666666,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 118,
+        "consistent": 29,
+        "uncertain": 3
+      }
+    },
+    {
+      "rot_deg": 0.0,
+      "trans_frac": 0.5,
+      "n": 150,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.6466666666666666,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 118,
+        "consistent": 26,
+        "uncertain": 6
+      }
+    },
+    {
+      "rot_deg": 2.0,
+      "trans_frac": 0.0,
+      "n": 150,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.6466666666666666,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 118,
+        "uncertain": 2,
+        "consistent": 30
+      }
+    },
+    {
+      "rot_deg": 2.0,
+      "trans_frac": 0.3,
+      "n": 150,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.6466666666666666,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 118,
+        "uncertain": 4,
+        "consistent": 28
+      }
+    },
+    {
+      "rot_deg": 2.0,
+      "trans_frac": 0.5,
+      "n": 150,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.6466666666666666,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 118,
+        "uncertain": 7,
+        "consistent": 25
+      }
+    },
+    {
+      "rot_deg": 5.0,
+      "trans_frac": 0.0,
+      "n": 150,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.6466666666666666,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 118,
+        "uncertain": 5,
+        "consistent": 27
+      }
+    },
+    {
+      "rot_deg": 5.0,
+      "trans_frac": 0.3,
+      "n": 150,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.6466666666666666,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 118,
+        "uncertain": 8,
+        "consistent": 24
+      }
+    },
+    {
+      "rot_deg": 5.0,
+      "trans_frac": 0.5,
+      "n": 150,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.6466666666666666,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 118,
+        "uncertain": 11,
+        "consistent": 21
+      }
+    },
+    {
+      "rot_deg": 10.0,
+      "trans_frac": 0.0,
+      "n": 150,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.6466666666666666,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 118,
+        "uncertain": 7,
+        "consistent": 25
+      }
+    },
+    {
+      "rot_deg": 10.0,
+      "trans_frac": 0.3,
+      "n": 150,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.6466666666666666,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 118,
+        "uncertain": 10,
+        "consistent": 22
+      }
+    },
+    {
+      "rot_deg": 10.0,
+      "trans_frac": 0.5,
+      "n": 150,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.6466666666666666,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 118,
+        "uncertain": 13,
+        "consistent": 19
+      }
+    },
+    {
+      "rot_deg": 15.0,
+      "trans_frac": 0.0,
+      "n": 150,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.6466666666666666,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 118,
+        "uncertain": 7,
+        "consistent": 25
+      }
+    },
+    {
+      "rot_deg": 15.0,
+      "trans_frac": 0.3,
+      "n": 150,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.6466666666666666,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 118,
+        "uncertain": 10,
+        "consistent": 22
+      }
+    },
+    {
+      "rot_deg": 15.0,
+      "trans_frac": 0.5,
+      "n": 150,
+      "flag_rate": 0.0,
+      "precision": null,
+      "base_error": 0.6466666666666666,
+      "recall": 0.0,
+      "verdicts": {
+        "no_claims": 118,
+        "uncertain": 13,
+        "consistent": 19
+      }
+    }
+  ],
+  "wrong_geometry": {
+    "n": 150,
+    "flag_rate": 0.05333333333333334,
+    "precision": 0.5,
+    "base_error": 0.6466666666666666,
+    "recall": 0.041237113402061855,
+    "verdicts": {
+      "no_claims": 118,
+      "uncertain": 18,
+      "inconsistent": 8,
+      "consistent": 6
+    }
+  },
+  "jitter": {
+    "rot_sigma_deg": 2.0,
+    "trans_sigma": 0.02,
+    "draws": 20,
+    "verdict_flip_rate": {
+      "dead_zone": 0.011666666666666667,
+      "no_dead_zone": 0.010333333333333333
+    }
+  }
+}

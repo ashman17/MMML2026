@@ -1,0 +1,54 @@
+{
+  "judge_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "source_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "source_condition": "images",
+  "ids": "subset:motion-obj-v0",
+  "n": 76,
+  "unparsed": 0,
+  "by_category": {
+    "overall": {
+      "n": 76,
+      "inconsistent_rate": 0.4605263157894737,
+      "accuracy_when_consistent": 0.1951219512195122,
+      "accuracy_when_inconsistent": 0.34285714285714286,
+      "confusion": {
+        "inconsistent": {
+          "correct": 12,
+          "wrong": 23
+        },
+        "consistent": {
+          "correct": 8,
+          "wrong": 33
+        },
+        "unparsed": {
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    },
+    "Motion (Obj.)": {
+      "n": 76,
+      "inconsistent_rate": 0.4605263157894737,
+      "accuracy_when_consistent": 0.1951219512195122,
+      "accuracy_when_inconsistent": 0.34285714285714286,
+      "confusion": {
+        "inconsistent": {
+          "correct": 12,
+          "wrong": 23
+        },
+        "consistent": {
+          "correct": 8,
+          "wrong": 33
+        },
+        "unparsed": {
+          "correct": 0,
+          "wrong": 0
+        }
+      }
+    }
+  },
+  "flag_as_error_detector": {
+    "precision": 0.6571428571428571,
+    "recall": 0.4107142857142857
+  }
+}

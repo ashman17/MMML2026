@@ -1,0 +1,110 @@
+{
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "ids": "subset:motion-cam-v0",
+  "n_common": 72,
+  "n_grounded_ok": 1,
+  "thresholds": {
+    "merge_frac": 0.15,
+    "rel_frac": 0.3,
+    "min_sep_frac": 0.05,
+    "rot_deg": 5.0,
+    "trans_frac": 0.3,
+    "min_baseline": 0.05
+  },
+  "rows": {
+    "all": {
+      "images": {
+        "accuracy": 0.1388888888888889,
+        "mcnemar_vs_previous": null,
+        "mcnemar_vs_baseline": null
+      },
+      "images_vggt": {
+        "accuracy": 0.4722222222222222,
+        "mcnemar_vs_previous": 1.9301194697618484e-05,
+        "mcnemar_vs_baseline": 1.9301194697618484e-05
+      },
+      "g_cot": {
+        "accuracy": 0.4444444444444444,
+        "mcnemar_vs_previous": 0.8388197422027588,
+        "mcnemar_vs_baseline": 1.049041748046875e-05
+      },
+      "g_struct": {
+        "accuracy": 0.5138888888888888,
+        "mcnemar_vs_previous": 0.359283447265625,
+        "mcnemar_vs_baseline": 1.4011748135089874e-06
+      },
+      "g_struct_verified": {
+        "accuracy": 0.5138888888888888,
+        "mcnemar_vs_previous": 1.0,
+        "mcnemar_vs_baseline": 1.4011748135089874e-06
+      }
+    },
+    "grounded_ok": {
+      "images": {
+        "accuracy": 0.0,
+        "mcnemar_vs_previous": null,
+        "mcnemar_vs_baseline": null
+      },
+      "images_vggt": {
+        "accuracy": 0.0,
+        "mcnemar_vs_previous": 1.0,
+        "mcnemar_vs_baseline": 1.0
+      },
+      "g_cot": {
+        "accuracy": 0.0,
+        "mcnemar_vs_previous": 1.0,
+        "mcnemar_vs_baseline": 1.0
+      },
+      "g_struct": {
+        "accuracy": 0.0,
+        "mcnemar_vs_previous": 1.0,
+        "mcnemar_vs_baseline": 1.0
+      },
+      "g_struct_verified": {
+        "accuracy": 0.0,
+        "mcnemar_vs_previous": 1.0,
+        "mcnemar_vs_baseline": 1.0
+      }
+    }
+  },
+  "controls": {
+    "g_struct_wronggeo": {
+      "n": 72,
+      "accuracy": 0.20833333333333334,
+      "reference_accuracy": 0.5138888888888888,
+      "mcnemar": 5.947612226009369e-05
+    },
+    "g_struct_verified_wronggeo": {
+      "n": 72,
+      "accuracy": 0.4027777777777778,
+      "reference_accuracy": 0.5138888888888888,
+      "mcnemar": 0.11531829833984375
+    }
+  },
+  "elimination": {
+    "first_round_verdicts": {
+      "consistent": 38,
+      "no_claims": 24,
+      "uncertain": 9,
+      "inconsistent": 1
+    },
+    "flag_precision": 0.0,
+    "base_error": 0.4861111111111111,
+    "answers_changed": 0,
+    "wrong_to_right": 0,
+    "right_to_wrong": 0,
+    "claim_results": {
+      "supported": 102,
+      "uncertain": 60,
+      "contradicted": 1
+    },
+    "structured_rate": 1.0,
+    "confidence_auroc": 0.42355212355212357,
+    "selective_accuracy": {
+      "25%": 0.5555555555555556,
+      "50%": 0.4166666666666667,
+      "75%": 0.48148148148148145,
+      "100%": 0.5138888888888888
+    }
+  }
+}

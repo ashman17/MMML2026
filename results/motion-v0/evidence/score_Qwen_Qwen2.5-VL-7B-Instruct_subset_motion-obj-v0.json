@@ -1,0 +1,22 @@
+{
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "ids": "subset:motion-obj-v0",
+  "n_selected": 76,
+  "n_common": 76,
+  "missing": {
+    "images": 0,
+    "images_vggt": 0
+  },
+  "accuracy": {
+    "overall": {
+      "n": 76,
+      "images": 0.2631578947368421,
+      "images_vggt": 0.23684210526315788
+    },
+    "Motion (Obj.)": {
+      "n": 76,
+      "images": 0.2631578947368421,
+      "images_vggt": 0.23684210526315788
+    }
+  }
+}

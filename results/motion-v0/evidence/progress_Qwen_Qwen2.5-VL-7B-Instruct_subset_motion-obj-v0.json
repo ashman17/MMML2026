@@ -1,0 +1,160 @@
+{
+  "ids": "subset:motion-obj-v0",
+  "n_ids": 76,
+  "stages": {
+    "objects_done": 76,
+    "objects_unparsed": 0,
+    "grounded": 76
+  },
+  "conditions": {
+    "images": {
+      "n": 76,
+      "correct": 20,
+      "unparsed": 0,
+      "accuracy": 0.2631578947368421,
+      "ci95": [
+        0.1772926637089946,
+        0.371814568610999
+      ],
+      "by_category": {
+        "Motion (Obj.)": {
+          "n": 76,
+          "accuracy": 0.2631578947368421
+        }
+      }
+    },
+    "images_vggt": {
+      "n": 76,
+      "correct": 18,
+      "unparsed": 0,
+      "accuracy": 0.23684210526315788,
+      "ci95": [
+        0.15539206970596958,
+        0.34361596620513435
+      ],
+      "by_category": {
+        "Motion (Obj.)": {
+          "n": 76,
+          "accuracy": 0.23684210526315788
+        }
+      }
+    },
+    "g_cot": {
+      "n": 76,
+      "correct": 11,
+      "unparsed": 0,
+      "accuracy": 0.14473684210526316,
+      "ci95": [
+        0.08278431339921274,
+        0.24087653508077764
+      ],
+      "by_category": {
+        "Motion (Obj.)": {
+          "n": 76,
+          "accuracy": 0.14473684210526316
+        }
+      },
+      "vs_images_vggt": {
+        "n": 76,
+        "delta": -0.09210526315789473,
+        "mcnemar": 0.18924713134765625
+      }
+    },
+    "g_struct": {
+      "n": 76,
+      "correct": 18,
+      "unparsed": 2,
+      "accuracy": 0.23684210526315788,
+      "ci95": [
+        0.15539206970596958,
+        0.34361596620513435
+      ],
+      "by_category": {
+        "Motion (Obj.)": {
+          "n": 76,
+          "accuracy": 0.23684210526315788
+        }
+      },
+      "vs_images_vggt": {
+        "n": 76,
+        "delta": 0.0,
+        "mcnemar": 1.0
+      }
+    },
+    "g_struct_verified": {
+      "n": 74,
+      "correct": 19,
+      "unparsed": 0,
+      "accuracy": 0.25675675675675674,
+      "ci95": [
+        0.17097575848977573,
+        0.36654659459649164
+      ],
+      "by_category": {
+        "Motion (Obj.)": {
+          "n": 74,
+          "accuracy": 0.25675675675675674
+        }
+      },
+      "vs_images_vggt": {
+        "n": 74,
+        "delta": 0.013513513513513514,
+        "mcnemar": 1.0
+      }
+    },
+    "g_struct_wronggeo": {
+      "n": 76,
+      "correct": 19,
+      "unparsed": 2,
+      "accuracy": 0.25,
+      "ci95": [
+        0.16628799382577897,
+        0.3577696402897699
+      ],
+      "by_category": {
+        "Motion (Obj.)": {
+          "n": 76,
+          "accuracy": 0.25
+        }
+      },
+      "vs_images_vggt": {
+        "n": 76,
+        "delta": 0.013157894736842105,
+        "mcnemar": 1.0
+      }
+    },
+    "g_struct_verified_wronggeo": {
+      "n": 74,
+      "correct": 22,
+      "unparsed": 0,
+      "accuracy": 0.2972972972972973,
+      "ci95": [
+        0.20527071065162364,
+        0.4093312502535993
+      ],
+      "by_category": {
+        "Motion (Obj.)": {
+          "n": 74,
+          "accuracy": 0.2972972972972973
+        }
+      },
+      "vs_images_vggt": {
+        "n": 74,
+        "delta": 0.05405405405405406,
+        "mcnemar": 0.5715881884098053
+      }
+    }
+  },
+  "verify": {
+    "verdicts": {
+      "no_claims": 21,
+      "consistent": 46,
+      "uncertain": 4,
+      "inconsistent": 3
+    },
+    "claims_kept": 185,
+    "claims_dropped": 32,
+    "structured": 72
+  },
+  "flags": []
+}

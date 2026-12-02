@@ -1,0 +1,22 @@
+{
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "ids": "subset:motion-cam-v0",
+  "n_selected": 74,
+  "n_common": 74,
+  "missing": {
+    "images": 0,
+    "images_vggt": 0
+  },
+  "accuracy": {
+    "overall": {
+      "n": 74,
+      "images": 0.14864864864864866,
+      "images_vggt": 0.47297297297297297
+    },
+    "Motion (Cam.)": {
+      "n": 74,
+      "images": 0.14864864864864866,
+      "images_vggt": 0.47297297297297297
+    }
+  }
+}

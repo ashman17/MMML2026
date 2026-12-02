@@ -1,0 +1,110 @@
+{
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "ids": "subset:motion-v0",
+  "n_common": 146,
+  "n_grounded_ok": 38,
+  "thresholds": {
+    "merge_frac": 0.15,
+    "rel_frac": 0.3,
+    "min_sep_frac": 0.05,
+    "rot_deg": 5.0,
+    "trans_frac": 0.3,
+    "min_baseline": 0.05
+  },
+  "rows": {
+    "all": {
+      "images": {
+        "accuracy": 0.2054794520547945,
+        "mcnemar_vs_previous": null,
+        "mcnemar_vs_baseline": null
+      },
+      "images_vggt": {
+        "accuracy": 0.3561643835616438,
+        "mcnemar_vs_previous": 0.00456153274640822,
+        "mcnemar_vs_baseline": 0.00456153274640822
+      },
+      "g_cot": {
+        "accuracy": 0.2876712328767123,
+        "mcnemar_vs_previous": 0.17417114727072658,
+        "mcnemar_vs_baseline": 0.11892045255943628
+      },
+      "g_struct": {
+        "accuracy": 0.3767123287671233,
+        "mcnemar_vs_previous": 0.05325191409792751,
+        "mcnemar_vs_baseline": 0.0015471669302425245
+      },
+      "g_struct_verified": {
+        "accuracy": 0.3835616438356164,
+        "mcnemar_vs_previous": 1.0,
+        "mcnemar_vs_baseline": 0.0012990027709550095
+      }
+    },
+    "grounded_ok": {
+      "images": {
+        "accuracy": 0.3157894736842105,
+        "mcnemar_vs_previous": null,
+        "mcnemar_vs_baseline": null
+      },
+      "images_vggt": {
+        "accuracy": 0.2631578947368421,
+        "mcnemar_vs_previous": 0.75390625,
+        "mcnemar_vs_baseline": 0.75390625
+      },
+      "g_cot": {
+        "accuracy": 0.18421052631578946,
+        "mcnemar_vs_previous": 0.5810546875,
+        "mcnemar_vs_baseline": 0.3017578125
+      },
+      "g_struct": {
+        "accuracy": 0.21052631578947367,
+        "mcnemar_vs_previous": 1.0,
+        "mcnemar_vs_baseline": 0.3876953125
+      },
+      "g_struct_verified": {
+        "accuracy": 0.21052631578947367,
+        "mcnemar_vs_previous": 1.0,
+        "mcnemar_vs_baseline": 0.4239501953125
+      }
+    }
+  },
+  "controls": {
+    "g_struct_wronggeo": {
+      "n": 146,
+      "accuracy": 0.2328767123287671,
+      "reference_accuracy": 0.3767123287671233,
+      "mcnemar": 0.0046013097117665325
+    },
+    "g_struct_verified_wronggeo": {
+      "n": 146,
+      "accuracy": 0.3493150684931507,
+      "reference_accuracy": 0.3835616438356164,
+      "mcnemar": 0.5113757815852296
+    }
+  },
+  "elimination": {
+    "first_round_verdicts": {
+      "consistent": 84,
+      "no_claims": 45,
+      "uncertain": 13,
+      "inconsistent": 4
+    },
+    "flag_precision": 0.5,
+    "base_error": 0.6232876712328768,
+    "answers_changed": 3,
+    "wrong_to_right": 2,
+    "right_to_wrong": 1,
+    "claim_results": {
+      "supported": 222,
+      "uncertain": 129,
+      "contradicted": 5
+    },
+    "structured_rate": 0.9863013698630136,
+    "confidence_auroc": 0.46418650793650795,
+    "selective_accuracy": {
+      "25%": 0.3888888888888889,
+      "50%": 0.3150684931506849,
+      "75%": 0.35454545454545455,
+      "100%": 0.3835616438356164
+    }
+  }
+}
